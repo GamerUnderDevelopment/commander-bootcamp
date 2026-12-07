@@ -1,0 +1,705 @@
+{
+  "name": "Jean-Luc Picard, Luminary (Seek out variant)",
+  "commander": [
+    "Jean-Luc Picard, Luminary"
+  ],
+  "bracket": 2,
+  "topbar": "LCARS 47 · FEDERATION FLEET",
+  "description": "Jeskai Seek out. Land a historic permanent with mana value 3+, let Picard draw the second card, and let every Seek out payoff fire. Bracket 2, no Game Changers.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "primary": "Tom Paris alpha strike: a board grown by Seek out on every player's turn gains flying, double strike, vigilance and haste on your turn.",
+    "turn": 8,
+    "shape": "Quiet value growth. The engine runs mostly on opponents' turns at instant speed; no single scary turn. Tom is the one visible threat and lands late. The pod sees turn 7 finishes, so 7 to 8 is in range.",
+    "backup": "Ro Laren drain (2 to each opponent per Seek out, every turn); Spacecraft beaters charged by Picard and stationed by the board (U.S.S. Prometheus splashes combat damage to each other opponent); Irencrag Pyromancer burn.",
+    "alternates": [
+      "Ro Laren drain",
+      "Spacecraft beaters",
+      "Irencrag Pyromancer"
+    ],
+    "pieces": [
+      "Tom Paris, Risk-Taker",
+      "Ro Laren, Double Agent",
+      "Alhammarret's Archive",
+      "Teferi's Ageless Insight"
+    ]
+  },
+  "synergies": [
+    {
+      "label": "Picard draw",
+      "pattern": "Legendary|Artifact|Saga",
+      "field": "t",
+      "minMv": 3,
+      "help": "a historic permanent (artifact, legendary or Saga) with mana value 3+."
+    },
+    {
+      "label": "Draws",
+      "pattern": "\\bdraws? (a|two|X|that|cards)|draw two cards instead",
+      "help": "makes you draw."
+    },
+    {
+      "label": "Seek out",
+      "pattern": "second card each turn",
+      "help": "pays off your second draw each turn."
+    },
+    {
+      "label": "Instant speed",
+      "pattern": "^Instant|^Flash",
+      "field": "to",
+      "help": "flash or instant."
+    },
+    {
+      "label": "Damage",
+      "pattern": "each opponent loses|damage to each opponent|damage to any target",
+      "help": "drains or burns opponents."
+    }
+  ],
+  "cards": [
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Thran Dynamo",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Chromatic Lantern",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Relic of Legends",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Archaeomancer's Map",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Rom and Leeta, Unlikely Pair",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Gilded Lotus",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Mangara, the Diplomat",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Commander William Riker",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "U.S.S. Enterprise-D, Galaxy-Class",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Seven of Nine, Tertiary Adjunct",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Mana Drain",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Izzet Charm",
+      "slot": "Interaction",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Three Steps Ahead",
+      "slot": "Interaction",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Subcommander T'Pol",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Wesley Crusher, Starfleet Cadet",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Summon: Ixion",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Elspeth Conquers Death",
+      "slot": "Interaction"
+    },
+    {
+      "name": "U.S.S. Defiant, Tough Little Ship",
+      "slot": "Interaction"
+    },
+    {
+      "name": "U.S.S. Enterprise-E, Sovereign",
+      "slot": "Interaction",
+      "also": [
+        "Sweeper"
+      ]
+    },
+    {
+      "name": "Data, Exploring Humanity",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Chief Miles O'Brien",
+      "slot": "Plan"
+    },
+    {
+      "name": "Ro Laren, Double Agent",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Tom Paris, Risk-Taker",
+      "slot": "Plan"
+    },
+    {
+      "name": "Irencrag Pyromancer",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ]
+    },
+    {
+      "name": "Red Ghost, Intangible Genius",
+      "slot": "Plan"
+    },
+    {
+      "name": "Lt. Cmdr. Geordi La Forge",
+      "slot": "Plan"
+    },
+    {
+      "name": "Inspirit, Flagship Vessel",
+      "slot": "Plan",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Optimization Annex",
+      "slot": "Plan"
+    },
+    {
+      "name": "Sulu, Heroic Helmsman",
+      "slot": "Plan"
+    },
+    {
+      "name": "Reg Barclay, Fidgety Fantasist",
+      "slot": "Plan"
+    },
+    {
+      "name": "Data, Professor of Humanities",
+      "slot": "Plan"
+    },
+    {
+      "name": "Alandra, Sky Dreamer",
+      "slot": "Plan"
+    },
+    {
+      "name": "Worf, Son of Mogh",
+      "slot": "Plan"
+    },
+    {
+      "name": "K'Vort-Class Raider",
+      "slot": "Plan",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Lwaxana Troi, Charming Guest",
+      "slot": "Plan"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Plan",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Jace, Arcane Strategist",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Pull from Tomorrow",
+      "slot": "Plan",
+      "also": [
+        "Card advantage",
+        "finisher"
+      ]
+    },
+    {
+      "name": "Alhammarret's Archive",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Teferi's Ageless Insight",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Arid Mesa",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands"
+    },
+    {
+      "name": "Misty Rainforest",
+      "slot": "Lands"
+    },
+    {
+      "name": "Windswept Heath",
+      "slot": "Lands"
+    },
+    {
+      "name": "Wooded Foothills",
+      "slot": "Lands"
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sacred Foundry",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tundra",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plateau",
+      "slot": "Lands"
+    },
+    {
+      "name": "Meticulous Archive",
+      "slot": "Lands"
+    },
+    {
+      "name": "Thundering Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Elegant Parlor",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clifftop Retreat",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sea of Clouds",
+      "slot": "Lands"
+    },
+    {
+      "name": "Training Center",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spectator Seating",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands"
+    },
+    {
+      "name": "Floodfarm Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverpyre Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunbillow Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sea Gate Restoration // Sea Gate, Reborn",
+      "slot": "Lands",
+      "also": [
+        "Finisher draw"
+      ]
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 3
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 3
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 1
+    },
+    {
+      "name": "Network Terminal",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Murmuring Volume",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Shorikai, Genesis Engine",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Mary Read and Anne Bonny",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "The Theorist, Jace Beleren",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Teferi, Master of Time",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Prismari Command",
+      "slot": "Interaction",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Beverly Crusher, Ship's Doctor",
+      "slot": "Plan"
+    },
+    {
+      "name": "Julian Bashir, Frontier Doctor",
+      "slot": "Plan"
+    },
+    {
+      "name": "Vic Fontaine, One Night Only",
+      "slot": "Plan"
+    },
+    {
+      "name": "Unctus, Grand Metatect",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "U.S.S. Prometheus, Prototype",
+      "slot": "Plan",
+      "also": [
+        "Win condition"
+      ]
+    },
+    {
+      "name": "U.S.S. Enterprise-A, Free Spirit",
+      "slot": "Plan"
+    },
+    {
+      "name": "Mechan Navigator",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ]
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Hedron Archive",
+      "note": "Original build. Swapped for Network Terminal"
+    },
+    {
+      "name": "Worn Powerstone",
+      "note": "Original build. Swapped for Murmuring Volume"
+    },
+    {
+      "name": "Kes, Evolving Telepath",
+      "note": "Original build. Swapped for Shorikai, Genesis Engine"
+    },
+    {
+      "name": "Jhoira, Weatherlight Captain",
+      "note": "Original build. Swapped for Mary Read and Anne Bonny"
+    },
+    {
+      "name": "Teferi, Hero of Dominaria",
+      "note": "Original build. Swapped for The Theorist, Jace Beleren"
+    },
+    {
+      "name": "Seven of Nine, Unassimilated",
+      "note": "Original build. Swapped for Teferi, Master of Time"
+    },
+    {
+      "name": "Supreme Verdict",
+      "note": "Original build. Swapped for Prismari Command"
+    },
+    {
+      "name": "Krang, the All-Powerful",
+      "note": "Original build. Swapped for Beverly Crusher, Ship's Doctor"
+    },
+    {
+      "name": "Psychosis Crawler",
+      "note": "Original build. Swapped for Julian Bashir, Frontier Doctor"
+    },
+    {
+      "name": "Niv-Mizzet, the Firemind",
+      "note": "Original build. Swapped for Vic Fontaine, One Night Only"
+    },
+    {
+      "name": "Traverse Eternity",
+      "note": "Original build. Swapped for Unctus, Grand Metatect"
+    },
+    {
+      "name": "Gandalf the White",
+      "note": "Original build. Swapped for U.S.S. Prometheus, Prototype"
+    },
+    {
+      "name": "Starfield Vocalist",
+      "note": "Original build. Swapped for U.S.S. Enterprise-A, Free Spirit"
+    },
+    {
+      "name": "Arbaaz Mir",
+      "note": "Original build. Swapped for Mechan Navigator"
+    },
+    {
+      "name": "Faerie Mastermind",
+      "note": "Rewards opponents' draws"
+    },
+    {
+      "name": "Trouble in Pairs",
+      "note": "Draws off opponents"
+    },
+    {
+      "name": "Mr. Spock, Science Officer",
+      "note": "Swapped for Mangara: doubles the draw-step draw"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 1, 2026",
+      "title": "Seek out variant: steps 2 to 4 redone",
+      "why": "Goldfish runs 1 to 4 all closed through combat (Tom four times); the draw kill never closed a game. Synergy points re-derived from what Picard naturally produces: second draw every turn, Seek out, Spacecraft. Historic 3+ becomes a quality check, not a point."
+    },
+    {
+      "date": "December 2, 2026",
+      "title": "Spock out, Mangara in",
+      "why": "Spock took control of Seek out timing on your turn; the Archive and Insight skip the draw step."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Seek out",
+      "items": [
+        "Triggers when you draw your **second card in a turn**, on **any** player's turn. Once per turn per card.",
+        "Your turn: draw step plus one more. A historic 3+ permanent entering (Picard) or Seven of Nine, Unassimilated provides it.",
+        "Opponents' turns: you need two draws in their turn. Riker draws two at once. Spock plus Seven, Tertiary Adjunct is two. Izzet Charm and Three Steps Ahead draw two."
+      ]
+    },
+    {
+      "title": "Doublers",
+      "items": [
+        "**Mr. Spock**: every draw becomes two, so any single draw on any turn triggers Seek out. Picard's draw becomes two.",
+        "**Krang**: abilities triggered by drawing trigger twice. That includes every Seek out ability. Picard's enters-draw ability is not draw-triggered.",
+        "**Lwaxana Troi** on Picard: both his abilities trigger twice while Lwaxana stays tapped. Choose not to untap her.",
+        "Charge counters: add first (**Optimization Annex** +1), double last (**Geordi** ×2)."
+      ]
+    },
+    {
+      "title": "The kill",
+      "items": [
+        "**Psychosis Crawler**: each card you draw, each opponent loses 1. **Niv-Mizzet**: 1 damage to any target per card.",
+        "**Krang** makes both trigger twice per card.",
+        "**Spock** doubles every draw. **Alhammarret's Archive** doubles every draw except the first in your draw step. They stack, and you choose the order: Spock + Archive = 4 cards per draw.",
+        "Crawler + Krang + Spock + Archive: one draw on your turn = 8 life from each opponent. Riker's two = 16.",
+        "Finishers: **Traverse Eternity**, **Pull from Tomorrow** (instant), **Sea Gate Restoration** (no max hand size).",
+        "**Check your library before going off.** Drawing 20+ cards can deck you.",
+        "Bracket 2: never add Curiosity-style effects next to Niv-Mizzet."
+      ]
+    },
+    {
+      "title": "Spacecraft",
+      "items": [
+        "Station only as a sorcery. Tap another creature: charge counters equal to its power. Summoning-sick creatures can station.",
+        "**Sulu** stations as though his power were tripled.",
+        "Wait a turn before turning a Spacecraft into a creature if the table holds sorcery-speed removal.",
+        "**Enterprise-E** destroys **all** tapped creatures, yours too. Cast it after opponents attack."
+      ]
+    },
+    {
+      "title": "Table politics",
+      "items": [
+        "**Riker** gives two cards to an opponent. Give them to whoever is fighting the player you're watching, never to the sandbagger.",
+        "Save one counterspell or **Subcommander T'Pol** for the big combo turn. T'Pol counters activated abilities like a sacrifice outlet.",
+        "**Mana Drain** mana arrives in your next main phase.",
+        "**Chaos Warp** may give them a random permanent. **Generous Gift** leaves a 3/3."
+      ]
+    }
+  ],
+  "synergyPoints": [
+    {
+      "label": "Second draw every turn",
+      "text": "The hub: reach two draws on every player's turn. Converters (one draw becomes two), instant draw-twos, free opponent-turn draws and looters, so Seek out fires even when Picard is gone.",
+      "pattern": "draw two|draws two|draw a card, then discard|then discard a card|Discard a card: Draw|Discard a card: draw|draw two cards instead|each opponent's|whenever an opponent",
+      "field": "o",
+      "min": 12
+    },
+    {
+      "label": "Seek out",
+      "text": "Seek out payoffs. Each one fires once per turn on every turn with two draws, and supplies bodies for Picard's counter.",
+      "pattern": "Seek out|second card each turn",
+      "field": "o",
+      "min": 10
+    },
+    {
+      "label": "Spacecraft",
+      "text": "Spacecraft charged by Picard's Seek out and stationed by the board; tapped-looters turn stationing into draws.",
+      "pattern": "Spacecraft|charge counter",
+      "field": "to",
+      "min": 8
+    }
+  ],
+  "pool": [
+    {
+      "label": "Converters (one draw becomes two)",
+      "query": "id<=WUR f:commander -is:gamechanger (o:\"draw two cards instead\" or o:\"draw two instead\")",
+      "serves": "Second draw every turn"
+    },
+    {
+      "label": "Instant draw-twos",
+      "query": "id<=WUR f:commander -is:gamechanger t:instant (o:\"draw two\" or o:\"draws two\")",
+      "serves": "Second draw every turn"
+    },
+    {
+      "label": "Free opponent-turn draws",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land (o:\"whenever an opponent\" or o:\"each opponent's\") o:\"draw a card\"",
+      "serves": "Second draw every turn"
+    },
+    {
+      "label": "Looters",
+      "query": "id<=WUR f:commander -is:gamechanger -t:instant -t:sorcery -t:land o:\"then discard a card\"",
+      "serves": "Second draw every turn"
+    },
+    {
+      "label": "Rummagers",
+      "query": "id<=WUR f:commander -is:gamechanger -t:instant -t:sorcery -t:land o:\"discard a card: draw a card\"",
+      "serves": "Second draw every turn"
+    },
+    {
+      "label": "Seek out payoffs",
+      "query": "id<=WUR f:commander -is:gamechanger o:\"second card each turn\"",
+      "serves": "Seek out"
+    },
+    {
+      "label": "Spacecraft",
+      "query": "id<=WUR f:commander -is:gamechanger t:spacecraft",
+      "serves": "Spacecraft"
+    },
+    {
+      "label": "Charge counter support",
+      "query": "id<=WUR f:commander -is:gamechanger -t:spacecraft o:\"charge counter\" -t:land",
+      "serves": "Spacecraft"
+    }
+  ]
+}

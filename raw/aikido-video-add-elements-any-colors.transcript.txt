@@ -1,0 +1,267 @@
+Chapter 1: Intro
+0:00
+0 seconds
+When you think of the Akido archetype in Magic the Gathering, the first color combination that probably comes to your mind is Boros. While the Boros color
+0:08
+8 seconds
+combination surely does this the best with its wide assortment of protection and redirection effects, other colors and magic can provide a keido adjacent
+0:17
+17 seconds
+abilities or even synergize with the Boro's color identity to make it stronger than some of its parts. In this video, I'll show you how to add Aikido
+0:25
+25 seconds
+elements to any deck you choose to spice up your brew or to build your full-on Aikido deck in any color combination.
+Chapter 2: What is Aikido in Magic?
+0:31
+31 seconds
+But what is Aikido in the context of Magic? And why would you want to add its elements to your deck? To answer the first question, I made a video going
+0:39
+39 seconds
+over the Aikido play style and Magic from its history and our format to showing you how to play it. But in short, the Aikido archetype, which
+0:46
+46 seconds
+currently has about 3,000 decks to its name on EDH, is trying to recruit value from using our opponent's momentum that they've accured throughout the game.
+0:55
+55 seconds
+There are a couple specific principles that we need to follow if we're going to use this game plan effectively. Number one, we must use cards that apply
+Chapter 3: Aikido Principles
+1:04
+1 minute, 4 seconds
+strategies that don't make us stand out at the table. In casual commander, this could look like no kill on-site generals or not using any permanent-based game
+1:12
+1 minute, 12 seconds
+changers, but every play group's going to be different on what they see as threatening. Number two, we want to create a flow of combat. This involves
+1:20
+1 minute, 20 seconds
+cards that incentivize our opponents to attack each other while disincentivizing our opponents from attacking us. And number three, we want a way to
+1:29
+1 minute, 29 seconds
+capitalize on the momentum that our opponents have built up over the course of the game. In casual commander, most decks will interact with each other
+1:36
+1 minute, 36 seconds
+through the combat step. This means if we can incentivize where our opponents are sending their creatures during combat, then we can have a large
+1:44
+1 minute, 44 seconds
+influence over the game as a whole. In Magic, the Boro's color identity is the king of the combat step. We have cards that shape the flow of combat and
+Chapter 4: Aikido in Practice
+1:52
+1 minute, 52 seconds
+redirect opponent aggression in the form of Nelly Borca, impulsive accuser, who incentivizes opponents to attack each other for card draw. ghostly prison and
+2:01
+2 minutes, 1 second
+friends that make attacking you more costly to their own resources and take the bait and deflecting palm when your attack disincentives need some
+2:10
+2 minutes, 10 seconds
+reinforcement to send a message to the table that you're not to be provoked.
+Chapter 5: Building Aikido Elements in Other Colors
+2:13
+2 minutes, 13 seconds
+Boros has this Aikido package down and ready to go. But what about cards that play a similar way in other decks of other color identities? Each color and
+2:22
+2 minutes, 22 seconds
+magic can create its own attack deterrence through various ways.
+2:26
+2 minutes, 26 seconds
+Propaganda and collective restraints are Blue's ghostly prison that tax your opponents for sending creatures your way. No Mercy, Koskin Falls, and Dread
+2:34
+2 minutes, 34 seconds
+will disincentivize most attacks away from you without a second thought.
+2:38
+2 minutes, 38 seconds
+Koskin Falls also synergizes with land creatures that can be activated after a board wipe to keep the falls around.
+2:45
+2 minutes, 45 seconds
+Black's death touch creatures also work really well here. And coincidentally, Green also has a lot of these to go around. Green also has the capability to
+2:53
+2 minutes, 53 seconds
+stat check attackers, which makes for a pretty good deterrent. Crawlspace and silent arbiter are colorless options that can be great additions in the right
+3:01
+3 minutes, 1 second
+context. For incentivizing combat, just not a dust. Blue has curses and goat effects that are great at getting your opponents to start swinging away from
+3:10
+3 minutes, 10 seconds
+you. Gigs Yagmoth Prader and Ganti Nightmaster are some ways in black to give your opponents combat incentive.
+3:17
+3 minutes, 17 seconds
+And in green, Ovia, Automac Artisan, and Mabaku, Jabari Chieftain, reward your opponents with evasion when swinging at
+3:25
+3 minutes, 25 seconds
+each other. Coveted Jewel and Bloodthirsty Blade are colorless options that get the game moving as well. The star of any Aikido deck, however, are
+3:32
+3 minutes, 32 seconds
+the redirection effects where you can take full advantage of your opponent's builtup momentum. Naret's reversal, Reigns of Power, and various flash
+3:41
+3 minutes, 41 seconds
+clones allow you to flip the script on the entire table. Deadly Tempest, Villainous Wrath, Massacre Worm, and Netherborn Failins all allow you to take
+3:49
+3 minutes, 49 seconds
+advantage of your opponent's board state before ending everything that they've built up until this point. And Arachnog Genesis and Galadim Ambush can create a
+3:58
+3 minutes, 58 seconds
+board state in response to an oncoming Alpha Strike. Special bonus mention, Green and Black have their own version of Legion Leadership and cards like
+4:06
+4 minutes, 6 seconds
+Berserk and Tainted Strike. These cards are useful enough for targeting your own creatures for big damage, but the real style points come from using them on
+4:14
+4 minutes, 14 seconds
+your opponent's creatures for a surprise one-hit knockout towards an unsuspecting opponent. It's also worth noting that all colors have access to cards that
+4:23
+4 minutes, 23 seconds
+introduce the monarch mechanic, curses, and goat effects to get players swinging at each other. Let's take Johnus shattered one. Normally built as a bad
+4:32
+4 minutes, 32 seconds
+gifts commander that can draw a lot of heat can be built with our combat politics in mind. Instead of bad gifts, we can opt for unblockable creatures.
+4:41
+4 minutes, 41 seconds
+This fulfills our provoking element without drawing the hate of giving our opponent a steel golem that doesn't let them cast any of their creatures. The
+4:49
+4 minutes, 49 seconds
+cards that we draw from our unblockable agents will eventually find us protection in the form of propaganda or koskin falls where we can eventually end
+4:57
+4 minutes, 57 seconds
+the game with a welltimed reigns of power. In a deck led by Cassetto, Orochi arch mage, you could offer opponents free attacks into the player that holds
+5:06
+5 minutes, 6 seconds
+the monarch while you hang back with your line of death touch blockers, providing us control over the flow of combat and a windcon when we're ready to
+5:14
+5 minutes, 14 seconds
+close out the game. Any deck can take these deck building elements and transform their deck from one with a linear play pattern to one that plays in a new way every single game. If you're
+5:22
+5 minutes, 22 seconds
+enjoying the video so far, it would go a long way in supporting the channel if you dropped a like and subscribed for future videos. Down in the description
+5:30
+5 minutes, 30 seconds
+is also a free strength and weight loss program provided by yours truly if you've been looking for some help moving better or feeling stronger. Each color
+5:38
+5 minutes, 38 seconds
+has the capabilities of controlling the flow of combat and redirecting opponents aggression. But what can each of these colors add to the Boro's color identity?
+Chapter 6: Queen Marchesa
+5:46
+5 minutes, 46 seconds
+The most popular Aikido commander, Queen Marchesa, Longm Rain, adds black to the Boro's color identity, which adds many
+5:53
+5 minutes, 53 seconds
+useful tools in all aspects of an Aikido deck. Queen Marchesa introduces the Monarch mechanic, which incentivizes your opponents to attack each other
+6:02
+6 minutes, 2 seconds
+while at the same time providing death touch blockers to act as a deterrent to aggression. Brina the Demagogue also rewards our opponents in a similar way.
+6:10
+6 minutes, 10 seconds
+When one of our opponents attack another of our opponents with the highest life, they will be rewarded with card draw.
+6:16
+6 minutes, 16 seconds
+The most impactful piece that black adds are in the form of its redirection effects. Rectose charm and delirium will punish our opponents for going wide with
+6:25
+6 minutes, 25 seconds
+many creatures or by going tall with one big creature. Batwing Broom and Ink Shield can both be finishers that prevent and redirect damage taken in the
+6:34
+6 minutes, 34 seconds
+combat step. This style of deck typically has no problem holding up mana. So, if you've been looking for a deck to run shield, well, here you go. A
+6:42
+6 minutes, 42 seconds
+quick shout out to Dream Devourer that can foretell our redirection effects into exile, keeping them protected from hand disruption while at the same time
+6:51
+6 minutes, 51 seconds
+reducing their overall mana cost. But what if we replace that black pip with a blue one? This just commander shares a
+6:58
+6 minutes, 58 seconds
+strong resemblance to Queen Marchesa herself, but with an addition of a new color that we can play around with.
+Chapter 7: Aragorn, King of Gondor
+7:04
+7 minutes, 4 seconds
+Aragorn, King of Gondor, allows for a familiar yet different take on the Aikido play style. Sacrificing black for blue takes away some of our most
+7:12
+7 minutes, 12 seconds
+effective tools against certain archetypes, but it also opens up many doors for us to take advantage of. On top of what white provides, blue offers
+7:20
+7 minutes, 20 seconds
+a suite of protection enchantments that we talked about earlier that allow us to stave off early aggression as we build value through the early and the midame.
+7:29
+7 minutes, 29 seconds
+Where the removal black hurts for our lateg game capabilities, the Jessy color combination makes up for it with a package of cards that allow for our card
+7:37
+7 minutes, 37 seconds
+advantage to skyrocket under the right conditions. Fairy Mastermind, Black Widow, [snorts] King Tchala, the Council
+7:44
+7 minutes, 44 seconds
+of Four, The Unagi of Kyoshi Island, and Trouble in Pairs all draw us a card whenever our opponents draw their second
+7:51
+7 minutes, 51 seconds
+card each turn. This effect in combination with the monarch that Aragorn provides gives us a strong card draw engine to take advantage of when
+7:58
+7 minutes, 58 seconds
+the monarchy starts floating around the table. The Jessy color identity also adds counter spells, Trixie windcons through mirror form and rids of power
+8:08
+8 minutes, 8 seconds
+and even a new Aikido specific windcon in New Way forward redirecting damage and drawing us an absurd amount of
+8:14
+8 minutes, 14 seconds
+cards. Out of all the Aikido decks I've built so far, there's one commander with a different color combination that plays a bit differently and might play the
+8:23
+8 minutes, 23 seconds
+best out of every deck that I've talked about so far. Canos and Tiro of Mitus bring the simmit color pair to the Aikido archetype, which as we know bring
+Chapter 8: Kynaios & Tiro of Meletis
+8:32
+8 minutes, 32 seconds
+the two best things that you can bring to any deck in Magic, ramp and card draw. But hold up, Wes. K& gives every deck at the table ramp and card draw.
+8:41
+8 minutes, 41 seconds
+That's not very Aikido of you. The Aikido archetype is all about using our opponent's momentum to our advantage, and nothing quite accelerates the momentum like a little bit of group hug.
+8:51
+8 minutes, 51 seconds
+K&T will put every player, including you, of course, ahead by several turns, providing you a 08 body to defend from
+8:59
+8 minutes, 59 seconds
+aggression. You heard me right, 08. Men from Molitus don't skip leg day. The blue color identity gives us access to all the cards that we could ever need.
+9:09
+9 minutes, 9 seconds
+And some players, unlike many Aikido players, even forego the inclusion of Sunforger because of the amount of card draw that can be achieved. The green
+9:17
+9 minutes, 17 seconds
+color identity provides us all the mana to cast protection enchantments and still hold up mana for our higher cost redirection spells. This color
+9:25
+9 minutes, 25 seconds
+combination also allows us to run some notable cards. Skyervant Seeker is the 2026 Bful Stricks that can ramp you
+9:33
+9 minutes, 33 seconds
+while being a deaf touch flyer to protect you in the midame. Heartwood Storyteller will accelerate the table on top of the acceleration that K&
+9:41
+9 minutes, 41 seconds
+provides, digging you closer to your Aikido spells. If the acceleration is too much, Oversimplify condenses all of
+9:49
+9 minutes, 49 seconds
+your opponent's problem creatures into one giant creature, ready to be sacrificed to a lore and searing light to wrap up the game. Wilderness
+9:56
+9 minutes, 56 seconds
+Reclamation acts as a cheaper Shadow of the Second Sun, allowing us to hold up interaction during our opponent's turns.
+10:04
+10 minutes, 4 seconds
+Party Dude is a functional reprint of Foradian Rebel, drawing us a card whenever an artifact is put into an opponent's graveyard with the added
+10:12
+10 minutes, 12 seconds
+benefit of pumping up your opponent's creatures equal to the number of cards in your hand, which will be a lot. Due
+10:18
+10 minutes, 18 seconds
+to K&T's group hug nature, this version of Keo can be a little bit more swingy as you are feeding your opponents ramp and interaction to stop your redirection
+10:27
+10 minutes, 27 seconds
+effects. But if you want an Aikido deck that facilitates shorter games, whether that results be a win or a loss, this
+10:35
+10 minutes, 35 seconds
+deck can scratch that itch. So Aikido and Commander isn't just about the commander, but it's about a deck that focus on core principles that allow us
+10:42
+10 minutes, 42 seconds
+to set up the table in a way that we can take advantage of the multiplayer aspects of the commander format. This deck goes against a normal way of
+10:50
+10 minutes, 50 seconds
+building a commander deck where you choose a general and build a deck around it. This kind of bottom-up design allows for almost any commander to take these
+10:58
+10 minutes, 58 seconds
+concepts and make a viable deck. Do you have a deck with one or multiple of these principles at play? If not, have I
+Chapter 9: Outro
+11:05
+11 minutes, 5 seconds
+inspired you to build and test drive one of these decks for yourself? Let me know down in the comments. And don't forget that free strength and fat loss guide in
+11:14
+11 minutes, 14 seconds
+the description below. If you like this video and you're looking for more thoughtprovoking commander content, check out this video right here. I'll see you in the next one. Bye.

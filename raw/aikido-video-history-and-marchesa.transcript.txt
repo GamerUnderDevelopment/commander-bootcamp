@@ -1,0 +1,484 @@
+Chapter 1: Intro
+0:00
+0 seconds
+This feels like revealing some kind of secret, but I think it's okay. Some players are brewers and others tend to specialize in a particular deck or
+0:08
+8 seconds
+archetype. I would consider myself a member of the latter camp. I will play the same archetype over and over again in different colors with different
+0:16
+16 seconds
+commanders, and I'm going to have the best time doing it. This video is a love letter to my favorite deck of six years that will never leave my collection as
+0:24
+24 seconds
+long as I'm a Magic player. If you've never heard of the Aikido play style in Magic, the idea stems from the Japanese martial arts of the same name, where the
+0:32
+32 seconds
+idea is to send your opponent's momentum back at them. If you've never practiced any form of martial arts, don't worry, that's not the important part. After
+0:40
+40 seconds
+high school, I took a short break from Magic and I returned in the fall of 2020. Queen Marchesa, Long Missy Reign, was the helm of a token deck at the time that I was never really happy with.
+0:51
+51 seconds
+Enter the fall of 2020 when the token deck took a backseat to the deck that would change the way that I play Commander forever. Every game with this
+0:58
+58 seconds
+archetype, it feels like that I'm dancing on a knife's edge where the game is either a win or a loss through a single point of interaction. I've been
+1:06
+1 minute, 6 seconds
+playing this deck for years because truthfully, after playing this archetype, every other deck feels boring to me. No two games are ever the same.
+1:14
+1 minute, 14 seconds
+Every game is a puzzle, biting your time until you find that opening thread that allows you to close out the game. Before
+1:22
+1 minute, 22 seconds
+we go on, this deck isn't an easy deck to pilot. One wrong move can cost you the game, and nearly every game that you lose can be attributed to a mistake that
+1:31
+1 minute, 31 seconds
+you made along the way. Every single game, you will be on the edge of winning or losing. If this deck seems like something that you'd be into, keep
+1:38
+1 minute, 38 seconds
+watching because I'm about to show you how it all works. Currently on EDH, the Aikido tag is sitting at rank 111 with
+Chapter 2: EDHRec Stats
+1:47
+1 minute, 47 seconds
+about 3,000 decks to its name. Politics is at rank 87 with almost 5,000 decks, almost twice as popular as the Aikido
+1:55
+1 minute, 55 seconds
+archetype. Pillow fort is ranked 56 with about 12,000 decks to its name, which is four times more than the Aikido tag. All
+2:02
+2 minutes, 2 seconds
+of you who are scared that I'm spilling some sort of secret, get over it. It's fine. Your win rate won't suffer that much because of it. Before we discuss
+2:10
+2 minutes, 10 seconds
+what Aikido is in the context of Magic, we have to know where it came from.
+Chapter 3: History of Aikido in Magic
+2:14
+2 minutes, 14 seconds
+Let's start with a Star City Games article interviewing Sheldon Menry on his favorite deck that he created in early 2012. Sheldon Menry was a retired
+2:23
+2 minutes, 23 seconds
+level five judge and a founding member of the Commander Rules Committee. He is also referred to as the godfather of commander for his work creating and
+2:31
+2 minutes, 31 seconds
+developing the format we play today. His signature deck was the you did this to yourself deck, which in its earliest
+2:38
+2 minutes, 38 seconds
+iterations used parallectric feedback as a metagame response to the big mana windcons at the time. Through cards like
+2:46
+2 minutes, 46 seconds
+reflect damage and reigns of power, the deck tries to beat its opponents using their momentum. This deck was run by none other than Ruhan of the Forei.
+2:54
+2 minutes, 54 seconds
+Putting Ruhan at the helm of the deck was an intentional play by Sheldon to hide the surprising nature that the deck was capable of. Upon Sheldon's passing,
+3:03
+3 minutes, 3 seconds
+a card was created in his memory on his most memorable general, forever cementing him as a commander of the
+3:10
+3 minutes, 10 seconds
+format that he created. In 2013, an MTG Salvation article made by user Rakielle was posted debuting his new terial
+3:19
+3 minutes, 19 seconds
+primer. For Rakmeiel's new deck, he wanted a deck with three specific colors in its plan. White being the backbone to
+3:26
+3 minutes, 26 seconds
+his strategy was to offer elements of protection to dissuade attacks towards him. Red was to offer ways to redirect opponents aggression back at them. And
+3:34
+3 minutes, 34 seconds
+black offered good supporting tools to the red color identity, offering more protection and redirection effects. But why terielerial? In short, all of the
+3:43
+3 minutes, 43 seconds
+other options in the color identity went against the philosophy that the deck was trying to build. Potential generals were Kia the Bast who drew too much attention
+3:52
+3 minutes, 52 seconds
+already having the reputation as a kill on-sight general and Oros the Avenger who was too threatening towards low to the ground aggro decks attracting their
+4:00
+4 minutes
+early game aggression. Tiel didn't lend herself to any one build path directly at the time leading angel board wipe and
+4:08
+4 minutes, 8 seconds
+punisher themed decks. Putting Terel in the command zone meant that Ruckme's opponents had no prior assumptions of what could be in his deck and were
+4:16
+4 minutes, 16 seconds
+likely to treat him as less threatening because of it. That same philosophy of appearing non-threatening didn't stop with the commander choice. It carried
+4:23
+4 minutes, 23 seconds
+through the rest of Brockmail's 99, most visibly in his use of rattlesnake and pillow fortif effects, cards that discouraged attacks by making attacking
+4:31
+4 minutes, 31 seconds
+him look like a bad trade. He stated, "There's a philosophy in chess that you should never try to trick your opponent because it won't work if they're as good
+4:40
+4 minutes, 40 seconds
+as you are or better. Instead, you should force them to make moves which are rationally the move that they should make. You should try to create a board
+4:48
+4 minutes, 48 seconds
+situation where a truly good player would rationally decide to not attack you and spend their resources on other players. This would later set the
+4:56
+4 minutes, 56 seconds
+groundwork for modern-day Aikido Primers." In August 2017, a player known as Dirk Gentley set out to answer a
+5:03
+5 minutes, 3 seconds
+question. What kind of win would be least likely to make me a target in the future? Where Rockmeale built around MTGO's constantly rotating opponent
+5:12
+5 minutes, 12 seconds
+pool, Dirk Gentley was building for paper magic, where you'd face the same opponent over multiple games. That meant that his deck couldn't just avoid
+5:20
+5 minutes, 20 seconds
+suspicion for one game, but rather it had to stay under the radar for every game. His answer was a version of
+5:27
+5 minutes, 27 seconds
+Feldigraph, engineered to win almost by accident after everyone had already worn each other down. The deck could sit back
+5:34
+5 minutes, 34 seconds
+and influence the game politically, making itself an unrewarding target with its large removal suite and then shift into a very winnable draw control
+5:43
+5 minutes, 43 seconds
+matchup once there was only one other player standing. The result barely looked like a deck at all on board while holding enough removal, counters, and
+5:51
+5 minutes, 51 seconds
+board wipes to make attacking it a mistake. Once players knew what the deck was up to, it seems like it would be obvious to take him out from the get-go.
+5:59
+5 minutes, 59 seconds
+Durk often used the analogy of climate change when discussing the deck.
+6:03
+6 minutes, 3 seconds
+Everyone understands that climate change is a looming threat that will result in the eradication of human civilization, but it's not affecting me right now. If
+6:13
+6 minutes, 13 seconds
+every country came together to stop climate change, they could. However, it would be costly in the moment without immediate return. So they push it
+6:21
+6 minutes, 21 seconds
+further and further down the road until one day it becomes a problem. If everyone ganged up on Felgraph, the problem would be solved and Durk would
+6:29
+6 minutes, 29 seconds
+be eliminated. But it's a costly endeavor that many players don't want to risk as it'll put them at a disadvantage to the rest of the table. Around the
+6:38
+6 minutes, 38 seconds
+same time, a different primer was reaching a similar destination from a different direction. Taking influence from Rockmeale's terial primer,
+6:46
+6 minutes, 46 seconds
+Precocious Apprentice began solidifying the philosophy that Rockmeale introduced. While maintaining the political multiplayer dynamics of Durk's
+6:54
+6 minutes, 54 seconds
+philosophy, Precocious took things in a different direction. Precocious believed that the power of the deck is in punishing those who overextend while
+7:03
+7 minutes, 3 seconds
+encouraging that overextension. Instead of outright controlling the board with remove one board wipes, precocious opted for a more surgical method in the form
+7:11
+7 minutes, 11 seconds
+of silver bullet cards that would outright remove a player if conditions were met. Queen Marchesa, long me obvious choice for this kind of
+7:20
+7 minutes, 20 seconds
+philosophy. For the same reason, Rockmale chose Teriel. Queen Marchesa didn't lend herself to any one play style and she provided two very important components for the strategy.
+7:30
+7 minutes, 30 seconds
+She offered incentive for opponents to fight each other while acting as a rattlesnake, protecting the player from early aggression. The queen would
+7:37
+7 minutes, 37 seconds
+solidify the characteristics of what makes for an effective Aikido commander.
+7:42
+7 minutes, 42 seconds
+Come late 2024, Aikido players would be given a tag on EDH, showing that the niche archetype has escaped obscurity
+7:50
+7 minutes, 50 seconds
+and made itself a name in the greater commander format. Today, many players have taken these philosophies and have built decks with their own unique flare
+7:58
+7 minutes, 58 seconds
+and tech cards to fight against their own personal metas. Linked in the description below is a link to a comprehensive modern primer of the
+8:05
+8 minutes, 5 seconds
+Marcha Iikido deck. In the primer is a link to the March Aikido Discord where you can learn tactics and stay up toate on new cards relevant for the archetype.
+8:13
+8 minutes, 13 seconds
+Included in the description are all historical primers referenced in this video. In summary, an Aikido deck is a highly political control deck that looks
+8:22
+8 minutes, 22 seconds
+to use your opponent's strengths against them. You're not going to be a real life Aikido master after watching this video.
+8:28
+8 minutes, 28 seconds
+But if you want to move better in everyday life, I have a free strength and fat loss guide in the first link in the description. My day job is as a
+8:36
+8 minutes, 36 seconds
+personal trainer and a fitness coach, and this is my way of giving back to all of you. So, what are the modern-day characteristics of an Aikido deck in
+Chapter 4: Modern-Day Aikido in Magic
+8:43
+8 minutes, 43 seconds
+Magic the Gathering? An Aikido style deck has four main attributes. One, it must maintain a non-threatening presence. Two, it must provide
+8:52
+8 minutes, 52 seconds
+disincentive for opponents to swing at you. Three, it must have retaliation if they do decide to attack you. And four,
+9:00
+9 minutes
+it must offer an opponent incentive to keep you around. Let's touch on these one at a time. Maintaining a non-threatening presence has many
+9:07
+9 minutes, 7 seconds
+facets. We want to encourage our opponents to overextend, but at the same time avoid becoming a target ourselves.
+9:14
+9 minutes, 14 seconds
+One deterrent and one value engine is enough to keep you humming along into the mid and late game. Early game aggression and careless use of your
+9:22
+9 minutes, 22 seconds
+removal spells will cause unneeded eye at the table and should be kept at a minimum. Depending on your meta, combos
+9:29
+9 minutes, 29 seconds
+may be necessary, but in lower brackets, being known as a combo player puts an unneeded bullseye on your head from the get- go. If you are known to be able to
+9:38
+9 minutes, 38 seconds
+win out of nowhere, players might attack you for what you might have rather than what you do have. Disincentives gives us
+9:45
+9 minutes, 45 seconds
+breathing room when the table begins to fill up. Ghostly Prison or No Mercy Effects are king here, but the assassins that Marcha makes can put in heavy work
+9:54
+9 minutes, 54 seconds
+here, too. If opponents aren't respecting your disincentives, use your resources to show that you're not to be messed with. Instant speed interaction
+10:02
+10 minutes, 2 seconds
+or redirection effects will send the message to the table if it's not the time to go after you. Offering incentives for your opponents to swing
+10:10
+10 minutes, 10 seconds
+elsewhere in combination with disincentives that we talked about earlier creates a flow of combat that keeps your opponents fighting each other while at the same time ignoring you.
+10:20
+10 minutes, 20 seconds
+This can also look like political draw or extra mana for not swinging at you.
+10:24
+10 minutes, 24 seconds
+These guidelines are truly more like bumper rails. They're good to start with, but the more that you get familiar with this kind of archetype and your
+10:32
+10 minutes, 32 seconds
+meta, you can shift these around as you see fit. So, we know what to do now. But how do we do it? Playing this kind of
+Chapter 5: How to Play
+10:39
+10 minutes, 39 seconds
+deck is like a balancing act. Every game's goal should be to allow your opponents to build up a board state that almost assures their victory before
+10:47
+10 minutes, 47 seconds
+coming in with a decisive blow with one of your silver bullets. But let's take this one step at a time. In the early phases of the game, you're looking for
+10:54
+10 minutes, 54 seconds
+card draw and early disincentives for attacks. Lucky for you, you have one card that does both of those things in the command zone. But outside of the
+11:03
+11 minutes, 3 seconds
+mechanics of the game, you are trying to determine which player you are best positioned to beat if it came down to a 1v one. The strongest matchups you have
+11:11
+11 minutes, 11 seconds
+come from decks that rely on combat damage, whether that be going wide or going tall. They rely on big damage moments such as playing to win through
+11:20
+11 minutes, 20 seconds
+an aether flex reservoir or really any deck that does anything in excess.
+11:25
+11 minutes, 25 seconds
+Drawing extra cards, ramping extra lands, huge X spells, you get the idea.
+11:30
+11 minutes, 30 seconds
+Decks that this play style will naturally have a hard time against are heavy control decks, fast combo decks, aristocrats, and [music] mill. Control
+11:39
+11 minutes, 39 seconds
+decks can stop us in our tracks. Fast combos don't develop much on board to take advantage of. Aristocrats win through small individual pings and Mill can mill over our silver bullets.
+11:50
+11 minutes, 50 seconds
+Luckily for us, our incentives cater heavily to boards that can develop a board presence. Convincing the Stompy deck to take out the combo deck
+11:57
+11 minutes, 57 seconds
+shouldn't be that hard of a cell, and the combo deck will have a hard time yapping their way out of that one.
+12:03
+12 minutes, 3 seconds
+Midame is where the main chunk of our interaction will be used. This looks like stopping early game combo attempts, destroying value engines, or using redirection effects to defend ourselves.
+12:13
+12 minutes, 13 seconds
+You'll know that you hit the late game when every deck has done their thing and they are one or two cards away from acrewing an insurmountable board state.
+12:20
+12 minutes, 20 seconds
+This is where things get fun. This is the time that you can team up with the most aggressive player at the table to help them get through for extra damage or by removing problem stacks pieces that are preventing their advancement.
+12:31
+12 minutes, 31 seconds
+If yapping won't get you your way there, mass goat spells can shake up the whole balance of the table. On the other side of the mass goat spell, the board looks
+12:39
+12 minutes, 39 seconds
+like a wasteland, and life totals are low enough for your Aikido spells to start taking players out. Not every game will play out as smoothly as this, but
+12:47
+12 minutes, 47 seconds
+this is the general line that you're looking for. This deck rewards accurate threat assessment and knowledge of the threats that other archetypes will play.
+12:55
+12 minutes, 55 seconds
+This deck also rewards having full card knowledge of your deck and what corner cases they can each provide. Having access to these cards when you need them
+13:02
+13 minutes, 2 seconds
+can turn the tide of battle in your favor. Making it to the 1v one against a token player doesn't mean much if you don't have the ratos charm locked and loaded. Introducing the heart of the
+Chapter 6: Sunforger Package
+13:11
+13 minutes, 11 seconds
+deck, Sunforger. This little hammer lets you search for any red or white instance in your deck and cast it for free. This
+13:18
+13 minutes, 18 seconds
+card is fantastic in any list with a robust removal package, but in our deck serves as a tool that finds the exact
+13:26
+13 minutes, 26 seconds
+silver bullet we need at the moment's notice. The ability to search for any red or white instant opens up so many
+13:33
+13 minutes, 33 seconds
+options when we begin branching out of the Boro's color identity. Sunforger can be used to find a swords or swat when we
+13:40
+13 minutes, 40 seconds
+need it, but can also find us a ratos charm or delirium if we're ready to strike down an opponent. Not all, but
+13:47
+13 minutes, 47 seconds
+many Aikido decks run the Sun Forger as most of our silver bullets can be tutored by it at instant speed. This allows for big blowouts when we're ready
+13:55
+13 minutes, 55 seconds
+to finish the game. Rto's charm is our go wide tech for when the token player gets out of hand and it can also hose the reanimation player in a pinch.
+14:04
+14 minutes, 4 seconds
+Delirium, backlash, or searing light cover your go tall tech that helps out against Voltron decks. Take the bait and
+14:12
+14 minutes, 12 seconds
+comeuppance can take advantage of your opponent's own army by sending it towards another player or pointing to damage back at their own army. Fork
+14:20
+14 minutes, 20 seconds
+effects allow you to copy and take advantage of opponents big expels.
+14:24
+14 minutes, 24 seconds
+Copying an X spell also copies the X cost or the amount of mana your opponent put into the spell. Similarly to the
+14:31
+14 minutes, 31 seconds
+modality of Rat's charm, Boro's charm can protect Sunforger or buff up an opponent's attacker towards another player for a surprise blowout. Fire
+14:40
+14 minutes, 40 seconds
+Covenant can be tutoed to pick off opponent's utility creatures or clear the way from our chaser and friends to steal the win through combat. Price of
+14:47
+14 minutes, 47 seconds
+progress is the most amount of burn that you will get out of a single piece of cardboard. Combine this with Jacella Blade of Golden Knight to double the damage that you send out to your
+14:56
+14 minutes, 56 seconds
+opponents and have the amount of damage that's hitting you. Jacella makes for a very onthemed top end for her deck as she protects us while doubling the output of most of our silver bullets.
+15:06
+15 minutes, 6 seconds
+Just a quick note on Sunforger. This is not a value forger deck. Sunforger is the tool to find your windcons. If you
+15:13
+15 minutes, 13 seconds
+warp the game around it a little bit too much, you're going to look like the arch enemy at the table. That plus4 power, it also isn't nothing. This deck doesn't
+15:22
+15 minutes, 22 seconds
+look like a Voltron deck, but March of Beats is a very suitable windcon. New Aikido pieces don't come out every set, so many Mardu lists use a similar stock
+15:30
+15 minutes, 30 seconds
+of redirection spells, but the rest of the deck can be built to your metagame or your personal preference. The main difference between these decks are the
+Chapter 7: Customizable Packages
+15:38
+15 minutes, 38 seconds
+sub themes or the packages you choose to run. In my March chasa list linked below, I run a Blink sub theme. Lauren
+15:46
+15 minutes, 46 seconds
+of the Third Path, Carter of Doom Scourge, and Life of the Party are all cards that play well in any Aikido list, but can be backbreaking if used multiple
+15:55
+15 minutes, 55 seconds
+times. Stone Forge Mystic and Sword of Hearth and Home are the hearts of the Blink package. Stone Forge can be tutored by Imperial Recruiter, which
+16:04
+16 minutes, 4 seconds
+after we've tutored for the Blink Sword, can be blinked to find creatures that slow down problematic decks at the table. Stone Forge Mystic can also be
+16:12
+16 minutes, 12 seconds
+blinked to grab us our beloved Sunforger, but it can also be used to find us repeatable graveyard hate through Lion Sash or give us a way to
+16:19
+16 minutes, 19 seconds
+target the Voltron threat with the Shadow Sphere. In a counters package, ordator Ant can be used to buff our opponent's
+16:27
+16 minutes, 27 seconds
+creatures, which can then be combined with Nil's discipline enforcer to make their creatures harder to swing at us with. This package also has a useful
+16:36
+16 minutes, 36 seconds
+benefit of making all of our Aikido spells stronger. Forexian Unlife, Delaying Shield, and Semnity make up an immortality package. When any two of
+16:45
+16 minutes, 45 seconds
+these three cards are combined, they work in a way that makes you unkillable until one of them is removed. Mirage Mirror, super fun and useful in its own
+16:53
+16 minutes, 53 seconds
+right, can copy a delaying shield, gain the counters from the damage you take, and since Mirage Mirror won't be a delaying shield on your upkeep, you
+17:01
+17 minutes, 1 second
+won't take the damage. This package can draw some heat, so save this for later in the game. Bonus mentioned that Mirage Mirror and Semnity also work really well
+17:09
+17 minutes, 9 seconds
+with dark depths. This deck is completely modular, allowing you to run pretty much anything, but some cards play so much better than they read. This
+17:18
+17 minutes, 18 seconds
+library of text that is Brina the demagogue basically says, "Draw a card if you attack my opponent with the highest life. You put two counters on a
+17:26
+17 minutes, 26 seconds
+creature you control." Brina provides incentive to your opponents to go after each other and can also build you a big army in the meantime. Pro tip, if you
+17:33
+17 minutes, 33 seconds
+want to keep Brina around, place the counters on something that you don't mind getting removed, like an extra assassin token. Brash Taunter is disincentive that can also act as a
+17:42
+17 minutes, 42 seconds
+political tool to help you get damage into the arch enemy at the table. The fight ability can be used to off a player with a giant creature or after a
+17:50
+17 minutes, 50 seconds
+well-timed selfquire. Duelist Heritage lets you offer double strike to any attacking creature. Use that information
+17:58
+17 minutes, 58 seconds
+as you wish. Dream Devourer is my favorite little guy as he allows me to foretell my more expensive gotcha spells to be cast on the cheap later in the
+18:06
+18 minutes, 6 seconds
+game. Mascode spells effectively say each player loses 10 to 20 life. You take an extra turn and creatures you
+18:14
+18 minutes, 14 seconds
+control can't be blocked during that extra turn. These are the cards that transition you from the midame to the late game without losing any of your advantage built up throughout the game.
+18:24
+18 minutes, 24 seconds
+Just like Fire Covenant, Winds of Abandon can exile a select creature or clear the way for your alpha strike in the 1v one. After regularly playing this
+Chapter 8: Tips
+18:32
+18 minutes, 32 seconds
+arc type for years and years, you slowly begin to pick up some of the ideas that weren't quite as apparent at the beginning. Tip one, incentivize your
+18:40
+18 minutes, 40 seconds
+opponents to remove arc types that you're weakest against first. This can look like placing an early curse on the control player or making other players
+18:49
+18 minutes, 49 seconds
+aware of a not so visible lead that a player with the largest hand size might have. Tip two, manage your life total.
+18:56
+18 minutes, 56 seconds
+Some players will swing at you based purely off the life points at the table.
+19:01
+19 minutes, 1 second
+Don't give them any more reasons to swing at you than you need to. Tip three, barter with the monarchy. The monarchy is a bargaining chip or gift depending on the situation at the table.
+19:11
+19 minutes, 11 seconds
+Tip number four, limit the amount of permanent-based game changers that you play. The less height threatening pieces on your board, the more of your
+19:19
+19 minutes, 19 seconds
+opponent's removal will be spent on things not on your board. Tip five, point out threats and combo pieces as
+19:26
+19 minutes, 26 seconds
+they come up. I've been playing this game for 10 years and I still don't know every combo at the table, so assume the other players don't either. This has the
+19:34
+19 minutes, 34 seconds
+added benefit of making players reassess who is actually the closest to winning.
+19:38
+19 minutes, 38 seconds
+Tip number six, take the bait can be used to redirect aggression or team up with an aggro deck to give them a second combat. So, after all this is said and done, what's the win rate of this deck?
+Chapter 9: Winrate
+19:50
+19 minutes, 50 seconds
+The short answer is more than 50%. The long answer is more than it deserves.
+19:55
+19 minutes, 55 seconds
+Especially if you're playing in a large meta, this deck has the capability to be the highest winning deck in your arsenal. But because of how it wins, it
+20:03
+20 minutes, 3 seconds
+often feels like a fluke more than you just had to answer the whole time. In a dedicated play group where everyone knows your tricks, the deck is probably
+20:10
+20 minutes, 10 seconds
+going to win your average 25% of the games you play. Despite that, the deck is still a blast to play and fun gotcha
+20:18
+20 minutes, 18 seconds
+moments lead to tons of memorable stories. So yeah, because of the play patterns, the yapping, the way this deck plays out different every time, this
+20:26
+20 minutes, 26 seconds
+deck will always have a spot in my collection. Let me know if you've ever played this style of deck or if you're building one for the first time after
+Chapter 10: Outro
+20:34
+20 minutes, 34 seconds
+watching this video. And don't forget that free strength and fat loss guide in the description. Thanks for watching all the way through. If you like this video
+20:41
+20 minutes, 41 seconds
+here, you're probably gonna like this video right here, too. I'll see you in the next one. Bite.

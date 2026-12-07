@@ -1,0 +1,669 @@
+{
+ "commander": "Locutus of Borg",
+ "bracket": 2,
+ "template": {
+  "name": "Borg Collective (custom: 36 lands + role slots + 26-card plan in 4 packages)",
+  "slots": {
+   "Commander": 1,
+   "Land": 36,
+   "Ramp": 10,
+   "Card Advantage": 9,
+   "Removal": 10,
+   "Board Wipe": 3,
+   "Protection": 5,
+   "Evasion & Keywords": 6,
+   "Anthem": 6,
+   "Token Engine": 8,
+   "Drones": 6
+  }
+ },
+ "winTurn": 8,
+ "cards": [
+  {
+   "name": "Locutus of Borg",
+   "category": "Commander",
+   "qty": 1,
+   "why": "3/3 lifelink; every artifact creature that connects makes a 1/1 Borg artifact token, which itself inherits the trigger"
+  },
+  {
+   "name": "Command Tower",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped three-color fixing"
+  },
+  {
+   "name": "Exotic Orchard",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped fixing in multiplayer"
+  },
+  {
+   "name": "Raffine's Tower",
+   "category": "Land",
+   "qty": 1,
+   "why": "Esper triome; fetchable (Plains Island Swamp)"
+  },
+  {
+   "name": "Tundra",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped W/U dual, fetchable"
+  },
+  {
+   "name": "Underground Sea",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped U/B dual, fetchable"
+  },
+  {
+   "name": "Scrubland",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped W/B dual, fetchable"
+  },
+  {
+   "name": "Hallowed Fountain",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/U shock, fetchable"
+  },
+  {
+   "name": "Watery Grave",
+   "category": "Land",
+   "qty": 1,
+   "why": "U/B shock, fetchable"
+  },
+  {
+   "name": "Godless Shrine",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/B shock, fetchable"
+  },
+  {
+   "name": "Flooded Strand",
+   "category": "Land",
+   "qty": 1,
+   "why": "fetches Plains/Island typed duals"
+  },
+  {
+   "name": "Polluted Delta",
+   "category": "Land",
+   "qty": 1,
+   "why": "fetches Island/Swamp typed duals"
+  },
+  {
+   "name": "Marsh Flats",
+   "category": "Land",
+   "qty": 1,
+   "why": "fetches Plains/Swamp typed duals"
+  },
+  {
+   "name": "Glacial Fortress",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/U checkland; untapped with typed lands"
+  },
+  {
+   "name": "Isolated Chapel",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/B checkland"
+  },
+  {
+   "name": "Drowned Catacomb",
+   "category": "Land",
+   "qty": 1,
+   "why": "U/B checkland"
+  },
+  {
+   "name": "Seachrome Coast",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/U fastland for early turns"
+  },
+  {
+   "name": "Concealed Courtyard",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/B fastland"
+  },
+  {
+   "name": "Darkslick Shores",
+   "category": "Land",
+   "qty": 1,
+   "why": "U/B fastland"
+  },
+  {
+   "name": "Adarkar Wastes",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped W/U painland"
+  },
+  {
+   "name": "Caves of Koilos",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped W/B painland"
+  },
+  {
+   "name": "Underground River",
+   "category": "Land",
+   "qty": 1,
+   "why": "untapped U/B painland"
+  },
+  {
+   "name": "Sea of Clouds",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/U, untapped in multiplayer"
+  },
+  {
+   "name": "Vault of Champions",
+   "category": "Land",
+   "qty": 1,
+   "why": "W/B, untapped in multiplayer"
+  },
+  {
+   "name": "Morphic Pool",
+   "category": "Land",
+   "qty": 1,
+   "why": "U/B, untapped in multiplayer"
+  },
+  {
+   "name": "Razortide Bridge",
+   "category": "Land",
+   "qty": 1,
+   "why": "indestructible artifact land: counts for Master of Etherium"
+  },
+  {
+   "name": "Goldmire Bridge",
+   "category": "Land",
+   "qty": 1,
+   "why": "indestructible artifact land"
+  },
+  {
+   "name": "Mistvault Bridge",
+   "category": "Land",
+   "qty": 1,
+   "why": "indestructible artifact land"
+  },
+  {
+   "name": "Plains",
+   "category": "Land",
+   "qty": 3,
+   "why": "basic"
+  },
+  {
+   "name": "Island",
+   "category": "Land",
+   "qty": 3,
+   "why": "basic"
+  },
+  {
+   "name": "Swamp",
+   "category": "Land",
+   "qty": 3,
+   "why": "basic"
+  },
+  {
+   "name": "Sol Ring",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "turn-1 acceleration into a turn-2/3 Locutus"
+  },
+  {
+   "name": "Arcane Signet",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "any Esper color"
+  },
+  {
+   "name": "Talisman of Dominance",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "U/B rock"
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "W/B rock"
+  },
+  {
+   "name": "Talisman of Progress",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "W/U rock"
+  },
+  {
+   "name": "Fellwar Stone",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "2-mana rock, usually colored"
+  },
+  {
+   "name": "Mind Stone",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "rock that cashes in for a card late"
+  },
+  {
+   "name": "Ornithopter of Paradise",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "flying artifact creature that fixes, and later connects for Locutus tokens"
+  },
+  {
+   "name": "Steelswarm Operator",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "flying artifact creature; mana for artifact spells"
+  },
+  {
+   "name": "Ambulatory Reactor",
+   "category": "Ramp",
+   "qty": 1,
+   "why": "turns every Borg token into a mana rock for artifact spells"
+  },
+  {
+   "name": "Thopter Spy Network",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "free flying thopter each upkeep plus a draw when artifact creatures connect"
+  },
+  {
+   "name": "Co-Option Adjutant",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "each artifact creature that connects draws a card"
+  },
+  {
+   "name": "Hive Mind Coprocessor",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "second per-creature draw trigger (1 life each)"
+  },
+  {
+   "name": "Research Thief",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "flash flyer; draw per connecting artifact creature"
+  },
+  {
+   "name": "Collective Override",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "with Locutus out: a Borg token AND a card per attacker"
+  },
+  {
+   "name": "Iron Man, Modern Marvel",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "flying anthem that draws on attack"
+  },
+  {
+   "name": "Skyscanner",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "cantrip flyer"
+  },
+  {
+   "name": "Baleful Strix",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "cantrip deathtouch flyer, great blocker"
+  },
+  {
+   "name": "Losheel, Clockwork Scholar",
+   "category": "Card Advantage",
+   "qty": 1,
+   "why": "draws each turn artifact creatures enter; attacking artifact creatures take no combat damage"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "category": "Removal",
+   "qty": 1,
+   "why": "1-mana exile"
+  },
+  {
+   "name": "Path to Exile",
+   "category": "Removal",
+   "qty": 1,
+   "why": "1-mana exile"
+  },
+  {
+   "name": "Anguished Unmaking",
+   "category": "Removal",
+   "qty": 1,
+   "why": "exile any nonland permanent"
+  },
+  {
+   "name": "Despark",
+   "category": "Removal",
+   "qty": 1,
+   "why": "cheap answer to big threats"
+  },
+  {
+   "name": "Infernal Grasp",
+   "category": "Removal",
+   "qty": 1,
+   "why": "instant unconditional creature kill"
+  },
+  {
+   "name": "Go for the Throat",
+   "category": "Removal",
+   "qty": 1,
+   "why": "instant kill; most opposing threats are nonartifact"
+  },
+  {
+   "name": "Deliver from Chaos",
+   "category": "Removal",
+   "qty": 1,
+   "why": "exile artifact/creature and make Borg tokens equal to its MV"
+  },
+  {
+   "name": "Vindicate",
+   "category": "Removal",
+   "qty": 1,
+   "why": "destroy any permanent"
+  },
+  {
+   "name": "Dalek Drone",
+   "category": "Removal",
+   "qty": 1,
+   "why": "flying menace artifact body with ETB creature kill + 3 life loss"
+  },
+  {
+   "name": "Counterspell",
+   "category": "Removal",
+   "qty": 1,
+   "why": "stop the wrath or bomb"
+  },
+  {
+   "name": "Battle of Wolf 359",
+   "category": "Board Wipe",
+   "qty": 1,
+   "why": "one-sided: -X/-X to nonartifact creatures, X = my artifact creatures"
+  },
+  {
+   "name": "Their Name Is Death",
+   "category": "Board Wipe",
+   "qty": 1,
+   "why": "one-sided against non-artifact boards"
+  },
+  {
+   "name": "Phyrexian Scriptures",
+   "category": "Board Wipe",
+   "qty": 1,
+   "why": "chapter II wipes nonartifacts; chapter I can save Losheel/Urza"
+  },
+  {
+   "name": "Flawless Maneuver",
+   "category": "Protection",
+   "qty": 1,
+   "why": "free indestructible for the team while Locutus is out"
+  },
+  {
+   "name": "Emergency Regeneration",
+   "category": "Protection",
+   "qty": 1,
+   "why": "2-mana hexproof+indestructible for all artifacts"
+  },
+  {
+   "name": "Borg Incursion",
+   "category": "Protection",
+   "qty": 1,
+   "why": "instant: two Borgs plus protection from a color (unblockable by that color)"
+  },
+  {
+   "name": "Cryptothrall",
+   "category": "Protection",
+   "qty": 1,
+   "why": "static hexproof for other artifact creatures"
+  },
+  {
+   "name": "Dawn's Truce",
+   "category": "Protection",
+   "qty": 1,
+   "why": "hexproof (and indestructible with gift) for everything"
+  },
+  {
+   "name": "One, Borg Evolved",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "team flying, double strike, menace, lifelink, ward: the finisher"
+  },
+  {
+   "name": "Extraction Integrant",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "2-mana team menace"
+  },
+  {
+   "name": "Skorpekh Lord",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "team +1/+0 and menace, unearth"
+  },
+  {
+   "name": "Primary Unimatrix Adjunct",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "team double strike: two damage steps, two rounds of triggers"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "team flying"
+  },
+  {
+   "name": "Magnetic Flux",
+   "category": "Evasion & Keywords",
+   "qty": 1,
+   "why": "instant team flying for the alpha strike"
+  },
+  {
+   "name": "Locutus, the One Who Speaks",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "2-mana anthem, or a removal spell from hand"
+  },
+  {
+   "name": "Chief of the Foundry",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "colorless anthem"
+  },
+  {
+   "name": "Master of Etherium",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "anthem that grows with artifact count"
+  },
+  {
+   "name": "Tempered Steel",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "+2/+2 to all artifact creatures"
+  },
+  {
+   "name": "The Borg Queen",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "+2/+2 and steals a creature each attack"
+  },
+  {
+   "name": "Urza, Prince of Kroog",
+   "category": "Anthem",
+   "qty": 1,
+   "why": "+2/+2; late-game copy outlet"
+  },
+  {
+   "name": "Anointed Procession",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "doubles every Borg/Thopter token"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "second token doubler"
+  },
+  {
+   "name": "Jurati, Cordial Queen",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "copies an artifact token each time I connect"
+  },
+  {
+   "name": "Antagonist Incorporator",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "second Borg-per-hit trigger for {1}"
+  },
+  {
+   "name": "Stridehangar Automaton",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "every artifact token batch adds a flying Thopter"
+  },
+  {
+   "name": "Whirler Rogue",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "two flyers plus tap-two-artifacts unblockable"
+  },
+  {
+   "name": "Urza, Chief Artificer",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "affinity-cheap team menace plus a growing Construct each end step"
+  },
+  {
+   "name": "Assembly Specialist",
+   "category": "Token Engine",
+   "qty": 1,
+   "why": "2 mana, two artifact bodies"
+  },
+  {
+   "name": "Gold-Forged Thopteryx",
+   "category": "Drones",
+   "qty": 1,
+   "why": "2-drop lifelink flyer; gives Locutus ward 2"
+  },
+  {
+   "name": "Signal Pest",
+   "category": "Drones",
+   "qty": 1,
+   "why": "battle cry and semi-evasive"
+  },
+  {
+   "name": "Vexing Drone",
+   "category": "Drones",
+   "qty": 1,
+   "why": "taps a blocker on ETB"
+  },
+  {
+   "name": "Bio-Asset Allocator",
+   "category": "Drones",
+   "qty": 1,
+   "why": "each attacking artifact creature drains 1 from each opponent"
+  },
+  {
+   "name": "Hangarback Walker",
+   "category": "Drones",
+   "qty": 1,
+   "why": "flexible mana sink that leaves flyers behind"
+  },
+  {
+   "name": "Sharding Sphinx",
+   "category": "Drones",
+   "qty": 1,
+   "why": "4/4 flyer; extra flying Thopter per connecting artifact creature"
+  }
+ ],
+ "considered_and_cut": [
+  {
+   "name": "Krang, Utrom Warlord",
+   "why": "9 mana; One, Borg Evolved does the same job for 7"
+  },
+  {
+   "name": "Organic Extinction",
+   "why": "10-mana wipe even with improvise; Their Name Is Death is cheaper"
+  },
+  {
+   "name": "Join the Collective",
+   "why": "destroys my artifact creatures too"
+  },
+  {
+   "name": "Death Is Irrelevant",
+   "why": "8 mana for indestructible; protection spells cover this cheaper"
+  },
+  {
+   "name": "Elspeth, Storm Slayer",
+   "why": "token doubler but 5 mana walker; two doublers already"
+  },
+  {
+   "name": "Exalted Sunborn",
+   "why": "third doubler is overkill at Bracket 2"
+  },
+  {
+   "name": "Hugh, First of Many",
+   "why": "replicate tax too slow for this curve"
+  },
+  {
+   "name": "Type-03 Borg Vessel",
+   "why": "station needs creatures tapped, which slows attacks"
+  },
+  {
+   "name": "Class-4 Tactical Cube",
+   "why": "station tension with attacking"
+  },
+  {
+   "name": "Borg Scout Sphere",
+   "why": "station 6 needed before team flying"
+  },
+  {
+   "name": "Workshop Elders",
+   "why": "7-mana nonartifact flying lord; Cyberdrive Awakener is cheaper"
+  },
+  {
+   "name": "Supplementation Node",
+   "why": "counters are slower than more anthems"
+  },
+  {
+   "name": "Assault Drone",
+   "why": "weaker than Skorpekh Lord"
+  },
+  {
+   "name": "Thought Monitor",
+   "why": "cut for curve; enough draw"
+  },
+  {
+   "name": "Chromatic Lantern",
+   "why": "fixing already strong"
+  },
+  {
+   "name": "Teferi's Protection",
+   "why": "Game Changer; not allowed at Bracket 2"
+  },
+  {
+   "name": "Smothering Tithe",
+   "why": "Game Changer"
+  },
+  {
+   "name": "Rhystic Study",
+   "why": "Game Changer"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "why": "Game Changer"
+  },
+  {
+   "name": "Darksteel Forge",
+   "why": "9 mana"
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+  "name": "Locutus of Borg: The Collective",
+  "commander": [
+    "Locutus of Borg"
+  ],
+  "bracket": 2,
+  "description": "Esper Borg. Every artifact creature that connects makes another Borg, and every new Borg carries the same ability. Evasion keeps them connecting; anthems and double strike close.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 9,
+    "Card advantage": 8,
+    "Drones": 12,
+    "Evasion": 6,
+    "Anthems": 7,
+    "Finishers": 4,
+    "Removal": 7,
+    "Wipes": 2,
+    "Protection": 7
+  },
+  "synergyPoints": [
+    "Artifact creatures: every one carries Locutus's hit trigger, including the Borg tokens it makes (exponential spread)",
+    "Evasion for artifact creatures: flying, menace, unblockable, protection, so the triggers actually fire",
+    "Combat-damage and attack payoffs that stack on the same hits: more tokens, cards, drain",
+    "Token multipliers: doublers and add-one effects on artifact tokens"
+  ],
+  "winPlan": {
+    "primary": "Wide evasive artifact board, then One, Borg Evolved / Primary Unimatrix Adjunct / Akroma's Will for double strike, or The Borg Queen's +2/+2",
+    "turn": 8,
+    "shape": "Steady pressure: a visible board that grows each turn",
+    "backup": "Bio-Asset Allocator: each attacking artifact creature drains each opponent for 1, works even through blockers",
+    "alternates": [
+      "Korok team pump attacking all opponents",
+      "Collective Override with commander out for tokens + cards"
+    ],
+    "pieces": [
+      "Locutus of Borg",
+      "One, Borg Evolved",
+      "Primary Unimatrix Adjunct",
+      "The Borg Queen",
+      "Bio-Asset Allocator",
+      "Akroma's Will"
+    ]
+  },
+  "games": [
+    {
+      "date": "2026-12-06",
+      "result": "Killed the wipe-heavy player, then lost to ~70 unblockable damage (Herald of Secret Streams on a +1/+1 counters board)",
+      "notes": "Stuck on one white source for several turns; Sai carried early; Sharding Sphinx + Locutus snowballed to 27 flying power and ~35 artifact creatures at 51 life. Chose The Borg Queen over Mondrak for immediate damage."
+    }
+  ],
+  "cards": [
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Talisman of Dominance",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Talisman of Progress",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Talisman of Hierarchy",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Fellwar Stone",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Etherium Sculptor",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Foundry Inspector",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Co-Option Adjutant",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Hive Mind Coprocessor",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Thopter Spy Network",
+      "slot": "Card advantage",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Research Thief",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Collective Override",
+      "slot": "Card advantage",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Tezzeret, Artifice Master",
+      "slot": "Card advantage",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Iron Man, Modern Marvel",
+      "slot": "Card advantage",
+      "also": [
+        "Anthems"
+      ]
+    },
+    {
+      "name": "Skullclamp",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Command Subadjunct",
+      "slot": "Drones"
+    },
+    {
+      "name": "Assembly Specialist",
+      "slot": "Drones"
+    },
+    {
+      "name": "Antagonist Incorporator",
+      "slot": "Drones"
+    },
+    {
+      "name": "Tenacious Drone",
+      "slot": "Drones"
+    },
+    {
+      "name": "Vexing Drone",
+      "slot": "Drones"
+    },
+    {
+      "name": "Hangarback Walker",
+      "slot": "Drones"
+    },
+    {
+      "name": "Retrofitter Foundry",
+      "slot": "Drones"
+    },
+    {
+      "name": "Conquest Mission",
+      "slot": "Drones"
+    },
+    {
+      "name": "Sai, Master Thopterist",
+      "slot": "Drones"
+    },
+    {
+      "name": "Jurati, Cordial Queen",
+      "slot": "Drones"
+    },
+    {
+      "name": "Whirler Rogue",
+      "slot": "Drones",
+      "also": [
+        "Evasion"
+      ]
+    },
+    {
+      "name": "Class-4 Tactical Cube",
+      "slot": "Drones",
+      "also": [
+        "Anthems"
+      ]
+    },
+    {
+      "name": "Extraction Integrant",
+      "slot": "Evasion"
+    },
+    {
+      "name": "Borg Scout Sphere",
+      "slot": "Evasion",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Organic Avulsion Unit",
+      "slot": "Evasion"
+    },
+    {
+      "name": "Cyberdrive Awakener",
+      "slot": "Evasion"
+    },
+    {
+      "name": "Sharding Sphinx",
+      "slot": "Evasion",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Borg Cube",
+      "slot": "Evasion",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Locutus, the One Who Speaks",
+      "slot": "Anthems",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Steel Overseer",
+      "slot": "Anthems"
+    },
+    {
+      "name": "Master of Etherium",
+      "slot": "Anthems"
+    },
+    {
+      "name": "Stridehangar Automaton",
+      "slot": "Anthems",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Mondrak, Glory Dominus",
+      "slot": "Anthems",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Primary Unimatrix Adjunct",
+      "slot": "Anthems"
+    },
+    {
+      "name": "Korok, Liberated Rage",
+      "slot": "Anthems"
+    },
+    {
+      "name": "One, Borg Evolved",
+      "slot": "Finishers",
+      "also": [
+        "Evasion",
+        "Protection"
+      ]
+    },
+    {
+      "name": "The Borg Queen",
+      "slot": "Finishers",
+      "also": [
+        "Anthems"
+      ]
+    },
+    {
+      "name": "Bio-Asset Allocator",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Akroma's Will",
+      "slot": "Finishers",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Removal"
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Removal"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Removal"
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Removal"
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Removal"
+    },
+    {
+      "name": "Vindicate",
+      "slot": "Removal"
+    },
+    {
+      "name": "Deliver from Chaos",
+      "slot": "Removal",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Battle of Wolf 359",
+      "slot": "Wipes"
+    },
+    {
+      "name": "Their Name Is Death",
+      "slot": "Wipes"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Protection"
+    },
+    {
+      "name": "Mana Drain",
+      "slot": "Protection"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Protection"
+    },
+    {
+      "name": "Borg Incursion",
+      "slot": "Protection",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Protection"
+    },
+    {
+      "name": "Padeem, Consul of Innovation",
+      "slot": "Protection"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tundra",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scrubland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands"
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Raffine's Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hengegate Pathway // Mistgate Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clearwater Pathway // Murkwater Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Floodfarm Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gloomlake Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bleachbone Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Urza's Saga",
+      "slot": "Lands",
+      "also": [
+        "Drones"
+      ]
+    },
+    {
+      "name": "Inventors' Fair",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gargoyle Castle",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 5
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 4
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Type-03 Borg Vessel",
+      "slot": "Maybeboard"
+    },
+    {
+      "name": "Coalition Relic",
+      "slot": "Maybeboard"
+    },
+    {
+      "name": "Ambulatory Reactor",
+      "slot": "Maybeboard"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-06",
+      "title": "First build",
+      "why": "Built from one prompt (eval/prompts/locutus.md). Teferi's Protection cut as a Game Changer; Clever Concealment covers wipes instead.",
+      "in": [],
+      "out": []
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Audit fixes",
+      "why": "Independent audit agent found six checklist errors (see locutus-notes.md); fixed on the sheet. No card changes.",
+      "in": [],
+      "out": []
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Cost reducers",
+      "why": "Player suggested cost reducers. 39 of 62 nonland cards are artifacts.",
+      "in": [
+        "Etherium Sculptor",
+        "Foundry Inspector"
+      ],
+      "out": [
+        "Coalition Relic",
+        "Ambulatory Reactor"
+      ]
+    }
+  ]
+}
