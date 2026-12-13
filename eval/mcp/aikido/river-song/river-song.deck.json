@@ -1,0 +1,1399 @@
+{
+  "name": "River Song: Spoilers Aikido",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 blue-red aikido / group hug. Gift opponents cards that make them scry, surveil or search so River Song's Spoilers triggers; goad and curses redirect attacks.",
+  "structure": {
+    "Lands": 38,
+    "Gifted trigger permanents": 9,
+    "Give-aways": 7,
+    "Spoilers boosters": 9,
+    "Protection": 5,
+    "Aikido deterrence and goad": 9,
+    "Retaliation and interaction": 11,
+    "Card advantage": 7,
+    "Mana": 4
+  },
+  "winPlan": {
+    "pieces": [
+      "River Song",
+      "Think Tank",
+      "Central Elevator // Promising Stairs",
+      "Donate",
+      "Bazaar Trader",
+      "Torbran, Thane of Red Fell",
+      "The Ozolith",
+      "Crackle with Power"
+    ],
+    "primary": "Spoilers drain: gift upkeep scry/surveil permanents to the opponents (Donate, Harmless Offering, Coveted Falcon, Rules of Acquisition; Bazaar Trader for artifact/creature gifts). Every opponent upkeep holding a gift fires Spoilers; the nth trigger of the game deals n+2. The table has 120 life: 14 unamplified triggers (133) is the floor, 15 (150) is realistic with spread and overkill, and about 11-12 with Torbran (+2 a hit) or Fated Firepower out. Curse of Bloodletting doubles hits on one player (that player orders it against additive amplifiers), and Paradox Haze doubles one player's upkeep gifts on their turns. River has no evasion and the deck hands out blockers, so combat is a finisher only against a player with no untapped blocker.",
+    "turn": 11,
+    "backup": "If River is answered: The Ozolith banks her counters and returns them at your next combat if it is still on the battlefield and you recast her first (commander tax applies). Gifts stay on opponents' boards, so a recast River resumes triggering, starting again from her base power if the counters are lost. Noncreature reach: Crackle with Power (X=2, 8 mana: 10 to each of two targets) and Prophetic Bolt (4) finish players already low from Spoilers.",
+    "afterWipe": "The deck runs no creature wipe of its own (Aetherize and Command of Unsummoning bounce only attackers, on opponents' turns). After an opponent's wipe: the gifted enchantments/artifacts survive a creature wipe on the opponents' side, The Ozolith keeps River's counters, and Crackle with Power is a noncreature finisher.",
+    "alternates": [
+      "Commander damage: only against a player with no untapped blocker (River has no evasion; Geist, Dowsing Dagger's Plants, Swan Song's Bird and Essence Anchor Zombies all block). Hexproof from Swiftfoot Boots or Champion's Helm protects her but gives no evasion",
+      "Opponent self-search: any fetchland, ramp spell or tutor an opponent casts is a free Spoilers trigger (opportunistic, not counted)"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Eye of Jace",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep surveil 1 for its controller. Gift it early (1 mana, Bazaar Trader can move it). Once its controller has 7+ cards in graveyard it sacrifices itself, deals 2 to each of THEIR opponents (you included) and stops triggering. Not a mana rock: it makes no mana."
+    },
+    {
+      "name": "Search for Azcanta // Azcanta, the Sunken Ruin",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep surveil 1, mandatory. Its controller MAY transform it at 7+ graveyard cards, which ends the trigger; expect a savvy opponent to flip it then. Enchantment: Donate/Harmless Offering/Rules of Acquisition/Coveted Falcon move it, Bazaar Trader cannot."
+    },
+    {
+      "name": "Think Tank",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep surveil 1, mandatory once gifted. Enchantment: not movable by Bazaar Trader."
+    },
+    {
+      "name": "Mystic Redaction",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep scry 1, mandatory once gifted. Its discard clause then mills its controller's opponents (you included) two from the top; Meet in Reverse draws from the bottom, so the mill costs you little."
+    },
+    {
+      "name": "Geist of the Archives",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep scry 1, mandatory once gifted. A 0/4 defender: a harmless gift that blocks for them, never attacks you. Creature: Bazaar Trader can move it."
+    },
+    {
+      "name": "Essence Anchor",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep surveil 1, mandatory once gifted. Artifact: Bazaar Trader can move it. Its token ability needs a card to leave its controller's graveyard."
+    },
+    {
+      "name": "Palantír of Orthanc",
+      "slot": "Gifted trigger permanents",
+      "note": "End-step scry 2 for its controller, mandatory. Gifted, its 'target opponent' may be you: let them draw (group hug) rather than take the mill-life loss. Artifact: Bazaar Trader can move it."
+    },
+    {
+      "name": "Netherese Puzzle-Ward",
+      "slot": "Gifted trigger permanents",
+      "note": "Upkeep: its controller rolls a d4 and scries 1-4, mandatory once gifted (one Spoilers trigger per scry event, not per card)."
+    },
+    {
+      "name": "Donate",
+      "slot": "Give-aways",
+      "note": "Outright give-away of any permanent you control."
+    },
+    {
+      "name": "Harmless Offering",
+      "slot": "Give-aways",
+      "note": "Outright give-away of any permanent you control."
+    },
+    {
+      "name": "Coveted Falcon",
+      "slot": "Give-aways",
+      "note": "Cast face down for {3}, turn up for {1}{U}: give any number of your permanents to one opponent and draw a card for each. Its attack trigger takes back a permanent you own but don't control and is not optional: do NOT attack with it unless you want a gift back."
+    },
+    {
+      "name": "Rules of Acquisition",
+      "slot": "Give-aways",
+      "note": "98th Rule mode: give a nonland permanent, draw three. Outright give-away."
+    },
+    {
+      "name": "Puca's Mischief",
+      "slot": "Give-aways",
+      "note": "Conditional exchange (needs an opponent's nonland permanent of equal or lower mana value). Repeats every upkeep: swap a gift permanent for their mana rock or token, then the gift fires for them."
+    },
+    {
+      "name": "Role Reversal",
+      "slot": "Give-aways",
+      "note": "Conditional exchange: needs an opponent permanent sharing a type (e.g. your Think Tank for their enchantment)."
+    },
+    {
+      "name": "Magmatic Hellkite",
+      "slot": "Spoilers boosters",
+      "note": "ETB: destroy a nonbasic land an opponent controls; its controller searches (mandatory). Conditional: needs an opponent with a nonbasic land. One-shot land destruction, not a loop."
+    },
+    {
+      "name": "Strionic Resonator",
+      "slot": "Spoilers boosters",
+      "note": "{2},{T}: copy the Spoilers trigger (one more counter and a bigger hit). Not a mana rock: it makes no mana."
+    },
+    {
+      "name": "Torbran, Thane of Red Fell",
+      "slot": "Spoilers boosters",
+      "note": "River is red: every Spoilers hit and every River combat hit on an opponent deals 2 more."
+    },
+    {
+      "name": "Tomik, Izzet Sparkmage",
+      "slot": "Spoilers boosters",
+      "note": "2-mana amplifier: Spoilers damage is noncombat, so each hit deals 1 more."
+    },
+    {
+      "name": "Fated Firepower",
+      "slot": "Spoilers boosters",
+      "note": "Flash; +X to every hit from a source you control on an opponent. Cast at the end of an opponent's turn with X=1-3."
+    },
+    {
+      "name": "Crackle with Power",
+      "slot": "Spoilers boosters",
+      "note": "Finisher that survives River's removal: X=2 (8 mana) deals 10 to each of two players already low from Spoilers."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection",
+      "note": "Hexproof, not shroud: you can still target River with Champion's Helm, Slip Out the Back. Stops targeted removal only, not wipes."
+    },
+    {
+      "name": "Champion's Helm",
+      "slot": "Protection",
+      "note": "+2/+2 (every Spoilers hit is 2 bigger) and hexproof because River is legendary. Stops targeted removal only."
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Protection",
+      "note": "Instant: +1/+1 counter on River, then she phases out. Answers destroy, exile, -X/-X, sacrifice and damage wipes. She misses Spoilers triggers while phased out."
+    },
+    {
+      "name": "Propaganda",
+      "slot": "Aikido deterrence and goad",
+      "note": "Disincentive: {2} per creature attacking you."
+    },
+    {
+      "name": "Red Death, Shipwrecker",
+      "slot": "Aikido deterrence and goad",
+      "note": "{T}: goad an opponent's creature, that player draws a card, you add {R}. Goad, gift and ramp in one 2-drop; use it every turn in your main phase."
+    },
+    {
+      "name": "Jeering Homunculus",
+      "slot": "Aikido deterrence and goad",
+      "note": "0/4 blocker; ETB you may goad a creature (your choice)."
+    },
+    {
+      "name": "Bloodthirsty Blade",
+      "slot": "Aikido deterrence and goad",
+      "note": "{1}: attach to an opponent's creature (sorcery speed): it gets +2/+0 and is goaded, so it must attack someone other than you."
+    },
+    {
+      "name": "Disrupt Decorum",
+      "slot": "Aikido deterrence and goad",
+      "note": "Goads every creature you don't control until your next turn: the table fights itself. Cast when one opponent has the biggest board."
+    },
+    {
+      "name": "Curse of Verbosity",
+      "slot": "Aikido deterrence and goad",
+      "note": "Curse the leader: whenever that player is attacked, you and each attacker draw a card. Points attacks away from you."
+    },
+    {
+      "name": "Curse of Opulence",
+      "slot": "Aikido deterrence and goad",
+      "note": "Curse the leader: everyone attacking that player gets a Gold token. A gift for attacking someone else."
+    },
+    {
+      "name": "Vow of Flight",
+      "slot": "Aikido deterrence and goad",
+      "note": "Put it on an opponent's best creature: +2/+2 and flying, but it can't attack you. A gift that becomes the other players' problem."
+    },
+    {
+      "name": "Aetherize",
+      "slot": "Retaliation and interaction",
+      "note": "Instant: return all attacking creatures to their owners' hands. Hold for the big swing at you."
+    },
+    {
+      "name": "Command of Unsummoning",
+      "slot": "Retaliation and interaction",
+      "note": "Only in the declare attackers step when you are attacked: bounce one or two attackers."
+    },
+    {
+      "name": "Illusionist's Gambit",
+      "slot": "Retaliation and interaction",
+      "note": "Only in declare blockers on an opponent's turn: the attackers are removed, untapped, and must attack again, not you."
+    },
+    {
+      "name": "Return the Favor",
+      "slot": "Retaliation and interaction",
+      "note": "Spree: copy a triggered ability (a Spoilers trigger: one more counter and hit) and/or change the target of a single-target spell or ability."
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Retaliation and interaction",
+      "note": "Counter a noncreature spell (wipes included); the caster gets two Treasures."
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Retaliation and interaction",
+      "note": "Counter anything; its controller may draw two next upkeep, you draw one. Political counterspell."
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Retaliation and interaction",
+      "note": "Counter an enchantment, instant or sorcery (a sorcery wipe); the caster gets a 2/2 flier."
+    },
+    {
+      "name": "Into the Roil",
+      "slot": "Retaliation and interaction",
+      "note": "Bounce a nonland permanent. Bouncing a gift you own returns it to YOUR hand (owner), so you can re-gift it or rescue it."
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Retaliation and interaction",
+      "note": "Catch-all removal. Target opponents' permanents only: the owner shuffles their library, which would scramble yours if you hit your own."
+    },
+    {
+      "name": "Prismari Command",
+      "slot": "Retaliation and interaction",
+      "note": "Two of: 2 damage, loot, Treasure for a player, destroy an artifact. Give the Treasure to an opponent as a gift."
+    },
+    {
+      "name": "Impulse",
+      "slot": "Card advantage",
+      "note": "Meet in Reverse: take one now, the other three go to the bottom in your chosen order and are your next three draws."
+    },
+    {
+      "name": "Anticipate",
+      "slot": "Card advantage",
+      "note": "Take one; the two you bottom are your next two draws (Meet in Reverse)."
+    },
+    {
+      "name": "Stock Up",
+      "slot": "Card advantage",
+      "note": "Take two; the three you bottom are your next three draws (Meet in Reverse)."
+    },
+    {
+      "name": "Prophetic Bolt",
+      "slot": "Card advantage",
+      "note": "4 damage plus an Impulse: the three bottomed cards are your next draws."
+    },
+    {
+      "name": "Struggle for Project Purity",
+      "slot": "Card advantage",
+      "note": "Choose Brotherhood: each opponent draws one each of your upkeeps and you draw that many (3). The group-hug reason to keep you alive."
+    },
+    {
+      "name": "Kami of the Crescent Moon",
+      "slot": "Card advantage",
+      "note": "Every player draws an extra card each draw step: symmetrical gift. Yours come from the bottom."
+    },
+    {
+      "name": "Wan Shi Tong, Librarian",
+      "slot": "Card advantage",
+      "note": "Whenever an opponent searches (Field of Ruin, Magmatic Hellkite, their own fetches and tutors), +1/+1 counter and you draw. Flash."
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana",
+      "note": "Mana creature (any color), 0/2 flying blocker. Not a rock."
+    },
+    {
+      "name": "Generous Plunderer",
+      "slot": "Mana",
+      "note": "Upkeep: you may make a Treasure; when you do, an opponent gets a tapped Treasure too (a gift)."
+    },
+    {
+      "name": "Patron of the Arts",
+      "slot": "Mana",
+      "note": "Treasure on ETB and on death."
+    },
+    {
+      "name": "Dowsing Dagger // Lost Vale",
+      "slot": "Mana",
+      "note": "ETB gives an opponent two 0/2 defender Plants (harmless gift). On River, +2/+1; after combat damage to a player it may become Lost Vale (taps for three). Equipment, not a rock."
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Training Center",
+      "slot": "Lands"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Frostboil Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverpyre Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Retaliation and interaction"
+      ],
+      "note": "Channel: bounce an artifact, creature, enchantment or planeswalker; {1} cheaper with River out. Can also return your own gift to your hand (you own it)."
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands",
+      "also": [
+        "Spoilers boosters"
+      ],
+      "note": "Each player searches: one Spoilers trigger per opponent. Conditional: needs a nonbasic land an opponent controls. It also makes YOU search and shuffle, scrambling the bottom you draw from: use it right after you have drawn the cards you stacked, or when your bottom holds nothing you set up. One shot, not a loop."
+    },
+    {
+      "name": "Rivendell",
+      "slot": "Lands",
+      "note": "With River out: {1}{U},{T}: scry 2. Put the card you want on the bottom and Meet in Reverse draws it next."
+    },
+    {
+      "name": "Castle Vantress",
+      "slot": "Lands",
+      "note": "{2}{U}{U},{T}: scry 2; bottom the card you want, you draw it next (Meet in Reverse)."
+    },
+    {
+      "name": "Mikokoro, Center of the Sea",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "{2},{T}: each player draws a card. Group-hug draw at the end of an opponent's turn."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 12
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 9
+    },
+    {
+      "name": "March of Swirling Mist",
+      "slot": "Protection",
+      "note": "Phase out River (and others) at instant speed. Each blue card exiled from hand makes it {2} cheaper, but it never costs less than {U} (ruling). Answers every wipe type; River misses Spoilers triggers while phased out."
+    },
+    {
+      "name": "Deflecting Swat",
+      "slot": "Retaliation and interaction",
+      "note": "Free only while YOU control a commander (River on the battlefield); an opponent's commander does not count. Otherwise {2}{R}. Redirects one targeted spell or ability, e.g. removal aimed at River. Does nothing against wipes."
+    },
+    {
+      "name": "Paradox Haze",
+      "slot": "Spoilers boosters",
+      "note": "Enchant the opponent holding the most upkeep gifts: on each of THEIR turns they get an extra upkeep, so each upkeep gift fires twice (Palantír, an end-step trigger, does not). It also doubles that player's own upkeep triggers: don't put it on someone whose own upkeep engine is scary."
+    },
+    {
+      "name": "Ingenious Mastery",
+      "slot": "Spoilers boosters",
+      "note": "Pay the {2}{U} alternative cost: you draw three, then the opponent you choose creates two Treasures and scries 2 as the spell resolves (mandatory, not a trigger). That scry fires Spoilers. The Treasures are the gift."
+    },
+    {
+      "name": "The Ozolith",
+      "slot": "Protection",
+      "note": "When River leaves the battlefield with counters, the same counters go on The Ozolith. They come back only if The Ozolith is still on the battlefield, you recast River (with commander tax) before combat, and you target her at the beginning of combat. It does nothing if her counters are removed while she stays, and an artifact wipe takes it too. Not a mana rock."
+    },
+    {
+      "name": "Lulu, Stern Guardian",
+      "slot": "Aikido deterrence and goad",
+      "note": "Whenever an opponent attacks you, put a stun counter on one attacker: it skips its next untap. It does NOT stop this combat's damage. A light deterrent. Her proliferate ({3}{U}) adds a +1/+1 counter to River."
+    },
+    {
+      "name": "Curse of Bloodletting",
+      "slot": "Spoilers boosters",
+      "note": "Doubles damage to the enchanted player. With Torbran, Tomik or Fated Firepower out, the cursed player chooses the order (ruling) and will double first: a power-P hit with Torbran becomes 2P+2, not 2P+4. Put it on the player the table already wants dead."
+    },
+    {
+      "name": "Bazaar Trader",
+      "slot": "Give-aways",
+      "note": "{T}: give an artifact, creature or land you control. Repeatable, but each tap needs a fresh artifact/creature gift and the deck has four (Eye of Jace, Essence Anchor, Palantír, Geist of the Archives), so it is capped by how many of those you draw. Needs a turn under your control before it can tap."
+    },
+    {
+      "name": "Central Elevator // Promising Stairs",
+      "slot": "Gifted trigger permanents",
+      "note": "Cast the Promising Stairs half ({2}{U}) and gift the Room: its controller must surveil 1 every upkeep. No exchange clause, unlike Eyes Everywhere. Tutor sort: narrow (Room cards only), and inert here. The deck has no other Room, so Central Elevator's search can find nothing; the card is in the deck for the Stairs half. NEVER unlock Central Elevator yourself: it would find nothing and shuffle the bottom you draw from. If an opponent who holds it unlocks Central Elevator ({3}{U}), they search, which is a free Spoilers trigger, but it's their choice and not counted. Enchantment: Bazaar Trader can't move it."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Eyes Everywhere",
+      "note": "Cut: Audit re-pick: Eyes Everywhere out, Central Elevator // Promising Stairs in"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 13, 2026",
+      "title": "Promising Stairs note: tutor wording",
+      "why": "The previous wording ('not generic') was read by the checker as 'generic'. Reworded to the plain fact.",
+      "in": [
+        "Central Elevator // Promising Stairs"
+      ],
+      "out": [
+        "Central Elevator // Promising Stairs"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Promising Stairs note: tutor sort",
+      "why": "The profile checklist needs each tutor sorted as thematic or generic.",
+      "in": [
+        "Central Elevator // Promising Stairs"
+      ],
+      "out": [
+        "Central Elevator // Promising Stairs"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Promising Stairs note: tutor and shuffle flags",
+      "why": "deck_check flagged the Room as a tutor and as a shuffle. Both come from the Central Elevator half, which you never unlock yourself. The deck has no other Room card, so the search would find nothing (the tutor is not used) and would only shuffle your stacked bottom.",
+      "in": [
+        "Central Elevator // Promising Stairs"
+      ],
+      "out": [
+        "Central Elevator // Promising Stairs"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit: corrected card notes",
+      "why": "Notes rewritten for the claims the audit struck or corrected: March of Swirling Mist is never free (minimum {U}); Deflecting Swat needs a commander YOU control; Paradox Haze adds an upkeep on the enchanted player's own turns only; Ingenious Mastery's scry is part of the spell resolving, not a trigger; The Ozolith only returns counters under conditions; Lulu's stun does not stop the current attack; Curse of Bloodletting's victim orders damage modifiers; Bazaar Trader is capped by the four artifact/creature gifts. Cards kept: each card's slot reason still holds.",
+      "in": [
+        "March of Swirling Mist",
+        "Deflecting Swat",
+        "Paradox Haze",
+        "Ingenious Mastery",
+        "The Ozolith",
+        "Lulu, Stern Guardian",
+        "Curse of Bloodletting",
+        "Bazaar Trader"
+      ],
+      "out": [
+        "March of Swirling Mist",
+        "Deflecting Swat",
+        "Paradox Haze",
+        "Ingenious Mastery",
+        "The Ozolith",
+        "Lulu, Stern Guardian",
+        "Curse of Bloodletting",
+        "Bazaar Trader"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit re-pick: Eyes Everywhere out, Central Elevator // Promising Stairs in",
+      "why": "Audit anti-synergy: a gifted Eyes Everywhere lets its holder pay {5}{U} to exchange it for River Song (or another permanent of yours), and the deck hands out Treasures that pay for it. Promising Stairs has a mandatory 'At the beginning of your upkeep, surveil 1' and no exchange. Verified with card_lookup and card_rulings 2026-12-13. Cost of the swap: Eyes Everywhere's scry let you set your own bottom before gifting; the Room surveils, which gives you no setup.",
+      "in": [
+        "Central Elevator // Promising Stairs"
+      ],
+      "out": [
+        "Eyes Everywhere"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Eyes Everywhere note: counted for its scry, not its exchange",
+      "why": "deck_check flagged Eyes Everywhere as an exchange counted as an enabler. It is counted in the route only as a gift permanent (its upkeep scry, moved by Donate etc.); its own exchange is listed under conditional. Note rewritten to say so.",
+      "in": [
+        "Eyes Everywhere"
+      ],
+      "out": [
+        "Eyes Everywhere"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Lands: consistency profile, no fetches",
+      "why": "Untapped U/R duals (consistency profile), no fetchlands or basic-fetchers because their shuffles scramble the bottom Meet in Reverse draws from. Utility lands double as roles: Otawara (bounce), Field of Ruin (Spoilers: every opponent searches), Rivendell and Castle Vantress (own scry to the bottom = choose your next draw), Mikokoro (group-hug draw). About 60/40 blue to red by pips: 12 Island, 9 Mountain.",
+      "in": [
+        "Volcanic Island",
+        "Steam Vents",
+        "Sulfur Falls",
+        "Shivan Reef",
+        "Spirebluff Canal",
+        "Training Center",
+        "Stormcarved Coast",
+        "Frostboil Snarl",
+        "Riverpyre Verge",
+        "Riverglide Pathway // Lavaglide Pathway",
+        "Fiery Islet",
+        "Command Tower",
+        "Otawara, Soaring City",
+        "Field of Ruin",
+        "Rivendell",
+        "Castle Vantress",
+        "Mikokoro, Center of the Sea",
+        "Island",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Card advantage and mana",
+      "why": "Meet in Reverse turns look-at-top, bottom-in-any-order spells into stacked draws; group-hug draw is the aikido reason to keep River around. Mana from creatures and Treasure makers, no plain rocks (profile).",
+      "in": [
+        "Impulse",
+        "Anticipate",
+        "Stock Up",
+        "Prophetic Bolt",
+        "Struggle for Project Purity",
+        "Kami of the Crescent Moon",
+        "Wan Shi Tong, Librarian",
+        "Ornithopter of Paradise",
+        "Generous Plunderer",
+        "Patron of the Arts",
+        "Dowsing Dagger // Lost Vale"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Aikido: deterrence, goad, retaliation",
+      "why": "The four aikido attributes translated to blue-red: pillowfort and goad as the disincentive to attack, curses that point the table at someone else, instant-speed bounce/redirect as retaliation, and counterspells that hand the caster something back.",
+      "in": [
+        "Propaganda",
+        "Lulu, Stern Guardian",
+        "Red Death, Shipwrecker",
+        "Jeering Homunculus",
+        "Bloodthirsty Blade",
+        "Disrupt Decorum",
+        "Curse of Verbosity",
+        "Curse of Opulence",
+        "Vow of Flight",
+        "Aetherize",
+        "Command of Unsummoning",
+        "Illusionist's Gambit",
+        "Deflecting Swat",
+        "Return the Favor",
+        "An Offer You Can't Refuse",
+        "Arcane Denial",
+        "Swan Song",
+        "Into the Roil",
+        "Chaos Warp",
+        "Prismari Command"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Spoilers boosters and protection",
+      "why": "One-shot triggers that need no gift, multipliers (extra upkeep, copied trigger) and damage amplifiers that turn each trigger into more damage; protection chosen by wipe type (phasing answers all; hexproof answers targeted removal; The Ozolith banks counters through any removal).",
+      "in": [
+        "Ingenious Mastery",
+        "Magmatic Hellkite",
+        "Paradox Haze",
+        "Strionic Resonator",
+        "Torbran, Thane of Red Fell",
+        "Tomik, Izzet Sparkmage",
+        "Fated Firepower",
+        "Curse of Bloodletting",
+        "Crackle with Power",
+        "Swiftfoot Boots",
+        "Champion's Helm",
+        "Slip Out the Back",
+        "March of Swirling Mist",
+        "The Ozolith"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Signature route: gift permanents and give-aways",
+      "why": "Win pieces first: the two halves of the Spoilers route. Every gift permanent has an upkeep or end-step scry/surveil with no 'may', so once an opponent controls it they must scry or surveil each turn and River triggers. Give-aways are the outright donate effects; two exchanges are kept as conditional.",
+      "in": [
+        "Eye of Jace",
+        "Search for Azcanta // Azcanta, the Sunken Ruin",
+        "Think Tank",
+        "Eyes Everywhere",
+        "Mystic Redaction",
+        "Geist of the Archives",
+        "Essence Anchor",
+        "Palantír of Orthanc",
+        "Netherese Puzzle-Ward",
+        "Donate",
+        "Harmless Offering",
+        "Bazaar Trader",
+        "Coveted Falcon",
+        "Rules of Acquisition",
+        "Puca's Mischief",
+        "Role Reversal"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Template changed",
+      "why": "8x8 because River Song has two separate value sources (Spoilers; Meet in Reverse, 4% overlap) and Spoilers' mandatory single cards are only 4 in blue-red, so the signature runs through a two-card route (gift permanent + give-away) that must be two packages. The player's aikido brief adds two more groups (deterrence/goad and retaliation). 38 lands, not fewer: the profile forbids plain mana rocks, the nonland mana package is only 4 cards (plus Red Death's {R}), and the deck holds up 2-4 mana on opponents' turns for retaliation, so it wants a land drop every turn through turn 6. No fetchlands: their shuffles scramble the bottom of the library that Meet in Reverse draws from (Standing Orders 4.8)."
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Spoilers damage grows each trigger: the nth trigger of the game deals n+2 (counter first, then damage equal to power), so damage is triangular, not linear. The table has 120 life: 14 unamplified triggers (133 damage) is the floor with no overkill, and 15 (150) is realistic once spread and overkill are counted. Torbran, Tomik or Fated Firepower cut that to about 11-12.",
+    "The repeatable trigger is a gift: an upkeep scry/surveil permanent (Think Tank, Promising Stairs, Geist of the Archives) handed to an opponent fires Spoilers on every one of their upkeeps. They can't decline the scry or surveil, but they can remove the source: destroy it, bounce it (it returns to YOUR hand, since you own it), flip Search for Azcanta at 7+ graveyard cards, or let Eye of Jace sacrifice itself.",
+    "Meet in Reverse turns every 'look at the top N, put the rest on the bottom in any order' spell into a stacked set of future draws. Your own SCRY (Rivendell, Castle Vantress, Geist, Mystic Redaction, Netherese Puzzle-Ward before you gift them) can bottom a card you want; your own SURVEIL only sees the top card, which you never draw.",
+    "The gift permanents are NOT the aikido 'reason to keep me around': once a player has read River Song, a gift costs them growing damage each upkeep. The real keep-me-around cards are Struggle for Project Purity (Brotherhood), Kami of the Crescent Moon, Mikokoro, Red Death's draw, Arcane Denial, and the Treasure gifts (An Offer You Can't Refuse, Generous Plunderer, Prismari Command, Ingenious Mastery).",
+    "Goad and curses redirect attacks away from River: a goaded creature attacks each combat and attacks a player other than the goader if able.",
+    "Shuffles undo Meet in Reverse: no fetchlands; Field of Ruin and Chaos Warp carry notes; never unlock Central Elevator yourself."
+  ],
+  "valueSources": [
+    {
+      "source": "Spoilers: whenever an opponent scries, surveils or searches their library, +1/+1 counter on River Song, then she deals damage to that player equal to her power",
+      "needs": "Cards that make an opponent scry, surveil or search with no choice: mandatory single cards, and permanents with an upkeep scry/surveil trigger plus ways to give them to an opponent",
+      "query": "id<=ur f:commander -is:gamechanger (otag:donate or otag:repeatable-scry or otag:repeatable-surveil or o:\"its controller searches\" or o:\"each player searches\" or o:\"they scry\" or o:\"target player scries\")"
+    },
+    {
+      "source": "Meet in Reverse: you draw from the bottom of your library",
+      "needs": "Cards that look at the top and put the rest on the bottom in any order (Impulse, Anticipate, Stock Up): with Meet in Reverse the bottomed cards become your next draws, so every look-and-bottom spell stacks your next draws. Also own scry (cards scried to the bottom are drawn next). Anti-synergy: shuffles",
+      "query": "id<=ur f:commander -is:gamechanger o:\"on the bottom of your library in any order\"",
+      "shared": 4
+    }
+  ],
+  "signature": {
+    "ability": "Spoilers: whenever an opponent scries, surveils or searches their library, put a +1/+1 counter on River Song, then she deals damage to that player equal to her power",
+    "firedBy": "An opponent scrying, surveilling or searching. Mostly through a gifted permanent whose upkeep/end-step scry or surveil is mandatory for its controller; once given, it fires every turn cycle until its holder removes it",
+    "enablers": [
+      "Ingenious Mastery"
+    ],
+    "routes": [
+      {
+        "label": "Any gift permanent + an outright give-away that moves any permanent",
+        "parts": [
+          {
+            "label": "Permanents that make their controller scry, surveil or search (mandatory upkeep/end-step trigger)",
+            "cards": [
+              "Eye of Jace",
+              "Search for Azcanta",
+              "Think Tank",
+              "Central Elevator // Promising Stairs",
+              "Mystic Redaction",
+              "Geist of the Archives",
+              "Essence Anchor",
+              "Palantír of Orthanc",
+              "Netherese Puzzle-Ward"
+            ]
+          },
+          {
+            "label": "Ways to give a permanent to an opponent (outright)",
+            "cards": [
+              "Donate",
+              "Harmless Offering",
+              "Coveted Falcon",
+              "Rules of Acquisition"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Artifact or creature gift permanent + Bazaar Trader (repeatable, capped by the 4 artifact/creature gifts; a subset of route 1's gifts, so do not add the two routes' odds)",
+        "parts": [
+          {
+            "label": "Gift permanents Bazaar Trader can move (artifact or creature)",
+            "cards": [
+              "Eye of Jace",
+              "Geist of the Archives",
+              "Essence Anchor",
+              "Palantír of Orthanc"
+            ]
+          },
+          {
+            "label": "Repeatable give-away",
+            "cards": [
+              "Bazaar Trader"
+            ]
+          }
+        ]
+      }
+    ],
+    "conditional": [
+      {
+        "card": "Magmatic Hellkite",
+        "needs": "an opponent controlling a nonbasic land (its ETB targets one; that land's controller then searches)"
+      },
+      {
+        "card": "Field of Ruin",
+        "needs": "an opponent controlling a nonbasic land to target (activated ability); then every player searches (one trigger per opponent), and you shuffle too"
+      },
+      {
+        "card": "Puca's Mischief",
+        "needs": "an exchange ('you may exchange'): a nonland permanent an opponent controls with mana value equal to or less than the gift"
+      },
+      {
+        "card": "Role Reversal",
+        "needs": "an exchange: an opponent permanent sharing a permanent type with the gift"
+      },
+      {
+        "card": "Wan Shi Tong, Librarian",
+        "needs": "not an enabler: a second payoff when an opponent searches"
+      }
+    ],
+    "byTurn": 5,
+    "repeatable": "Every gifted permanent repeats on each of its holder's turns until the holder removes it. Bazaar Trader repeats the give-away, but only for the 4 artifact/creature gifts. Paradox Haze doubles one opponent's upkeep triggers on that player's turns."
+  },
+  "engine": {
+    "name": "Growing punisher fed by gifted triggers (no engine page fits: linear trigger count, triangular damage; the counter carries forward but creates no new trigger sources)",
+    "roles": [
+      {
+        "role": "Gifted trigger permanents (upkeep or end-step scry/surveil, mandatory once an opponent controls them; removable by the holder)",
+        "cards": [
+          "Eye of Jace",
+          "Search for Azcanta",
+          "Think Tank",
+          "Central Elevator // Promising Stairs",
+          "Mystic Redaction",
+          "Geist of the Archives",
+          "Essence Anchor",
+          "Palantír of Orthanc",
+          "Netherese Puzzle-Ward"
+        ]
+      },
+      {
+        "role": "Give-aways: 5 outright (Donate, Harmless Offering, Bazaar Trader, Coveted Falcon, Rules of Acquisition) and 2 exchanges (Puca's Mischief, Role Reversal; conditional)",
+        "cards": [
+          "Donate",
+          "Harmless Offering",
+          "Bazaar Trader",
+          "Coveted Falcon",
+          "Rules of Acquisition",
+          "Puca's Mischief",
+          "Role Reversal"
+        ]
+      },
+      {
+        "role": "Single cards that force an opponent to scry or search: Ingenious Mastery (works alone); Magmatic Hellkite and Field of Ruin (conditional: need an opponent's nonbasic land)",
+        "cards": [
+          "Ingenious Mastery",
+          "Magmatic Hellkite",
+          "Field of Ruin"
+        ]
+      },
+      {
+        "role": "Multipliers and amplifiers: extra upkeeps, copied triggers, damage amplifiers (only Torbran, Tomik, Fated Firepower, Curse of Bloodletting add damage)",
+        "cards": [
+          "Paradox Haze",
+          "Strionic Resonator",
+          "Return the Favor",
+          "Torbran, Thane of Red Fell",
+          "Tomik, Izzet Sparkmage",
+          "Fated Firepower",
+          "Curse of Bloodletting"
+        ]
+      },
+      {
+        "role": "Protection for River and her counters (she is the deck's only repeatable, growing damage source)",
+        "cards": [
+          "Swiftfoot Boots",
+          "Champion's Helm",
+          "Slip Out the Back",
+          "March of Swirling Mist",
+          "The Ozolith",
+          "Deflecting Swat"
+        ]
+      },
+      {
+        "role": "Aikido: deterrent, redirection, political gifts",
+        "cards": [
+          "Propaganda",
+          "Lulu, Stern Guardian",
+          "Red Death, Shipwrecker",
+          "Jeering Homunculus",
+          "Bloodthirsty Blade",
+          "Disrupt Decorum",
+          "Curse of Verbosity",
+          "Curse of Opulence",
+          "Vow of Flight",
+          "Aetherize",
+          "Command of Unsummoning",
+          "Illusionist's Gambit",
+          "Struggle for Project Purity",
+          "Kami of the Crescent Moon"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: Spoilers (opponent scries, surveils or searches). Mandatory single cards, phrase-only; 4 results 2026-12-13: Field of Ruin, Kozilek's Command, Magmatic Hellkite, Ingenious Mastery",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"its controller searches\" or o:\"each player searches\" or o:\"target player scries\" or o:\"they scry\" or o:\"each opponent scries\" or o:\"target opponent scries\" or o:\"that player scries\" or o:\"each player scries\" or o:\"target player surveils\" or o:\"each opponent surveils\" or o:\"each player surveils\" or o:\"that player surveils\" or o:\"target opponent searches\" or o:\"that player searches\" or o:\"each opponent searches\" or o:\"target player searches\") or keyword:spoilers",
+      "slot": "Spoilers boosters"
+    },
+    {
+      "label": "Commander keyword: Meet in Reverse (draw from the bottom). Look-and-bottom cards stack your next draws; 57 results 2026-12-13",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"on the bottom of your library in any order\" or keyword:\"meet in reverse\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Permanents that make their controller scry, surveil or search (upkeep/end-step triggers only are mandatory once gifted). Tags probed: Eyes Everywhere in otag:repeatable-scry, Think Tank in otag:repeatable-surveil (2026-12-13). Read every result: 108 at mv<=4",
+      "query": "id<=ur f:commander -is:gamechanger (otag:repeatable-scry or otag:repeatable-surveil or o:\"at the beginning of your upkeep, scry\" or o:\"at the beginning of your upkeep, surveil\" or o:\"at the beginning of your end step, scry\") -t:instant -t:sorcery",
+      "slot": "Gifted trigger permanents"
+    },
+    {
+      "label": "Mandatory-only filter for the gift permanents: upkeep or end-step scry/surveil with no 'may' (26 results incl. instants filtered out)",
+      "query": "id<=ur f:commander -is:gamechanger -t:instant -t:sorcery o:\"at the beginning of\" (o:scry or o:surveil) -o:\"you may scry\" -o:\"may surveil\"",
+      "slot": "Gifted trigger permanents"
+    },
+    {
+      "label": "Ways to give a permanent to an opponent: otag:donate (Donate probed, 16 results) plus phrase fallback (38 incl. exchanges, which are conditional)",
+      "query": "id<=ur f:commander -is:gamechanger (otag:donate or o:/(player|opponent) gains control of (target|up to|any number|another)/ or o:\"exchange control\")",
+      "slot": "Give-aways"
+    },
+    {
+      "label": "Payoffs on opponent search/scry (Wan Shi Tong found here; 4 results)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"whenever an opponent searches\" or o:\"whenever an opponent scries\" or o:\"whenever an opponent surveils\" or o:\"whenever a player searches\" or o:\"whenever a player shuffles\" or o:\"whenever an opponent shuffles\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Damage amplifiers: otag:damage-increaser (Torbran probed, 20 results) plus doublers phrase (50)",
+      "query": "id<=ur f:commander -is:gamechanger (otag:damage-increaser or o:\"would deal damage to an opponent\" or o:\"deals double that damage\" or o:\"deals triple that damage\" or o:\"that much damage plus\")",
+      "slot": "Spoilers boosters"
+    },
+    {
+      "label": "Trigger multipliers and extra upkeeps (21 results)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"copy target triggered ability\" or o:\"triggers an additional time\" or o:\"additional upkeep\")",
+      "slot": "Spoilers boosters"
+    },
+    {
+      "label": "Goad (otag:goad does not exist, probed 2026-12-13 with no results at all; keyword/phrase used: 54 results)",
+      "query": "id<=ur f:commander -is:gamechanger (keyword:goad or o:goad)",
+      "slot": "Aikido deterrence and goad"
+    },
+    {
+      "label": "Curses and enchant-player auras (19 results)",
+      "query": "id<=ur f:commander -is:gamechanger t:aura (o:\"enchant player\" or t:curse)",
+      "slot": "Aikido deterrence and goad"
+    },
+    {
+      "label": "Pillowfort: Propaganda probed in otag:pillowfort; phrase fallback for attack deterrents (34 results)",
+      "query": "id<=ur f:commander -is:gamechanger (otag:pillowfort or o:\"can't attack you\" or o:\"attacks you\" or o:\"attacking you\" or o:\"whenever a creature attacks you\")",
+      "slot": "Aikido deterrence and goad"
+    },
+    {
+      "label": "Retaliation against attackers (13 results)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"attacking creatures\" or o:\"target attacking creature\" or o:\"each attacking creature\") (o:\"owner's hand\" or o:\"owners' hands\" or o:\"library\" or o:\"damage\" or o:\"gain control\") t:instant",
+      "slot": "Retaliation and interaction"
+    },
+    {
+      "label": "Redirect and copy (46 results at mv<=4)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"change the target\" or o:\"new target\") t:instant mv<=4",
+      "slot": "Retaliation and interaction"
+    },
+    {
+      "label": "Counterspells that gift the caster something (20 results)",
+      "query": "id<=ur f:commander -is:gamechanger t:instant o:\"counter target\" (o:\"its controller creates\" or o:\"its controller draws\" or o:\"controller may draw\" or o:scry)",
+      "slot": "Retaliation and interaction"
+    },
+    {
+      "label": "Bounce: Into the Roil probed in otag:bounce",
+      "query": "id<=ur f:commander -is:gamechanger otag:bounce mv<=4",
+      "slot": "Retaliation and interaction"
+    },
+    {
+      "label": "Protection: phasing, hexproof, indestructible (89 results at mv<=4)",
+      "query": "id<=ur f:commander -is:gamechanger (otag:phasing or o:\"phase out\" or o:\"phases out\" or o:\"gains hexproof\" or o:\"gain hexproof\" or o:\"has hexproof\" or o:\"gains indestructible\" or o:\"has indestructible\") mv<=4 -t:land",
+      "slot": "Protection"
+    },
+    {
+      "label": "Group-hug draw (40 results)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"each player draws\" or o:\"each other player draws\" or o:\"each opponent draws\" or o:\"each player may draw\" or o:\"target opponent draws\") -t:land",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Ramp, nonrock (otag:ramp, 287 at mv<=3 among creatures/spells/enchantments)",
+      "query": "id<=ur f:commander -is:gamechanger otag:ramp mv<=3 -t:land (t:creature or t:enchantment or t:instant or t:sorcery)",
+      "slot": "Mana"
+    },
+    {
+      "label": "Lands: untapped U/R duals, no fetches (shuffles fight Meet in Reverse)",
+      "query": "id<=ur f:commander -is:gamechanger t:land (o:\"{U} or {R}\" or o:\"{R} or {U}\" or (o:\"add {U}\" o:\"add {R}\")) -o:\"search your library\"",
+      "slot": "Lands"
+    },
+    {
+      "label": "Utility lands (107 results)",
+      "query": "id<=ur f:commander -is:gamechanger t:land -t:basic (o:draw or o:\"return target\" or o:counter or o:goad or o:scry) -o:\"search your library\"",
+      "slot": "Lands"
+    }
+  ],
+  "template": "8x8",
+  "packageWhy": {
+    "Gifted trigger permanents": "9: one gift permanent in hand by turn 5 (12 cards seen) in about 70% of games and roughly two by turn 8; the route needs a permanent AND a give-away. The mandatory upkeep/end-step pool in blue-red is about 12 playable cards; the ones left out hand the opponent a real threat (Sphinx of Foresight, Thassa) or an exchange that can take River (Eyes Everywhere, swapped out after the audit)",
+    "Give-aways": "7: the 5 outright, mandatory give-aways in blue-red that move a gift permanent (Donate, Harmless Offering, Coveted Falcon, Rules of Acquisition, Bazaar Trader for artifacts/creatures) plus the two exchanges picked (Puca's Mischief, Role Reversal). Other movers exist but are exchanges or creature-only (Shifting Grift, Trade the Helm, Wrong Turn). Bazaar Trader repeats, but each tap needs one of the 4 artifact/creature gifts, so it does not carry the route alone",
+    "Spoilers boosters": "9 = one-shots plus multipliers plus a finisher, not 9 amplifiers: 2 one-shot triggers (Ingenious Mastery, Magmatic Hellkite), 2 multipliers (Paradox Haze, Strionic Resonator), 4 true damage amplifiers (Torbran, Tomik, Fated Firepower, Curse of Bloodletting), 1 finisher (Crackle with Power). One true amplifier by turn 7 is only 46%; counting the multipliers, 61%. The win-turn estimate assumes no amplifier",
+    "Protection": "5 plus 3 counterspells in Retaliation: River is the deck's only repeatable, growing damage source and every counter on her is the clock; one protection piece by turn 7 in about half of games (54%), with The Ozolith as the counter-keeper",
+    "Aikido deterrence and goad": "9: the archetype needs one deterrent visible before River starts growing (turn 4-5): 9 cards give about 70% in 12 cards seen; goad, pillowfort and curses all point attacks away from you",
+    "Retaliation and interaction": "11: aikido holds mana up every opponent turn, so it wants an instant almost every turn cycle from turn 4 on (11 gives about 1.5 by turn 7); this also stands in for the template's removal",
+    "Card advantage": "7 plus Mikokoro and the group-hug gifts: Meet in Reverse turns each look-and-bottom spell into stacked draws, so fewer raw draw cards are needed; one by turn 5 in about 60% of games",
+    "Mana": "4 nonrock ramp pieces (plus Red Death and 38 lands): the profile bans plain rocks, and the curve tops out at 5 or more only for Crackle, Curse of Bloodletting, Rules of Acquisition and Prophetic Bolt"
+  },
+  "considered": [
+    {
+      "name": "Eyes Everywhere",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory upkeep scry, but its 5U ability lets its controller exchange it for a nonland permanent you control: a gifted copy can take River. Swapped out after the audit for Central Elevator // Promising Stairs"
+    },
+    {
+      "name": "Mindwhisker",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory upkeep surveil, but gifted it is a 3/2 attacker and its threshold gives -1/-0 to its controller's opponents, River included"
+    },
+    {
+      "name": "Sphinx of Foresight",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory upkeep scry, but gifting a 4/4 flier hands an opponent a real attacker"
+    },
+    {
+      "name": "Thassa, God of the Sea",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory upkeep scry, but indestructible and grants unblockable to its controller's creatures: a dangerous gift"
+    },
+    {
+      "name": "Case of the Shifting Visage",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory surveil, but solved it copies every creature its controller casts"
+    },
+    {
+      "name": "The Temporal Anchor",
+      "slot": "Gifted trigger permanents",
+      "why": "6 mana, and gifted it gives its controller free card advantage"
+    },
+    {
+      "name": "Oath of Jace",
+      "slot": "Gifted trigger permanents",
+      "why": "Upkeep scry X where X = planeswalkers its controller has: usually zero"
+    },
+    {
+      "name": "Cait Sith, Fortune Teller",
+      "slot": "Gifted trigger permanents",
+      "why": "Mandatory scry at its controller's combat, but gifts a 3/3 with free card advantage and pump"
+    },
+    {
+      "name": "Wrong Turn",
+      "slot": "Give-aways",
+      "why": "Creature only: moves just Geist of the Archives among the gifts"
+    },
+    {
+      "name": "Stardew Valley",
+      "slot": "Give-aways",
+      "why": "The other player 'may' gain control: optional, they decline"
+    },
+    {
+      "name": "Avarice Totem",
+      "slot": "Give-aways",
+      "why": "{5} exchange: conditional and slow"
+    },
+    {
+      "name": "Shifting Grift",
+      "slot": "Give-aways",
+      "why": "Exchange only (conditional); Role Reversal covers more types"
+    },
+    {
+      "name": "Trade the Helm",
+      "slot": "Give-aways",
+      "why": "5-mana exchange, artifact/creature only"
+    },
+    {
+      "name": "Akroan Horse",
+      "slot": "Give-aways",
+      "why": "Gives only itself and has no scry; its Soldiers go to its controller's opponents (you)"
+    },
+    {
+      "name": "Kozilek's Command",
+      "slot": "Spoilers boosters",
+      "why": "Target player scries X is mandatory, but it costs {C}{C}; the mana base has only two colorless-only lands"
+    },
+    {
+      "name": "Solphim, Mayhem Dominus",
+      "slot": "Spoilers boosters",
+      "why": "Doubles noncombat damage, but a 5/4 for 4 reads as a threat; Torbran/Tomik/Fated Firepower are quieter. Offered to the player after the audit as one way to close the win-turn gap"
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Spoilers boosters",
+      "why": "Doubler, but 5-mana 3/5 flier is a lightning rod and the curve is already full at 5. Offered to the player after the audit as one way to close the win-turn gap"
+    },
+    {
+      "name": "Fiery Emancipation",
+      "slot": "Spoilers boosters",
+      "why": "Triples damage but 6 mana with RRR; Curse of Bloodletting does the job on one player for 5"
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Spoilers boosters",
+      "why": "Finisher considered; Crackle with Power deals more per mana at X=2"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection",
+      "why": "Shroud stops your own Champion's Helm, Slip Out the Back and Return the Favor from targeting River (Standing Orders 4.8)"
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Protection",
+      "why": "Indestructible answers destroy only; phasing covers more"
+    },
+    {
+      "name": "Collective Restraint",
+      "slot": "Aikido deterrence and goad",
+      "why": "With Islands and Mountains it is X=2, a 4-mana Propaganda; one is enough"
+    },
+    {
+      "name": "Renegade Silent",
+      "slot": "Aikido deterrence and goad",
+      "why": "Repeatable goad, but 4 mana and phases out so it never blocks"
+    },
+    {
+      "name": "Coveted Jewel",
+      "slot": "Aikido deterrence and goad",
+      "why": "Political, but it is a mana rock (profile) and hands its taps to the attacker"
+    },
+    {
+      "name": "Kang Dynasty",
+      "slot": "Aikido deterrence and goad",
+      "why": "Goads only for two chapters; Disrupt Decorum hits everything at once"
+    },
+    {
+      "name": "Aetherspouts",
+      "slot": "Retaliation and interaction",
+      "why": "5 mana; Aetherize does the same job for 4"
+    },
+    {
+      "name": "Bolt Bend",
+      "slot": "Retaliation and interaction",
+      "why": "Redirect; Deflecting Swat is free with your own commander (River) out"
+    },
+    {
+      "name": "Swat Away",
+      "slot": "Retaliation and interaction",
+      "why": "Single target; Command of Unsummoning takes two"
+    },
+    {
+      "name": "Words of Wisdom",
+      "slot": "Card advantage",
+      "why": "Group draw, but Stock Up and Impulse stack Meet in Reverse draws better"
+    },
+    {
+      "name": "Howling Mine",
+      "slot": "Card advantage",
+      "why": "Kami of the Crescent Moon does the same and is a blocker"
+    },
+    {
+      "name": "Mana Flare",
+      "slot": "Mana",
+      "why": "Symmetrical ramp helps three opponents more than River's cheap curve"
+    },
+    {
+      "name": "Valakut Awakening",
+      "slot": "Lands",
+      "why": "Puts cards from hand on the bottom then draws: with Meet in Reverse you draw the same cards back"
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana",
+      "why": "Plain rock; the profile asks for creature or Treasure ramp"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "The plan in one line",
+      "items": [
+        "You are the friendly player who hands out presents. Every present makes its new owner scry or surveil on their own upkeep (or end step), and River hits them for it. The nth Spoilers trigger of the game deals n+2 damage, so the clock starts slow and speeds up.",
+        "**Real kill turn: about turn 11 (untested).** The table has 120 life: you need about 14-15 Spoilers triggers with no amplifier, or 11-12 with Torbran or Fated Firepower. A good draw (Eye of Jace or Bazaar Trader giving the first gift on turn 4, an amplifier by turn 7) finishes around turn 9-10. A draw without a give-away plays as a control deck until one shows up (about a 1-in-3 chance of holding both halves by turn 5)."
+      ]
+    },
+    {
+      "title": "Opening hand",
+      "items": [
+        "Keep 3-5 lands plus at least one of: a gift permanent, a give-away, or Red Death. Ship hands with no blue source.",
+        "A hand with Bazaar Trader + Eye of Jace (or Essence Anchor, Palantír, Geist of the Archives) is the best keep in the deck: the route is already assembled."
+      ]
+    },
+    {
+      "title": "Turns 1-3: set up, look harmless",
+      "items": [
+        "Turn 1: Eye of Jace if you have it (keep it for now; your own surveil does not trigger River). Otherwise a land.",
+        "Turn 2: Search for Azcanta, Eye of Jace, Red Death, Shipwrecker or Bazaar Trader (the only two-drops that matter here; the other gifts cost 3). Search for Azcanta ({1}{U}) is a gift you can cast on turn 2 and hand over with Donate or Harmless Offering on turn 4. Bazaar Trader has to start a turn under your control before it can tap.",
+        "Turn 3: **cast River Song.** Do not spend turn 3 on a give-away while River is still in the command zone: a gift fires nothing until she is on the battlefield.",
+        "While a SCRY gift is still yours (Geist of the Archives, Mystic Redaction, Netherese Puzzle-Ward), use its scry to put a card you want on the BOTTOM: Meet in Reverse draws it next. The surveil gifts only show you the top card, which you never draw: they set up nothing."
+      ]
+    },
+    {
+      "title": "When to gift",
+      "items": [
+        "**Turn 4: the first gift only if you have Eye of Jace or Bazaar Trader** (Trader + a cast-on-turn-2/3 artifact or creature gift, or Eye of Jace + a 2-mana give-away). **Otherwise turn 5**: River is on the battlefield, then a 3-mana gift plus Donate / Harmless Offering, or a Coveted Falcon turned face up. Say it out loud as a present: 'have a Think Tank, it filters your draws.'",
+        "**After that, a gift about every other turn.** That pace gives about 12 triggers by turn 10 and about 16 by turn 11.",
+        "**One gift per opponent before doubling up.** Each opponent's upkeep is a separate trigger, and spreading the hits keeps any one player from deciding you are the threat.",
+        "First gift goes to the player least likely to remove an enchantment or artifact, and NOT to the player who already holds the table's biggest threat.",
+        "Bazaar Trader moves artifacts and creatures only: Eye of Jace, Essence Anchor, Palantír, Geist of the Archives. Enchantment gifts (Think Tank, Central Elevator // Promising Stairs, Mystic Redaction, Search for Azcanta, Netherese Puzzle-Ward) need Donate, Harmless Offering, Coveted Falcon or Rules of Acquisition.",
+        "Puca's Mischief and Role Reversal are exchanges: you get one of their permanents back. Use them only when the opponent has something harmless to trade (a token, a mana rock), never a threat that you then have to hold.",
+        "**Central Elevator // Promising Stairs:** cast only the Promising Stairs half, then gift the Room. **Never unlock Central Elevator yourself**: its search shuffles your library and scrambles the bottom you draw from (and the deck has no other Room to find). If an opponent unlocks it, they search: a free Spoilers trigger.",
+        "Coveted Falcon: cast it face down for {3}, turn it up for {1}{U} to give several gifts to ONE opponent and draw a card for each. **Never attack with Coveted Falcon** unless you want a gift back: its attack trigger takes back a permanent you own but don't control.",
+        "Paradox Haze goes on the opponent holding the most upkeep gifts: on THEIR turns they get an extra upkeep, so each upkeep gift fires twice (Palantír is an end-step trigger and does not double). It does nothing on your turn or the other players' turns.",
+        "Ingenious Mastery: always pay the {2}{U} cost. You draw three; the opponent you pick gets two Treasures and scries 2 as the spell resolves (not a trigger, so Strionic Resonator cannot copy it; River's Spoilers trigger from it can be copied). Pick the opponent you most want hit."
+      ]
+    },
+    {
+      "title": "When to goad",
+      "items": [
+        "**Every one of your turns from turn 3:** tap Red Death to goad the biggest creature of whoever is most likely to swing at you. That player draws a card and you get {R}.",
+        "Bloodthirsty Blade: pay {1} at sorcery speed to move it onto the scariest opposing creature. It attacks each combat, and attacks someone other than you if able.",
+        "Jeering Homunculus: goad on arrival (your choice), then it sits as a 0/4 blocker.",
+        "**Disrupt Decorum** when one opponent has a wide board and River is at 5+ power (the moment you become the obvious target). Until your next turn every creature already on their boards must attack each combat and must attack someone other than you if able. Creatures cast after it are not goaded.",
+        "Vow of Flight goes on an opponent's best creature: +2/+2 and flying, and it can't attack you. It becomes the other two players' problem."
+      ]
+    },
+    {
+      "title": "What to hold up on opponents' turns",
+      "items": [
+        "**2 mana from turn 4:** Arcane Denial, An Offer You Can't Refuse, Swan Song (wipes, removal on River), or Slip Out the Back.",
+        "**4 mana once you have 6+ lands:** Aetherize for the big swing at you, or Illusionist's Gambit (declare blockers step only: the attackers are removed, untapped, and attack again but not you).",
+        "Command of Unsummoning only works in the declare attackers step when you have been attacked.",
+        "Deflecting Swat is free only while YOU control a commander (River on the battlefield); an opponent's commander does not count. Keep it for removal aimed at River.",
+        "March of Swirling Mist always costs at least {U}, even after exiling blue cards: keep one blue mana open if it is your wipe answer.",
+        "Lulu's stun counter does not stop the attack that triggered it: it only stops that creature untapping next time. Do not count on Lulu to save you this combat.",
+        "Fated Firepower has flash: cast it at the end of the turn before yours with whatever is left over."
+      ]
+    },
+    {
+      "title": "What NOT to answer",
+      "items": [
+        "**Never counter or punish an opponent's tutor, ramp spell or fetchland.** Every search an opponent makes is a free Spoilers hit (and a Wan Shi Tong draw).",
+        "Do not spend answers on threats pointed at other players, on goaded creatures, or on creatures carrying Vow of Flight.",
+        "Do not remove the gift permanents you handed out, even when they help their owner filter. The scry is the point. Expect the holder to remove some of them once they read River: they can't decline the scry, but they can destroy, bounce (it comes back to YOUR hand), flip Search for Azcanta, or let Eye of Jace sacrifice itself. Re-gift what comes back.",
+        "Spend counters only on: board wipes, removal aimed at River, and spells that would kill you. Everything else, let the table sort out."
+      ]
+    },
+    {
+      "title": "Curses: point the table at the leader",
+      "items": [
+        "Curse of Verbosity and Curse of Opulence go on the player who is ahead: everyone who attacks them draws a card or gets a Gold token. Attacks go there instead of at you.",
+        "Curse of Bloodletting goes on the player the table already wants dead, ideally one holding a gift. It doubles damage to them, but with Torbran, Tomik or Fated Firepower out that player orders the effects and will double first: a power-P hit with Torbran is 2P+2, not 2P+4."
+      ]
+    },
+    {
+      "title": "Meet in Reverse: run your own bottom",
+      "items": [
+        "Impulse, Anticipate, Stock Up and Prophetic Bolt put the cards you skip on the bottom in any order: those are your next draws. Order them in the order you want to draw them.",
+        "Your own SCRY (Rivendell, Castle Vantress, Geist, Mystic Redaction or Puzzle-Ward before you gift them): put the card you WANT on the bottom. Your own surveil does nothing for you.",
+        "**Field of Ruin shuffles your library** (every player searches, you included). Use it right after you have drawn the cards you stacked, never with a stacked bottom. It is an activated ability, needs an opponent's nonbasic land to target, and then fires one Spoilers trigger per opponent.",
+        "Chaos Warp: only target opponents' permanents. The owner shuffles."
+      ]
+    },
+    {
+      "title": "Turning the corner (turn 7 onward)",
+      "items": [
+        "Amplifiers: Torbran adds 2 to each hit on an opponent (River is red), Tomik adds 1 to each noncombat hit, Fated Firepower adds X. Strionic Resonator ({2},{T}) and Return the Favor copy a Spoilers trigger: one more counter and one more hit.",
+        "**Attack with River only when the defending player has no untapped blocker** and is within reach. River has no evasion, and you have handed out blockers (Geist, Dowsing Dagger's Plants, Swan Song's Bird, Essence Anchor's Zombies). Boots and Helm give hexproof, not evasion. Commander damage is a side clock, not the plan.",
+        "Crackle with Power at X=2 (8 mana) deals 10 to each of two targets: the finisher when River has been answered."
+      ]
+    },
+    {
+      "title": "Protection: what each piece does NOT stop",
+      "items": [
+        "**Slip Out the Back, March of Swirling Mist (phasing):** stop destroy, exile, -X/-X, sacrifice and damage wipes. River misses Spoilers triggers while phased out, and phases back in on your untap step. March costs at least {U}.",
+        "**Swiftfoot Boots, Champion's Helm (hexproof):** stop targeted removal only. Do nothing against any wipe.",
+        "**The Ozolith:** stops nothing. When River leaves with counters, it holds them; they come back only if The Ozolith is still there, you recast River before your next combat (commander tax applies), and you move them at the beginning of combat. Useless if her counters are removed while she stays, and an artifact wipe takes it too.",
+        "**Deflecting Swat:** redirects one targeted spell or ability; free only with your own commander out. Does nothing against wipes.",
+        "**Arcane Denial (any spell), An Offer You Can't Refuse (noncreature spell), Swan Song (enchantment, instant, sorcery):** stop a wipe spell, if you have the mana up. None stops an activated or triggered wipe.",
+        "Wipe matrix: destroy = phasing, counterspell; exile = phasing, counterspell; -X/-X = phasing, counterspell; sacrifice = phasing, counterspell; targeted removal = hexproof, Deflecting Swat, phasing, counterspell."
+      ]
+    },
+    {
+      "title": "Gift side effects to remember",
+      "items": [
+        "Eye of Jace: once its new owner has 7+ cards in graveyard it sacrifices itself and deals 2 to each of THEIR opponents, you included. Expect it to leave late.",
+        "Search for Azcanta: its new controller may transform it at 7+ graveyard cards, ending the trigger.",
+        "Palantír: if its new controller targets you, let them draw. You lose nothing and the scry 2 already happened.",
+        "Mystic Redaction: when its new controller discards, you mill two from the top. You draw from the bottom, so ignore it."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-13",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "March of Swirling Mist can be free (it never costs less than {U})",
+      "Turn 2 cheap gift: Think Tank, Eyes Everywhere, Geist (all cost 3; only Eye of Jace is castable by turn 2)",
+      "River is the only damage source (she is the only repeatable, growing one)",
+      "Synergy point: gifts double as the aikido reason to keep me around",
+      "Deflecting Swat is free with any commander out (only a commander you control)",
+      "Give-aways: every blue-red card that moves a noncreature gift (Trade the Helm, Shifting Grift, Avarice Totem also exist)"
+    ],
+    "corrected": [
+      "Paradox Haze adds an extra upkeep on every turn (only on the enchanted player's turns)",
+      "Ingenious Mastery's scry is a trigger (it happens as the spell resolves)",
+      "Any gift you hold sets up your bottom (only the scry gifts do; surveil does not)",
+      "First gift on turn 4 (only with Eye of Jace or Bazaar Trader; otherwise turn 5)",
+      "About 13 triggers kill the table (13 deal 117, under 120; 14 is the floor, 15 realistic)",
+      "Opponents cannot decline the gift (they cannot decline the scry, but can remove the source)",
+      "Combat finish behind Boots/Helm and a commander-damage clock (River has no evasion and the deck gifts blockers)",
+      "Good draw kills turn 8 (good draw is turn 9-10, median 11)",
+      "Bazaar Trader carries the route (capped by the 4 artifact/creature gifts, summoning sick)",
+      "Engine role: 7 outright give-aways (5 outright, 2 exchanges)",
+      "Magmatic Hellkite and Field of Ruin as enablers, Field of Ruin a trigger (both conditional; Field is an activated ability)",
+      "Spoilers boosters: about 70% to see an amplifier by turn 7 (only 4 true amplifiers: 46%, 61% with multipliers)",
+      "Aikido package: 75% by turn 5 (70%)",
+      "Curse of Bloodletting with Torbran is 2P+4 (the cursed player orders effects: 2P+2)",
+      "The Ozolith keeps River's counters (only under conditions: Ozolith survives, River recast before combat)",
+      "Lulu's stun stops the attack (it does not stop the current combat)"
+    ],
+    "repicked": [
+      {
+        "claim": "March of Swirling Mist can be free",
+        "card": "March of Swirling Mist",
+        "decision": "kept",
+        "reason": "Still the deck's second phasing answer to every wipe type; note and field orders now say minimum {U}"
+      },
+      {
+        "claim": "Turn 2 cheap gift: Think Tank, Eyes Everywhere, Geist",
+        "decision": "no card",
+        "reason": "Field order rewritten: turn 2 is Eye of Jace, Red Death or Bazaar Trader"
+      },
+      {
+        "claim": "River is the only damage source",
+        "decision": "no card",
+        "reason": "Engine role relabelled: only repeatable, growing damage source"
+      },
+      {
+        "claim": "Synergy point: gifts double as the aikido reason to keep me around",
+        "decision": "no card",
+        "reason": "Struck; synergy point now names the real keep-me-around cards (Struggle for Project Purity, Kami, Mikokoro, Red Death, Arcane Denial, Treasure gifts)"
+      },
+      {
+        "claim": "Deflecting Swat is free with any commander out",
+        "card": "Deflecting Swat",
+        "decision": "kept",
+        "reason": "River is your commander, so it is still free when it matters (removal on River); note corrected"
+      },
+      {
+        "claim": "Give-aways: every blue-red card that moves a noncreature gift",
+        "decision": "no card",
+        "reason": "packageWhy rewritten: the 5 outright mandatory give-aways plus two chosen exchanges"
+      },
+      {
+        "claim": "Paradox Haze adds an extra upkeep on every turn",
+        "card": "Paradox Haze",
+        "decision": "kept",
+        "reason": "Still doubles every upkeep gift held by one player, once per round; note says their turns only"
+      },
+      {
+        "claim": "Ingenious Mastery's scry is a trigger",
+        "card": "Ingenious Mastery",
+        "decision": "kept",
+        "reason": "Still the one card that fires Spoilers by itself; note says the scry happens on resolution"
+      },
+      {
+        "claim": "Any gift you hold sets up your bottom",
+        "decision": "no card",
+        "reason": "Field orders and synergy point limited to the scry gifts"
+      },
+      {
+        "claim": "First gift on turn 4",
+        "decision": "no card",
+        "reason": "Field orders: turn 4 only with Eye of Jace or Bazaar Trader, otherwise turn 5; win turn recomputed"
+      },
+      {
+        "claim": "About 13 triggers kill the table",
+        "decision": "no card",
+        "reason": "Win plan and synergy points now say 14 floor, 15 realistic"
+      },
+      {
+        "claim": "Opponents cannot decline the gift",
+        "decision": "no card",
+        "reason": "Synergy point and field orders say they can remove the source; re-gift what bounces back"
+      },
+      {
+        "claim": "Combat finish behind Boots/Helm and a commander-damage clock",
+        "decision": "no card",
+        "reason": "Win plan and field orders: attack only into a player with no untapped blocker"
+      },
+      {
+        "claim": "Good draw kills turn 8",
+        "decision": "no card",
+        "reason": "winTurn set to 11 (good draw 9-10); profile miss reported with options for the player"
+      },
+      {
+        "claim": "Bazaar Trader carries the route",
+        "card": "Bazaar Trader",
+        "decision": "kept",
+        "reason": "Still the only repeatable outright give-away; note and route label state the 4-gift cap and summoning sickness"
+      },
+      {
+        "claim": "Engine role: 7 outright give-aways",
+        "decision": "no card",
+        "reason": "Role relabelled 5 outright, 2 exchanges; exchanges moved to conditional in the signature record"
+      },
+      {
+        "claim": "Magmatic Hellkite and Field of Ruin as enablers, Field of Ruin a trigger",
+        "card": "Magmatic Hellkite",
+        "decision": "kept",
+        "reason": "Listed as conditional, not counted; most Bracket 2 opponents run some nonbasic land, and both are one-shot extra triggers"
+      },
+      {
+        "claim": "Spoilers boosters: about 70% to see an amplifier by turn 7",
+        "decision": "no card",
+        "reason": "packageWhy restated as one-shots plus multipliers plus finisher; 46% true amplifier, 61% with multipliers. More amplifiers (Solphim, Twinflame Tyrant) offered to the player as the win-gap fix"
+      },
+      {
+        "claim": "Aikido package: 75% by turn 5",
+        "decision": "no card",
+        "reason": "packageWhy restated at 70%"
+      },
+      {
+        "claim": "Curse of Bloodletting with Torbran is 2P+4",
+        "card": "Curse of Bloodletting",
+        "decision": "kept",
+        "reason": "Still doubles every Spoilers hit on one player; note says 2P+2 with Torbran"
+      },
+      {
+        "claim": "The Ozolith keeps River's counters",
+        "card": "The Ozolith",
+        "decision": "kept",
+        "reason": "Only counter-keeper in colors; note, backup plan and field orders list its conditions"
+      },
+      {
+        "claim": "Lulu's stun stops the attack",
+        "card": "Lulu, Stern Guardian",
+        "decision": "kept",
+        "reason": "Still a visible deterrent and a proliferate outlet for River; note says it does not stop the current combat"
+      },
+      {
+        "claim": "Eyes Everywhere exchange risk (re-pick suggestion)",
+        "card": "Eyes Everywhere",
+        "decision": "swapped",
+        "reason": "Swapped for Central Elevator // Promising Stairs (mandatory upkeep surveil, no exchange clause; verified with card_lookup and card_rulings). Never unlock Central Elevator yourself"
+      }
+    ],
+    "notes": "Audit: 6 struck, 16 corrected. One swap (Eyes Everywhere out, Central Elevator // Promising Stairs in). Signature chance recounted with exchanges and Hellkite/Field of Ruin as conditional and Palantír's scry counted as mandatory per the audit (the server still flags Palantír optional): about 37% by turn 5. Win turn moved from 10 to 11.",
+    "profile": [
+      "No plain mana rocks: met (ramp is Ornithopter of Paradise, Generous Plunderer, Patron of the Arts, Dowsing Dagger, Red Death)",
+      "Target win turn 7-8: MISSED. Real turn about 11 (untested), good draw 9-10. Smallest changes for the player to choose: (a) swap Vow of Flight and Illusionist's Gambit for Solphim, Mayhem Dominus and Twinflame Tyrant (damage doublers, about 2 turns faster once one lands, but they read as threats); (b) swap Crackle with Power or Magmatic Hellkite for a cheap ramp creature; (c) swap a retaliation spell for another give-away so the first gift lands on turn 4 more often",
+      "Tutors generally avoided: met by hand. Central Elevator // Promising Stairs is in for its Promising Stairs half only; its Elevator search finds a Room card and the deck has no other Room, so it finds nothing (narrow, inert, neither thematic nor generic). The checker keeps marking this MISSED because the note does not use its keywords",
+      "Bracket 2 land destruction: met. Magmatic Hellkite and Field of Ruin are one-shot, no recursion loop",
+      "Mana profile consistency: met. 38 lands, duals and utility lands, no fetchlands (shuffles break Meet in Reverse)",
+      "Export format archidekt: met (deck_export run after the audit)"
+    ]
+  }
+}

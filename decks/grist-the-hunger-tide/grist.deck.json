@@ -1,0 +1,1035 @@
+{
+  "name": "Grist: The Hunger Tide",
+  "commander": [
+    "Grist, the Hunger Tide"
+  ],
+  "bracket": 2,
+  "description": "Golgari self-mill deck. Grist makes an Insect and mills every turn; the graveyard fills with creature cards until Grist's -5 drains the table.",
+  "structure": {
+    "Lands": 37,
+    "Mana": 10,
+    "Insects": 10,
+    "Self-mill": 8,
+    "Recursion": 7,
+    "Sacrifice and payoffs": 7,
+    "Card advantage": 5,
+    "Removal": 7,
+    "Wipes": 2,
+    "Protection and loyalty": 4,
+    "Finishers": 2
+  },
+  "winPlan": {
+    "primary": "Fill the graveyard with creature cards, keep Grist alive behind Insect blockers until 5 loyalty, then use the -5: each opponent loses life equal to the creature cards in your graveyard. Season of Loss repeats the drain without Grist.",
+    "turn": 9,
+    "backup": "Living Death puts every creature card in your graveyard onto the battlefield (each opponent's too). Syr Konrad damages each opponent as creature cards are milled and as creatures die; Zulaport Cutthroat, Blood Artist, Aatchik and The Meathook Massacre drain as your creatures die.",
+    "pieces": [
+      "Grist, the Hunger Tide",
+      "Season of Loss",
+      "Living Death",
+      "Syr Konrad, the Grim",
+      "Doubling Season"
+    ],
+    "alternates": [
+      "Combat with Insects: Hornet Queen, Scute Swarm, Aatchik and Izoni tokens, with Fumulus draining on each Insect attack."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Sol Ring",
+      "slot": "Mana"
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana"
+    },
+    {
+      "name": "Llanowar Elves",
+      "slot": "Mana"
+    },
+    {
+      "name": "Elvish Mystic",
+      "slot": "Mana"
+    },
+    {
+      "name": "Birds of Paradise",
+      "slot": "Mana"
+    },
+    {
+      "name": "Delighted Halfling",
+      "slot": "Mana",
+      "note": "Grist is a legendary spell: can't be countered"
+    },
+    {
+      "name": "Sakura-Tribe Elder",
+      "slot": "Mana"
+    },
+    {
+      "name": "Gene Pollinator",
+      "slot": "Mana",
+      "note": "Insect"
+    },
+    {
+      "name": "Skull Prophet",
+      "slot": "Mana",
+      "also": [
+        "Self-mill"
+      ]
+    },
+    {
+      "name": "Millikin",
+      "slot": "Mana",
+      "also": [
+        "Self-mill"
+      ]
+    },
+    {
+      "name": "Grist, Voracious Larva // Grist, the Plague Swarm",
+      "slot": "Insects"
+    },
+    {
+      "name": "Bilious Skulldweller",
+      "slot": "Insects",
+      "note": "1-mana deathtouch blocker for Grist"
+    },
+    {
+      "name": "Hornet Nest",
+      "slot": "Insects",
+      "note": "deters attacks on Grist"
+    },
+    {
+      "name": "Realmwalker",
+      "slot": "Insects",
+      "note": "name Insect: see the top card before using +1"
+    },
+    {
+      "name": "Mutable Explorer",
+      "slot": "Insects",
+      "also": [
+        "Mana"
+      ]
+    },
+    {
+      "name": "Scute Swarm",
+      "slot": "Insects"
+    },
+    {
+      "name": "Fumulus, the Infestation",
+      "slot": "Insects"
+    },
+    {
+      "name": "Hornet Queen",
+      "slot": "Insects"
+    },
+    {
+      "name": "Huskburster Swarm",
+      "slot": "Insects"
+    },
+    {
+      "name": "Circuit Mender",
+      "slot": "Insects",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Molt Tender",
+      "slot": "Self-mill",
+      "note": "Insect"
+    },
+    {
+      "name": "Stitcher's Supplier",
+      "slot": "Self-mill"
+    },
+    {
+      "name": "Satyr Wayfinder",
+      "slot": "Self-mill"
+    },
+    {
+      "name": "Seedship Broodtender",
+      "slot": "Self-mill",
+      "also": [
+        "Recursion"
+      ],
+      "note": "Insect"
+    },
+    {
+      "name": "Moldgraf Millipede",
+      "slot": "Self-mill",
+      "note": "Insect"
+    },
+    {
+      "name": "Icetill Explorer",
+      "slot": "Self-mill",
+      "note": "Insect; replays milled lands"
+    },
+    {
+      "name": "Zask, Skittering Swarmlord",
+      "slot": "Self-mill",
+      "note": "Insect; casts Grist from the graveyard"
+    },
+    {
+      "name": "Old Stickfingers",
+      "slot": "Self-mill"
+    },
+    {
+      "name": "Graveshifter",
+      "slot": "Recursion",
+      "note": "changeling"
+    },
+    {
+      "name": "Eternal Witness",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Meren of Clan Nel Toth",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Victimize",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Animate Dead",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Moldgraf Monstrosity",
+      "slot": "Recursion",
+      "note": "Insect"
+    },
+    {
+      "name": "Reanimate",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Viscera Seer",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "name": "Nantuko Husk",
+      "slot": "Sacrifice and payoffs",
+      "note": "Insect"
+    },
+    {
+      "name": "Blood Artist",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "name": "Zulaport Cutthroat",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "name": "Syr Konrad, the Grim",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "name": "Aatchik, Emerald Radian",
+      "slot": "Sacrifice and payoffs",
+      "note": "Insect"
+    },
+    {
+      "name": "Izoni, Thousand-Eyed",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "name": "Skullclamp",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Idol of Oblivion",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Beast Whisperer",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Midnight Reaper",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Oversold Cemetery",
+      "slot": "Card advantage",
+      "also": [
+        "Recursion"
+      ]
+    },
+    {
+      "name": "Haywire Mite",
+      "slot": "Removal",
+      "note": "Insect"
+    },
+    {
+      "name": "Caustic Caterpillar",
+      "slot": "Removal",
+      "note": "Insect"
+    },
+    {
+      "name": "Chomping Changeling",
+      "slot": "Removal",
+      "note": "changeling"
+    },
+    {
+      "name": "Skyfisher Spider",
+      "slot": "Removal"
+    },
+    {
+      "name": "Assassin's Trophy",
+      "slot": "Removal"
+    },
+    {
+      "name": "Beast Within",
+      "slot": "Removal"
+    },
+    {
+      "name": "Plaguecrafter",
+      "slot": "Removal"
+    },
+    {
+      "name": "Swarmyard Massacre",
+      "slot": "Wipes"
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Wipes",
+      "also": [
+        "Sacrifice and payoffs"
+      ]
+    },
+    {
+      "name": "Heroic Intervention",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "name": "Kaya's Ghostform",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "name": "Revenge of Ravens",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "name": "Doubling Season",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "name": "Living Death",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Season of Loss",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Overgrown Tomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Woodland Cemetery",
+      "slot": "Lands"
+    },
+    {
+      "name": "Llanowar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Undergrowth Stadium",
+      "slot": "Lands"
+    },
+    {
+      "name": "Deathcap Glade",
+      "slot": "Lands"
+    },
+    {
+      "name": "Temple of Malady",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground Mortuary",
+      "slot": "Lands"
+    },
+    {
+      "name": "Wastewood Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Golgari Rot Farm",
+      "slot": "Lands"
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bojuka Bog",
+      "slot": "Lands"
+    },
+    {
+      "name": "Phyrexian Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "High Market",
+      "slot": "Lands"
+    },
+    {
+      "name": "Karn's Bastion",
+      "slot": "Lands"
+    },
+    {
+      "name": "Forge of Heroes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Swarmyard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Evolving Wilds",
+      "slot": "Lands"
+    },
+    {
+      "name": "Terramorphic Expanse",
+      "slot": "Lands"
+    },
+    {
+      "name": "Forest",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 8
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 6, 2026",
+      "title": "Initial build",
+      "why": "First 99 from the saved role queries: creature-heavy so Grist's -5 counts high, 23 Insect or changeling cards so the +1 chains.",
+      "in": [
+        "Sol Ring",
+        "Arcane Signet",
+        "Llanowar Elves",
+        "Elvish Mystic",
+        "Birds of Paradise",
+        "Delighted Halfling",
+        "Sakura-Tribe Elder",
+        "Gene Pollinator",
+        "Skull Prophet",
+        "Millikin",
+        "Grist, Voracious Larva // Grist, the Plague Swarm",
+        "Bilious Skulldweller",
+        "Hornet Nest",
+        "Realmwalker",
+        "Mutable Explorer",
+        "Scute Swarm",
+        "Fumulus, the Infestation",
+        "Hornet Queen",
+        "Huskburster Swarm",
+        "Circuit Mender",
+        "Molt Tender",
+        "Stitcher's Supplier",
+        "Satyr Wayfinder",
+        "Seedship Broodtender",
+        "Moldgraf Millipede",
+        "Icetill Explorer",
+        "Zask, Skittering Swarmlord",
+        "Old Stickfingers",
+        "Graveshifter",
+        "Eternal Witness",
+        "Meren of Clan Nel Toth",
+        "Victimize",
+        "Animate Dead",
+        "Moldgraf Monstrosity",
+        "Reanimate",
+        "Viscera Seer",
+        "Nantuko Husk",
+        "Blood Artist",
+        "Zulaport Cutthroat",
+        "Syr Konrad, the Grim",
+        "Aatchik, Emerald Radian",
+        "Izoni, Thousand-Eyed",
+        "Skullclamp",
+        "Idol of Oblivion",
+        "Beast Whisperer",
+        "Midnight Reaper",
+        "Oversold Cemetery",
+        "Haywire Mite",
+        "Caustic Caterpillar",
+        "Chomping Changeling",
+        "Skyfisher Spider",
+        "Assassin's Trophy",
+        "Beast Within",
+        "Plaguecrafter",
+        "Swarmyard Massacre",
+        "The Meathook Massacre",
+        "Heroic Intervention",
+        "Kaya's Ghostform",
+        "Revenge of Ravens",
+        "Doubling Season",
+        "Living Death",
+        "Season of Loss",
+        "Command Tower",
+        "Overgrown Tomb",
+        "Woodland Cemetery",
+        "Llanowar Wastes",
+        "Undergrowth Stadium",
+        "Deathcap Glade",
+        "Temple of Malady",
+        "Underground Mortuary",
+        "Wastewood Verge",
+        "Golgari Rot Farm",
+        "Takenuma, Abandoned Mire",
+        "Bojuka Bog",
+        "Phyrexian Tower",
+        "High Market",
+        "Karn's Bastion",
+        "Forge of Heroes",
+        "Swarmyard",
+        "Evolving Wilds",
+        "Terramorphic Expanse",
+        "Forest",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Fill the graveyard with creature cards, keep Grist alive behind Insect blockers until 5 loyalty, then use the -5: each opponent loses life equal to the creature cards in your graveyard. Season of Loss repeats the drain without Grist."
+    }
+  ],
+  "synergyPoints": [
+    "Grist's +1 makes a 1/1 Insect token, then mills one card. If that card is an Insect card, Grist gets a loyalty counter and the whole process repeats. 23 of the 99 cards are Insect cards: 19 Insects plus 4 changelings (Realmwalker, Mutable Explorer, Graveshifter, Chomping Changeling).",
+    "Grist's -5 makes each opponent lose life equal to the number of creature cards in your graveyard. 44 of the 99 cards are creatures, so nearly half of everything milled counts.",
+    "Off the battlefield Grist is a creature card. If you leave it in your graveyard instead of moving it to the command zone, it counts for its own -5, Reanimate can return it, and Zask lets you cast it from the graveyard as an Insect spell. Commander tax applies only to casts from the command zone.",
+    "Doubling Season: Grist enters with 6 loyalty, so the -5 is available the turn Grist is cast. Tokens from the +1 are doubled. The loyalty paid as the +1's cost is not doubled.",
+    "Forge of Heroes puts a loyalty counter on Grist the turn it enters: 3 becomes 4, the +1 makes 5, and the -5 is ready on your next turn.",
+    "Syr Konrad deals 1 damage to each opponent whenever a creature card is milled, whenever another creature dies, and whenever a creature card leaves your graveyard.",
+    "Zask: whenever another Insect you control dies, it goes to the bottom of your library and you mill two cards. An Insect token can't go to the library, but the mill is not conditional on that. A nontoken Insect that dies with Zask out leaves the graveyard, so it does not add to the -5.",
+    "Aatchik makes a 1/1 Insect for each artifact and creature card in your graveyard when it enters, and each opponent loses 1 life whenever another Insect you control dies.",
+    "Swarmyard Massacre makes two Squirrels, then gives every creature that isn't an Insect, Rat, Spider or Squirrel -1/-1 for each of those you control. Your Insects, changelings and Skyfisher Spider survive; your other creatures die with the opponents', and opponents' Insects, Rats, Spiders and Squirrels survive too.",
+    "Grist's +1 creates a token every turn, which turns on Idol of Oblivion's draw. Skullclamp on a 1/1 Insect token makes it 2/0: it dies and you draw two.",
+    "Realmwalker lets you look at the top card of your library at any time, so you know whether the +1 will hit an Insect before you use it.",
+    "Kaya's Ghostform on Grist returns it to the battlefield when it dies or is exiled, but only if you leave Grist in that zone instead of moving it to the command zone.",
+    "Tension: every creature card you return from the graveyard lowers the -5 by one. Recursion is for rebuilding, not for value."
+  ],
+  "pool": [
+    {
+      "label": "Insect and changeling cards",
+      "query": "id<=bg f:commander -is:gamechanger (t:insect OR kw:changeling) -t:land",
+      "slot": "Insects"
+    },
+    {
+      "label": "Self-mill",
+      "query": "id<=bg f:commander -is:gamechanger (otag:self-mill OR otag:mill-self) mv<=4",
+      "slot": "Self-mill"
+    },
+    {
+      "label": "Sacrifice outlets",
+      "query": "id<=bg f:commander -is:gamechanger otag:sacrifice-outlet mv<=4 -t:land",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "label": "Death payoffs",
+      "query": "id<=bg f:commander -is:gamechanger (otag:death-trigger OR o:\"creature you control dies\") o:/whenever [^.]*creature[^.]* dies/ mv<=5",
+      "slot": "Sacrifice and payoffs"
+    },
+    {
+      "label": "Reanimation",
+      "query": "id<=bg f:commander -is:gamechanger (otag:reanimate OR o:\"from your graveyard to the battlefield\") mv<=6",
+      "slot": "Recursion"
+    },
+    {
+      "label": "Graveyard count and mill payoffs",
+      "query": "id<=bg f:commander -is:gamechanger (o:\"creature cards in your graveyard\" OR o:\"creature card in your graveyard\" OR o:\"leave your graveyard\" OR o:\"put into your graveyard from your library\")",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Finisher pass: mass return and graveyard drain",
+      "query": "id<=bg f:commander -is:gamechanger (o:\"all creature cards from your graveyard\" OR o:\"creature cards from your graveyard to the battlefield\" OR o:\"each opponent loses\" o:\"graveyard\" OR o:\"for each creature card in your graveyard\")",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Loyalty and proliferate",
+      "query": "id<=bg f:commander -is:gamechanger (o:proliferate OR otag:synergy-planeswalker OR otag:loyalty-doubler OR otag:counter-doubler OR o:\"loyalty abilit\") mv<=5",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "label": "Token doublers",
+      "query": "id<=bg f:commander -is:gamechanger (otag:token-doubler OR o:\"twice that many of those tokens\")",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "label": "Protection for the board",
+      "query": "id<=bg f:commander -is:gamechanger (otag:gives-indestructible OR otag:protects-permanent OR otag:phasing OR o:\"phase out\") (o:\"permanents you control\" OR o:\"creatures you control\" OR o:planeswalker) mv<=4",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "label": "Planeswalker and graveyard protection",
+      "query": "id<=bg f:commander -is:gamechanger (otag:graveyard-protection OR o:\"cards in graveyards can't\" OR o:\"in your graveyard can't\" OR o:\"planeswalkers you control\" OR o:\"or a planeswalker you control\")",
+      "slot": "Protection and loyalty"
+    },
+    {
+      "label": "Cheap mana",
+      "query": "id<=bg f:commander -is:gamechanger (otag:mana-dork OR otag:mana-rock OR otag:ramp) mv<=2 -t:land",
+      "slot": "Mana"
+    },
+    {
+      "label": "Card advantage that fits the plan",
+      "query": "id<=bg f:commander -is:gamechanger (otag:card-advantage OR otag:draw) (o:token OR o:sacrifice OR o:dies OR o:graveyard OR o:\"creature you control enters\") mv<=4 -t:land",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Spot removal",
+      "query": "id<=bg f:commander -is:gamechanger otag:removal (t:instant OR t:sorcery OR t:creature) mv<=3 -otag:sweeper",
+      "slot": "Removal"
+    },
+    {
+      "label": "Board wipes",
+      "query": "id<=bg f:commander -is:gamechanger (otag:board-wipe OR otag:sweeper) mv<=6",
+      "slot": "Wipes"
+    },
+    {
+      "label": "Lands",
+      "query": "id<=bg f:commander -is:gamechanger t:land (id=bg OR o:graveyard OR o:sacrifice OR o:\"creature token\" OR o:mill OR o:surveil)",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Insect card",
+      "pattern": "Insect|Shapeshifter",
+      "field": "t",
+      "help": "Chains Grist's +1 when milled"
+    },
+    {
+      "label": "Mills you",
+      "pattern": "mill|surveil|into your graveyard",
+      "field": "o",
+      "help": "Fills the graveyard"
+    },
+    {
+      "label": "Sacrifice",
+      "pattern": "[Ss]acrifice (a|another|this) creature",
+      "field": "o"
+    },
+    {
+      "label": "Death payoff",
+      "pattern": "dies",
+      "field": "o"
+    },
+    {
+      "label": "Recursion",
+      "pattern": "from (your|a) graveyard",
+      "field": "o"
+    }
+  ],
+  "engine": {
+    "name": "Graveyard reservoir: one body and one mill per turn, paid off by a count of creature cards in the graveyard. No Field Manual engine page fits (the Insect tokens do not carry Grist's ability, so it is not exponential spread).",
+    "roles": [
+      {
+        "role": "Insect density (the +1 chains on Insect cards)",
+        "cards": [
+          "Gene Pollinator",
+          "Grist, Voracious Larva // Grist, the Plague Swarm",
+          "Bilious Skulldweller",
+          "Hornet Nest",
+          "Scute Swarm",
+          "Fumulus, the Infestation",
+          "Hornet Queen",
+          "Huskburster Swarm",
+          "Circuit Mender",
+          "Molt Tender",
+          "Seedship Broodtender",
+          "Moldgraf Millipede",
+          "Icetill Explorer",
+          "Zask, Skittering Swarmlord",
+          "Moldgraf Monstrosity",
+          "Nantuko Husk",
+          "Aatchik, Emerald Radian",
+          "Haywire Mite",
+          "Caustic Caterpillar",
+          "Realmwalker",
+          "Mutable Explorer",
+          "Graveshifter",
+          "Chomping Changeling"
+        ]
+      },
+      {
+        "role": "Graveyard fillers",
+        "cards": [
+          "Molt Tender",
+          "Stitcher's Supplier",
+          "Satyr Wayfinder",
+          "Seedship Broodtender",
+          "Moldgraf Millipede",
+          "Icetill Explorer",
+          "Zask, Skittering Swarmlord",
+          "Old Stickfingers",
+          "Skull Prophet",
+          "Millikin",
+          "Underground Mortuary"
+        ]
+      },
+      {
+        "role": "Bodyguards for Grist",
+        "cards": [
+          "Bilious Skulldweller",
+          "Hornet Nest",
+          "Hornet Queen",
+          "Fumulus, the Infestation",
+          "Revenge of Ravens",
+          "Grist, Voracious Larva // Grist, the Plague Swarm"
+        ]
+      },
+      {
+        "role": "Loyalty acceleration",
+        "cards": [
+          "Doubling Season",
+          "Forge of Heroes",
+          "Karn's Bastion"
+        ]
+      },
+      {
+        "role": "Sacrifice outlets",
+        "cards": [
+          "Viscera Seer",
+          "Nantuko Husk",
+          "Izoni, Thousand-Eyed",
+          "Phyrexian Tower",
+          "High Market",
+          "Skullclamp"
+        ]
+      },
+      {
+        "role": "Death and mill payoffs",
+        "cards": [
+          "Syr Konrad, the Grim",
+          "Blood Artist",
+          "Zulaport Cutthroat",
+          "Aatchik, Emerald Radian",
+          "The Meathook Massacre"
+        ]
+      },
+      {
+        "role": "Recursion (rebuild after a wipe)",
+        "cards": [
+          "Graveshifter",
+          "Eternal Witness",
+          "Meren of Clan Nel Toth",
+          "Victimize",
+          "Animate Dead",
+          "Moldgraf Monstrosity",
+          "Reanimate",
+          "Oversold Cemetery",
+          "Takenuma, Abandoned Mire"
+        ]
+      },
+      {
+        "role": "Finishers",
+        "cards": [
+          "Season of Loss",
+          "Living Death"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Heroic Intervention",
+          "Kaya's Ghostform",
+          "Swarmyard"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Mazirek, Kraul Death Priest",
+      "slot": "Insects",
+      "why": "Pays off in +1/+1 counters; this deck wins by graveyard count, not combat."
+    },
+    {
+      "name": "Amzu, Swarm's Hunger",
+      "slot": "Insects",
+      "why": "Triggers when cards leave the graveyard, which lowers the -5."
+    },
+    {
+      "name": "Changeling Outcast",
+      "slot": "Insects",
+      "why": "Adds Insect density but can't block for Grist."
+    },
+    {
+      "name": "Giant Adephage",
+      "slot": "Insects",
+      "why": "7 mana and needs combat damage."
+    },
+    {
+      "name": "Virus Beetle",
+      "slot": "Insects",
+      "why": "Discard does nothing for the plan."
+    },
+    {
+      "name": "Altar of Dementia",
+      "slot": "Self-mill",
+      "why": "Mills by power and the tokens have 1; not a creature card."
+    },
+    {
+      "name": "Hermit Druid",
+      "slot": "Self-mill",
+      "why": "With 18 basics it stops after a few cards, and it draws removal on sight."
+    },
+    {
+      "name": "Grisly Salvage",
+      "slot": "Self-mill",
+      "why": "Not a creature; creature mill effects add to the -5 count themselves."
+    },
+    {
+      "name": "Mesmeric Orb",
+      "slot": "Self-mill",
+      "why": "Mills opponents too and fuels their graveyard decks."
+    },
+    {
+      "name": "Nyx Weaver",
+      "slot": "Self-mill",
+      "why": "Slower than Seedship Broodtender and not an Insect."
+    },
+    {
+      "name": "Dread Return",
+      "slot": "Recursion",
+      "why": "4 mana for one creature; Victimize returns two for 3."
+    },
+    {
+      "name": "Whip of Erebos",
+      "slot": "Recursion",
+      "why": "Exiles what it returns, which removes creature cards from the count for good."
+    },
+    {
+      "name": "Phyrexian Reclamation",
+      "slot": "Recursion",
+      "why": "Oversold Cemetery does the same job without mana or life."
+    },
+    {
+      "name": "Ashnod's Altar",
+      "slot": "Sacrifice and payoffs",
+      "why": "Mana outlets invite loops that sit above Bracket 2."
+    },
+    {
+      "name": "Phyrexian Altar",
+      "slot": "Sacrifice and payoffs",
+      "why": "Same reason as Ashnod's Altar."
+    },
+    {
+      "name": "Jarad, Golgari Lich Lord",
+      "slot": "Sacrifice and payoffs",
+      "why": "BBGG and needs a large creature to sacrifice; the tokens are 1/1."
+    },
+    {
+      "name": "Grave Pact",
+      "slot": "Sacrifice and payoffs",
+      "why": "BBB and draws the whole table's attention to Grist."
+    },
+    {
+      "name": "Poison-Tip Archer",
+      "slot": "Sacrifice and payoffs",
+      "why": "The deck already has five death-drain effects."
+    },
+    {
+      "name": "Village Rites",
+      "slot": "Card advantage",
+      "why": "Not a creature; Skullclamp draws the same two cards every turn."
+    },
+    {
+      "name": "Deadly Dispute",
+      "slot": "Card advantage",
+      "why": "Same as Village Rites."
+    },
+    {
+      "name": "Guardian Project",
+      "slot": "Card advantage",
+      "why": "Beast Whisperer draws on cast and is itself a creature card."
+    },
+    {
+      "name": "Moldervine Reclamation",
+      "slot": "Card advantage",
+      "why": "5 mana; Midnight Reaper is cheaper and a creature."
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Removal",
+      "why": "Grist's -2 already kills creatures; removal slots went to creature cards that hit artifacts and enchantments."
+    },
+    {
+      "name": "Putrefy",
+      "slot": "Removal",
+      "why": "Same as Infernal Grasp."
+    },
+    {
+      "name": "Accursed Marauder",
+      "slot": "Removal",
+      "why": "Makes you sacrifice a nontoken creature too."
+    },
+    {
+      "name": "Reclamation Sage",
+      "slot": "Removal",
+      "why": "Chomping Changeling has the same effect and is an Insect card."
+    },
+    {
+      "name": "Toxic Deluge",
+      "slot": "Wipes",
+      "why": "Kills your own Insects; Swarmyard Massacre spares them."
+    },
+    {
+      "name": "Damnation",
+      "slot": "Wipes",
+      "why": "Same as Toxic Deluge."
+    },
+    {
+      "name": "Massacre Wurm",
+      "slot": "Wipes",
+      "why": "BBB at 6 mana; The Meathook Massacre scales and adds a drain."
+    },
+    {
+      "name": "Ground Seal",
+      "slot": "Protection and loyalty",
+      "why": "Stops targeted graveyard hate but also stops your own Eternal Witness, Reanimate and Victimize."
+    },
+    {
+      "name": "Silent Gravestone",
+      "slot": "Protection and loyalty",
+      "why": "Same as Ground Seal."
+    },
+    {
+      "name": "Golgari Charm",
+      "slot": "Protection and loyalty",
+      "why": "Regeneration only answers destroy wipes, which Heroic Intervention already covers."
+    },
+    {
+      "name": "Sandwurm Convergence",
+      "slot": "Protection and loyalty",
+      "why": "8 mana."
+    },
+    {
+      "name": "The Chain Veil",
+      "slot": "Protection and loyalty",
+      "why": "8 mana before the first extra activation, with one planeswalker."
+    },
+    {
+      "name": "Evolution Sage",
+      "slot": "Protection and loyalty",
+      "why": "One loyalty per land drop is too slow for a slot; Karn's Bastion covers proliferate from the land base."
+    },
+    {
+      "name": "Spider Spawning",
+      "slot": "Finishers",
+      "why": "Builds a board instead of ending the game."
+    },
+    {
+      "name": "Revenge of the Rats",
+      "slot": "Finishers",
+      "why": "Same as Spider Spawning."
+    },
+    {
+      "name": "Polluted Cistern // Dim Oubliette",
+      "slot": "Finishers",
+      "why": "Drains one or two a turn from single-card mills."
+    },
+    {
+      "name": "Nature's Lore",
+      "slot": "Mana",
+      "why": "Not a creature; mana creatures add to the -5 count when they die."
+    },
+    {
+      "name": "Talisman of Resilience",
+      "slot": "Mana",
+      "why": "Same as Nature's Lore."
+    },
+    {
+      "name": "Scavenger Grounds",
+      "slot": "Lands",
+      "why": "Exiles your own graveyard along with everyone else's."
+    },
+    {
+      "name": "Crypt of Agadeem",
+      "slot": "Lands",
+      "why": "Enters tapped and only counts black creature cards."
+    },
+    {
+      "name": "Mortuary Mire",
+      "slot": "Lands",
+      "why": "Enters tapped; its optional trigger moves a creature card out of the graveyard."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 1: a mana creature or Stitcher's Supplier. Keep hands with three lands, or two lands and a mana creature.",
+        "Cast **Grist** with at least one blocker already out, then +1 every turn. Each +1 adds a blocker.",
+        "Grist starts at 3 loyalty. With no Insect hits the -5 is ready after two +1s.",
+        "Use the -2 when one creature threatens Grist or the table: sacrifice an Insect token, destroy a creature or planeswalker.",
+        "Count creature cards in your graveyard before the -5. Fire it when it kills a player, or when Grist is about to die anyway.",
+        "With **Realmwalker** out, check the top card before the +1."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "**Heroic Intervention**: hold for a destroy wipe or targeted removal aimed at Grist.",
+        "**Season of Loss**: hold until the graveyard count is high. Three of its five pawprints repeat Grist's -5; the other two sacrifice or draw.",
+        "**Living Death**: a rebuild after a wipe, or the win when Grist is gone. It swaps the creature cards in your graveyard with the creatures on your battlefield, for every player. Afterwards the -5 counts only the nontoken creatures you sacrificed, so cast it after the -5, never before.",
+        "**Reanimate**: if you left Grist in your graveyard, it returns Grist for one black mana and 3 life, with no commander tax."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Graveyard hate is this deck's worst matchup and nothing here protects the graveyard. Haywire Mite, Caustic Caterpillar, Chomping Changeling, Assassin's Trophy and Beast Within remove hate permanents.",
+        "Returning creature cards from the graveyard lowers the -5. Rebuild only as much as you need.",
+        "With **Zask** out, nontoken Insects that die go to the bottom of your library, not the graveyard.",
+        "Attackers with flying reach Grist over ground Insects. Hornet Queen, Fumulus and Hornet Nest's tokens block them.",
+        "Old Stickfingers puts the non-creature cards it reveals on the bottom of your library, not in the graveyard.",
+        "**Swarmyard Massacre** kills your own non-Insect creatures too. Cast it when your board is mostly Insects."
+      ]
+    },
+    {
+      "title": "Wipes and what protection does not stop",
+      "items": [
+        "Grist is a planeswalker on the battlefield, so wipes that only hit creatures leave it alone.",
+        "**Destroy wipes**: Heroic Intervention saves the board. Swarmyard regenerates one Insect, unless the wipe says the creatures can't be regenerated.",
+        "**Exile wipes**: no answer. Exiled creatures never reach the graveyard.",
+        "**-X/-X and sacrifice wipes**: no answer. The creatures that die go to your graveyard and raise the -5.",
+        "**Heroic Intervention** does not stop exile wipes, -X/-X wipes, sacrifice effects, or damage to Grist. Its hexproof does stop an opponent's targeted exile or -X/-X.",
+        "**Kaya's Ghostform** works once, and does nothing if you move Grist to the command zone.",
+        "**Revenge of Ravens** does not stop attacks. It costs the attacker 1 life per attacking creature."
+      ]
+    },
+    {
+      "title": "Bracket 2",
+      "items": [
+        "No Game Changers and no tutors in the list: the only library searches fetch basic lands.",
+        "The mana-producing sacrifice altars were left out to keep loops out of the deck. Two-card combos were not checked against Commander Spellbook."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-06",
+    "by": "Fresh subagent that had not seen the build; read only the deck file and checked card_lookup text for all deck and considered cards plus rulings for 10 cards.",
+    "struck": [
+      "Swarmyard Massacre is a one-sided wipe (it also kills your own non-Insect creatures)",
+      "Living Death empties your graveyard of creature cards (the creatures you sacrifice refill it)",
+      "Heroic Intervention does not stop exile or -X/-X (true for wipes only; hexproof stops targeted ones)",
+      "Deathrite Shaman exiles cards from your own graveyard for mana (entry removed)",
+      "Blood Artist, Zulaport Cutthroat and Aatchik drain as creatures are milled (only Syr Konrad does)",
+      "No two-card infinite combos were found (reworded: not checked against Commander Spellbook)"
+    ],
+    "notes": "Insect-card count (23) and creature count (44) confirmed. Added: Zask sends nontoken Insects to the library bottom; Swarmyard fails against can't-be-regenerated wipes; Reanimate and Zask on Grist need Grist left in the graveyard. Not confirmable from card text or rulings: Zask's mill on a token's death (follows from the text; no ruling) and the commander-tax rule (from the Field Manual page rules/commander-tax-and-bounce)."
+  }
+}

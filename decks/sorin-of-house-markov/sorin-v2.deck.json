@@ -1,0 +1,1542 @@
+{
+  "name": "Sorin of House Markov: Blood Tithe (rebuild)",
+  "commander": [
+    "Sorin of House Markov // Sorin, Ravenous Neonate"
+  ],
+  "bracket": 2,
+  "description": "Orzhov extort drain. Tax every spell, turn each life gain into life loss for the table, flip Sorin for reach. Bracket 2, no Game Changers, no two-card infinites.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": [
+      "Vito, Thorn of the Dusk Rose",
+      "Sanguine Bond",
+      "Enduring Tenacity",
+      "Aetherflux Reservoir",
+      "Exsanguinate"
+    ],
+    "primary": "Drain the table: two or more gain-to-drain converters in play, then cast several cheap spells in one turn and pay extort on each. Every payment drains each opponent and every gain fires each converter again.",
+    "turn": 8,
+    "backup": "Aetherflux Reservoir: the same spell-heavy turns push life past 50, then pay 50 to deal 50 to one player per activation. Sorin, Ravenous Neonate's -1 removes a blocker or finishes a low player.",
+    "afterWipe": "Fumigate and Austere Command's creature modes kill our creatures. Still winning afterward: Sanguine Bond (enchantment) and Enduring Tenacity (returns as an enchantment) convert every gain; extort still comes from Blind Obedience, and from Sorin if he had already flipped into a planeswalker (an unflipped Sorin dies with the creatures); Aetherflux Reservoir and Exsanguinate need no creatures. Austere Command's artifact and enchantment modes would destroy these survivors, so don't choose them.",
+    "alternates": [
+      "Exsanguinate for a large X with a converter out",
+      "Sorin's -6 to take the best creature at the table"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Vito, Thorn of the Dusk Rose",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Win piece. Each gain makes a target opponent lose that much."
+    },
+    {
+      "name": "Sanguine Bond",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Win piece. Same text as Vito on an enchantment, so creature wipes miss it."
+    },
+    {
+      "name": "Enduring Tenacity",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Win piece. Returns as an enchantment when it dies."
+    },
+    {
+      "name": "Marauding Blight-Priest",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Each gain event: each opponent loses 1."
+    },
+    {
+      "name": "Starscape Cleric",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Two-mana Blight-Priest effect; offspring makes a second copy. Can't block."
+    },
+    {
+      "name": "Cliffhaven Vampire",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "Each gain event: each opponent loses 1. Flier."
+    },
+    {
+      "name": "Indulging Patrician",
+      "slot": "Plan",
+      "also": [
+        "Converter",
+        "Life source"
+      ],
+      "note": "End step: each opponent loses 3 if you gained 3 or more. Flying lifelink body."
+    },
+    {
+      "name": "Vizkopa Guildmage",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "{1}{W}{B}: for the rest of the turn each gain makes EACH opponent lose that much. Activate it twice and it counts twice. The effect outlasts the Guildmage that turn."
+    },
+    {
+      "name": "Thrull Parasite",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "One-mana extort."
+    },
+    {
+      "name": "Blind Obedience",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "Extort on an enchantment; opposing creatures and artifacts enter tapped."
+    },
+    {
+      "name": "Tithe Drinker",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier",
+        "Life source"
+      ],
+      "note": "Extort plus lifelink."
+    },
+    {
+      "name": "Syndic of Tithes",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "Two-mana extort body."
+    },
+    {
+      "name": "Kingpin's Pet",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "Flying extort body."
+    },
+    {
+      "name": "Crypt Ghast",
+      "slot": "Mana advantage",
+      "also": [
+        "Extort carrier",
+        "Mana"
+      ],
+      "note": "Extort, and each Swamp tapped adds an extra {B}: mana for more extort payments."
+    },
+    {
+      "name": "Pontiff of Blight",
+      "slot": "Plan",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "Gives every other creature extort. Each instance triggers separately."
+    },
+    {
+      "name": "Cleric Class",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "One mana: every gain is +1. Level 2 turns gains into counters."
+    },
+    {
+      "name": "Leyline of Hope",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Every gain is +1; free in the opening hand."
+    },
+    {
+      "name": "The Wind Crystal",
+      "slot": "Mana advantage",
+      "also": [
+        "Amplifier",
+        "Mana"
+      ],
+      "note": "Doubles life gained and makes white spells cost {1} less."
+    },
+    {
+      "name": "Rhox Faithmender",
+      "slot": "Plan",
+      "also": [
+        "Amplifier",
+        "Life source"
+      ],
+      "note": "Doubles life gained; lifelink body."
+    },
+    {
+      "name": "Soul Warden",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "Gains on every creature entering, any player's."
+    },
+    {
+      "name": "Soul's Attendant",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "Second Soul Warden."
+    },
+    {
+      "name": "Authority of the Consuls",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "Gains on each opposing creature; they enter tapped."
+    },
+    {
+      "name": "Papalymo Totolymo",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "Each noncreature spell: 1 damage to each opponent and gain 1. A free extra gain event (1 life, not extort's 3)."
+    },
+    {
+      "name": "Elas il-Kor, Sadistic Pilgrim",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "Gains on each of your creatures entering; drains when they die."
+    },
+    {
+      "name": "Knight of the White Orchid",
+      "slot": "Mana advantage",
+      "note": "When an opponent controls more lands, fetches any Plains card onto the battlefield, including Scrubland or Godless Shrine (Shrine needs 2 life to enter untapped). Triggers the Soul Warden effects."
+    },
+    {
+      "name": "Claim Jumper",
+      "slot": "Mana advantage",
+      "note": "Body that fetches up to two Plains cards when behind."
+    },
+    {
+      "name": "Archaeomancer's Map",
+      "slot": "Mana advantage",
+      "note": "Two basic Plains to hand, then keeps pace with opponents' land drops."
+    },
+    {
+      "name": "Bontu's Monument",
+      "slot": "Mana advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "Black creatures cost {1} less, and each creature spell drains 1."
+    },
+    {
+      "name": "Pristine Talisman",
+      "slot": "Mana advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "The one mana rock. Triggers the commander and the engine: every tap gains 1 life, which fires every converter and counts toward Sorin's flip."
+    },
+    {
+      "name": "Nuka-Cola Vending Machine",
+      "slot": "Mana advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "Makes Food; each Food eaten is 3 life and a Treasure. Sorin's +2 feeds it."
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Each first main phase you must choose at least one: a Treasure (lose 1 life), a card (lose 2), a 3/2 Shapeshifter (lose 3). At least 1 life is lost every turn."
+    },
+    {
+      "name": "Solemn Simulacrum",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Land now, card later."
+    },
+    {
+      "name": "Well of Lost Dreams",
+      "slot": "Card advantage",
+      "note": "Each gain: pay up to that much to draw that many."
+    },
+    {
+      "name": "Dawn of Hope",
+      "slot": "Card advantage",
+      "note": "Each gain: pay {2} to draw. Also makes lifelink Soldiers."
+    },
+    {
+      "name": "The Gaffer",
+      "slot": "Card advantage",
+      "note": "Draws at each end step where you gained 3 or more: one extort payment."
+    },
+    {
+      "name": "Haliya, Guided by Light",
+      "slot": "Card advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "Gains on creatures and artifacts entering; draws at end step after 3 life gained."
+    },
+    {
+      "name": "Syndicate Heavy",
+      "slot": "Card advantage",
+      "also": [
+        "Extort carrier"
+      ],
+      "note": "Extort body that investigates after 4 life gained."
+    },
+    {
+      "name": "Exemplar of Light",
+      "slot": "Card advantage",
+      "note": "Grows on each gain and draws once a turn."
+    },
+    {
+      "name": "Alhammarret's Archive",
+      "slot": "Card advantage",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Doubles life gained and doubles extra draws."
+    },
+    {
+      "name": "Night's Whisper",
+      "slot": "Card advantage",
+      "note": "Two cards for two mana; a cheap spell to extort."
+    },
+    {
+      "name": "Scheming Silvertongue // Sign in Blood",
+      "slot": "Card advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "Flying lifelink. If you gained 2 or more life before main phase 2 begins, it becomes prepared: cast a Sign in Blood copy for {B}{B} (two cards, 2 life)."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "One mana exile."
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "One mana exile."
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Instant exile of any nonland permanent."
+    },
+    {
+      "name": "Vindicate",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Any permanent."
+    },
+    {
+      "name": "Despark",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Two mana exile of mana value 4 or more."
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Instant, any permanent."
+    },
+    {
+      "name": "Mortify",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Creature or enchantment, instant."
+    },
+    {
+      "name": "Karlov of the Ghost Council",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Two counters per gain; six counters and {W}{B} exile a creature, repeatably."
+    },
+    {
+      "name": "Fumigate",
+      "slot": "Interaction",
+      "also": [
+        "Wipe"
+      ],
+      "note": "Destroy all creatures and gain 1 per creature destroyed. It destroys your creatures too, so your creature converters are gone before the life arrives; Sanguine Bond, or a Vizkopa Guildmage ability activated earlier that turn, still converts the gain."
+    },
+    {
+      "name": "Austere Command",
+      "slot": "Interaction",
+      "also": [
+        "Wipe"
+      ],
+      "note": "Modal. 'Mana value 4 or greater' spares most of this deck's creatures."
+    },
+    {
+      "name": "Ajani, Strength of the Pride",
+      "slot": "Interaction",
+      "also": [
+        "Wipe",
+        "Life source"
+      ],
+      "note": "+1 gains life for each creature and planeswalker you control. The 0 needs 55 life or more (15 over the starting 40), so treat it as a late bonus, not the plan."
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Phasing: answers every wipe type. The only card here that saves enchantments, artifacts and Sorin as a planeswalker from exile and sacrifice wipes."
+    },
+    {
+      "name": "Guardian of Faith",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Flash; phases out your other creatures."
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Free with a commander; creatures gain indestructible. Destroy and damage wipes only."
+    },
+    {
+      "name": "Restoration Magic",
+      "slot": "Interaction",
+      "also": [
+        "Protection",
+        "Life source"
+      ],
+      "note": "One mana: hexproof and indestructible for one permanent. Two mana: the same plus 3 life. Five mana: all your permanents and 6 life."
+    },
+    {
+      "name": "Aetherflux Reservoir",
+      "slot": "Plan",
+      "also": [
+        "Finisher",
+        "Life source"
+      ],
+      "note": "Win piece. Gains on every spell cast; pay 50 to deal 50."
+    },
+    {
+      "name": "Exsanguinate",
+      "slot": "Plan",
+      "also": [
+        "Finisher"
+      ],
+      "note": "Win piece. X drain to each opponent; the gain fires every converter."
+    },
+    {
+      "name": "Scrubland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands"
+    },
+    {
+      "name": "Caves of Koilos",
+      "slot": "Lands"
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Vault of Champions",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shattered Sanctum",
+      "slot": "Lands"
+    },
+    {
+      "name": "Concealed Courtyard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Brightclimb Pathway // Grimclimb Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bleachbone Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fetid Heath",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tainted Field",
+      "slot": "Lands"
+    },
+    {
+      "name": "Silent Clearing",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Shineshadow Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands",
+      "note": "Finds Scrubland or Godless Shrine."
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Lands",
+      "also": [
+        "Mana"
+      ],
+      "note": "Every land is a Swamp: turns on Crypt Ghast and Tainted Field. Also helps opponents' Swamp-counting cards."
+    },
+    {
+      "name": "Vault of the Archangel",
+      "slot": "Lands",
+      "also": [
+        "Life source"
+      ],
+      "note": "Team lifelink and deathtouch."
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ],
+      "note": "Protects a legendary CREATURE: Sorin's front face only."
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ],
+      "note": "Phases a creature out when it enters; can enter from hand for {4} at instant speed."
+    },
+    {
+      "name": "War Room",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Channel returns a creature or planeswalker."
+    },
+    {
+      "name": "Eiganjo, Seat of the Empire",
+      "slot": "Lands",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Bojuka Bog",
+      "slot": "Lands",
+      "note": "The one land that always enters tapped. Its second job is graveyard hate: it exiles a target player's graveyard. Target an opponent."
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Defiling Daemogoth",
+      "slot": "Plan",
+      "also": [
+        "Converter"
+      ],
+      "note": "End step: each opponent loses X, the life you gained this turn. Repeats the whole turn's extort on every opponent."
+    },
+    {
+      "name": "Sorin, Vengeful Bloodlord",
+      "slot": "Plan",
+      "also": [
+        "Life source"
+      ],
+      "note": "On your turn your creatures and planeswalkers have lifelink, so Sorin, Ravenous Neonate's -1 gains what it deals. A planeswalker: creature wipes miss it. Found by the commander's lifelink query."
+    },
+    {
+      "name": "Enduring Innocence",
+      "slot": "Card advantage",
+      "also": [
+        "Life source"
+      ],
+      "note": "Lifelink body that draws once a turn when a creature with power 2 or less enters under your control. Returns as an enchantment when it dies."
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "Claims audit: re-pick decisions",
+      "why": "Fresh-agent audit struck 4 claims and corrected 12. Seven touched a card's reason for its slot: Clever Concealment, Knight of the White Orchid, Papalymo Totolymo, Black Market Connections, Scheming Silvertongue, Vizkopa Guildmage and Fumigate were each kept with a rewritten reason. No card was swapped. The amplifier-order advice was removed as unverified.",
+      "in": [],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Default template, one plan pool",
+      "why": "One engine (gain life, convert it to drain), so the deck uses the default 38 / 10 / 10 / 15 / 26 with the plan cards as one pool; roles are labels. Crypt Ghast and The Wind Crystal count as mana advantage, which they are. Suture Priest was the weakest plan card (gains only on your own creatures) and comes out for Enduring Innocence, the tenth card-advantage card.",
+      "in": [
+        "Enduring Innocence"
+      ],
+      "out": [
+        "Suture Priest"
+      ]
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Rebuild under the 2026-12-06 rules",
+      "why": "Same extort drain plan as the first build. Changes from it: Defiling Daemogoth in for Loyal Warhound (a ninth converter that repeats the turn's whole gain on each opponent); Sorin, Vengeful Bloodlord in for Kambal, Consul of Allocation (found by the commander's lifelink query; gives the flipped commander lifelink and survives creature wipes).",
+      "in": [
+        "Vito, Thorn of the Dusk Rose",
+        "Sanguine Bond",
+        "Enduring Tenacity",
+        "Marauding Blight-Priest",
+        "Starscape Cleric",
+        "Cliffhaven Vampire",
+        "Indulging Patrician",
+        "Vizkopa Guildmage",
+        "Thrull Parasite",
+        "Blind Obedience",
+        "Tithe Drinker",
+        "Syndic of Tithes",
+        "Kingpin's Pet",
+        "Crypt Ghast",
+        "Pontiff of Blight",
+        "Cleric Class",
+        "Leyline of Hope",
+        "The Wind Crystal",
+        "Rhox Faithmender",
+        "Soul Warden",
+        "Soul's Attendant",
+        "Suture Priest",
+        "Authority of the Consuls",
+        "Papalymo Totolymo",
+        "Elas il-Kor, Sadistic Pilgrim",
+        "Knight of the White Orchid",
+        "Claim Jumper",
+        "Archaeomancer's Map",
+        "Bontu's Monument",
+        "Pristine Talisman",
+        "Nuka-Cola Vending Machine",
+        "Black Market Connections",
+        "Solemn Simulacrum",
+        "Well of Lost Dreams",
+        "Dawn of Hope",
+        "The Gaffer",
+        "Haliya, Guided by Light",
+        "Syndicate Heavy",
+        "Exemplar of Light",
+        "Alhammarret's Archive",
+        "Night's Whisper",
+        "Scheming Silvertongue // Sign in Blood",
+        "Swords to Plowshares",
+        "Path to Exile",
+        "Anguished Unmaking",
+        "Vindicate",
+        "Despark",
+        "Generous Gift",
+        "Mortify",
+        "Karlov of the Ghost Council",
+        "Fumigate",
+        "Austere Command",
+        "Ajani, Strength of the Pride",
+        "Clever Concealment",
+        "Guardian of Faith",
+        "Flawless Maneuver",
+        "Restoration Magic",
+        "Aetherflux Reservoir",
+        "Exsanguinate",
+        "Scrubland",
+        "Godless Shrine",
+        "Caves of Koilos",
+        "Isolated Chapel",
+        "Vault of Champions",
+        "Shattered Sanctum",
+        "Concealed Courtyard",
+        "Brightclimb Pathway // Grimclimb Pathway",
+        "Bleachbone Verge",
+        "Fetid Heath",
+        "Tainted Field",
+        "Silent Clearing",
+        "Shineshadow Snarl",
+        "Command Tower",
+        "Marsh Flats",
+        "Prismatic Vista",
+        "Urborg, Tomb of Yawgmoth",
+        "Vault of the Archangel",
+        "Plaza of Heroes",
+        "Talon Gates of Madara",
+        "War Room",
+        "Takenuma, Abandoned Mire",
+        "Eiganjo, Seat of the Empire",
+        "Bojuka Bog",
+        "Plains",
+        "Swamp",
+        "Defiling Daemogoth",
+        "Sorin, Vengeful Bloodlord"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Extort on a 2-mana commander: every spell you cast can be taxed one {W/B} to drain each opponent 1 and gain that much. Against three opponents one payment gains 3, which is exactly Sorin's flip number.",
+    "Each extort instance triggers separately, so every extra extort permanent adds another optional payment to every spell.",
+    "Timing: Sorin's flip checks at the START of your postcombat main phase. Life must be gained in main phase 1 or combat; gains in main phase 2 are too late for the flip (ruling 2024-06-07).",
+    "Sorin, Ravenous Neonate's -1 counts all life gained this turn, ignoring life lost (ruling 2024-06-07). Spells cast in main phase 2 before the -1 still raise the number.",
+    "Life gain is the deck's currency: cards that turn 'you gained life' into opponent life loss, cards or bodies stack on every extort payment.",
+    "Hazard: any card that gains life when an opponent loses life closes an infinite loop with the gain-to-drain cards. Two-card infinites are outside Bracket 2, so that whole class is excluded.",
+    "Sorin, Ravenous Neonate enters with 3 loyalty (probed: !\"Sorin of House Markov\" loy=3 matches, loy=4 doesn't). He can use one loyalty ability the turn he flips, in a main phase with the stack empty (ruling 2024-06-07). -1 leaves him at 2 loyalty.",
+    "Sorin's +2 makes a Food. Eating it ({2}, {T}, sacrifice) gains 3 life: one flip's worth if Sorin is recast as a creature, and a Treasure with Nuka-Cola Vending Machine.",
+    "Once flipped, Sorin is a planeswalker with extort. Creature wipes, including the deck's own Fumigate and Austere Command, miss him."
+  ],
+  "pool": [
+    {
+      "label": "Commander keyword, extort: every extort card in colors (17, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger keyword:extort",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword, lifelink: cards that give lifelink to the team or to planeswalkers (12, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"you control have lifelink\" or o:\"you control gain lifelink\") mv<=4",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword, Food (Sorin's +2 makes one): Food makers and payoffs (68, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger (keyword:food or o:\"food token\" or o:\"sacrifice a food\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Commander trigger, the flip ('if you gained 3 or more life this turn'): cards that count life gained this turn (43, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"gained life this turn\" or (o:\"life this turn\" o:gained))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander trigger timing, postcombat main phase (11, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"postcombat main\" or o:\"second main phase\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Commander back face, loyalty abilities: planeswalker support (36, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"planeswalkers you control\" or o:\"loyalty counter on each\" or o:\"activate loyalty abilities\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Commander back face, -6 lifelink counter (16, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger o:\"lifelink counter\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Life-gain payoffs (exemplar Sanguine Bond, otag:synergy-lifegain probed 2026-12-06, 170 with fallback)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:synergy-lifegain OR o:\"whenever you gain life\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Gain amplifiers (no tag found: four guessed tag names returned nothing for Rhox Faithmender; phrase search, 14)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"if you would gain life\" OR o:\"gain that much life plus\" OR o:\"gain twice that much\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Repeatable life sources (exemplar Soul Warden, otag:repeatable-lifegain probed 2026-12-06, 768)",
+      "query": "id<=wb f:commander -is:gamechanger otag:repeatable-lifegain mv<=4 -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Cast-trigger payoffs: the event-chain step before extort (phrase search, 88)",
+      "query": "id<=wb f:commander -is:gamechanger o:\"whenever you cast a\" -o:\"an opponent\" mv<=4 -keyword:extort (o:\"draw\" OR o:\"loses\" OR o:\"gain\" OR o:\"create\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Cost reducers (exemplar Bontu's Monument, otag:cost-reducer probed 2026-12-06, 45)",
+      "query": "id<=wb f:commander -is:gamechanger otag:cost-reducer mv<=4 (o:\"spells you cast cost\" OR o:\"spell you cast each turn costs\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Ramp that is not a mana rock (otag:ramp minus otag:mana-rock, 246)",
+      "query": "id<=wb f:commander -is:gamechanger otag:ramp -otag:mana-rock -t:land mv<=4",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Cheap noncreature card advantage (exemplar Well of Lost Dreams matched otag:card-advantage OR otag:draw; 679)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:draw OR otag:card-advantage) mv<=3 -t:land -t:creature",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Cheap removal (otag:removal, registry tag; 894)",
+      "query": "id<=wb f:commander -is:gamechanger otag:removal mv<=3 (t:instant OR t:sorcery OR t:enchantment)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Wipes that gain life, are modal or one-sided (otag:board-wipe, registry tag; 110)",
+      "query": "id<=wb f:commander -is:gamechanger otag:board-wipe (o:\"gain\" OR o:\"each opponent\" OR o:\"nonland permanent\" OR o:\"choose\") mv<=6",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection: phasing and mass indestructible (otag:phasing, registry tag, plus phrases; 38)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:phasing OR o:\"permanents you control gain hexproof and indestructible\" OR o:\"permanents you control gain indestructible\" OR o:\"creatures you control gain indestructible\") mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Orzhov dual lands (46)",
+      "query": "f:commander -is:gamechanger t:land id=wb",
+      "slot": "Lands"
+    },
+    {
+      "label": "Utility lands that enter untapped (67)",
+      "query": "f:commander -is:gamechanger t:land id<=wb -id=wb -t:basic (o:\"gain\" OR o:\"loses\" OR o:\"draw a card\" OR o:\"phase\" OR o:\"return target\") -o:\"enters tapped\"",
+      "slot": "Lands"
+    },
+    {
+      "label": "Finishers: X drains, alternate wins, life-total payoffs (phrase search, 40)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"each opponent loses X life\" OR o:\"you win the game\" OR o:\"deals 50 damage\" OR o:\"loses life equal to the amount of life you gained\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Cheap enter-trigger life sources (exemplar Soul Warden, otag:repeatable-lifegain; 41, run 2026-12-06)",
+      "query": "id<=wb f:commander -is:gamechanger otag:repeatable-lifegain mv<=2 -t:land (o:\"enters\" or o:\"enters the battlefield\") o:\"you gain\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Lands that enter tapped but do a second job: graveyard hate (12, run 2026-12-06)",
+      "query": "f:commander -is:gamechanger t:land id<=wb o:graveyard o:exile",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Extort",
+      "pattern": "extort",
+      "field": "o",
+      "help": "Extra payments on every spell"
+    },
+    {
+      "label": "Gain trigger",
+      "pattern": "whenever you gain life|if you gained",
+      "field": "o",
+      "help": "Pays off each life gain"
+    },
+    {
+      "label": "Gains life",
+      "pattern": "you gain|lifelink|you may gain",
+      "field": "o",
+      "help": "Sources of life gain"
+    },
+    {
+      "label": "Amplifier",
+      "pattern": "if you would gain life",
+      "field": "o",
+      "help": "More life per gain"
+    }
+  ],
+  "engine": {
+    "name": "Stacked converters on one event (linear, not exponential spread): cast a spell -> extort -> gain life -> every 'whenever you gain life' card fires. Value grows with spells cast per turn times converters in play; almost nothing created carries the trigger (the exceptions: Starscape Cleric's offspring copy, and tokens that get extort from Pontiff of Blight). No Field Manual engine page fits.",
+    "roles": [
+      {
+        "role": "Extort carriers (more payments per spell)",
+        "cards": [
+          "Thrull Parasite",
+          "Blind Obedience",
+          "Tithe Drinker",
+          "Syndic of Tithes",
+          "Kingpin's Pet",
+          "Crypt Ghast",
+          "Pontiff of Blight",
+          "Syndicate Heavy"
+        ]
+      },
+      {
+        "role": "Gain-to-drain converters (payoff)",
+        "cards": [
+          "Vito, Thorn of the Dusk Rose",
+          "Sanguine Bond",
+          "Enduring Tenacity",
+          "Marauding Blight-Priest",
+          "Starscape Cleric",
+          "Cliffhaven Vampire",
+          "Indulging Patrician",
+          "Vizkopa Guildmage",
+          "Defiling Daemogoth"
+        ]
+      },
+      {
+        "role": "Gain amplifiers (more life per gain)",
+        "cards": [
+          "Cleric Class",
+          "Leyline of Hope",
+          "The Wind Crystal",
+          "Rhox Faithmender",
+          "Alhammarret's Archive"
+        ]
+      },
+      {
+        "role": "Gain-to-cards and gain-to-board (payoff that refuels)",
+        "cards": [
+          "Well of Lost Dreams",
+          "Dawn of Hope",
+          "The Gaffer",
+          "Haliya, Guided by Light",
+          "Exemplar of Light",
+          "Karlov of the Ghost Council",
+          "Enduring Innocence"
+        ]
+      },
+      {
+        "role": "Reliability: life gain from events other than casting (lifelink, enter triggers)",
+        "cards": [
+          "Soul Warden",
+          "Soul's Attendant",
+          "Authority of the Consuls",
+          "Elas il-Kor, Sadistic Pilgrim",
+          "Pristine Talisman",
+          "Vault of the Archangel",
+          "Sorin, Vengeful Bloodlord"
+        ]
+      },
+      {
+        "role": "Enablers: cheap spells and cost reducers so mana is left for extort",
+        "cards": [
+          "Bontu's Monument",
+          "The Wind Crystal",
+          "Crypt Ghast",
+          "Papalymo Totolymo",
+          "Night's Whisper",
+          "Restoration Magic",
+          "Swords to Plowshares",
+          "Path to Exile"
+        ]
+      },
+      {
+        "role": "Protection for the converters, by wipe type",
+        "cards": [
+          "Clever Concealment",
+          "Guardian of Faith",
+          "Flawless Maneuver",
+          "Restoration Magic",
+          "Talon Gates of Madara",
+          "Plaza of Heroes"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Exquisite Blood",
+      "slot": "Plan",
+      "why": "'Whenever an opponent loses life, you gain that much life.' With Vito, Sanguine Bond or Enduring Tenacity that is a two-card infinite loop: outside Bracket 2. Never add it."
+    },
+    {
+      "name": "Bloodthirsty Conqueror",
+      "slot": "Plan",
+      "why": "Same text as Exquisite Blood on a creature: same two-card loop."
+    },
+    {
+      "name": "Defiant Bloodlord",
+      "slot": "Plan",
+      "why": "Fourth copy of Vito's text but costs seven."
+    },
+    {
+      "name": "Epicure of Blood",
+      "slot": "Plan",
+      "why": "Five mana for the effect Starscape Cleric gives at two."
+    },
+    {
+      "name": "Astarion, the Decadent",
+      "slot": "Plan",
+      "why": "Six mana and waits for the end step; Indulging Patrician fills that job at three."
+    },
+    {
+      "name": "Lunar Convocation",
+      "slot": "Plan",
+      "why": "Only 1 life per turn however much is gained."
+    },
+    {
+      "name": "Basilica Screecher",
+      "slot": "Plan",
+      "why": "Eighth-best extort body; Kingpin's Pet is the flier kept."
+    },
+    {
+      "name": "The Kingpin of Crime",
+      "slot": "Plan",
+      "why": "Its toughness-damage ability supports a combat plan this deck doesn't have."
+    },
+    {
+      "name": "Treasury Thrull",
+      "slot": "Plan",
+      "why": "Six mana; Pontiff of Blight is the better six."
+    },
+    {
+      "name": "Basilica Guards",
+      "slot": "Plan",
+      "why": "Defender body with nothing else; Syndic of Tithes is cheaper."
+    },
+    {
+      "name": "Boon Reflection",
+      "slot": "Plan",
+      "why": "A sixth amplifier at five mana. The four in the plan pool cost one to four, and Alhammarret's Archive is already the fifth amplifier and third doubler."
+    },
+    {
+      "name": "Angel of Vitality",
+      "slot": "Plan",
+      "why": "Third '+1' effect; Cleric Class and Leyline of Hope are cheaper or free."
+    },
+    {
+      "name": "Selenia, the Cursed Heart",
+      "slot": "Plan",
+      "why": "Six mana doubler."
+    },
+    {
+      "name": "Heliod, Sun-Crowned",
+      "slot": "Plan",
+      "why": "Counters payoff for a combat plan; also half of a known loop with Walking Ballista."
+    },
+    {
+      "name": "Archangel of Thune",
+      "slot": "Plan",
+      "why": "Board-growth payoff; the deck wins by drain, not combat."
+    },
+    {
+      "name": "Ajani's Pridemate",
+      "slot": "Plan",
+      "why": "One big body does not advance the drain plan."
+    },
+    {
+      "name": "Amalia Benavides Aguirre",
+      "slot": "Card advantage",
+      "why": "Mandatory clause: at exactly 20 power she destroys all other creatures, which would wipe this deck's own engine."
+    },
+    {
+      "name": "Sheltered by Ghosts",
+      "slot": "Interaction",
+      "why": "Mandatory clause check: Sorin's flip exiles him, so an Aura on him falls off and the exiled permanent returns."
+    },
+    {
+      "name": "Light of Promise",
+      "slot": "Plan",
+      "why": "Aura; lost when Sorin flips, and a combat payoff."
+    },
+    {
+      "name": "Sheoldred, the Apocalypse",
+      "slot": "Plan",
+      "why": "Not a Game Changer and fits, but draws every removal spell and pushes the feel above Bracket 2."
+    },
+    {
+      "name": "Felidar Sovereign",
+      "slot": "Plan",
+      "why": "Wins at upkeep with 40 life, the starting total: too easy for Bracket 2's eight-turn floor."
+    },
+    {
+      "name": "Test of Endurance",
+      "slot": "Plan",
+      "why": "Same objection at 50 life; this deck is above 50 most games."
+    },
+    {
+      "name": "Debt to the Deathless",
+      "slot": "Plan",
+      "why": "Double drain but {W}{W}{B}{B} plus X; Exsanguinate is two mana cheaper for the same job."
+    },
+    {
+      "name": "Torment of Hailfire",
+      "slot": "Plan",
+      "why": "Not life gain, so the converters don't fire."
+    },
+    {
+      "name": "Bolas's Citadel",
+      "slot": "Plan",
+      "why": "Game Changer: not allowed at Bracket 2."
+    },
+    {
+      "name": "Jet Medallion",
+      "slot": "Mana advantage",
+      "why": "Plain cost reducer; Bontu's Monument and The Wind Crystal each discount and do a second job."
+    },
+    {
+      "name": "Pearl Medallion",
+      "slot": "Mana advantage",
+      "why": "Same as Jet Medallion."
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "why": "It draws only by sacrificing itself, so the profile allows it. Left out because the one rock slot goes to Pristine Talisman, which feeds the engine on every tap and stays in play."
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "why": "It draws only by sacrificing itself, so the profile allows it. Left out because the one rock slot goes to Pristine Talisman, which feeds the engine on every tap and stays in play."
+    },
+    {
+      "name": "Heartless Summoning",
+      "slot": "Mana advantage",
+      "why": "Mandatory clause: creatures you control get -1/-1, which kills Soul Warden, Soul's Attendant, Thrull Parasite, Starscape Cleric, Tithe Drinker and Enduring Innocence."
+    },
+    {
+      "name": "Lotho, Corrupt Shirriff",
+      "slot": "Mana advantage",
+      "why": "Treasure engine, but a 2/1 that draws removal; the land-fetch bodies are steadier."
+    },
+    {
+      "name": "Cabal Coffers",
+      "slot": "Lands",
+      "why": "With Urborg it would make far more mana than a Bracket 2 table expects."
+    },
+    {
+      "name": "Temple of Silence",
+      "slot": "Lands",
+      "why": "Enters tapped; the consistency profile and a two-mana commander allow almost none."
+    },
+    {
+      "name": "Scoured Barrens",
+      "slot": "Lands",
+      "why": "Enters tapped for 1 life."
+    },
+    {
+      "name": "Witch's Clinic",
+      "slot": "Lands",
+      "why": "{2}, {T} gives a commander lifelink for a turn, which would cover flipped Sorin's -1. Sorin, Vengeful Bloodlord does that for free every turn, and the Clinic makes only colorless mana."
+    },
+    {
+      "name": "Orzhova, the Church of Deals",
+      "slot": "Lands",
+      "why": "Five mana for 1 life; colorless otherwise."
+    },
+    {
+      "name": "Phyrexian Arena",
+      "slot": "Card advantage",
+      "why": "Steady, but the gain-triggered draw engines scale with the deck."
+    },
+    {
+      "name": "Niv-Mizzet, Ghost Counsel",
+      "slot": "Card advantage",
+      "why": "Six mana, and it draws by paying back the life just gained."
+    },
+    {
+      "name": "Markov Purifier",
+      "slot": "Card advantage",
+      "why": "One card per turn for {2}; The Gaffer draws for free."
+    },
+    {
+      "name": "Lich's Mastery",
+      "slot": "Card advantage",
+      "why": "Draws per life gained but loses the game if removed."
+    },
+    {
+      "name": "Merciless Eviction",
+      "slot": "Interaction",
+      "why": "Six mana; Austere Command is modal at the same cost and spares small creatures."
+    },
+    {
+      "name": "Withering Curse",
+      "slot": "Interaction",
+      "why": "Cheap but always hits this deck's own small creatures."
+    },
+    {
+      "name": "Selfless Spirit",
+      "slot": "Interaction",
+      "why": "Indestructible only; the deck already has that from Flawless Maneuver and needs phasing more."
+    },
+    {
+      "name": "Unbreakable Formation",
+      "slot": "Interaction",
+      "why": "Indestructible only, creatures only."
+    },
+    {
+      "name": "Flare of Fortitude",
+      "slot": "Interaction",
+      "why": "'Your life total can't change' stops this deck's own gains for the turn."
+    },
+    {
+      "name": "Kambal, Consul of Allocation",
+      "slot": "Plan",
+      "why": "Gains mostly on opponents' turns, where they miss Sorin's flip, Indulging Patrician and Defiling Daemogoth (the 'whenever you gain life' converters still fire). Cut for Sorin, Vengeful Bloodlord."
+    },
+    {
+      "name": "Guide of Souls",
+      "slot": "Plan",
+      "why": "A fourth Soul Warden effect, but it sees only your own creatures. The deck gains mostly from spells and extort, not from creatures entering."
+    },
+    {
+      "name": "Ajani's Welcome",
+      "slot": "Plan",
+      "why": "Your own creatures only; Authority of the Consuls does the enchantment version and also slows opponents."
+    },
+    {
+      "name": "Lunarch Veteran",
+      "slot": "Plan",
+      "why": "Your own creatures only. Disturb gives a second use, but the slot is better spent on a source that works on spells."
+    },
+    {
+      "name": "Dazzling Angel",
+      "slot": "Plan",
+      "why": "Three mana for a Warden effect on your own creatures."
+    },
+    {
+      "name": "Daxos, Blessed by the Sun",
+      "slot": "Plan",
+      "why": "Your own creatures entering or dying. No sacrifice package to use the second half."
+    },
+    {
+      "name": "Whip of Erebos",
+      "slot": "Plan",
+      "why": "Team lifelink for four mana. Vault of the Archangel does it from a land slot, and Sorin, Vengeful Bloodlord also covers planeswalkers."
+    },
+    {
+      "name": "Gilraen, Dúnedain Protector",
+      "slot": "Plan",
+      "why": "From the lifelink-counter search. {2} and a tap, with the creature gone until the end step, for one lifelink counter: too slow."
+    },
+    {
+      "name": "Archon of Sun's Grace",
+      "slot": "Plan",
+      "why": "Lifelink flier, but its tokens need enchantments entering and the deck has nine."
+    },
+    {
+      "name": "Life Insurance",
+      "slot": "Plan",
+      "why": "Five-mana extort, and it makes you lose 1 life each time any nontoken creature dies. Mandatory clause costs life in a deck that pays 50 to Aetherflux Reservoir."
+    },
+    {
+      "name": "Vizkopa Confessor",
+      "slot": "Plan",
+      "why": "Five-mana extort body. The seven carriers kept cost one to four, plus Pontiff of Blight."
+    },
+    {
+      "name": "Knight of Obligation",
+      "slot": "Plan",
+      "why": "Four mana for extort and nothing else."
+    },
+    {
+      "name": "Epicure of Blood",
+      "slot": "Plan",
+      "why": "Five mana for the Marauding Blight-Priest effect. Defiling Daemogoth at the same cost scales with the life gained."
+    },
+    {
+      "name": "Lunar Convocation",
+      "slot": "Plan",
+      "why": "One life per turn however much you gained: the weakest converter in the search."
+    },
+    {
+      "name": "Witch of the Moors",
+      "slot": "Plan",
+      "why": "Counts life gained this turn, but pays in sacrifices and recursion, not in life loss."
+    },
+    {
+      "name": "Stensian Sanguinist",
+      "slot": "Plan",
+      "why": "Its Exsanguinate copy needs a creature to deal combat damage first. The deck rarely attacks."
+    },
+    {
+      "name": "Boon Reflection",
+      "slot": "Plan",
+      "why": "A sixth amplifier at five mana. The four in the plan pool cost one to four, and Alhammarret's Archive is already the fifth amplifier and third doubler."
+    },
+    {
+      "name": "Essence Channeler",
+      "slot": "Card advantage",
+      "why": "Turns gains into +1/+1 counters. The deck doesn't win by combat."
+    },
+    {
+      "name": "Voice of the Blessed",
+      "slot": "Card advantage",
+      "why": "Same: a growing body with no reach."
+    },
+    {
+      "name": "Starlit Soothsayer",
+      "slot": "Card advantage",
+      "why": "Surveil 1 a turn is card selection, not cards."
+    },
+    {
+      "name": "The Darkness Crystal",
+      "slot": "Mana advantage",
+      "why": "Black spells cost {1} less, but it is four mana. Bontu's Monument is three and drains on each creature spell."
+    },
+    {
+      "name": "Loyal Warhound",
+      "slot": "Mana advantage",
+      "why": "A fourth Plains fetcher that only works when behind on lands. Cut to make room for Defiling Daemogoth."
+    },
+    {
+      "name": "Rosie Cotton of South Lane",
+      "slot": "Mana advantage",
+      "why": "From the Food search. One Food and counters; no token theme here."
+    },
+    {
+      "name": "Kambal, Profiteering Mayor",
+      "slot": "Plan",
+      "why": "Drains when your tokens enter. The deck makes few tokens."
+    },
+    {
+      "name": "Suture Priest",
+      "slot": "Plan",
+      "why": "The weakest card in the plan pool: it gains only when your own creatures enter, the same reason Guide of Souls was left out. Cut for Enduring Innocence to bring card advantage to the template's 10."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "**Turn 2: Sorin.** From turn 3, cast a spell in **main phase 1** and pay extort. Against three opponents one payment gains 3, which meets Sorin's flip condition.",
+        "**The flip checks at the start of your postcombat main phase.** Life gained in main phase 2 comes too late for the flip that turn.",
+        "**The flip is not optional.** If you want to keep the 1/4 lifelink blocker, keep life gained before main phase 2 under 3.",
+        "**After the flip, cast the rest of your spells in main phase 2 before using -1.** The -1 counts all life gained this turn and ignores life lost.",
+        "**Sorin flips into a planeswalker with 3 loyalty** and can use one ability that same main phase, once the stack is empty. **-1 leaves him at 2** and deals damage equal to the life you gained this turn, so at least 3.",
+        "**With Sorin, Vengeful Bloodlord out, your planeswalkers have lifelink on your turn.** Sorin, Ravenous Neonate's -1 then gains the damage it deals, as a new gain event for every converter.",
+        "**Defiling Daemogoth counts at your end step.** Everything gained that turn, in either main phase, is lost again by each opponent.",
+        "**Budget mana for payments.** Each extort instance is its own {W/B}. A spell with three extort permanents out costs up to three more.",
+        "**One extort payment is one gain event** (3 life against three opponents). Marauding Blight-Priest, Starscape Cleric and Cliffhaven Vampire each drain 1 per event, not per life.",
+        "**Vito, Sanguine Bond and Enduring Tenacity each target one opponent** for the full amount. Decide who before paying."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "**Clever Concealment** for a wipe. It is the only card that saves Sanguine Bond, the artifacts and Sorin as a planeswalker from **exile and sacrifice** wipes. Restoration Magic covers them against destroy wipes only.",
+        "**One converter in hand** when two are already out. A wipe then costs a turn, not the game.",
+        "**Exsanguinate** until a converter is out or it is lethal.",
+        "**Vizkopa Guildmage's second ability** for the turn you cast three or more spells: it drains each opponent, where Vito hits one."
+      ]
+    },
+    {
+      "title": "What to play around",
+      "items": [
+        "**You drain everyone, so the table will turn on you.** Spread Vito's targets early; don't show two converters before you can protect them.",
+        "**Effects that stop or reverse life gain** shut the whole deck down. Remove them on sight.",
+        "**Fumigate and Austere Command hit your creatures too.** With Austere Command, 'mana value 4 or greater' spares most of yours. Fumigate destroys your creature converters before its life arrives; only Sanguine Bond, or a Vizkopa Guildmage ability already activated that turn, turns that gain into a drain.",
+        "**Urborg, Tomb of Yawgmoth makes opponents' lands Swamps as well.** Hold it against decks that count Swamps.",
+        "**Bojuka Bog:** target an opponent's graveyard.",
+        "**Aetherflux Reservoir:** fire only when you stay at a safe life total afterward."
+      ]
+    },
+    {
+      "title": "After your own wipe",
+      "items": [
+        "**What survives Fumigate and Austere Command's creature modes:** Sanguine Bond, Blind Obedience, Aetherflux Reservoir, Leyline of Hope, Cleric Class, The Wind Crystal, Sorin, Vengeful Bloodlord, and Sorin if he has already flipped.",
+        "**Enduring Tenacity comes back as an enchantment** when it dies as a creature, and keeps converting.",
+        "**The win from there:** extort (Blind Obedience, flipped Sorin) into Sanguine Bond or Enduring Tenacity, Aetherflux Reservoir at 51 life or more, or Exsanguinate.",
+        "**Austere Command's 'destroy all enchantments' and 'destroy all artifacts' modes** kill those survivors. Don't choose them unless you are behind on that axis."
+      ]
+    },
+    {
+      "title": "What each protection card does not stop",
+      "items": [
+        "**Clever Concealment** (phasing): stops destroy, exile, -X/-X and sacrifice wipes. Does not protect lands. Costs four or convoke.",
+        "**Guardian of Faith** (phasing): the same four wipe types, but **creatures only**, and not itself. Does not cover enchantments, artifacts or Sorin as a planeswalker.",
+        "**Flawless Maneuver** (indestructible): stops destroy and damage wipes. Does **not** stop exile, -X/-X or sacrifice. Creatures only. Free only while you control Sorin.",
+        "**Restoration Magic** (hexproof and indestructible): one permanent for one or two mana, all your permanents for five. Does **not** stop exile wipes, -X/-X or sacrifice.",
+        "**Plaza of Heroes:** legendary creatures only, so Sorin's front face, not the planeswalker.",
+        "**Talon Gates of Madara:** phases out one creature when it enters."
+      ]
+    },
+    {
+      "title": "Bracket 2 and table notes",
+      "items": [
+        "**No infinite loops in the list.** Exquisite Blood and Bloodthirsty Conqueror were left out on purpose; either one makes a two-card loop with Vito, Sanguine Bond or Enduring Tenacity.",
+        "**Library searches are for lands only:** Knight of the White Orchid and Claim Jumper find Plains cards, Archaeomancer's Map finds basic Plains, Solemn Simulacrum a basic land. No tutors.",
+        "**Sorin's -6** adds a lifelink counter only if you control a white permanent other than that creature and Sorin.",
+        "**The win turn, 8, is an estimate.** No games have been played with this list."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build (general-purpose subagent; read only the deck file)",
+    "struck": [
+      "Clever Concealment 'is the only card that saves Sanguine Bond, the artifacts and Sorin as a planeswalker': Restoration Magic saves them from destroy wipes.",
+      "Engine: 'nothing created carries the trigger': Starscape Cleric's offspring copy carries it, and Pontiff of Blight gives tokens extort.",
+      "Mind Stone and Commander's Sphere cut as 'plain rock: the profile rules it out': both draw a card, which the profile allows.",
+      "'Amplifier order: you choose the order. Add 1 first, then double': no fetched ruling confirms it for life gain. Struck as unverified (Standing Orders 5.2)."
+    ],
+    "corrected": [
+      "Knight of the White Orchid: the search needs an opponent to control more lands; Godless Shrine still costs 2 life to enter untapped.",
+      "Papalymo Totolymo 'a free extra payment': it gains 1, not extort's 3, and only on noncreature spells.",
+      "Black Market Connections 'a Treasure and/or a card each turn': choosing is mandatory and each mode costs life.",
+      "Scheming Silvertongue: the 2 life must be gained before main phase 2 begins, and the Sign in Blood copy costs {B}{B}.",
+      "Vizkopa Guildmage 'no card slot needed in play beforehand': it must be in play and activated; the effect then lasts the turn and stacks.",
+      "Fumigate: 'only Sanguine Bond' converts its gain: a Vizkopa Guildmage ability already activated that turn does too.",
+      "Heartless Summoning cut reason listed Suture Priest (no longer in the deck) and missed Starscape Cleric, Tithe Drinker and Enduring Innocence.",
+      "Kambal, Consul of Allocation cut reason: its gains do fire the 'whenever you gain life' converters on any turn; they miss only the flip and the end-step converters.",
+      "Witch's Clinic cut reason: it can give flipped Sorin lifelink; the real reason is that Sorin, Vengeful Bloodlord does it for free.",
+      "Archon of Sun's Grace cut reason: the deck has nine enchantments, not about a dozen.",
+      "Gilraen, Dúnedain Protector cut reason: the ability costs {2} and a tap, not three mana.",
+      "Boon Reflection cut reason: Alhammarret's Archive is the fifth amplifier and third doubler, so Boon Reflection would be a sixth amplifier."
+    ],
+    "repicked": [
+      {
+        "claim": "Clever Concealment 'is the only card that saves Sanguine Bond, the artifacts and Sorin as a planeswalker': Restoration Magic saves them from destroy wipes.",
+        "card": "Clever Concealment",
+        "decision": "kept",
+        "reason": "Protection search rerun (38 results). Still the only card that saves noncreature permanents from exile and sacrifice wipes; note and Field Orders now say that."
+      },
+      {
+        "claim": "Engine: 'nothing created carries the trigger': Starscape Cleric's offspring copy carries it, and Pontiff of Blight gives tokens extort.",
+        "decision": "no card",
+        "reason": "A description of the engine, not a card's reason. Reworded with the two exceptions."
+      },
+      {
+        "claim": "Mind Stone and Commander's Sphere cut as 'plain rock: the profile rules it out': both draw a card, which the profile allows.",
+        "decision": "no card",
+        "reason": "Neither card is in the deck. The one rock slot stays with Pristine Talisman, which feeds the engine on every tap; the cut reason is rewritten."
+      },
+      {
+        "claim": "'Amplifier order: you choose the order. Add 1 first, then double': no fetched ruling confirms it for life gain. Struck as unverified (Standing Orders 5.2).",
+        "decision": "no card",
+        "reason": "Advice, not a card's reason. Removed from the Field Orders."
+      },
+      {
+        "claim": "Knight of the White Orchid: the search needs an opponent to control more lands; Godless Shrine still costs 2 life to enter untapped.",
+        "card": "Knight of the White Orchid",
+        "decision": "kept",
+        "reason": "Ramp search rerun (246 results). A two-mana body that catches up a land and triggers the Soul Warden effects still beats the other non-rock options; the note now carries the condition."
+      },
+      {
+        "claim": "Papalymo Totolymo 'a free extra payment': it gains 1, not extort's 3, and only on noncreature spells.",
+        "card": "Papalymo Totolymo",
+        "decision": "kept",
+        "reason": "Cast-trigger search rerun (88 results). A two-mana extra gain event on every noncreature spell still earns the slot at 1 life."
+      },
+      {
+        "claim": "Black Market Connections 'a Treasure and/or a card each turn': choosing is mandatory and each mode costs life.",
+        "card": "Black Market Connections",
+        "decision": "kept",
+        "reason": "Kept for a Treasure or a card every turn. The life loss is real, but the deck gains far more than 1 to 2 a turn."
+      },
+      {
+        "claim": "Scheming Silvertongue: the 2 life must be gained before main phase 2 begins, and the Sign in Blood copy costs {B}{B}.",
+        "card": "Scheming Silvertongue",
+        "decision": "kept",
+        "reason": "Flip-trigger search rerun (43 results). Same timing as Sorin's flip, so one extort payment in main phase 1 turns on both; {B}{B} for two cards is still a fair rate."
+      },
+      {
+        "claim": "Vizkopa Guildmage 'no card slot needed in play beforehand': it must be in play and activated; the effect then lasts the turn and stacks.",
+        "card": "Vizkopa Guildmage",
+        "decision": "kept",
+        "reason": "The corrected reading is stronger: activations stack and outlast the creature that turn."
+      },
+      {
+        "claim": "Fumigate: 'only Sanguine Bond' converts its gain: a Vizkopa Guildmage ability already activated that turn does too.",
+        "card": "Fumigate",
+        "decision": "kept",
+        "reason": "Wipe search rerun (110 results). Still the wipe that gains life; the claim about what converts that gain is now exact."
+      },
+      {
+        "claim": "Heartless Summoning cut reason listed Suture Priest (no longer in the deck) and missed Starscape Cleric, Tithe Drinker and Enduring Innocence.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      },
+      {
+        "claim": "Kambal, Consul of Allocation cut reason: its gains do fire the 'whenever you gain life' converters on any turn; they miss only the flip and the end-step converters.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      },
+      {
+        "claim": "Witch's Clinic cut reason: it can give flipped Sorin lifelink; the real reason is that Sorin, Vengeful Bloodlord does it for free.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      },
+      {
+        "claim": "Archon of Sun's Grace cut reason: the deck has nine enchantments, not about a dozen.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      },
+      {
+        "claim": "Gilraen, Dúnedain Protector cut reason: the ability costs {2} and a tap, not three mana.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      },
+      {
+        "claim": "Boon Reflection cut reason: Alhammarret's Archive is the fifth amplifier and third doubler, so Boon Reflection would be a sixth amplifier.",
+        "decision": "no card",
+        "reason": "A cut card's reason, not a card in the deck. The cut stands; the reason is rewritten."
+      }
+    ],
+    "notes": "The auditor looked up 154 cards and fetched rulings for 24. Confirmed: Sorin's 3 loyalty and same-turn activation, flip timing, -1 ignoring life lost, one gain event per extort payment, per-event converters, Sorin Vengeful Bloodlord's planeswalker lifelink, Aetherflux Reservoir's 51-life floor, every protection card's limits, no Game Changers, no two-card infinites. Own wipes: the after-wipe path holds for Fumigate and Austere Command's creature modes. Flagged and not changed: in the Mana advantage slot, Knight of the White Orchid, Claim Jumper and Archaeomancer's Map ramp only when behind on lands, and Nuka-Cola Vending Machine is slow mana; in Card advantage, Alhammarret's Archive only doubles other draws. Not audited: query result counts and value judgments. Enduring Innocence and Defiling Daemogoth notes were confirmed.",
+    "profile": [
+      "Mana rocks: met. Pristine Talisman is the only rock; each tap is a gain event, as its note says.",
+      "Win turn 7-8: met on paper. Target turn 8, untested: no games recorded.",
+      "Tutors: met. No card searches for a nonland card.",
+      "Mana profile consistency: met. Bojuka Bog is the only land that always enters tapped and its note names its job (graveyard hate). Five lands are conditional.",
+      "Template 38 / 10 / 10 / 15 / 26: met on counts. The auditor called five Mana advantage picks and two Card advantage picks weak fits for the slot.",
+      "Export format archidekt: met; deck_export run in that format (Drill 9)."
+    ]
+  }
+}

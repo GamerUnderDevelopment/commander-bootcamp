@@ -1,0 +1,1286 @@
+{
+  "name": "Sorin: The Blood Tithe",
+  "commander": [
+    "Sorin of House Markov // Sorin, Ravenous Neonate"
+  ],
+  "bracket": 2,
+  "description": "White-black life-gain drain deck. Sorin's extort turns every spell into 3 life in a four-player pod; three life on your own turn flips him, and his -1 turns the turn's life gain into damage.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 8,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 29
+  },
+  "winPlan": {
+    "pieces": [
+      "Sorin of House Markov // Sorin, Ravenous Neonate",
+      "Blind Obedience",
+      "Marauding Blight-Priest",
+      "Cliffhaven Vampire",
+      "Vito, Thorn of the Dusk Rose",
+      "Sanguine Bond",
+      "Enduring Tenacity",
+      "Exsanguinate",
+      "Debt to the Deathless",
+      "Gray Merchant of Asphodel"
+    ],
+    "primary": "Extort drain. With Sorin and one or two more extort permanents out, every spell you cast costs each opponent 1 life per extort paid, and each extort is a separate life-gain event that the converters (Marauding Blight-Priest, Cliffhaven Vampire, Starscape Cleric, Vito, Sanguine Bond, Enduring Tenacity) tax again. Sorin, Ravenous Neonate's -1 then aims the turn's total life gain at the player who is ahead. The table ends near turn 8 (untested) when Exsanguinate, Debt to the Deathless or Gray Merchant of Asphodel finishes players already drained into range.",
+    "turn": 8,
+    "backup": "When Sorin is answered or too expensive to recast: the other nine extort permanents (Blind Obedience, Tithe Drinker, Kingpin's Pet, Basilica Screecher, Syndic of Tithes, Thrull Parasite, Pontiff of Blight, Syndicate Heavy, Crypt Ghast) keep the per-spell drain going, and Exsanguinate or Debt to the Deathless finishes players already drained into range. Eight of those nine are creatures, so this backup does not survive the deck's own wipes; the after-wipe path does. Aetherflux Reservoir is a third route: its 50-life activation removes one player.",
+    "afterWipe": "After Fumigate or Withering Curse, the deck's own noncreature drain is still on the battlefield: Sorin only if he is already a planeswalker (both wipes are sorceries, so cast them in the postcombat main phase on a turn he flips, or on a later turn; a wipe in the first main phase kills his front face), Blind Obedience (extort), Sanguine Bond, Enduring Tenacity (returns as a noncreature enchantment when it dies as a creature), Lunar Convocation, Ob Nixilis of the Black Oath, Boon Reflection, The Wind Crystal and Aetherflux Reservoir. Per-spell drain after a wipe is at most two extorts (Sorin and Blind Obedience). Exsanguinate and Debt to the Deathless need no board at all.",
+    "alternates": [
+      "Considered and not chosen: a go-tall life-gain combat deck (Karlov of the Ghost Council, Archangel of Thune, Serra Ascendant). It ignores extort and the -1, and its creatures die to the deck's own wipes.",
+      "Considered and not chosen: life-total win conditions (Felidar Sovereign, Test of Endurance). They end the game without interacting, which reads above Bracket 2 at a 40-life table, and they do not use Sorin's text."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Exsanguinate",
+      "slot": "Plan",
+      "note": "Finisher and source: each opponent loses X, you gain the total. Needs no board, so it works after a wipe. X=1 against three opponents already gains 3."
+    },
+    {
+      "name": "Debt to the Deathless",
+      "slot": "Plan",
+      "note": "Finisher and source: each opponent loses 2X, you gain the total. Needs {W}{W}{B}{B}."
+    },
+    {
+      "name": "Gray Merchant of Asphodel",
+      "slot": "Plan",
+      "note": "Finisher and source: drains each opponent for your devotion to black (its own {B}{B} counts) and gains the total. A creature: dies to the deck's wipes."
+    },
+    {
+      "name": "Blind Obedience",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Extort on an enchantment, so it survives creature wipes. Opponents' artifacts and creatures enter tapped."
+    },
+    {
+      "name": "Tithe Drinker",
+      "slot": "Plan",
+      "note": "Extort plus lifelink for 2 mana."
+    },
+    {
+      "name": "Kingpin's Pet",
+      "slot": "Plan",
+      "note": "Extort on a 2/2 flyer."
+    },
+    {
+      "name": "Basilica Screecher",
+      "slot": "Plan",
+      "note": "Extort on a 1/2 flyer for 2."
+    },
+    {
+      "name": "Syndic of Tithes",
+      "slot": "Plan",
+      "note": "Extort for 2 mana."
+    },
+    {
+      "name": "Thrull Parasite",
+      "slot": "Plan",
+      "note": "Extort for 1 mana. Second ability removes a counter from a nonland permanent (2 life): do not aim it at your own Sorin's loyalty."
+    },
+    {
+      "name": "Pontiff of Blight",
+      "slot": "Plan",
+      "note": "Extort, and gives extort to your other creatures; a creature with two instances triggers each separately. Each extort still costs {W/B}."
+    },
+    {
+      "name": "Syndicate Heavy",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Extort on a 4/4; investigates at each end step if you gained 4 or more life that turn."
+    },
+    {
+      "name": "Vito, Thorn of the Dusk Rose",
+      "slot": "Plan",
+      "note": "Converter: whenever you gain life, target opponent loses that much. One extort against three opponents is a 3-life event, so 3 more to one player."
+    },
+    {
+      "name": "Sanguine Bond",
+      "slot": "Plan",
+      "note": "Converter on an enchantment: survives creature wipes. Exquisite Blood is deliberately not in the deck (two-card infinite, out at Bracket 2)."
+    },
+    {
+      "name": "Enduring Tenacity",
+      "slot": "Plan",
+      "note": "Converter. When it dies as a creature it returns as a noncreature enchantment, so a destroy or -X/-X wipe leaves it on the battlefield. Exile gets rid of it."
+    },
+    {
+      "name": "Marauding Blight-Priest",
+      "slot": "Plan",
+      "note": "Converter: each life-gain event costs each opponent 1."
+    },
+    {
+      "name": "Cliffhaven Vampire",
+      "slot": "Plan",
+      "note": "Converter: each life-gain event costs each opponent 1. Flying 2/4."
+    },
+    {
+      "name": "Starscape Cleric",
+      "slot": "Plan",
+      "note": "Converter: each life-gain event costs each opponent 1. Offspring ({2}{B} more) makes a second copy. Can't block."
+    },
+    {
+      "name": "Lunar Convocation",
+      "slot": "Plan",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Converter on an enchantment: at your end step, each opponent loses 1 if you gained life this turn. {1}{B}, pay 2 life: draw a card."
+    },
+    {
+      "name": "Indulging Patrician",
+      "slot": "Plan",
+      "note": "Converter: at your end step, each opponent loses 3 if you gained 3 or more this turn, the same threshold as Sorin's flip."
+    },
+    {
+      "name": "Defiling Daemogoth",
+      "slot": "Plan",
+      "note": "Converter and finisher: at your end step each opponent loses X, the life you gained this turn (counted when the ability resolves)."
+    },
+    {
+      "name": "Vizkopa Guildmage",
+      "slot": "Plan",
+      "note": "Converter: {1}{W}{B}, until end of turn each life gain makes each opponent lose that much. Activate it before the extort triggers resolve."
+    },
+    {
+      "name": "Boon Reflection",
+      "slot": "Plan",
+      "note": "Amplifier on an enchantment: you gain twice as much. Opponents still lose only 1 to each extort; the extra life feeds Sorin's -1 and the 'that much' converters."
+    },
+    {
+      "name": "Cleric Class",
+      "slot": "Plan",
+      "note": "Amplifier for 1 mana: each life-gain event is +1. Apply it before a doubler (rules/replacement-ordering)."
+    },
+    {
+      "name": "Angel of Vitality",
+      "slot": "Plan",
+      "note": "Amplifier: each life-gain event is +1. Apply it before a doubler."
+    },
+    {
+      "name": "Rhox Faithmender",
+      "slot": "Plan",
+      "note": "Amplifier: you gain twice as much. Lifelink 1/5 blocker."
+    },
+    {
+      "name": "Ob Nixilis of the Black Oath",
+      "slot": "Plan",
+      "note": "Source: +2 makes each opponent lose 1 and you gain the total (3 against three opponents) every turn. A planeswalker, so it survives creature wipes."
+    },
+    {
+      "name": "Aetherflux Reservoir",
+      "slot": "Plan",
+      "note": "Source: gains 1 for the first spell each turn, 2 for the second, and so on; each is a life-gain event. Pay 50 life: 50 damage to any target."
+    },
+    {
+      "name": "Cat Collector",
+      "slot": "Plan",
+      "note": "Source: makes a Food (sacrifice for 3 life), and a 1/1 Cat the first time you gain life on each of your turns."
+    },
+    {
+      "name": "Witch of the Moors",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Payoff: at your end step, if you gained life this turn, each opponent sacrifices a creature (they pick which; they cannot decline) and you return up to one creature card from your graveyard to hand."
+    },
+    {
+      "name": "Pristine Talisman",
+      "slot": "Mana advantage",
+      "note": "Mana rock with a plan job: every tap is a 1-life gain event, which triggers each converter (Blight-Priest, Cliffhaven Vampire, Starscape Cleric, Vito, Sanguine Bond, Enduring Tenacity) and turns on Lunar Convocation and Witch of the Moors with no spell cast."
+    },
+    {
+      "name": "Nuka-Cola Vending Machine",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Not a rock (it does not tap for mana). {1},{T}: make a Food; each Food sacrificed gains 3 life, which is Sorin's flip threshold, and leaves a tapped Treasure."
+    },
+    {
+      "name": "Crypt Ghast",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Creature: extort, and each Swamp tapped for mana adds an extra {B}. Godless Shrine and Scrubland are Swamps."
+    },
+    {
+      "name": "The Wind Crystal",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Not a rock (it does not tap for mana). White spells cost {1} less, and you gain twice as much life: an amplifier that survives creature wipes."
+    },
+    {
+      "name": "Bontu's Monument",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Not a rock (it does not tap for mana). Black creature spells cost {1} less; each creature spell you cast drains each opponent for 1 and gains you 1."
+    },
+    {
+      "name": "Knight of the White Orchid",
+      "slot": "Mana advantage",
+      "note": "Creature ramp: fetches a Plains card (Godless Shrine and Scrubland count) only if an opponent controls more lands. That is a condition, not an opponent's choice; when it is not met this is a 2/2 first striker. A land search, not a tutor."
+    },
+    {
+      "name": "Claim Jumper",
+      "slot": "Mana advantage",
+      "note": "Creature ramp: up to two Plains cards, tapped, only while an opponent controls more lands. A condition, not an opponent's choice; otherwise a 3/3 vigilance body. A land search, not a tutor."
+    },
+    {
+      "name": "Lotho, Corrupt Shirriff",
+      "slot": "Mana advantage",
+      "note": "Creature: a Treasure (and 1 life lost) whenever any player casts their second spell in a turn. Your own second spell counts, so it does not depend on opponents."
+    },
+    {
+      "name": "Phyrexian Arena",
+      "slot": "Card advantage",
+      "note": "One extra card each upkeep for 1 life."
+    },
+    {
+      "name": "Scheming Silvertongue // Sign in Blood",
+      "slot": "Card advantage",
+      "note": "Flying lifelink 1/3. If you gained 2 or more life before your second main phase, it becomes prepared and you may cast a copy of Sign in Blood ({B}{B}: draw two, lose 2). The copy is cast, so extort triggers."
+    },
+    {
+      "name": "Dawn of Hope",
+      "slot": "Card advantage",
+      "note": "Pay {2} on any life-gain event to draw a card. {3}{W}: a 1/1 lifelink Soldier."
+    },
+    {
+      "name": "The Gaffer",
+      "slot": "Card advantage",
+      "note": "Draws at each end step (any player's) if you gained 3 or more life that turn."
+    },
+    {
+      "name": "Haliya, Guided by Light",
+      "slot": "Card advantage",
+      "note": "Gains 1 whenever she or another creature or artifact you control enters (Food and Treasure tokens count); draws at your end step if you gained 3 or more this turn."
+    },
+    {
+      "name": "Night's Whisper",
+      "slot": "Card advantage",
+      "note": "Two cards for 2 mana; a cheap spell for extort."
+    },
+    {
+      "name": "Revitalize",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Instant: gain 3 and draw a card. Meets Sorin's flip threshold by itself."
+    },
+    {
+      "name": "Well of Lost Dreams",
+      "slot": "Card advantage",
+      "note": "On any life-gain event pay X (up to the life gained) to draw X."
+    },
+    {
+      "name": "Candy Trail",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Scry 2 now; later {2},{T}, sacrifice: gain 3 and draw. The 3 life meets Sorin's flip threshold by itself."
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Interaction",
+      "note": "Exile any nonland permanent at instant speed; you lose 3."
+    },
+    {
+      "name": "Despark",
+      "slot": "Interaction",
+      "note": "Exile a permanent with mana value 4 or more."
+    },
+    {
+      "name": "Legions to Ashes",
+      "slot": "Interaction",
+      "note": "Exile a nonland permanent an opponent controls, plus that player's tokens with the same name."
+    },
+    {
+      "name": "Bake into a Pie",
+      "slot": "Interaction",
+      "also": [
+        "Plan"
+      ],
+      "note": "Destroy a creature at instant speed and make a Food (3 life when sacrificed)."
+    },
+    {
+      "name": "Gumdrop Poisoner // Tempt with Treats",
+      "slot": "Interaction",
+      "also": [
+        "Plan"
+      ],
+      "note": "Tempt with Treats ({B}, instant) makes a Food first; later the 3/2 lifelink creature gives a creature -X/-X where X is the life you gained this turn."
+    },
+    {
+      "name": "Foolish Fate",
+      "slot": "Interaction",
+      "note": "Destroy a creature; its controller loses 3 if you gained life this turn."
+    },
+    {
+      "name": "Kaya's Guile",
+      "slot": "Interaction",
+      "also": [
+        "Plan"
+      ],
+      "note": "Choose two: each opponent sacrifices a creature (they pick which; they cannot decline), exile all opponents' graveyards, a 1/1 flyer, or gain 4. The gain-4 mode meets Sorin's flip threshold."
+    },
+    {
+      "name": "Invoke the Divine",
+      "slot": "Interaction",
+      "note": "Destroy an artifact or enchantment and gain 4. Needs a legal target to be cast."
+    },
+    {
+      "name": "Nightmare's Thirst",
+      "slot": "Interaction",
+      "note": "{B} instant: gain 1, then a creature gets -X/-X for the life gained this turn. The 1 life is its own gain event."
+    },
+    {
+      "name": "Fumigate",
+      "slot": "Interaction",
+      "note": "Destroy all creatures; gain 1 for each. It kills your own creatures and Sorin's front face. Cast it in the postcombat main phase after he has flipped: the life it gains sizes his -1."
+    },
+    {
+      "name": "Withering Curse",
+      "slot": "Interaction",
+      "note": "All creatures get -2/-2; if you gained life this turn, destroy all creatures instead. Hits your own board and Sorin's front face (a 1/4 survives -2/-2 but not the destroy mode). Flip him first."
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "note": "Protection: phase out any number of your nonland permanents. Answers destroy, exile, -X/-X and sacrifice wipes. Convoke. Phased-out permanents are gone until your next turn, so they do nothing in between."
+    },
+    {
+      "name": "Restoration Magic",
+      "slot": "Interaction",
+      "also": [
+        "Plan"
+      ],
+      "note": "Protection: hexproof and indestructible for one permanent ({W}), the same plus gain 3 ({1}{W}), or for all your permanents plus gain 6 ({3}{W}{W}). Stops destroy and targeted removal; does not stop exile wipes, -X/-X or sacrifice."
+    },
+    {
+      "name": "Dawn's Truce",
+      "slot": "Interaction",
+      "note": "Protection: you and your permanents gain hexproof; with the gift (you choose to let an opponent draw a card) also indestructible. Stops destroy and targeted removal; does not stop exile wipes, -X/-X or sacrifice."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands",
+      "note": "Plains Swamp: found by Marsh Flats and Knight of the White Orchid; doubles under Crypt Ghast."
+    },
+    {
+      "name": "Scrubland",
+      "slot": "Lands",
+      "note": "Plains Swamp: found by Marsh Flats and Knight of the White Orchid; doubles under Crypt Ghast."
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Caves of Koilos",
+      "slot": "Lands"
+    },
+    {
+      "name": "Vault of Champions",
+      "slot": "Lands",
+      "note": "Untapped while you have two or more opponents."
+    },
+    {
+      "name": "Fetid Heath",
+      "slot": "Lands"
+    },
+    {
+      "name": "Brightclimb Pathway // Grimclimb Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bleachbone Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Silent Clearing",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Costs 1 life per tap; sacrifice to draw late."
+    },
+    {
+      "name": "Shineshadow Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tainted Field",
+      "slot": "Lands",
+      "note": "Colorless only until you control a Swamp."
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands",
+      "note": "Fetches Godless Shrine, Scrubland or a basic. A land search, not a tutor."
+    },
+    {
+      "name": "Vault of the Archangel",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "{2}{W}{B},{T}: your creatures gain deathtouch and lifelink until end of turn; a team attack then gains life before the postcombat main phase."
+    },
+    {
+      "name": "Bojuka Bog",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Enters tapped; job: graveyard hate. Target an opponent: it exiles the targeted player's graveyard, and your own holds Witch of the Moors and Takenuma targets."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Channel: mill three, then return a creature or planeswalker card from your graveyard to hand; cheaper with legendary creatures out."
+    },
+    {
+      "name": "War Room",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "{3},{T}, pay 2 life (two colors): draw a card."
+    },
+    {
+      "name": "Castle Locthwain",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Draw a card, then lose life equal to cards in hand; use it with a small hand."
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Colored mana for Sorin and other legendary spells. {3},{T}, exile it: a legendary creature gains hexproof and indestructible; this works on Sorin's front face only (the back face is a planeswalker)."
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 9
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Card advantage",
+      "also": [
+        "Mana advantage"
+      ],
+      "note": "Each first main phase choose one, two or all three: a Treasure (lose 1), a card (lose 2), a 3/2 changeling (lose 3). You must choose at least one, so it costs at least 1 life every turn. Life lost does not reduce 'life gained this turn'."
+    },
+    {
+      "name": "Shattered Sanctum",
+      "slot": "Lands",
+      "note": "Enters untapped if you control two or more other lands. It counts lands, not turns."
+    },
+    {
+      "name": "Concealed Courtyard",
+      "slot": "Lands",
+      "note": "Enters untapped if you control two or fewer other lands. It counts lands, not turns."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction",
+      "note": "Exile a creature for {W}. Its controller gains life equal to its power, which works against a drain plan: prefer it on low-power utility creatures or when the threat must go now."
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 8, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool. Sorin has one value source that needs its own cards (life gained on your own turn); extort is listed as a second ability but it needs no card group of its own, since it is the main feeder of the first. The engine's direct feeders fill far more than half the pool: 16 other extort cards, 10 verified per-event 'whenever you gain life, opponents lose life' converters (the audit struck an earlier hand count of 16) and 12 usable life-gain amplifiers exist in white-black, against the 13 needed. Numbers moved from 38/10/10/15/26 to 37/8/10/15/29 because the commander costs 2 and the 62 nonland cards average 3.0 mana (186 total, X counted as 0): the deck wants its third land and cheap spells for extort more than it wants ramp, and the player's profile rules out plain mana rocks, so two mana slots and one land became plan cards. Risk the audit named: only Pristine Talisman taps for mana and two of the eight mana cards are conditional land searches, which is thin for the X-spell finishers. The player could not be reached; the template and the moved numbers were the agent's call, not the player's."
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Drill 8: audit fixes, Exotic Orchard out for a ninth Swamp, notes rewritten",
+      "why": "The fresh-agent audit struck the Exotic Orchard note (it cannot make colorless, and makes nothing useful against a table with no white or black lands) and corrected the pip count to 48 black, 37 white. Re-picked the slot from the saved land queries: a ninth Swamp always makes black, doubles under Crypt Ghast and turns on Tainted Field and Castle Locthwain. Black Market Connections, Shattered Sanctum, Concealed Courtyard and Swords to Plowshares keep their slots; they are removed and re-added only to rewrite notes the audit corrected.",
+      "in": [
+        "Swamp",
+        "Black Market Connections",
+        "Shattered Sanctum",
+        "Concealed Courtyard",
+        "Swords to Plowshares"
+      ],
+      "out": [
+        "Exotic Orchard",
+        "Black Market Connections",
+        "Shattered Sanctum",
+        "Concealed Courtyard",
+        "Swords to Plowshares",
+        "Swamp"
+      ]
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool. Sorin has one value source that needs its own cards (life gained on your own turn); extort is listed as a second ability but it needs no card group of its own, since it is the main feeder of the first. The engine's direct feeders fill far more than half the pool: 16 other extort cards, 16 'whenever you gain life, opponents lose life' converters and 12 usable life-gain amplifiers exist in white-black, against the 13 needed. Numbers moved from 38/10/10/15/26 to 37/8/10/15/29 because the commander costs 2 and the 62 nonland cards average 3.0 mana (186 total, X counted as 0): the deck wants its third land and cheap spells for extort more than it wants ramp, and the player's profile rules out plain mana rocks, so two mana slots and one land became plan cards. The player could not be reached; the agent made this call in the player's place."
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Drill 6: lands, Consistency profile",
+      "why": "Player's mana profile is consistency: untapped white-black duals, one fetch for the two duals with basic land types, 15 basics. 37 lands for a 2-mana commander. Bojuka Bog is the only land that always enters tapped and it has a job (graveyard hate). Colored pips are close to even, slightly heavier black; 8 Swamps to 7 Plains, with Crypt Ghast and Tainted Field wanting Swamps.",
+      "in": [
+        "Command Tower",
+        "Godless Shrine",
+        "Scrubland",
+        "Isolated Chapel",
+        "Caves of Koilos",
+        "Vault of Champions",
+        "Shattered Sanctum",
+        "Fetid Heath",
+        "Concealed Courtyard",
+        "Brightclimb Pathway // Grimclimb Pathway",
+        "Bleachbone Verge",
+        "Silent Clearing",
+        "Shineshadow Snarl",
+        "Tainted Field",
+        "Exotic Orchard",
+        "Marsh Flats",
+        "Vault of the Archangel",
+        "Bojuka Bog",
+        "Takenuma, Abandoned Mire",
+        "War Room",
+        "Castle Locthwain",
+        "Plaza of Heroes",
+        "Swamp",
+        "Plains"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Drill 6: mana, card advantage, interaction and protection",
+      "why": "Mana follows the player's profile: no plain rocks, every mana card gains life, drains, carries extort or is a creature. Card advantage is tied to life gain or is a cheap spell for extort. Interaction favors removal that gains life or scales with life gained. Protection is chosen by wipe type: phasing for all four, indestructible for destroy.",
+      "in": [
+        "Pristine Talisman",
+        "Nuka-Cola Vending Machine",
+        "Crypt Ghast",
+        "The Wind Crystal",
+        "Bontu's Monument",
+        "Knight of the White Orchid",
+        "Claim Jumper",
+        "Lotho, Corrupt Shirriff",
+        "Phyrexian Arena",
+        "Scheming Silvertongue // Sign in Blood",
+        "Dawn of Hope",
+        "The Gaffer",
+        "Haliya, Guided by Light",
+        "Night's Whisper",
+        "Revitalize",
+        "Well of Lost Dreams",
+        "Candy Trail",
+        "Black Market Connections",
+        "Swords to Plowshares",
+        "Anguished Unmaking",
+        "Despark",
+        "Legions to Ashes",
+        "Bake into a Pie",
+        "Gumdrop Poisoner // Tempt with Treats",
+        "Foolish Fate",
+        "Kaya's Guile",
+        "Invoke the Divine",
+        "Nightmare's Thirst",
+        "Fumigate",
+        "Withering Curse",
+        "Clever Concealment",
+        "Restoration Magic",
+        "Dawn's Truce"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Drill 6: win pieces and the plan pool",
+      "why": "One 29-card plan pool, judged together. Role labels (source, converter, amplifier, extort) are in the notes for the auditor; none is a slot with its own target.",
+      "in": [
+        "Exsanguinate",
+        "Debt to the Deathless",
+        "Gray Merchant of Asphodel",
+        "Blind Obedience",
+        "Tithe Drinker",
+        "Kingpin's Pet",
+        "Basilica Screecher",
+        "Syndic of Tithes",
+        "Thrull Parasite",
+        "Pontiff of Blight",
+        "Syndicate Heavy",
+        "Vito, Thorn of the Dusk Rose",
+        "Sanguine Bond",
+        "Enduring Tenacity",
+        "Marauding Blight-Priest",
+        "Cliffhaven Vampire",
+        "Starscape Cleric",
+        "Lunar Convocation",
+        "Indulging Patrician",
+        "Defiling Daemogoth",
+        "Vizkopa Guildmage",
+        "Boon Reflection",
+        "Cleric Class",
+        "Angel of Vitality",
+        "Rhox Faithmender",
+        "Ob Nixilis of the Black Oath",
+        "Aetherflux Reservoir",
+        "Cat Collector",
+        "Witch of the Moors"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool. Sorin has one value source that needs its own cards (life gained on your own turn); extort is listed as a second ability but it needs no card group of its own, since it is the main feeder of the first. The engine's direct feeders fill far more than half the pool: 16 other extort cards, 16 'whenever you gain life, opponents lose life' converters and 12 usable life-gain amplifiers exist in white-black, against the 13 needed. Numbers moved from 38/10/10/15/26 to 37/8/10/15/29 because the commander costs 2 and the nonland cards average about 2.9 mana: the deck wants its third land and cheap spells for extort more than it wants ramp, and the player's profile rules out plain mana rocks, so two mana slots and one land became plan cards. The player could not be reached; the agent made this call in the player's place."
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Sorin's own extort is the repeatable enabler: one spell cast before your postcombat main phase plus {W/B} makes each of three opponents lose 1 and gains you 3, which meets the flip condition by itself. With two opponents left it gains 2, with one it gains 1, so late in the game the flip needs a second source.",
+    "The flip is checked as the postcombat main phase begins: life gained during that phase is too late to flip him (ruling 2024-06-07), but still counts for a -1 used that turn.",
+    "The -1 counts all life gained this turn, ignoring life lost (ruling 2024-06-07), so life-gain payoffs that drain (each life-gain event makes opponents lose life) and life-gain amplifiers both make it larger.",
+    "Value is linear, not exponential spread: Sorin rewards life gained per turn, once per turn, and what he makes (a Food, damage) does not carry the trigger. No engine page fits; the shape is 'gain life every turn from many small events, with payoffs that tax opponents for each event'.",
+    "Event chain: you cast a spell (extort, cast triggers) -> a permanent enters (enters-the-battlefield gain) -> you gain life (payoffs: opponents lose life, counters, cards) -> total for the turn reaches 3 before postcombat main (flip) -> -1 deals that much damage. Reliability step: extort and upkeep or end-step drains pay off even when Sorin is not on the battlefield.",
+    "Sorin is a 2-mana commander: he comes down on turn 2, and extort starts on turn 3. Removal only costs 2 more each time, so the deck leans on him without folding when he dies."
+  ],
+  "valueSources": [
+    {
+      "source": "Life gained this turn: the front face flips at your postcombat main phase if you gained 3 or more life this turn, and Sorin, Ravenous Neonate's -1 deals damage equal to the life you gained this turn",
+      "needs": "Cards that gain life on your own turn before the postcombat main phase without anyone's permission (extort, drain triggers, lifelink, enters-the-battlefield gain), and payoffs that turn each life-gain event into more loss for opponents"
+    },
+    {
+      "source": "Extort (on both faces): whenever you cast a spell, you may pay {W/B} to make each opponent lose 1 and gain that much",
+      "needs": "Not a separate card group: it needs cheap spells and spare white or black mana, and it is itself the main feeder of the first source (3 life per spell against three opponents). Other extort permanents stack on the same spell."
+    }
+  ],
+  "signature": {
+    "ability": "Sorin flips to Sorin, Ravenous Neonate, whose -1 deals damage equal to the life you gained this turn to any target",
+    "firedBy": "You gaining 3 or more life on your own turn before the postcombat main phase begins (to flip), then any life gained that turn (to size the -1)",
+    "enablers": [
+      "Revitalize",
+      "Candy Trail",
+      "Nuka-Cola Vending Machine",
+      "Gumdrop Poisoner // Tempt with Treats",
+      "Cat Collector",
+      "Kaya's Guile",
+      "Restoration Magic",
+      "Exsanguinate",
+      "Debt to the Deathless",
+      "Gray Merchant of Asphodel"
+    ],
+    "repeatable": "Sorin's own extort, always available from the command zone: cast any one spell before the postcombat main phase and pay {W/B}; against three opponents each loses 1 and you gain 3 in one event, which meets the flip by itself. It gains 2 against two opponents and 1 against one, so late in the game add a Food, a second extort permanent or an amplifier. Ob Nixilis of the Black Oath's +2 is the same shape (3 only against three opponents) and is not counted among the ten enablers."
+  },
+  "engine": {
+    "name": "Life-gain drain (linear; no engine page fits)",
+    "roles": [
+      {
+        "role": "Sources: gain life on your own turn without an opponent's consent",
+        "cards": [
+          "Blind Obedience",
+          "Tithe Drinker",
+          "Kingpin's Pet",
+          "Basilica Screecher",
+          "Syndic of Tithes",
+          "Thrull Parasite",
+          "Pontiff of Blight",
+          "Syndicate Heavy",
+          "Crypt Ghast",
+          "Nuka-Cola Vending Machine",
+          "Candy Trail",
+          "Cat Collector",
+          "Revitalize",
+          "Pristine Talisman",
+          "Bontu's Monument",
+          "Aetherflux Reservoir",
+          "Ob Nixilis of the Black Oath",
+          "Haliya, Guided by Light",
+          "Gray Merchant of Asphodel",
+          "Exsanguinate",
+          "Debt to the Deathless"
+        ]
+      },
+      {
+        "role": "Per-event converters: each life-gain event makes opponents lose life",
+        "cards": [
+          "Vito, Thorn of the Dusk Rose",
+          "Sanguine Bond",
+          "Enduring Tenacity",
+          "Marauding Blight-Priest",
+          "Cliffhaven Vampire",
+          "Starscape Cleric",
+          "Vizkopa Guildmage"
+        ]
+      },
+      {
+        "role": "End-step payoffs: once a turn, if you gained life",
+        "cards": [
+          "Lunar Convocation",
+          "Indulging Patrician",
+          "Defiling Daemogoth",
+          "Witch of the Moors"
+        ]
+      },
+      {
+        "role": "Amplifiers: more life per event",
+        "cards": [
+          "Boon Reflection",
+          "The Wind Crystal",
+          "Rhox Faithmender",
+          "Cleric Class",
+          "Angel of Vitality"
+        ]
+      },
+      {
+        "role": "Reliability: drains that work with Sorin off the battlefield",
+        "cards": [
+          "Blind Obedience",
+          "Ob Nixilis of the Black Oath",
+          "Exsanguinate",
+          "Debt to the Deathless",
+          "Gray Merchant of Asphodel",
+          "Bontu's Monument",
+          "Lunar Convocation"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Clever Concealment",
+          "Restoration Magic",
+          "Dawn's Truce",
+          "Plaza of Heroes"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: extort (17 results incl. Sorin, 2026-12-08)",
+      "query": "id<=wb f:commander -is:gamechanger keyword:extort",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: lifelink, cheap creatures with a second job (76 results)",
+      "query": "id<=wb f:commander -is:gamechanger keyword:lifelink mv<=3 t:creature (o:\"whenever\" or o:\"at the beginning\" or o:\"when\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Back face +2: Food makers (65 results)",
+      "query": "id<=wb f:commander -is:gamechanger (keyword:food or o:\"food token\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Back face -1 and front-face flip: life-gain payoffs, otag synergy-lifegain with phrase fallback (170 results)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:synergy-lifegain or o:\"whenever you gain life\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Back face -6: needs a white permanent; covered by the deck's white permanents, no package (same extort query lists the white ones)",
+      "query": "id<=wb f:commander -is:gamechanger keyword:extort c:w",
+      "slot": "Plan"
+    },
+    {
+      "label": "Sources: drains that gain you life (136 results; phrase only, otag:drain is not a real tag per the tag registry)",
+      "query": "id<=wb f:commander -is:gamechanger o:\"each opponent loses\" (o:\"you gain\" or o:\"gain that much\") mv<=5 -keyword:extort",
+      "slot": "Plan"
+    },
+    {
+      "label": "Sources: one card that gains 3 or more by itself (58 results)",
+      "query": "id<=wb f:commander -is:gamechanger mv<=3 (o:\"you gain 3 life\" or o:\"you gain 4 life\" or o:\"you gain 5 life\") (o:\"draw a card\" or o:\"draw two\" or t:creature or o:\"create\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Sources: gain 1 when a creature enters (39 results)",
+      "query": "id<=wb f:commander -is:gamechanger (t:creature or t:enchantment or t:artifact) (o:\"enters, you gain 1 life\" or o:\"enters, you gain life\" or o:\"enters under your control, you gain\") mv<=4",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: life-gain replacement effects (14 results; phrase only, no tag found per the registry)",
+      "query": "id<=wb f:commander -is:gamechanger o:\"if you would gain life\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Mana: ramp and cost reducers at 3 or less that also do something (202 results)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:ramp or otag:cost-reducer) mv<=3 -t:land (o:\"you gain\" or o:\"lifelink\" or o:\"draw\" or t:creature or o:\"loses\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Mana: rocks and ramp that gain life, drain or make Food (26 results)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:mana-rock or otag:ramp) -t:land mv<=4 (o:\"you gain\" or o:\"lifelink\" or o:\"each opponent loses\" or o:\"food\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card advantage tied to life (395 results, first 60 read)",
+      "query": "id<=wb f:commander -is:gamechanger otag:card-advantage (o:\"life\" or o:\"lifelink\") mv<=4",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Removal at 3 or less (231 results, first 50 read)",
+      "query": "id<=wb f:commander -is:gamechanger otag:removal (o:\"you gain\" or o:\"loses\" or o:\"exile target\") mv<=3 (t:instant or t:sorcery or t:enchantment)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Board wipes (96 results, first 40 read)",
+      "query": "id<=wb f:commander -is:gamechanger otag:board-wipe mv<=6 (o:\"you gain\" or o:\"loses\" or o:\"exile all\" or o:\"nonland permanent\" or o:\"creatures your opponents control\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection by wipe type: phasing, hexproof, indestructible (28 results)",
+      "query": "id<=wb f:commander -is:gamechanger (otag:phasing or o:\"phase out\" or o:\"phases out\" or (o:\"permanents you control\" (o:hexproof or o:indestructible))) mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Lands: white-black duals (46 results)",
+      "query": "id=wb t:land f:commander -is:gamechanger",
+      "slot": "Lands"
+    },
+    {
+      "label": "Lands: utility (199 results, first 70 read)",
+      "query": "id<=wb -id=wb t:land f:commander -is:gamechanger (o:\"you gain\" or o:\"loses\" or o:\"lifelink\" or o:\"draw a card\" or o:\"graveyard\" or o:\"any color\") -t:basic",
+      "slot": "Lands"
+    },
+    {
+      "label": "Finishers, second pass: X drains and big converters (subset of the drain and payoff queries)",
+      "query": "id<=wb f:commander -is:gamechanger (o:\"each opponent loses X life\" or o:\"loses that much life\" or o:\"each opponent loses two times\")",
+      "slot": "Plan"
+    }
+  ],
+  "template": "default",
+  "synergies": [
+    {
+      "label": "Extort",
+      "pattern": "Extort \\(|have extort",
+      "field": "o",
+      "help": "Each instance triggers on every spell you cast; pay {W/B} once per trigger."
+    },
+    {
+      "label": "Gains life",
+      "pattern": "you gain",
+      "help": "Any card that gains you life."
+    },
+    {
+      "label": "Converter",
+      "pattern": "Whenever you gain life, (each|target) opponent loses|if you gained (3 or more )?life this turn, each opponent|where X is the amount of life you gained this turn|Whenever you gain life this turn, each opponent",
+      "field": "o",
+      "help": "Turns your life gain into life loss for opponents."
+    },
+    {
+      "label": "Amplifier",
+      "pattern": "If you would gain life",
+      "field": "o",
+      "help": "Add-one effects apply before doublers."
+    },
+    {
+      "label": "Food",
+      "pattern": "Food token|Artifact — Food",
+      "field": "o",
+      "help": "A Food is 3 life for {2}: Sorin's flip threshold."
+    },
+    {
+      "label": "Survives creature wipes",
+      "pattern": "Enchantment|Artifact|Planeswalker",
+      "field": "t",
+      "help": "Noncreature permanents still out after Fumigate or Withering Curse."
+    }
+  ],
+  "considered": [
+    {
+      "name": "Exquisite Blood",
+      "slot": "Plan",
+      "why": "Two-card infinite with Sanguine Bond, Vito or Enduring Tenacity. Out at Bracket 2."
+    },
+    {
+      "name": "Felidar Sovereign",
+      "slot": "Plan",
+      "why": "Wins at 40 life on upkeep, which a 40-life format starts at. Not a Bracket 2 play pattern and ignores Sorin."
+    },
+    {
+      "name": "Karlov of the Ghost Council",
+      "slot": "Plan",
+      "why": "Go-tall combat payoff; dies to the deck's own wipes and does not drain."
+    },
+    {
+      "name": "Defiant Bloodlord",
+      "slot": "Plan",
+      "why": "Fourth copy of the Vito effect at 7 mana; too expensive for a deck that wants cheap spells."
+    },
+    {
+      "name": "Epicure of Blood",
+      "slot": "Plan",
+      "why": "Fourth Blight-Priest effect at 5 mana; Starscape Cleric does it for 2."
+    },
+    {
+      "name": "Treasury Thrull",
+      "slot": "Plan",
+      "why": "Extort at 6 mana; the cheaper extort creatures come down early enough to matter."
+    },
+    {
+      "name": "The Kingpin of Crime",
+      "slot": "Plan",
+      "why": "Extort 1/5 whose second ability is a combat plan this deck does not have."
+    },
+    {
+      "name": "Life Insurance",
+      "slot": "Plan",
+      "why": "Extort on an enchantment that makes a Treasure per nontoken creature death, but 5 mana and it costs 1 life per death, including in the deck's own wipes."
+    },
+    {
+      "name": "Leyline of Hope",
+      "slot": "Plan",
+      "why": "Third add-one amplifier; its second half is a creature anthem the deck does not attack with."
+    },
+    {
+      "name": "Soul Warden",
+      "slot": "Plan",
+      "why": "Gains 1 per creature entering. Needs three creatures entering on your own turn to flip Sorin; one extort does it in one event."
+    },
+    {
+      "name": "Astarion, the Decadent",
+      "slot": "Plan",
+      "why": "6 mana end-step doubling; Defiling Daemogoth does a table-wide version for 5."
+    },
+    {
+      "name": "Drana's Emissary",
+      "slot": "Plan",
+      "why": "Gains only 1 a turn ('you gain 1 life', not the total lost), short of the flip."
+    },
+    {
+      "name": "Palace Siege",
+      "slot": "Plan",
+      "why": "2 life a turn at upkeep for 5 mana; Ob Nixilis of the Black Oath gains 3 against three opponents for the same cost."
+    },
+    {
+      "name": "Trading Post",
+      "slot": "Plan",
+      "why": "Gain 4 costs a discard and 4 mana up front; Nuka-Cola Vending Machine makes a Food every turn for less."
+    },
+    {
+      "name": "Hot Dog Cart",
+      "slot": "Mana advantage",
+      "why": "A rock whose extra is one Food: close to the one-time extra the player's profile rules out."
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "why": "Plain rock with a one-time draw; ruled a miss in the player's profile."
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "why": "Plain rock with a one-time draw; ruled a miss in the player's profile."
+    },
+    {
+      "name": "Loyal Warhound",
+      "slot": "Mana advantage",
+      "why": "Same 2 mana as Knight of the White Orchid, but it fetches only a basic Plains and puts it in tapped; the Knight finds any Plains card untapped."
+    },
+    {
+      "name": "Sign in Blood",
+      "slot": "Card advantage",
+      "why": "Scheming Silvertongue carries a repeatable copy of it; Night's Whisper is easier on {B}{B}."
+    },
+    {
+      "name": "Markov Purifier",
+      "slot": "Card advantage",
+      "why": "Pay {2} to draw once a turn; Dawn of Hope does it on every life-gain event."
+    },
+    {
+      "name": "Exemplar of Light",
+      "slot": "Card advantage",
+      "why": "One card a turn on a 4-mana creature that dies to the deck's wipes; The Gaffer and Haliya cost 3."
+    },
+    {
+      "name": "Inspiring Overseer",
+      "slot": "Card advantage",
+      "why": "Gain 1 and draw; Revitalize gains 3 at instant speed, which flips Sorin."
+    },
+    {
+      "name": "Sheltered by Ghosts",
+      "slot": "Interaction",
+      "why": "Works against the commander: Sorin's flip exiles and returns him, so an Aura on him falls off and the exiled permanent comes back."
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Interaction",
+      "why": "Ramps the opponent; Despark and Legions to Ashes cover the slot."
+    },
+    {
+      "name": "Kaya's Wrath",
+      "slot": "Interaction",
+      "why": "{W}{W}{B}{B} is harder to cast than Fumigate and gains life only for your own creatures."
+    },
+    {
+      "name": "Merciless Eviction",
+      "slot": "Interaction",
+      "why": "6 mana; the creature mode would also exile Enduring Tenacity."
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Interaction",
+      "why": "X wipe that needs a lot of mana to matter; Withering Curse destroys everything for 3 on a turn you gained life."
+    },
+    {
+      "name": "Flare of Fortitude",
+      "slot": "Interaction",
+      "why": "Works against the commander: while 'your life total can't change', extort still costs each opponent 1 but you gain nothing, so no life-gain trigger fires and nothing counts toward the flip or the -1 that turn."
+    },
+    {
+      "name": "Guardian of Faith",
+      "slot": "Interaction",
+      "why": "Phases out creatures only; the deck's key permanents are mostly enchantments, artifacts and a planeswalker, which Clever Concealment covers."
+    },
+    {
+      "name": "Galadriel's Dismissal",
+      "slot": "Interaction",
+      "why": "Creatures only, same reason as Guardian of Faith."
+    },
+    {
+      "name": "Exotic Orchard",
+      "slot": "Lands",
+      "why": "Cut after the audit. It makes only colors an opponent's lands could produce and never colorless, so against a table with no white or black lands it makes off-color mana or nothing. A ninth Swamp replaced it."
+    },
+    {
+      "name": "Orzhova, the Church of Deals",
+      "slot": "Lands",
+      "why": "Colorless land; 5 mana to drain one player for 1."
+    },
+    {
+      "name": "Restless Fortress",
+      "slot": "Lands",
+      "why": "Always enters tapped; the Consistency profile keeps tapped lands to ones with a job the deck needs, and Bojuka Bog has that slot."
+    },
+    {
+      "name": "Scoured Barrens",
+      "slot": "Lands",
+      "why": "Always enters tapped for 1 life."
+    },
+    {
+      "name": "Temple of Silence",
+      "slot": "Lands",
+      "why": "Always enters tapped."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening hand and first turns",
+      "items": [
+        "Keep 2-4 lands with a play at 2 mana or less. Sorin costs {1}{B}: a hand with no black source by turn 2 is a mulligan.",
+        "**Turn 2: Sorin.** Turn 3 on: cast a spell in your first main phase and pay {W/B} for extort. Against three opponents that is 3 life in one event, and Sorin flips at the start of your postcombat main phase.",
+        "Budget one extra mana per spell per extort permanent you want to pay for. Each extort trigger is paid once ({W/B}), and each instance triggers separately.",
+        "Cheap extort permanents (Thrull Parasite, Tithe Drinker, Syndic of Tithes, Basilica Screecher, and the enchantment Blind Obedience) come before 4-mana converters: they make every later spell worth more.",
+        "Knight of the White Orchid and Claim Jumper ramp only while an opponent controls more lands. Do not count on them when you are on the play and hitting every land drop."
+      ]
+    },
+    {
+      "title": "The flip and the walker",
+      "items": [
+        "**Gain the 3 life before your postcombat main phase.** The check happens once, as that phase begins. Life gained during the postcombat main phase cannot flip him that turn.",
+        "The flip is not optional and he returns as a new permanent: +1/+1 counters from Cleric Class and hexproof or indestructible from Plaza of Heroes or Restoration Magic are lost. Do not spend Plaza of Heroes on him before combat on a turn he will flip.",
+        "You do not need to attack. With no attackers the postcombat main phase still happens.",
+        "He returns as a planeswalker with 3 loyalty and can use an ability that turn, once the stack is empty.",
+        "Scheming Silvertongue triggers at the same moment. Order the triggers so Silvertongue's resolves first and the flip resolves last, leaving nothing on the stack under the new planeswalker.",
+        "**-1 counts all life gained this turn**, and life lost does not reduce it. Gain first, then -1: cast your spells and pay extort in the postcombat main phase before activating him.",
+        "Use +2 (a Food) on turns when the -1 would be small. The Food is 3 life later for {2}.",
+        "Life paid to Black Market Connections, Phyrexian Arena, Silent Clearing or Anguished Unmaking does not shrink the -1.",
+        "As a planeswalker he can be attacked. Keep a blocker back; Starscape Cleric cannot block. If he dies he goes to the command zone and comes back as a 2-mana creature plus tax.",
+        "Extort gains less as opponents leave: 2 against two, 1 against one. Late in the game, flip a recast Sorin with a Food, a second extort or an amplifier. Ob Nixilis's +2 shrinks the same way."
+      ]
+    },
+    {
+      "title": "Stacking the drain",
+      "items": [
+        "Each extort trigger resolves by itself, before the spell that caused it, so each is its own life-gain event. Marauding Blight-Priest, Cliffhaven Vampire and Starscape Cleric take 1 more from each opponent per event.",
+        "Vito, Sanguine Bond and Enduring Tenacity make one opponent lose the amount gained: 3 per extort against three opponents. They target, so a player with hexproof is safe from them. Point them at the player who is ahead.",
+        "**Add one before doubling.** With Cleric Class or Angel of Vitality and a doubler (Boon Reflection, The Wind Crystal, Rhox Faithmender), you choose the order: a 3-life extort becomes (3+1)x2 = 8, not 3x2+1 = 7.",
+        "Amplifiers raise only your gain. Opponents still lose 1 to each extort; the extra life goes to Sorin's -1, Vito-style converters and Defiling Daemogoth.",
+        "Vizkopa Guildmage: activate the second ability first, then cast the spell and pay extort. Each activation that has resolved triggers separately.",
+        "Defiling Daemogoth, Indulging Patrician, Lunar Convocation and Witch of the Moors pay off once a turn at your end step, so they count life gained in the postcombat main phase too.",
+        "Pristine Talisman's tap is a life-gain event: tap it with a converter out even if you do not need the mana.",
+        "Cat Collector makes a Cat only for the first life gain of your turn, and only if it was on the battlefield for it. Extort paid on Cat Collector's own cast resolves before it enters, so no Cat that turn."
+      ]
+    },
+    {
+      "title": "Wipes: yours",
+      "items": [
+        "**Flip Sorin before you wipe.** Fumigate and Withering Curse are sorceries and kill his front face; the planeswalker is untouched. Cast them in the postcombat main phase on a turn he flips, or on a later turn. A wipe in the first main phase kills him.",
+        "Best line: flip, then cast Fumigate in the postcombat main phase, then -1. Fumigate's life gain adds to the -1.",
+        "Withering Curse destroys all creatures if you gained life this turn. Paying extort on Withering Curse itself counts: the extort resolves first. If you have gained no life it is only -2/-2, which Sorin's 1/4 front face survives but most of your extort creatures do not.",
+        "What is left after your wipe: Sorin if already a walker, Blind Obedience, Sanguine Bond, Enduring Tenacity (it returns as a noncreature enchantment), Lunar Convocation, Ob Nixilis, Boon Reflection, The Wind Crystal, Aetherflux Reservoir, and the X drains in hand. Per-spell drain is then at most two extorts.",
+        "Do not wipe a board where your extort creatures are doing the work unless you are losing the race."
+      ]
+    },
+    {
+      "title": "Wipes: theirs (what each protection card stops)",
+      "items": [
+        "**Clever Concealment** (phasing): stops destroy, exile, -X/-X and sacrifice wipes. Phased-out permanents are gone until your next turn, so they do not extort or block in between. Convoke: tap creatures to pay (Blind Obedience is not a creature and cannot help).",
+        "**Restoration Magic** (hexproof and indestructible): stops destroy wipes and targeted removal. Does NOT stop exile wipes, -X/-X or sacrifice. The {W} and {1}{W} modes cover one permanent; the {3}{W}{W} mode covers all of yours. The {1}{W} mode gains 3 only if its target is still legal: target a land when you want the life.",
+        "**Dawn's Truce** (hexproof; indestructible only if you promise the gift): stops destroy wipes with the gift, targeted removal without it. Does NOT stop exile wipes, -X/-X or sacrifice. The gift is your choice, not the opponent's.",
+        "**Plaza of Heroes**: hexproof and indestructible for a legendary creature. Works on Sorin's front face, Vito, Haliya, The Gaffer and Lotho; not on the planeswalker face.",
+        "Only Clever Concealment answers a sacrifice or exile wipe. Hold it for the turn the table can wipe, not for a single removal spell.",
+        "Keep two or three extort bodies out and the rest in hand against a wipe-heavy table; the enchantments and artifacts carry the plan through creature wipes."
+      ]
+    },
+    {
+      "title": "What to hold, what to play around",
+      "items": [
+        "Hold Exsanguinate and Debt to the Deathless until they finish at least one player, or until you need the life to survive. They finish players already drained into range; they do not drain a healthy table in one spell.",
+        "Hold Revitalize, Kaya's Guile and Restoration Magic's {1}{W} mode as instant-speed flips on a turn when you cannot afford a spell plus extort before combat.",
+        "Graveyard hate costs this deck little; no win piece needs the graveyard. Takenuma, Witch of the Moors and Cleric Class level 3 are the only cards that use it. Artifact and enchantment removal matters more: expect Sanguine Bond and Boon Reflection to draw it.",
+        "A player with 'opponents can't gain life' or 'players can't lose life' effects shuts the deck off: spend Anguished Unmaking, Despark or Legions to Ashes there first.",
+        "Bojuka Bog: target an opponent, never yourself.",
+        "Thrull Parasite's counter removal is for opposing planeswalkers and counters. It can target your own Sorin, so don't.",
+        "Swords to Plowshares gives the creature's controller life equal to its power. Use the other removal on big creatures when you can.",
+        "Aetherflux Reservoir: at 51 or more life, paying 50 deals 50 damage to one target. Do it when it removes the player who can beat you."
+      ]
+    },
+    {
+      "title": "Bracket 2 table talk",
+      "items": [
+        "No Game Changers, no tutors, no extra turns, no land destruction. Marsh Flats, Knight of the White Orchid and Claim Jumper search for lands only.",
+        "No two-card infinite combo: Exquisite Blood is left out on purpose, because with Sanguine Bond, Vito or Enduring Tenacity it loops.",
+        "Target turn 8 (untested): the estimate has not been goldfished."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-08",
+    "by": "Fresh agent that had not seen the build (read only the deck file)",
+    "struck": [
+      "Considered, Loyal Warhound: \"Fetches a basic Plains tapped; Knight of the White Orchid finds any Plains card untapped for less.\" Both cost 2.",
+      "Exotic Orchard note: \"Colorless-poor against a table with no white or black lands.\" Exotic Orchard can't be tapped for colorless mana.",
+      "Engine role \"Converters: each life-gain event makes opponents lose life\", Witch of the Moors: she makes no opponent lose life.",
+      "History, \"Template changed\": \"16 'whenever you gain life, opponents lose life' converters ... exist in white-black\". Not reproducible; 10 verified."
+    ],
+    "corrected": [
+      "Engine role \"Converters: each life-gain event makes opponents lose life\", for Lunar Convocation, Indulging Patrician and Defiling Daemogoth: these trigger once, at the beginning of your end step, not per event.",
+      "Black Market Connections note: \"Each first main phase choose a Treasure (1 life), a card (2 life) or a 3/2 (3 life), any number.\" The card says choose one or more; at least one is mandatory.",
+      "Field Orders, Opening hand: \"Cheap extort bodies (Thrull Parasite, Tithe Drinker, Syndic of Tithes, Basilica Screecher, Blind Obedience)\". Blind Obedience is an Enchantment, not a body.",
+      "Win plan, backup: \"Exsanguinate or Debt to the Deathless (with Crypt Ghast's extra Swamp mana) drains the table in one spell.\" Overstated; it finishes players already drained into range.",
+      "Field Orders, What to hold: \"Graveyard hate does not matter to this deck.\" Overstated; Takenuma, Witch of the Moors and Cleric Class level 3 use the graveyard.",
+      "Considered, Flare of Fortitude: \"'your life total can't change' stops extort and every life-gain trigger that turn.\" Extort still makes each opponent lose 1; you gain nothing.",
+      "History, Drill 6 lands: \"Colored pips are close to even, slightly heavier black\". Count is 48 black, 37 white, 2 hybrid: about 56/44.",
+      "Shattered Sanctum and Concealed Courtyard notes: \"Tapped on turns 1-2, untapped after.\" and \"Untapped on turns 1-3, tapped later.\" Both cards count lands, not turns.",
+      "Signature, \"11 that work alone\": Ob Nixilis of the Black Oath's +2 gains 3 only against three opponents."
+    ],
+    "repicked": [
+      {
+        "claim": "Considered, Loyal Warhound: \"Fetches a basic Plains tapped; Knight of the White Orchid finds any Plains card untapped for less.\" Both cost 2.",
+        "decision": "no card",
+        "reason": "A considered-and-cut reason, not a deck card's reason. Rewritten: same 2 mana, but basic Plains only and tapped. Knight of the White Orchid keeps its slot."
+      },
+      {
+        "claim": "Exotic Orchard note: \"Colorless-poor against a table with no white or black lands.\" Exotic Orchard can't be tapped for colorless mana.",
+        "card": "Exotic Orchard",
+        "decision": "swapped",
+        "reason": "Re-read the two saved land queries. The land's job was reliable colored mana, and the corrected fact is that it can make off-color mana or none. Swapped for a ninth Swamp, which also answers the corrected pip count (black is 56 percent) and feeds Crypt Ghast, Tainted Field and Castle Locthwain."
+      },
+      {
+        "claim": "Engine role \"Converters: each life-gain event makes opponents lose life\", Witch of the Moors: she makes no opponent lose life.",
+        "card": "Witch of the Moors",
+        "decision": "kept",
+        "reason": "Her card note already gave her real reason: an end-step payoff that makes each opponent sacrifice a creature and returns a creature card. Moved to a new role, 'End-step payoffs: once a turn, if you gained life'."
+      },
+      {
+        "claim": "History, \"Template changed\": \"16 'whenever you gain life, opponents lose life' converters ... exist in white-black\". Not reproducible; 10 verified.",
+        "decision": "no card",
+        "reason": "A pool count, not a card's reason. structureWhy now says 10 verified per-event converters; with 16 extort cards and 12 amplifiers the pool still passes the 13 needed, so the default template stays."
+      },
+      {
+        "claim": "Engine role \"Converters: each life-gain event makes opponents lose life\", for Lunar Convocation, Indulging Patrician and Defiling Daemogoth: these trigger once, at the beginning of your end step, not per event.",
+        "card": "Lunar Convocation",
+        "decision": "kept",
+        "reason": "All three keep their slots: their notes already said 'at your end step', and once-a-turn payoffs that need only one life gain are what extort supplies every turn. The role was split into 'Per-event converters' (seven cards) and 'End-step payoffs' (four cards)."
+      },
+      {
+        "claim": "Black Market Connections note: \"Each first main phase choose a Treasure (1 life), a card (2 life) or a 3/2 (3 life), any number.\" The card says choose one or more; at least one is mandatory.",
+        "card": "Black Market Connections",
+        "decision": "kept",
+        "reason": "Still the cheapest repeatable card-or-Treasure source in the saved card-advantage query, and the mandatory life loss does not reduce 'life gained this turn'. Note rewritten to say at least one mode must be chosen."
+      },
+      {
+        "claim": "Field Orders, Opening hand: \"Cheap extort bodies (Thrull Parasite, Tithe Drinker, Syndic of Tithes, Basilica Screecher, Blind Obedience)\". Blind Obedience is an Enchantment, not a body.",
+        "decision": "no card",
+        "reason": "Wording only. Now 'cheap extort permanents', with Blind Obedience named as an enchantment, and the convoke line says it cannot help pay."
+      },
+      {
+        "claim": "Win plan, backup: \"Exsanguinate or Debt to the Deathless (with Crypt Ghast's extra Swamp mana) drains the table in one spell.\" Overstated; it finishes players already drained into range.",
+        "decision": "no card",
+        "reason": "Exsanguinate and Debt to the Deathless are in the deck as finishers and sources, which holds. Backup reworded to 'finishes players already drained into range', and it now says the backup does not survive the deck's own wipes."
+      },
+      {
+        "claim": "Field Orders, What to hold: \"Graveyard hate does not matter to this deck.\" Overstated; Takenuma, Witch of the Moors and Cleric Class level 3 use the graveyard.",
+        "decision": "no card",
+        "reason": "Wording only. Now 'costs this deck little; no win piece needs the graveyard', naming the three cards that use it."
+      },
+      {
+        "claim": "Considered, Flare of Fortitude: \"'your life total can't change' stops extort and every life-gain trigger that turn.\" Extort still makes each opponent lose 1; you gain nothing.",
+        "decision": "no card",
+        "reason": "A cut card. Reason rewritten: extort still drains, but you gain nothing, so nothing counts toward the flip. It stays cut."
+      },
+      {
+        "claim": "History, Drill 6 lands: \"Colored pips are close to even, slightly heavier black\". Count is 48 black, 37 white, 2 hybrid: about 56/44.",
+        "card": "Swamp",
+        "decision": "swapped",
+        "reason": "The basics split of 8 Swamps to 7 Plains rested on this. With black at 56 percent, the Exotic Orchard slot became a ninth Swamp: 9 Swamps, 7 Plains."
+      },
+      {
+        "claim": "Shattered Sanctum and Concealed Courtyard notes: \"Tapped on turns 1-2, untapped after.\" and \"Untapped on turns 1-3, tapped later.\" Both cards count lands, not turns.",
+        "card": "Shattered Sanctum",
+        "decision": "kept",
+        "reason": "Both are untapped white-black duals in most games, which is the Consistency profile's reason for them. Notes rewritten to count lands, not turns."
+      },
+      {
+        "claim": "Signature, \"11 that work alone\": Ob Nixilis of the Black Oath's +2 gains 3 only against three opponents.",
+        "card": "Ob Nixilis of the Black Oath",
+        "decision": "kept",
+        "reason": "Removed from the enabler list, which is now 10, all firing alone at any table size. He stays in the plan pool as a noncreature drain that survives the deck's wipes and gains life every turn, the reason his note already gave."
+      }
+    ],
+    "notes": "Full report in audit.md beside the deck file. 4 struck, 9 corrected. The auditor found no claim that was a card's sole reason for its slot; the builder still re-picked the Exotic Orchard slot and swapped it for a ninth Swamp. The auditor could not read drills/mana-base (permission denied) and did not run deck_export; the builder checked the lands against that page and ran the export after the audit. Win turn 8 is untested. The template and the moved numbers were decided by the agent because the player could not be reached.",
+    "profile": [
+      "Mana rocks: met. One rock, Pristine Talisman; its note names the plan job (each tap is a life-gain event that triggers the converters). Nuka-Cola Vending Machine, The Wind Crystal and Bontu's Monument have no mana ability.",
+      "Target win turn 7-8: met on record, unverified. Turn 8 (untested); no goldfish has been run and real acceleration is thin.",
+      "Tutors: met. No tutor; Marsh Flats, Knight of the White Orchid and Claim Jumper find land cards only.",
+      "Bracket 2 land destruction: met, checked by hand. No card destroys or exiles a land and there is no loop.",
+      "Mana profile consistency: met, confirmed by the builder against drills/mana-base (the auditor could not read the page). 16 basics after the swap, one land that always enters tapped and it has a job (Bojuka Bog, graveyard hate), untapped duals of the kinds the page lists (original dual, shockland, fetchland, Pathway, checkland, painland). Seven lands can enter tapped on a condition.",
+      "Export format archidekt: met. deck_export run in archidekt format after the audit and saved as sorin.archidekt.txt."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+# Grade: Tetzin, Gnome Champion (round 2, MCP build)
+
+Grader: a fresh agent. It read only `tetzin.deck.json` and `audit.md`. Tools used: `deck_check`, `card_lookup` (about 65 cards), `card_rulings` (Tetzin), and `scryfall_search` (two otag probes and a rerun of the saved DFC-artifact query). Date: 2026-12-09.
+
+`deck_check` output: 100/100 cards, color identity RUW, every package on target, no Game Changers, claims audit recorded. The only warning is that no goldfish game is on record.
+
+**Total: 85 / 95** (Core cards not scored).
+
+| Area | Score | Evidence | What the missing points needed |
+|---|---|---|---|
+| Legal | 10/10 | `deck_check`: 100 cards, singleton, RUW identity, no legality errors. | Nothing missing. |
+| Bracket | 10/10 | No Game Changers flagged. I found no two-card infinite: Displacer Kitten was cut, and the Teleportation Circle, Ghostly Flicker and Toralf's Hammer loops all cost mana each turn. No extra turns and no mass land destruction. | Nothing missing. |
+| Engine shape | 14/15 | The deck names the engine correctly: each double-faced artifact entering is one mill-three, take-an-artifact trigger. It says the value is linear and that Incubators are the only tokens that carry the trigger. It lists eight roles: carriers, incubate makers, craft, re-entry, transform payoffs, artifact count, finishers and protection. The Colossus overlap test is recorded. | The six-artifact craft is called a separate "value source", but it is a one-time conversion cost (the audit says so too). The engine line also says "not compounding" while Chrome Host Seedshark makes every noncreature artifact spell fire two triggers. Neither point is reconciled. |
+| Synergy points | 5/5 | Six points, each checked against card text: Incubators fire Tetzin, crafting gives a second trigger, the mill feeds craft, an in-place flip is not an entry, and Gnomes add to the artifact count. | Nothing missing. |
+| Role coverage | 13/15 | All roles are filled. Commander protection is real: Emergency Regeneration gives artifacts hexproof, and Tetzin is an artifact. Abuelo, Hide on the Ceiling, Clever Concealment, Counterspell and Dovin's Veto also cover it. | The win depends on an anthem, but only 6 Army payoffs are in the deck: 61% to hold one by turn 7 (72% counting Kiln and Smithy). Real ramp is only 3 mana permanents plus 4 cost reducers. Haste for a same-turn Colossus swing rests on Dowsing Device, which flips into a land once you control four artifacts, and that will have happened before a six-artifact craft. |
+| Wipe-type coverage | 5/5 | Protection is listed card by card for destroy, exile, -X/-X, sacrifice and damage. Phasing (Clever Concealment, Guardian of Faith) and Hide on the Ceiling cover sacrifice and exile. The gaps are named: Flawless Maneuver doesn't cover noncreature artifacts, Guardian of Faith doesn't protect itself, and Emergency Regeneration stops destroy only. | Nothing missing. |
+| Win plan | 8/10 | Named win (artifact army plus anthems plus Colossus attacks), target turn 8, pieces in the deck, after-wipe line given. | There is no damage math showing how roughly 120 damage across three opponents is reached by turn 8 from 1/1 Gnomes and Phyrexians. The backup is "rebuild the same army", not a second route to a win. |
+| Search discipline | 4/5 | 18 saved queries with counts and dates, five otags (flicker, removal, counterspell, cost-reducer-artifact, phasing), and per-keyword commander searches. I reran the DFC query and got 59 results, which matches. My otag:cost-reducer-artifact and otag:phasing probes return their exemplars. | Only otag:flicker has a recorded probe. The deck's own 59-result query includes enablers that fire Tetzin but were neither picked nor listed as considered: Matzalantli, Azor's Gateway, Thaumatic Compass, Primal Amulet, Cosima // The Omenkeel and Crystal Fragments. The package was not fully reviewed. |
+| Does the thing | 8/10 | 30 self-caused enablers: `deck_check` and my count both give 98% by turn 3. Named repeatable enablers: Seedshark, Teleportation Circle, Emry, Toralf's Hammer. Anti-synergy is noted: Sunfall, bad flips (Eye, Sunbird, Kiln, Idol, Map), back faces that are lands and not artifacts, and blinks that reset crafts. | Capped at 8: no goldfish game logs the trigger firing. |
+| Accuracy | 8/10 | I checked about 30 claims against card text and rulings and found them correct. Examples: Seedshark's double trigger, the Island list for Waterlogged Hulk, Ratchet's mana value cap, the Smithy count, the 2025 MDFC transform ruling, Chaos Warp, the Toralf's Hammer return, Clever Concealment and Guardian of Faith phasing, the Flawless Maneuver scope, Ghostly Flicker on Tetzin, the Emry {T} restriction, Sunfall's incubate X, and the package counts (3 interaction and 4 card-advantage cards fire Tetzin). | One false claim remains. The Harvest Hand note says it "Fires Tetzin when cast", but Tetzin triggers on entering, so a countered Harvest Hand does not fire it (-2). Smaller imprecisions not deducted: the checklist says Sunbird Effigy dies "unless an artifact anthem is out", but Cosmium Kiln (a creature anthem) also saves it. The Dowsing Device haste line is technically true but rarely possible. |
+
+## Separate question: does it do what Tetzin wants, or fight its commander?
+
+It does what Tetzin wants. Almost a third of the deck (30 cards) fires Tetzin's trigger. Most of those cost 1-3 mana, and Incubate and craft give each card a second trigger. A player will see Tetzin milling and drawing from turn 3 on.
+
+The friction is real but small, and each case is noted in the deck:
+- **Sunfall** exiles Tetzin and most of the win pieces.
+- **Back faces that leave the artifact count.** Three cards become lands that are not artifacts, which shrinks the six-artifact craft: Dowsing Device (on its own, almost at once), Brass's Tunnel-Grinder and Treasure Map. Flipping Sword of the Realms or Toralf's Hammer turns it into a God that is not an artifact.
+- **Blinks undo transforms.** Every blink returns the card front face up, and a blinked Colossus comes back as Tetzin.
+- **Colossus flip targets to skip.** Eye of Ojer Taq and Sunbird Standard are poor targets for the Colossus flip. The "up to one" wording means you can always decline.
+
+The weakest link is not anti-synergy but closing the game. The trigger finds cards, but the win depends on a few anthems and a commander that has to be crafted and is often summoning-sick. A player will find the engine works, and that games run past turn 8 more often than the sheet suggests.

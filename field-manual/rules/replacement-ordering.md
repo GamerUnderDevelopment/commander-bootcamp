@@ -17,6 +17,21 @@ Creating N artifact tokens:
 
 Always apply the add-one effect before the doubler.
 
+## Life-gain example (verified 2026-12-07)
+
+- **Angel of Vitality**: "If you would gain life, you gain that much life plus
+  1 instead." Its rulings: applies once per life-gain event.
+- **Boon Reflection**: "If you would gain life, you gain twice that much life
+  instead." Its rulings: multiple copies are cumulative.
+
+It's your life gain, so you are the affected player and choose the order.
+Gaining 1 life:
+- Angel first, then Boon Reflection: (1 + 1) × 2 = **4**
+- Boon Reflection first, then Angel: 1 × 2 + 1 = **3**
+
+Same rule as the tokens: add first, then double. Card rulings don't restate
+this ordering rule, so audits cite this page for it, not card_rulings.
+
 ## Check new material against
 
 - Any time a deck runs an add-N and a multiply effect on the same event, does
@@ -24,5 +39,7 @@ Always apply the add-one effect before the doubler.
 
 ## Instances
 
+- 2026-12-07 Sorin v2 builds: one audit struck the +1-then-double advice as
+  unverified because no card ruling states it; this page is the source.
 - 2026-12-06 Locutus audit: first sheet claimed Mondrak doubles the extra
   Thopter without stating the order; corrected.

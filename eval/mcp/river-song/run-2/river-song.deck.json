@@ -1,0 +1,1424 @@
+{
+  "name": "River Song: Spoilers",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 8,
+    "Card advantage": 10,
+    "Interaction": 14,
+    "Plan": 30
+  },
+  "winPlan": {
+    "pieces": [
+      "River Song",
+      "Bazaar Trader",
+      "Geist of the Archives",
+      "Think Tank",
+      "Roaming Throne",
+      "Gratuitous Violence",
+      "Brotherhood Regalia",
+      "Chandra's Ignition",
+      "Crackle with Power"
+    ],
+    "primary": "River Song on the battlefield with two or three gifts under opponents' control and one amplifier (Roaming Throne, Wizard's Staff, Gratuitous Violence or Uncivil Unrest). Each upkeep of an opponent who holds an upkeep gift adds a counter and deals her power to that player; cast-trigger gifts add more when their holder casts spells. She finishes the largest life total with unblockable combat damage as commander, and Chandra's Ignition or Soul's Fire turns her power into the last points.",
+    "turn": 8,
+    "backup": "If River Song is answered: the gifts stay where they are, so a recast (a 2/2 with no counters, {2} more each time from the command zone) triggers again at the next gift-holder's upkeep. While she is in play, Spark Double (enters with one counter) or Sakashima (no counters) adds a second River Song that keeps going if the first is removed. Wan Shi Tong, Librarian grows and draws on opponent searches. Crackle with Power ({X}{X}{X}{R}{R}: 8 mana for 10 damage to each of two targets) finishes players already chipped down.",
+    "afterWipe": "The deck's two sweepers do not remove River Song once she has a counter: Wave Goodbye returns only creatures without a +1/+1 counter, and Chandra's Ignition damages each other creature. Both remove Roaming Throne, Bazaar Trader, Tandem Lookout and the mana creatures. Against opponents' wipes: the enchantment and artifact gifts (Think Tank, Mystic Redaction, Case of the Shifting Visage, Essence Anchor) are not creatures and keep making their holders scry and surveil, so a recast River Song triggers at the next holder's upkeep; Gratuitous Violence, Uncivil Unrest and Wizard's Staff are not creatures either; Crackle with Power is a sorcery that needs no creature.",
+    "alternates": [
+      "Plan B considered: mandatory-search land control (Field of Ruin with land recursion every turn). Rejected: repeated land destruction is against the spirit of Bracket 2.",
+      "Plan C considered: River Song voltron with infect or pump only. Rejected: it ignores Spoilers."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Bazaar Trader",
+      "slot": "Plan",
+      "also": [
+        "Donor"
+      ],
+      "note": "Tap: target player gains control of target artifact, creature or land you control. The repeatable donor."
+    },
+    {
+      "name": "Geist of the Archives",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Upkeep scry 1 for whoever controls it. Bazaar Trader can give it away."
+    },
+    {
+      "name": "Think Tank",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Upkeep surveil 1 for whoever controls it. Not a creature, so it outlasts creature wipes."
+    },
+    {
+      "name": "Roaming Throne",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Name Time Lord: Spoilers triggers an additional time."
+    },
+    {
+      "name": "Gratuitous Violence",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Doubles damage River Song deals, Spoilers and combat."
+    },
+    {
+      "name": "Brotherhood Regalia",
+      "slot": "Plan",
+      "also": [
+        "Evasion",
+        "Protection"
+      ],
+      "note": "Can't be blocked and ward {2}; equip legendary creature {1}."
+    },
+    {
+      "name": "Chandra's Ignition",
+      "slot": "Plan",
+      "also": [
+        "Finisher",
+        "Wipe"
+      ],
+      "note": "River Song deals her power to each other creature and each opponent. Your own creatures take it too: expect to lose Roaming Throne, Bazaar Trader, Tandem Lookout and the mana creatures."
+    },
+    {
+      "name": "Soul's Fire",
+      "slot": "Plan",
+      "also": [
+        "Finisher",
+        "Removal"
+      ],
+      "note": "Instant: River Song deals her power to any target."
+    },
+    {
+      "name": "Crackle with Power",
+      "slot": "Plan",
+      "also": [
+        "Finisher"
+      ],
+      "note": "Needs no creature: five times X damage to each of up to X targets."
+    },
+    {
+      "name": "Mystic Redaction",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Upkeep scry 1 for whoever controls it. Enchantment."
+    },
+    {
+      "name": "Essence Anchor",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Upkeep surveil 1 for whoever controls it. An artifact, so Bazaar Trader can give it. Its holder can also tap it for a 2/2 Zombie on their turn if a card left their graveyard that turn."
+    },
+    {
+      "name": "Burning Prophet",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Scry 1 whenever its controller casts a noncreature spell. For you: selection on every spell."
+    },
+    {
+      "name": "Dragon's Rage Channeler",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Surveil 1 whenever its controller casts a noncreature spell. One mana; give it to the spell-heavy opponent."
+    },
+    {
+      "name": "Artificer's Assistant",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Scry 1 whenever its controller casts a historic spell."
+    },
+    {
+      "name": "Donate",
+      "slot": "Plan",
+      "also": [
+        "Donor"
+      ],
+      "note": "Gives any permanent, including the enchantment gifts."
+    },
+    {
+      "name": "Harmless Offering",
+      "slot": "Plan",
+      "also": [
+        "Donor"
+      ],
+      "note": "Gives any permanent to an opponent."
+    },
+    {
+      "name": "Coveted Falcon",
+      "slot": "Plan",
+      "also": [
+        "Donor",
+        "Card advantage"
+      ],
+      "note": "Turned face up: an opponent gains control of any number of your permanents and you draw a card for each."
+    },
+    {
+      "name": "Rules of Acquisition",
+      "slot": "Plan",
+      "also": [
+        "Donor",
+        "Card advantage"
+      ],
+      "note": "Give a nonland permanent and draw three, or take one and they draw three."
+    },
+    {
+      "name": "Role Reversal",
+      "slot": "Plan",
+      "also": [
+        "Donor",
+        "Removal"
+      ],
+      "note": "Exchange a gift for an opponent's permanent of the same type."
+    },
+    {
+      "name": "Puca's Mischief",
+      "slot": "Plan",
+      "also": [
+        "Donor"
+      ],
+      "note": "At the beginning of your own upkeep, may exchange a gift for an opponent's nonland permanent of equal or lesser mana value."
+    },
+    {
+      "name": "Wrong Turn",
+      "slot": "Plan",
+      "also": [
+        "Donor"
+      ],
+      "note": "Instant: an opponent gains control of target creature. Gives a creature gift, or moves an attacker to another opponent."
+    },
+    {
+      "name": "Magmatic Hellkite",
+      "slot": "Plan",
+      "also": [
+        "Forcer",
+        "Removal"
+      ],
+      "note": "Destroys a nonbasic land; its controller searches (not optional)."
+    },
+    {
+      "name": "Wizard's Staff",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Equipped creature's triggers trigger an additional time. Equip {3} on River Song (she is not a Wizard)."
+    },
+    {
+      "name": "Spark Double",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "A second, nonlegendary River Song with her own Spoilers trigger. Needs River Song in play to copy; enters with one +1/+1 counter and does not copy hers."
+    },
+    {
+      "name": "Sakashima of a Thousand Faces",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "A second River Song; the legend rule stops applying to you."
+    },
+    {
+      "name": "Thassa, God of the Sea",
+      "slot": "Plan",
+      "also": [
+        "Evasion",
+        "Selection"
+      ],
+      "note": "{1}{U}: River Song can't be blocked this turn. Upkeep scry 1 for you. Keep it, don't give it away."
+    },
+    {
+      "name": "K-9, Mark I",
+      "slot": "Plan",
+      "also": [
+        "Evasion",
+        "Protection"
+      ],
+      "note": "Ward {1} for River Song while K-9 is untapped; {1}{U}, tap: she can't be blocked this turn (the ward is off while K-9 is tapped)."
+    },
+    {
+      "name": "Aqueous Form",
+      "slot": "Plan",
+      "also": [
+        "Evasion",
+        "Selection"
+      ],
+      "note": "Can't be blocked; scry 1 on each attack."
+    },
+    {
+      "name": "Sonic Screwdriver",
+      "slot": "Mana advantage",
+      "also": [
+        "Evasion",
+        "Selection"
+      ],
+      "note": "Rock that feeds the win: {3}, tap: River Song can't be blocked this turn. Also {2}, tap: scry 1, which with Meet in Reverse picks your next draw."
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana advantage",
+      "note": "Mana creature, any color, flying blocker."
+    },
+    {
+      "name": "Silver Myr",
+      "slot": "Mana advantage",
+      "note": "Mana creature, blue."
+    },
+    {
+      "name": "Iron Myr",
+      "slot": "Mana advantage",
+      "note": "Mana creature, red."
+    },
+    {
+      "name": "H.E.R.B.I.E., Lovable Robot",
+      "slot": "Mana advantage",
+      "note": "Mana creature with flying; filters to either color for {1}."
+    },
+    {
+      "name": "Curiosity",
+      "slot": "Card advantage",
+      "also": [
+        "Payoff"
+      ],
+      "note": "On River Song: may draw a card each time Spoilers (or combat) damages an opponent."
+    },
+    {
+      "name": "Ophidian Eye",
+      "slot": "Card advantage",
+      "also": [
+        "Payoff"
+      ],
+      "note": "Curiosity with flash."
+    },
+    {
+      "name": "Tandem Lookout",
+      "slot": "Card advantage",
+      "also": [
+        "Payoff"
+      ],
+      "note": "Paired with River Song: draw a card each time she damages an opponent. The draw is not optional."
+    },
+    {
+      "name": "Wan Shi Tong, Librarian",
+      "slot": "Card advantage",
+      "also": [
+        "Payoff"
+      ],
+      "note": "Draws and grows on every opponent search, including the ones opponents make on their own."
+    },
+    {
+      "name": "Ingenious Mastery",
+      "slot": "Card advantage",
+      "also": [
+        "Forcer"
+      ],
+      "note": "For {2}{U}: draw three, and an opponent you choose creates two Treasures and scries 2, which triggers Spoilers."
+    },
+    {
+      "name": "Preordain",
+      "slot": "Card advantage",
+      "note": "Scry 2 then draw one: of the cards you put on the bottom, you draw the bottom-most now and the other next."
+    },
+    {
+      "name": "Serum Visions",
+      "slot": "Card advantage",
+      "note": "Draw, then scry 2 to set the next draws."
+    },
+    {
+      "name": "Behold the Multiverse",
+      "slot": "Card advantage",
+      "note": "Scry 2, then draw two."
+    },
+    {
+      "name": "Foresee",
+      "slot": "Card advantage",
+      "note": "Scry 4, then draw two."
+    },
+    {
+      "name": "Palantír of Orthanc",
+      "slot": "Card advantage",
+      "also": [
+        "Selection"
+      ],
+      "note": "Your end step: scry 2 (two draws chosen with Meet in Reverse), then an opponent either lets you draw a card or you mill and they lose life. Keep it: given away, its holder can aim it at you."
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "+1/+1 counter and River Song phases out: answers every wipe type and keeps her counters."
+    },
+    {
+      "name": "Ripples of Potential",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Proliferate, then phase out the permanents that got a counter."
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Flash: it and River Song phase out."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Hexproof and haste. Stops targeted removal only, not wipes."
+    },
+    {
+      "name": "Winged Boots",
+      "slot": "Interaction",
+      "also": [
+        "Protection",
+        "Evasion"
+      ],
+      "note": "Flying and ward {4}: taxes targeted removal by {4}. Does nothing against wipes."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Negate",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Price of Freedom",
+      "slot": "Interaction",
+      "also": [
+        "Forcer",
+        "Removal"
+      ],
+      "note": "Destroy an artifact or land; its controller may search for a basic. Draws a card."
+    },
+    {
+      "name": "Pongify",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ],
+      "note": "Any permanent type. Shuffles, but does not search, so no Spoilers trigger."
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Resculpt",
+      "slot": "Interaction",
+      "also": [
+        "Removal"
+      ]
+    },
+    {
+      "name": "Wave Goodbye",
+      "slot": "Interaction",
+      "also": [
+        "Wipe"
+      ],
+      "note": "Returns each creature without a +1/+1 counter. River Song stays once she has one; your other creatures and creature gifts come back to your hand."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Training Center",
+      "slot": "Lands"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverpyre Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Cascade Bluffs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands",
+      "note": "Sacrifice for a card late."
+    },
+    {
+      "name": "Exotic Orchard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Removal",
+        "Protection"
+      ],
+      "note": "Channel bounces a threat, or River Song in response to a wipe (she loses her counters but is recast from hand with no tax)."
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ],
+      "note": "{4}: put it onto the battlefield from hand at any time; River Song phases out."
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands",
+      "also": [
+        "Forcer"
+      ],
+      "note": "Each player searches, not optional: one Spoilers trigger per opponent. You search and shuffle too, which undoes cards you scried to the bottom."
+    },
+    {
+      "name": "Demolition Field",
+      "slot": "Lands",
+      "also": [
+        "Forcer"
+      ],
+      "note": "Target's controller may search. Your own search is optional: skip it if you have set up the bottom of your library."
+    },
+    {
+      "name": "Ghost Quarter",
+      "slot": "Lands",
+      "also": [
+        "Forcer"
+      ],
+      "note": "No mana to activate; target's controller may search."
+    },
+    {
+      "name": "Volatile Fault",
+      "slot": "Lands",
+      "also": [
+        "Forcer"
+      ],
+      "note": "Target's controller may search; you make a Treasure."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 11
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "note": "Rock that draws: {1}, tap, sacrifice: draw a card."
+    },
+    {
+      "name": "Manakin",
+      "slot": "Mana advantage",
+      "note": "Mana creature, colorless, no spending restriction: casts River Song on turn 3."
+    },
+    {
+      "name": "Alloy Myr",
+      "slot": "Mana advantage",
+      "note": "Mana creature, any color."
+    },
+    {
+      "name": "Case of the Shifting Visage",
+      "slot": "Plan",
+      "also": [
+        "Gift"
+      ],
+      "note": "Upkeep surveil 1 for whoever controls it. Enchantment. An opponent who gets fifteen cards in their graveyard solves it and then copies their nonlegendary creature spells."
+    },
+    {
+      "name": "Uncivil Unrest",
+      "slot": "Plan",
+      "also": [
+        "Amplifier"
+      ],
+      "note": "Doubles damage from your creatures that have a +1/+1 counter; Spoilers puts the counter on before the damage. Riot: a recast River Song can enter with a counter. Not a creature, so the deck's own sweepers leave it alone."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Commander's Sphere",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "Hired Giant",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "The Emperor of Palamecia // The Lord Master of Hell",
+      "note": "Cut: Drill 8 re-pick: The Emperor of Palamecia out"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 8 re-pick: The Emperor of Palamecia out",
+      "why": "Second half of the Manakin swap: the first call did not match the double-faced card's full name. The Emperor's mana casts noncreature spells only, so it cannot cast River Song or any creature in the Plan pool, or pay equip and ability costs.",
+      "in": [],
+      "out": [
+        "The Emperor of Palamecia // The Lord Master of Hell"
+      ]
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 8 re-picks after the claims audit",
+      "why": "Audit corrected The Emperor of Palamecia's reason: its mana casts noncreature spells only, so it cannot cast River Song, any creature gift or donor, or pay equip and ability costs. Swapped for Manakin, a 2-mana creature whose mana has no restriction. Audit marked Commander's Sphere as passing the rock rule only on the letter; the profile prefers a creature, so Alloy Myr takes the slot at the same cost and fixing. Audit corrected Hired Giant's note (any land, untapped, and optional): it ramps the table and stops working once River Song is large, so the slot goes to a fourth upkeep gift, Case of the Shifting Visage, which triggers every turn without the opponent's consent. Audit noted the deck's own Chandra's Ignition and Wave Goodbye remove Twinflame Tyrant: Uncivil Unrest doubles River Song's damage the same way (she always has a counter when Spoilers deals damage), is not a creature, and gives a recast River Song a riot counter.",
+      "in": [
+        "Manakin",
+        "Alloy Myr",
+        "Case of the Shifting Visage",
+        "Uncivil Unrest"
+      ],
+      "out": [
+        "Commander's Sphere",
+        "Hired Giant",
+        "Twinflame Tyrant"
+      ]
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Note fix: Mind Stone",
+      "why": "Card note corrected: the earlier note said 'a land to spare' where it meant one mana to spare. No change to the list.",
+      "in": [
+        "Mind Stone"
+      ],
+      "out": [
+        "Mind Stone"
+      ]
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "One engine, so the default template with one Plan pool. Moved from 38/10/10/15/26 to 37/8/10/14/30. Lands 38 to 37 and mana 10 to 8: River Song costs 3 and most of the deck costs 1 to 3; the profile bars plain mana rocks and only 8 mana cards cleared that bar. Interaction 15 to 14: Chandra's Ignition (a sweeper) and Soul's Fire (removal) sit in the Plan pool as finishers. Plan 26 to 30: the engine needs a gift and a donor in play together plus an amplifier, and almost no card forces an opponent to scry by itself, so the pool needs the redundancy."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: mana, card advantage, interaction, protection, lands",
+      "why": "Mana: creatures first, and only rocks that draw or feed the win (profile). Card advantage: draws keyed to Spoilers damage and scry-then-draw spells that Meet in Reverse turns into card choice. Interaction: protection picked by wipe type (phasing and counterspells cover destroy, exile, -X/-X and sacrifice; hexproof and ward cover targeted removal), cheap removal, one sweeper River Song survives. Lands: Consistency profile, no land that always enters tapped, no fetchlands because shuffling undoes cards scried to the bottom.",
+      "in": [
+        "Sonic Screwdriver",
+        "Mind Stone",
+        "Commander's Sphere",
+        "Ornithopter of Paradise",
+        "The Emperor of Palamecia // The Lord Master of Hell",
+        "Silver Myr",
+        "Iron Myr",
+        "H.E.R.B.I.E., Lovable Robot",
+        "Curiosity",
+        "Ophidian Eye",
+        "Tandem Lookout",
+        "Wan Shi Tong, Librarian",
+        "Ingenious Mastery",
+        "Preordain",
+        "Serum Visions",
+        "Behold the Multiverse",
+        "Foresee",
+        "Palantír of Orthanc",
+        "Slip Out the Back",
+        "Ripples of Potential",
+        "U.S.S. Defiant, Mirror Migrant",
+        "Swiftfoot Boots",
+        "Winged Boots",
+        "Counterspell",
+        "Negate",
+        "An Offer You Can't Refuse",
+        "Price of Freedom",
+        "Pongify",
+        "Chaos Warp",
+        "Abrade",
+        "Resculpt",
+        "Wave Goodbye",
+        "Command Tower",
+        "Steam Vents",
+        "Volcanic Island",
+        "Sulfur Falls",
+        "Shivan Reef",
+        "Training Center",
+        "Stormcarved Coast",
+        "Spirebluff Canal",
+        "Riverglide Pathway // Lavaglide Pathway",
+        "Riverpyre Verge",
+        "Cascade Bluffs",
+        "Fiery Islet",
+        "Exotic Orchard",
+        "Otawara, Soaring City",
+        "Talon Gates of Madara",
+        "Field of Ruin",
+        "Demolition Field",
+        "Ghost Quarter",
+        "Volatile Fault",
+        "Island",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: engine roles (gifts, donors, forcers, amplifiers, evasion)",
+      "why": "Each card either makes its controller scry or surveil (a gift), hands a gift to an opponent (a donor), forces a search, or multiplies the Spoilers trigger. Judged as one pool: each beat the weakest alternative found by the saved queries.",
+      "in": [
+        "Mystic Redaction",
+        "Essence Anchor",
+        "Burning Prophet",
+        "Dragon's Rage Channeler",
+        "Artificer's Assistant",
+        "Donate",
+        "Harmless Offering",
+        "Coveted Falcon",
+        "Rules of Acquisition",
+        "Role Reversal",
+        "Puca's Mischief",
+        "Wrong Turn",
+        "Magmatic Hellkite",
+        "Hired Giant",
+        "Wizard's Staff",
+        "Spark Double",
+        "Sakashima of a Thousand Faces",
+        "Twinflame Tyrant",
+        "Thassa, God of the Sea",
+        "K-9, Mark I",
+        "Aqueous Form"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: win pieces and finishers",
+      "why": "The cards the win plan names: the cheapest repeatable donor, two gifts, the two best amplifiers, the unblockable equipment, and the finishers that turn River Song's power into damage.",
+      "in": [
+        "Bazaar Trader",
+        "Geist of the Archives",
+        "Think Tank",
+        "Roaming Throne",
+        "Gratuitous Violence",
+        "Brotherhood Regalia",
+        "Chandra's Ignition",
+        "Soul's Fire",
+        "Crackle with Power"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "One engine, so the default template with one Plan pool. Moved from 38/10/10/15/26 to 37/8/10/14/30: River Song costs 3 and most of the deck costs 1-3, so 37 lands and 8 mana sources cover the curve; the profile bars plain mana rocks, and only 8 mana cards cleared that bar. Interaction drops by one because Chandra's Ignition (a sweeper) and Soul's Fire (removal) sit in the Plan pool. [Corrected after the claims audit: the first wording called three cards two sweepers.] The four freed slots go to Plan because the engine needs two halves in play together (a gift and a donor) plus an amplifier, and almost no card forces an opponent to scry on its own."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Spoilers is the whole engine: each time an opponent scries, surveils or searches their library, River Song gets a +1/+1 counter and then deals damage equal to her power to that player. The counter stays, so every trigger hits harder than the last.",
+    "Opponents rarely scry on demand, so the deck hands them permanents that make them do it. Upkeep gifts trigger every turn of their controller: Geist of the Archives, Think Tank, Mystic Redaction, Essence Anchor, Case of the Shifting Visage. Cast-trigger gifts depend on what their controller casts: Burning Prophet, Dragon's Rage Channeler, Artificer's Assistant.",
+    "Meet in Reverse turns your own scry into card choice: a card you scry to the bottom is the next card you draw. The same gifts are selection for you until you give them away.",
+    "Searches trigger Spoilers too. Forced: Field of Ruin (each player searches), Magmatic Hellkite. Optional for the opponent: Demolition Field, Ghost Quarter, Volatile Fault, Price of Freedom.",
+    "Spoilers damage is damage to an opponent, so Curiosity, Ophidian Eye and Tandem Lookout draw a card on every trigger.",
+    "Amplifiers stack on the one trigger: Roaming Throne (Time Lord) and Wizard's Staff each make it trigger one additional time; Gratuitous Violence and Uncivil Unrest each double the damage; Spark Double and Sakashima add a second River Song with her own trigger while the first is in play.",
+    "River Song grows into a commander-damage threat in combat: Brotherhood Regalia, Thassa, K-9 Mark I, Aqueous Form and Sonic Screwdriver make her unblockable.",
+    "Everything rides on one creature and her counters, so protection is chosen to keep the counters: phasing (Slip Out the Back, Ripples of Potential, U.S.S. Defiant, Talon Gates of Madara), hexproof and ward equipment, and counterspells."
+  ],
+  "pool": [
+    {
+      "label": "Commander keyword: Meet in Reverse / Spoilers (1 result: only River Song)",
+      "query": "id<=ur f:commander (keyword:\"meet in reverse\" or o:\"meet in reverse\" or keyword:\"spoilers\" or o:\"spoilers\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spoilers event: cards that word an opponent's scry/surveil (7)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"scries\" or o:\"surveils\" or o:\"may scry\" or o:\"player scry\" or o:\"opponent scry\" or o:\"they scry\" or o:\"they surveil\" or o:\"player surveil\" or o:\"may surveil\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spoilers event: cards that make another player search their library (20)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"searches their library\" or o:\"search their library\" or o:\"search their libraries\" or o:\"searches that library\" or o:\"searched their library\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Gifts: permanents with a recurring scry/surveil trigger for their controller (55)",
+      "query": "id<=ur f:commander -is:gamechanger -t:instant -t:sorcery (o:\"beginning of your upkeep\" or o:\"beginning of your end step\" or o:\"beginning of your draw step\" or o:\"beginning of your first main\" or o:\"beginning of combat on your turn\" or o:\"whenever you draw\" or o:\"whenever you cast\" or o:\"untap step\") (o:\"scry\" or o:\"surveil\" or o:\"search your library\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Donors: otag donate, exemplar Donate (16)",
+      "query": "id<=ur f:commander -is:gamechanger (otag:donate or otag:gives-control or otag:give-control)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Donors: exchange control (30)",
+      "query": "id<=ur f:commander -is:gamechanger o:\"exchange control\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: trigger doublers and copiers (26)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"triggers an additional time\" or o:\"copy target triggered ability\" or o:\"copy target activated or triggered ability\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: otag damage-doubler, exemplar Gratuitous Violence (32)",
+      "query": "id<=ur f:commander -is:gamechanger otag:damage-doubler",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: clones that dodge the legend rule, otag clone, exemplar Spark Double (3)",
+      "query": "id<=ur f:commander -is:gamechanger otag:clone (t:creature or t:enchantment or t:artifact) mv<=5 (o:\"isn't legendary\" or o:\"not legendary\" or o:\"legend rule\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: counter doublers (23)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"additional +1/+1 counter\" or o:\"twice that many +1/+1 counters\" or o:\"that many plus one\" or o:\"double the number of +1/+1 counters\" or otag:counter-doubler)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Meet in Reverse: bottom-of-library effects (26)",
+      "query": "id<=ur f:commander -is:gamechanger o:\"bottom of your library\" (o:\"from your graveyard\" or o:\"from your hand\" or o:\"card in your graveyard\" or o:\"cards in your graveyard\" or o:\"exile the bottom\" or o:\"bottom card of your library\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Evasion and targeted protection on attachments (68)",
+      "query": "id<=ur f:commander -is:gamechanger (t:equipment or t:aura or t:enchantment or t:artifact) mv<=3 (o:\"can't be blocked\" or o:hexproof or o:shroud or o:\"ward\") (o:\"equipped creature\" or o:\"enchanted creature\" or o:\"target creature you control\" or o:\"legendary creature\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Protection: otag phasing, exemplar Clever Concealment per tag registry (42)",
+      "query": "id<=ur f:commander -is:gamechanger otag:phasing",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Finishers: power to damage (71)",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"deals damage equal to its power to\" or o:\"damage equal to its power to each\" or o:\"double target creature's power\" or o:\"double the power\") mv<=5",
+      "slot": "Plan"
+    },
+    {
+      "label": "Mana: otag ramp, creatures and rocks that do a second job (293, first 90 read)",
+      "query": "id<=ur f:commander -is:gamechanger otag:ramp mv<=3 -t:land (t:creature or o:\"draw a card\" or o:scry or o:surveil or o:treasure)",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card advantage: scry-then-draw spells (28)",
+      "query": "id<=ur f:commander -is:gamechanger (t:instant or t:sorcery) mv<=4 (o:\"scry\" or o:\"bottom of your library\") o:\"draw\" -o:\"counter target\" -o:\"return target\"",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Card advantage: otag card-advantage engines (451, first 70 read)",
+      "query": "id<=ur f:commander -is:gamechanger otag:card-advantage -t:instant -t:sorcery -t:land mv<=4 (o:\"whenever\" or o:\"at the beginning\") o:\"draw\"",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Interaction: otag counterspell (244, first 45 read)",
+      "query": "id<=ur f:commander -is:gamechanger otag:counterspell mv<=3 t:instant",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Interaction: otag removal (744, first 60 read)",
+      "query": "id<=ur f:commander -is:gamechanger otag:removal mv<=4 (t:instant or t:sorcery) -otag:counterspell -otag:board-wipe",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Interaction: otag board-wipe, one-sided or bounce (233, first 50 read)",
+      "query": "id<=ur f:commander -is:gamechanger otag:board-wipe mv<=6 (o:\"you don't control\" or o:\"your opponents control\" or o:\"each opponent\" or o:\"owners' hands\" or o:\"each other creature\" or o:\"each creature\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Lands: untapped blue-red and any-color lands (97, first 70 read)",
+      "query": "id<=ur f:commander -is:gamechanger t:land ((o:\"{U}\" o:\"{R}\") or o:\"any color\" or o:\"commander's color identity\") -o:\"enters tapped.\"",
+      "slot": "Lands"
+    }
+  ],
+  "engine": {
+    "name": "Forced-trigger snowball: no engine page fits. One commander trigger that opponents' actions fire, growing by one counter each time, so total damage grows with the square of the number of triggers; the deck's job is to force the triggering event on opponents.",
+    "roles": [
+      {
+        "role": "Upkeep gifts (their controller scries or surveils every upkeep)",
+        "cards": [
+          "Geist of the Archives",
+          "Think Tank",
+          "Mystic Redaction",
+          "Essence Anchor",
+          "Case of the Shifting Visage"
+        ]
+      },
+      {
+        "role": "Cast-trigger gifts (their controller scries or surveils when casting the right spell)",
+        "cards": [
+          "Burning Prophet",
+          "Dragon's Rage Channeler",
+          "Artificer's Assistant"
+        ]
+      },
+      {
+        "role": "Donors (give or exchange control)",
+        "cards": [
+          "Bazaar Trader",
+          "Donate",
+          "Harmless Offering",
+          "Coveted Falcon",
+          "Rules of Acquisition",
+          "Role Reversal",
+          "Puca's Mischief",
+          "Wrong Turn"
+        ]
+      },
+      {
+        "role": "Forced scry or search (the opponent has no choice)",
+        "cards": [
+          "Field of Ruin",
+          "Magmatic Hellkite",
+          "Ingenious Mastery"
+        ]
+      },
+      {
+        "role": "Optional search (removal that triggers only if the opponent searches)",
+        "cards": [
+          "Demolition Field",
+          "Ghost Quarter",
+          "Volatile Fault",
+          "Price of Freedom"
+        ]
+      },
+      {
+        "role": "Amplifiers (more triggers, more damage, more River Songs)",
+        "cards": [
+          "Roaming Throne",
+          "Wizard's Staff",
+          "Spark Double",
+          "Sakashima of a Thousand Faces",
+          "Gratuitous Violence",
+          "Uncivil Unrest"
+        ]
+      },
+      {
+        "role": "Payoffs on the same events",
+        "cards": [
+          "Curiosity",
+          "Ophidian Eye",
+          "Tandem Lookout",
+          "Wan Shi Tong, Librarian"
+        ]
+      },
+      {
+        "role": "Evasion for commander damage",
+        "cards": [
+          "Brotherhood Regalia",
+          "Thassa, God of the Sea",
+          "K-9, Mark I",
+          "Aqueous Form",
+          "Sonic Screwdriver"
+        ]
+      },
+      {
+        "role": "Protection that keeps the counters",
+        "cards": [
+          "Slip Out the Back",
+          "Ripples of Potential",
+          "U.S.S. Defiant, Mirror Migrant",
+          "Talon Gates of Madara",
+          "Swiftfoot Boots",
+          "Winged Boots"
+        ]
+      },
+      {
+        "role": "Finishers (convert power to damage)",
+        "cards": [
+          "Chandra's Ignition",
+          "Soul's Fire",
+          "Crackle with Power"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Eyes Everywhere",
+      "slot": "Plan",
+      "why": "Upkeep scry 1 and it can exchange itself for a nonland permanent, but once an opponent controls it they can pay {5}{U} to exchange it for River Song. Cut for that clause."
+    },
+    {
+      "name": "Mindwhisker",
+      "slot": "Plan",
+      "why": "Upkeep surveil 1, but with threshold its controller's opponents' creatures get -1/-0: given away, it shrinks River Song and her damage."
+    },
+    {
+      "name": "Eye of Jace",
+      "slot": "Plan",
+      "why": "One-mana upkeep surveil, but it sacrifices itself once its controller has seven cards in the graveyard and then deals 2 damage to each of that player's opponents, you included."
+    },
+    {
+      "name": "Sphinx of Foresight",
+      "slot": "Plan",
+      "why": "Upkeep scry 1 on a 4/4 flyer: too good a body to hand to an opponent, too slow as selection only."
+    },
+    {
+      "name": "Search for Azcanta",
+      "slot": "Plan",
+      "why": "Upkeep surveil 1, but its controller may transform it into a land at seven cards in the graveyard, which ends the surveil. Case of the Shifting Visage keeps its trigger."
+    },
+    {
+      "name": "Netherese Puzzle-Ward",
+      "slot": "Plan",
+      "why": "Upkeep scry of 1 to 4, a forced trigger, but four mana and it draws its holder a card on a 4."
+    },
+    {
+      "name": "Hired Giant",
+      "slot": "Plan",
+      "why": "Cut after the audit: each other player may search for any land and put it onto the battlefield untapped. It ramps the table, and opponents decline once River Song is large."
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Plan",
+      "why": "Cut after the audit: a 3/5 creature that the deck's own Chandra's Ignition and Wave Goodbye remove. Uncivil Unrest doubles River Song's damage as an enchantment."
+    },
+    {
+      "name": "Myr Custodian",
+      "slot": "Plan",
+      "why": "Each opponent MAY scry 1: they decline once River Song is large."
+    },
+    {
+      "name": "Eager Construct",
+      "slot": "Plan",
+      "why": "Each player MAY scry 1: same problem as Myr Custodian."
+    },
+    {
+      "name": "Kozilek's Command",
+      "slot": "Plan",
+      "why": "Target player scries X is a forced trigger, but it gives that player a card for one trigger, and {C}{C} must come from nine colorless sources, four of which are lands the deck sacrifices to do their job."
+    },
+    {
+      "name": "Boldwyr Heavyweights",
+      "slot": "Plan",
+      "why": "Each opponent may search for a creature and put it onto the battlefield: three triggers, but it hands every opponent their best creature."
+    },
+    {
+      "name": "Noble Benefactor",
+      "slot": "Plan",
+      "why": "Each player may search for any card: a generic tutor for the whole table, against the profile's stance on tutors."
+    },
+    {
+      "name": "Krenko's Buzzcrusher",
+      "slot": "Plan",
+      "why": "Destroys a nonbasic land of each player with an optional search. Three lands at once is too close to mass land destruction for Bracket 2."
+    },
+    {
+      "name": "Crucible of Worlds",
+      "slot": "Plan",
+      "why": "Would replay Field of Ruin every turn for three forced searches a turn. A land-destruction loop every turn is above Bracket 2 in spirit, so it stays out."
+    },
+    {
+      "name": "Cleansing Wildfire",
+      "slot": "Interaction",
+      "why": "Optional search on a land only. Price of Freedom does the same and also hits artifacts."
+    },
+    {
+      "name": "Strionic Resonator",
+      "slot": "Plan",
+      "why": "Copies one Spoilers trigger for {2} each turn. Roaming Throne and Wizard's Staff double every trigger without mana."
+    },
+    {
+      "name": "Lwaxana Troi, Charming Guest",
+      "slot": "Plan",
+      "why": "Doubles River Song's triggers only while Troi stays tapped; a 2/2 that falls to any sweep, including the deck's own Chandra's Ignition."
+    },
+    {
+      "name": "Deepglow Skate",
+      "slot": "Plan",
+      "why": "Doubles River Song's counters once for five mana. The damage doublers work on every trigger."
+    },
+    {
+      "name": "Gravitic Punch",
+      "slot": "Plan",
+      "why": "River Song deals her power to a player, twice with jump-start, but it needs her in play. Crackle with Power keeps its slot as the one finisher that needs no creature."
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Plan",
+      "why": "At 8 mana it deals 4 to each of three targets; Crackle with Power deals 10 to each of two."
+    },
+    {
+      "name": "Whispersilk Cloak",
+      "slot": "Plan",
+      "why": "Unblockable, but shroud stops your own Curiosity, Ophidian Eye, Slip Out the Back, Soul's Fire, Chandra's Ignition, Thassa and K-9 from targeting River Song. Brotherhood Regalia gives ward instead."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction",
+      "why": "Shroud, same conflict as Whispersilk Cloak. Swiftfoot Boots gives hexproof."
+    },
+    {
+      "name": "Valakut Awakening",
+      "slot": "Card advantage",
+      "why": "Puts cards from hand on the bottom, then draws that many plus one. With Meet in Reverse you draw the same cards back."
+    },
+    {
+      "name": "Opt",
+      "slot": "Card advantage",
+      "why": "Scry 1 and draw: fine, but Preordain and Serum Visions each see two cards for the same mana."
+    },
+    {
+      "name": "Mystic Remora",
+      "slot": "Card advantage",
+      "why": "Strong draw, but nothing to do with the engine; the Curiosity effects draw off Spoilers itself."
+    },
+    {
+      "name": "The Emperor of Palamecia",
+      "slot": "Mana advantage",
+      "why": "Cut after the audit: its mana casts noncreature spells only, so it cannot cast River Song or any creature, or pay equip and ability costs."
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "why": "Cut after the audit: a rock whose only extra is one card. The profile prefers a creature; Alloy Myr gives the same any-color mana at the same cost."
+    },
+    {
+      "name": "Hedron Crawler",
+      "slot": "Mana advantage",
+      "why": "Same as Manakin with a 0/1 body instead of 1/1."
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana advantage",
+      "why": "A plain rock: the profile bars rocks that do nothing else for the plan."
+    },
+    {
+      "name": "Izzet Signet",
+      "slot": "Mana advantage",
+      "why": "A plain rock, same reason."
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction",
+      "why": "Hard counter, but gives the opponent two cards; three counterspells were enough once phasing was added."
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction",
+      "why": "Second Pongify. Cut for U.S.S. Defiant, because the deck was short on answers to wipes, not on creature removal."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "How the deck wins",
+      "items": [
+        "**Spoilers**: whenever an opponent scries, surveils or searches their library, River Song gets a +1/+1 counter, then deals damage equal to her power to that player. The counter comes first, so the first trigger from a 2/2 deals 3.",
+        "Opponents will trigger it by accident (fetching lands, tutoring, scry lands). The deck makes it happen every turn by giving them **gifts**: permanents that make their controller scry or surveil.",
+        "Target turn 8 (untested): reachable only on a near-ideal draw with no interaction; expect later. Count only River Song's combat damage toward the 21 commander damage."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turns 1-2: a mana creature or rock, or a gift played for yourself. Your own upkeep scry 1 is card choice: **Meet in Reverse** draws from the bottom, so a card you scry to the bottom is your next draw. With several cards sent to the bottom you choose their order, and the bottom-most is drawn first.",
+        "Turn 3: River Song. Turn 4 onward: give gifts away. **Bazaar Trader** gives artifacts, creatures and lands only (Geist of the Archives, Burning Prophet, Dragon's Rage Channeler, Artificer's Assistant, Essence Anchor).",
+        "The enchantment gifts (Think Tank, Mystic Redaction, Case of the Shifting Visage) need **Donate**, **Harmless Offering**, **Coveted Falcon** or **Rules of Acquisition**. **Role Reversal** moves one only if an opponent controls an enchantment to swap for. **Puca's Mischief** works only at your own upkeep and needs an opponent's nonland permanent of equal or lesser mana value (3 or less for these).",
+        "Upkeep gifts first: they trigger once on each of their holder's turns whatever the holder does. Spread them across opponents. **Burning Prophet**, **Dragon's Rage Channeler** and **Artificer's Assistant** trigger only when their holder casts the right spell (noncreature, noncreature, historic), so give them to whoever casts the most of those.",
+        "Put **Curiosity**, **Ophidian Eye** or pair **Tandem Lookout** before the gifts start firing: each Spoilers hit on an opponent draws a card. Tandem Lookout's draw is not optional.",
+        "Amplifiers last. **Roaming Throne** naming Time Lord and **Wizard's Staff** (equip {3}) each make Spoilers trigger one additional time. **Gratuitous Violence** and **Uncivil Unrest** each double River Song's damage; together they multiply it by four.",
+        "**Spark Double** and **Sakashima** need River Song on the battlefield to copy. Neither copies her counters: Spark Double enters with one, Sakashima with none. If Sakashima leaves, the legend rule applies again.",
+        "**Coveted Falcon**: cast it face down for {3}, then turn it up for {1}{U} to give one opponent any number of your permanents and draw a card for each.",
+        "**Ingenious Mastery** for {2}{U}: you choose which opponent makes the Treasures and scries 2. Scry 2 is one Spoilers trigger."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "**Slip Out the Back** and a counterspell for the removal aimed at River Song. Her counters are the game: if she dies or is bounced they are gone.",
+        "**Chandra's Ignition** until River Song's power, times any doubler, ends or cripples the table. It deals her power to each other creature, yours included: expect to lose Roaming Throne, Bazaar Trader, Tandem Lookout, the mana creatures and creature gifts.",
+        "**Field of Ruin** until River Song is out: each opponent searches, so it is one trigger per opponent. You search too and shuffle, which undoes any card you scried to the bottom.",
+        "**Demolition Field**: your own search is optional. Skip it when you have set up the bottom of your library.",
+        "**Palantír of Orthanc** is yours: keep it. Given away, its holder aims it at an opponent of theirs, which can be you."
+      ]
+    },
+    {
+      "title": "What to play around",
+      "items": [
+        "Optional searches (Demolition Field, Ghost Quarter, Volatile Fault, Price of Freedom) only trigger Spoilers if the opponent chooses to search. Expect a no once River Song is big. **Field of Ruin** and **Magmatic Hellkite** give no choice.",
+        "Anything that shuffles your library undoes cards you scried to the bottom. Chaos Warp on your own permanent and Field of Ruin both shuffle you.",
+        "Cards left on top by scry or surveil are not your next draws. Scry to the bottom to choose a draw.",
+        "A gift is a real card for the opponent: Geist of the Archives is a 0/4 blocker; Dragon's Rage Channeler can become a 3/3 flyer; Essence Anchor lets its holder tap it for a 2/2 Zombie on their turn if a card left their graveyard; Case of the Shifting Visage copies its holder's nonlegendary creature spells once they have fifteen cards in the graveyard. **Mystic Redaction** under an opponent mills each of that player's opponents, you included, when they discard.",
+        "**Wave Goodbye** returns River Song too if she has no +1/+1 counter yet, and returns your other creatures without counters."
+      ]
+    },
+    {
+      "title": "Protection: what each card does not stop",
+      "items": [
+        "**Phasing** (Slip Out the Back, Ripples of Potential, U.S.S. Defiant, Talon Gates of Madara): River Song survives destroy, exile, -X/-X, sacrifice and damage wipes and keeps her counters and attachments. It does not stop anything while she is away: Spoilers cannot trigger until she phases in at your next untap step.",
+        "**Ripples of Potential** only phases out permanents that got a counter from its proliferate, so River Song needs a counter already.",
+        "**Talon Gates of Madara**: {4} puts it onto the battlefield from your hand at any time, and its enters trigger phases out one creature.",
+        "**Counterspell** stops any wipe or removal spell. **Negate** and **An Offer You Can't Refuse** stop noncreature spells only, and none of the three stops an ability.",
+        "**Swiftfoot Boots** (hexproof) stops targeted removal. **Winged Boots** (ward {4}), **Brotherhood Regalia** (ward {2}) and **K-9, Mark I** (ward {1}) only tax it. K-9's ward is off while K-9 is tapped, so using its can't-be-blocked ability drops it. None of the four does anything against a wipe.",
+        "**Otawara, Soaring City** returns River Song to your hand in response to a wipe, so the recast pays no commander tax, but her counters are lost."
+      ]
+    },
+    {
+      "title": "Bracket 2 notes for the table",
+      "items": [
+        "No Game Changers, no tutors, no extra turns. No infinite combo found by reading the cards (Roaming Throne with Wizard's Staff, the clones with the doublers); not checked against Commander Spellbook.",
+        "The deck has six single-target land-destruction effects: Field of Ruin, Demolition Field, Volatile Fault and Magmatic Hellkite hit nonbasic lands only; Ghost Quarter and Price of Freedom can hit any land. The owner gets a basic in return, by choice on four of the six, tapped from Price of Freedom and tapped with a stun counter from Magmatic Hellkite. No land recursion is included, on purpose."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build (read only the deck file)",
+    "struck": [
+      "Plan C rejection: 'a poison kill would land under the Bracket 2 floor of turn 8'",
+      "History: 'Interaction drops by one because two sweepers (Chandra's Ignition, and the finishers Soul's Fire and Crackle with Power as removal) sit in the Plan pool'",
+      "Considered, Kozilek's Command: 'it costs {C}{C} and the deck has too few colorless sources'"
+    ],
+    "corrected": [
+      "Win plan: 'Each opponent's upkeep adds a counter' now reads 'each upkeep of an opponent who holds an upkeep gift'",
+      "Win backup: 'recast her and the triggers resume at once' now states the 2/2 with no counters, the tax, and the next gift-holder's upkeep",
+      "Win backup: 'a second River Song carries her own counters' now says the clones need her in play and copy no counters",
+      "Spark Double note: 'one extra counter' now 'enters with one +1/+1 counter and does not copy hers'",
+      "Win backup: Crackle with Power now carries its cost ({X}{X}{X}{R}{R}, 8 mana for 10 to each of two targets)",
+      "Chandra's Ignition: 'kills your own other creatures' now 'deals her power to each other creature', naming the creatures the deck expects to lose",
+      "The Emperor of Palamecia: its mana casts noncreature spells only",
+      "Palantír of Orthanc: life loss, not damage; it can be aimed at you once given away; scry 2 is one trigger",
+      "Puca's Mischief: at your own upkeep only",
+      "Synergy point 4: optional searches were filed under 'mandatory'",
+      "Engine role 'Direct forcers': only three of eight force the event; role split into forced and optional",
+      "Bracket note: Ghost Quarter and Price of Freedom can hit basic lands; the replacement basic is optional on four of six and tapped on two",
+      "Field Orders: Role Reversal and Puca's Mischief need a matching opponent permanent to move an enchantment gift",
+      "Preordain note: it draws one card, the bottom-most",
+      "Essence Anchor: its holder also gets the Zombie ability",
+      "Hired Giant: any land, untapped",
+      "Field Orders: ward taxes, only hexproof stops; K-9's ward is off while it is tapped",
+      "Considered, Uncivil Unrest: the gap to Gratuitous Violence is small because Spoilers adds the counter before the damage",
+      "Considered, Case of the Shifting Visage: nonlegendary creature spells only, and solving needs fifteen cards in the graveyard"
+    ],
+    "repicked": [
+      {
+        "claim": "Plan C rejection: 'a poison kill would land under the Bracket 2 floor of turn 8'",
+        "decision": "no card",
+        "reason": "Sentence removed; the rejection stands on 'it ignores Spoilers'. Disagreement noted: Drill 4 of the Standing Orders does give Bracket 2 a floor of turn 8, but when a poison build would kill was never shown."
+      },
+      {
+        "claim": "History: 'Interaction drops by one because two sweepers ...'",
+        "decision": "no card",
+        "reason": "History entry corrected in place: Chandra's Ignition is the one sweeper, Soul's Fire is removal. All three cards keep their slots for their own reasons."
+      },
+      {
+        "claim": "Considered, Kozilek's Command: 'it costs {C}{C} and the deck has too few colorless sources'",
+        "card": "Kozilek's Command",
+        "decision": "kept",
+        "reason": "Re-judged and still cut, with the count: nine colorless sources, four of them lands sacrificed to do their job, and the forced scry gives that opponent a card for a single trigger."
+      },
+      {
+        "claim": "Win plan: 'Each opponent's upkeep adds a counter'",
+        "decision": "no card",
+        "reason": "Text fixed. It showed the cast-trigger gifts are less reliable, so the slot freed by Hired Giant went to a fifth upkeep gift."
+      },
+      {
+        "claim": "Win backup: 'recast her and the triggers resume at once'",
+        "card": "River Song",
+        "decision": "no card",
+        "reason": "Text fixed; the commander is not a slot."
+      },
+      {
+        "claim": "Win backup: 'a second River Song carries her own counters'",
+        "card": "Sakashima of a Thousand Faces",
+        "decision": "kept",
+        "reason": "New reason: an amplifier while River Song is in play (a second Spoilers trigger on every event) and insurance if the first is removed afterwards; not a recovery card once she is gone."
+      },
+      {
+        "claim": "Spark Double note: 'one extra counter'",
+        "card": "Spark Double",
+        "decision": "kept",
+        "reason": "Same new reason as Sakashima; it also enters with a counter, so the deck's own Wave Goodbye leaves it in play."
+      },
+      {
+        "claim": "Win backup: Crackle with Power",
+        "card": "Crackle with Power",
+        "decision": "kept",
+        "reason": "Finisher query re-run: Gravitic Punch needs River Song in play, Comet Storm deals 4 to three targets at 8 mana against Crackle's 10 to two. It stays as the one finisher that needs no creature, with its cost stated."
+      },
+      {
+        "claim": "Chandra's Ignition: 'kills your own other creatures'",
+        "card": "Chandra's Ignition",
+        "decision": "kept",
+        "reason": "Reason unchanged (River Song's power to each opponent and each other creature). Because it removes the deck's creature amplifiers, Twinflame Tyrant was swapped for Uncivil Unrest."
+      },
+      {
+        "claim": "Chandra's Ignition and Wave Goodbye remove Twinflame Tyrant (weak fit)",
+        "card": "Twinflame Tyrant",
+        "decision": "swapped",
+        "reason": "Out for Uncivil Unrest: an enchantment the deck's sweepers leave alone, doubling River Song's damage whenever she has a counter, with riot for a recast."
+      },
+      {
+        "claim": "The Emperor of Palamecia: its mana casts noncreature spells only",
+        "card": "The Emperor of Palamecia",
+        "decision": "swapped",
+        "reason": "Out for Manakin. The Emperor cannot cast River Song or any creature in the Plan pool, or pay equip and ability costs."
+      },
+      {
+        "claim": "Palantír of Orthanc: life loss, not damage; can be aimed at you",
+        "card": "Palantír of Orthanc",
+        "decision": "kept",
+        "reason": "Kept in Card advantage for its own-turn use only: end-step scry 2 sets two draws with Meet in Reverse, plus a card or life loss. The Gift label is removed and the Field Orders say to keep it."
+      },
+      {
+        "claim": "Puca's Mischief: at your own upkeep only",
+        "card": "Puca's Mischief",
+        "decision": "kept",
+        "reason": "Still a repeatable donor that takes a permanent back each of your turns; the gifts cost 1 to 3, so it trades for opponents' cheap rocks and enchantments."
+      },
+      {
+        "claim": "Synergy point 4: optional searches were filed under 'mandatory'",
+        "decision": "no card",
+        "reason": "Text fixed: the synergy point now lists forced and optional searches separately. No card's slot rested on the wording."
+      },
+      {
+        "claim": "Engine role 'Direct forcers'",
+        "card": "Hired Giant",
+        "decision": "swapped",
+        "reason": "Out for Case of the Shifting Visage. The four optional-search cards that remain are three utility lands and Price of Freedom, kept as removal with a possible trigger and now labelled that way."
+      },
+      {
+        "claim": "Bracket note: Ghost Quarter and Price of Freedom can hit basic lands; the replacement basic is optional on four of six and tapped on two",
+        "decision": "no card",
+        "reason": "Text fixed; the six cards keep their slots as removal."
+      },
+      {
+        "claim": "Field Orders: Role Reversal and Puca's Mischief conditions",
+        "card": "Role Reversal",
+        "decision": "kept",
+        "reason": "Kept as a donor that also takes the opponent's permanent: it moves any gift whose type the opponent also controls, and creature and artifact gifts nearly always qualify."
+      },
+      {
+        "claim": "Preordain note",
+        "card": "Preordain",
+        "decision": "kept",
+        "reason": "One mana to choose this draw and the next from two cards."
+      },
+      {
+        "claim": "Essence Anchor: its holder also gets the Zombie ability",
+        "card": "Essence Anchor",
+        "decision": "kept",
+        "reason": "Still an upkeep gift Bazaar Trader can give; the Zombie ability needs a card to leave its holder's graveyard that turn, a cost worth a trigger every turn."
+      },
+      {
+        "claim": "Hired Giant: any land, untapped",
+        "card": "Hired Giant",
+        "decision": "swapped",
+        "reason": "Out for Case of the Shifting Visage (see the forcers entry)."
+      },
+      {
+        "claim": "Field Orders: ward taxes, only hexproof stops",
+        "card": "Winged Boots",
+        "decision": "kept",
+        "reason": "Kept in Interaction as protection: ward {4} is the largest tax among the options searched and equip is {1}; flying is a bonus, not the reason."
+      },
+      {
+        "claim": "Considered, Uncivil Unrest",
+        "card": "Uncivil Unrest",
+        "decision": "swapped",
+        "reason": "The audit showed the cut reason was thin; it is now in the deck in Twinflame Tyrant's slot."
+      },
+      {
+        "claim": "Considered, Case of the Shifting Visage",
+        "card": "Case of the Shifting Visage",
+        "decision": "swapped",
+        "reason": "The cut reason overstated the risk (fifteen cards in the graveyard, nonlegendary creatures only); it is now in the deck in Hired Giant's slot."
+      },
+      {
+        "claim": "Commander's Sphere passes the rock rule only on the letter (profile)",
+        "card": "Commander's Sphere",
+        "decision": "swapped",
+        "reason": "Out for Alloy Myr: the profile prefers a creature and the Myr gives the same any-color mana at the same cost."
+      }
+    ],
+    "notes": "Auditor's report: audit.md. Three claims struck, nineteen corrected, none of them a card's whole reason. Four swaps: The Emperor of Palamecia to Manakin, Commander's Sphere to Alloy Myr, Hired Giant to Case of the Shifting Visage, Twinflame Tyrant to Uncivil Unrest. Weak fits kept, with reasons in notes.md: Wan Shi Tong, Wrong Turn, Role Reversal, Roaming Throne, the three cast-trigger gifts, Crackle with Power, Mind Stone. Two-card infinites were read from card text only; Commander Spellbook was not checked (no web access).",
+    "profile": [
+      "Mana rocks: met. Two rocks. Sonic Screwdriver feeds the win (can't be blocked) and scries. Mind Stone draws once, which the auditor called marginal; it stays as the 2-mana accelerant and the player should hear it is the thinnest pick.",
+      "Target win turn 7-8: met as a target only. Turn 8 (untested); the auditor's arithmetic reaches it on a near-ideal draw with no interaction. Expect later.",
+      "Tutors: met. None in the deck; the only searches are opponents' land searches.",
+      "Mana profile, consistency: met with notes. No land always enters tapped; five are conditional. No fetchlands, a departure from the profile's usual lands, because shuffling undoes scry-to-bottom. Four colorless lands are sacrificed to do their job. 48% of opening hands have fewer than three lands.",
+      "Export format, archidekt: met. deck_export run in archidekt format on 2026-12-07 and saved as river-song.archidekt.txt.",
+      "Claims audit: met. Fresh-agent audit recorded here; report in audit.md."
+    ]
+  }
+}

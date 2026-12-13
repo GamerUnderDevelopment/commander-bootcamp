@@ -1,0 +1,5 @@
+{
+  "bracket": 2,
+  "structure": { "Lands": 38, "Mana advantage": 10, "Card advantage": 10, "Interaction": 15, "Plan": 26 },
+  "requirements": ["Target win turn 7-8"]
+}

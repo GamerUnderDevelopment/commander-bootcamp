@@ -1,0 +1,526 @@
+{
+  "name": "River Song (run 1)",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 9,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 28
+  },
+  "cards": [
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Silver Myr",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Iron Myr",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Palladium Myr",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Goblin Electromancer",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Storm-Kiln Artist",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Big Score",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "note": "The one rock: cashes in for a card (profile: ramp that draws)"
+    },
+    {
+      "name": "Brainstorm",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Preordain",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Opt",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Flow State",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Glimpse the Cosmos",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Accumulate Wisdom",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Fact or Fiction",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Mulldrifter",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Thrill of Possibility",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Treasure Cruise",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Spell Crumple",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Negate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Lightning Bolt",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Fiery Confluence",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Blasphemous Act",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Into the Roil",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Vandalblast",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Prismari Command",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Junktroller",
+      "slot": "Plan"
+    },
+    {
+      "name": "Tomb Trawler",
+      "slot": "Plan"
+    },
+    {
+      "name": "Barkform Harvester",
+      "slot": "Plan"
+    },
+    {
+      "name": "Cybernetic Specialist",
+      "slot": "Plan"
+    },
+    {
+      "name": "Transplant Theorist",
+      "slot": "Plan"
+    },
+    {
+      "name": "Conjurer's Bauble",
+      "slot": "Plan"
+    },
+    {
+      "name": "Reito Lantern",
+      "slot": "Plan"
+    },
+    {
+      "name": "Keeper of the Cadence",
+      "slot": "Plan"
+    },
+    {
+      "name": "Hoverstone Pilgrim",
+      "slot": "Plan"
+    },
+    {
+      "name": "Dutiful Knowledge Seeker",
+      "slot": "Plan"
+    },
+    {
+      "name": "Bonfire of the Damned",
+      "slot": "Plan"
+    },
+    {
+      "name": "Thunderous Wrath",
+      "slot": "Plan"
+    },
+    {
+      "name": "Reforge the Soul",
+      "slot": "Plan"
+    },
+    {
+      "name": "Crackle with Power",
+      "slot": "Plan"
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Plan"
+    },
+    {
+      "name": "Jaya's Immolating Inferno",
+      "slot": "Plan"
+    },
+    {
+      "name": "Torbran, Thane of Red Fell",
+      "slot": "Plan"
+    },
+    {
+      "name": "Fiery Emancipation",
+      "slot": "Plan"
+    },
+    {
+      "name": "Guttersnipe",
+      "slot": "Plan"
+    },
+    {
+      "name": "Vivi Ornitier",
+      "slot": "Plan"
+    },
+    {
+      "name": "Electro, Assaulting Battery",
+      "slot": "Plan"
+    },
+    {
+      "name": "Prophetic Titan",
+      "slot": "Plan"
+    },
+    {
+      "name": "Psychosis Crawler",
+      "slot": "Plan"
+    },
+    {
+      "name": "Niv-Mizzet, Parun",
+      "slot": "Plan"
+    },
+    {
+      "name": "The Locust God",
+      "slot": "Plan"
+    },
+    {
+      "name": "Archmage of Runes",
+      "slot": "Plan"
+    },
+    {
+      "name": "Third Path Iconoclast",
+      "slot": "Plan"
+    },
+    {
+      "name": "Mizzix's Mastery",
+      "slot": "Plan"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands"
+    },
+    {
+      "name": "Frostboil Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Thundering Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Castle Vantress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "slot": "Lands"
+    },
+    {
+      "name": "Ghost Quarter",
+      "slot": "Lands"
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands"
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 11
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 10
+    }
+  ],
+  "description": "Izzet bottom-deck recursion: River draws from the bottom, so recyclers put the best spell back for next turn; miracles and X burn finish.",
+  "winPlan": {
+    "primary": "Recycle a finisher to the bottom with Junktroller, Tomb Trawler or Reito Lantern and draw it again. Bonfire of the Damned and Thunderous Wrath miracle when drawn first in a turn; Crackle with Power, Comet Storm and Jaya's Immolating Inferno are X finishers; Torbran and Fiery Emancipation boost each red source to 3x+2 (the damaged player chooses the order).",
+    "turn": 8,
+    "backup": "Burn spells and noncreature recyclers survive a wipe; recast River and rebuild.",
+    "pieces": [
+      "River Song",
+      "Reito Lantern",
+      "Crackle with Power",
+      "Bonfire of the Damned",
+      "Torbran, Thane of Red Fell"
+    ],
+    "afterWipe": "Blasphemous Act kills River and the creature recyclers. Reito Lantern, Conjurer's Bauble and the burn spells survive; recast River (3 plus commander tax) and rebuild. Honestly a rebuild, not a win."
+  },
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "Default template adjusted for a 3-mana commander with a curve near 3: lands 38 to 37 and mana 10 to 9; the 2 freed slots go to the plan pool (26 to 28) for more recyclers."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "Default template adjusted for a 3-mana commander with a curve near 3: lands 38 to 37 and mana 10 to 9; the 2 freed slots plus 1 go to the plan pool (26 to 28) for more recyclers."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Run 1 draft",
+      "why": "Built by a parallel run of the reference session; device steps finished from the main session after a permission prompt went unanswered.",
+      "in": [],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Claims audit: notes fixed, no swaps",
+      "why": "Fresh audit found no card that loses its reason. Fixed: Ghost Quarter does not make you search; Field of Ruin is the one forced Spoilers trigger; Torbran with Fiery Emancipation is 3x+2 (the damaged player orders them); structure note arithmetic; added 'recycle last'.",
+      "in": [],
+      "out": []
+    }
+  ],
+  "maybeboard": [],
+  "pool": [
+    {
+      "label": "Spoilers: opponents scry or surveil",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"each player scries\" or o:\"each opponent scries\" or o:\"each player surveils\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spoilers: opponents search their library",
+      "query": "id<=ur f:commander -is:gamechanger o:\"its controller may search\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Meet in Reverse: put cards on the bottom of your library",
+      "query": "id<=ur f:commander -is:gamechanger o:\"on the bottom of its owner's library\" o:\"graveyard\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Miracles",
+      "query": "id<=ur f:commander -is:gamechanger keyword:miracle",
+      "slot": "Plan"
+    },
+    {
+      "label": "Ramp that isn't a plain rock",
+      "query": "id<=ur f:commander -is:gamechanger (otag:ramp or otag:mana-dork) -(t:artifact -t:creature)",
+      "slot": "Mana advantage"
+    }
+  ],
+  "engine": {
+    "name": "Bottom-deck recursion: River draws from the bottom of your library, so anything you put on the bottom is your next draw. Recycling the best spell each turn acts like on-demand Regrowth. The Spoilers damage trigger is a side payoff (only opponents' own scry, surveil or search fire it).",
+    "roles": [
+      {
+        "role": "Recyclers (put cards on the bottom)",
+        "cards": [
+          "Junktroller",
+          "Tomb Trawler",
+          "Reito Lantern",
+          "Conjurer's Bauble",
+          "Barkform Harvester",
+          "Keeper of the Cadence",
+          "Hoverstone Pilgrim",
+          "Cybernetic Specialist",
+          "Transplant Theorist",
+          "Dutiful Knowledge Seeker"
+        ]
+      },
+      {
+        "role": "Miracles (cheap when drawn first)",
+        "cards": [
+          "Bonfire of the Damned",
+          "Thunderous Wrath",
+          "Reforge the Soul"
+        ]
+      },
+      {
+        "role": "Finishers and multipliers",
+        "cards": [
+          "Crackle with Power",
+          "Comet Storm",
+          "Jaya's Immolating Inferno",
+          "Torbran, Thane of Red Fell",
+          "Fiery Emancipation"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands",
+      "why": "Fetchlands shuffle your library and wipe out the bottom card you set up."
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands",
+      "why": "Same shuffle problem."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "How River works",
+      "items": [
+        "River draws every card from the bottom of your library while she's on the battlefield, including draws from other effects.",
+        "Put the spell you want next on the bottom (Reito Lantern, Junktroller, Tomb Trawler); it's your next draw. Conjurer's Bauble puts a card on the bottom and draws it at once: an instant Regrowth.",
+        "Spoilers fires when an opponent scries, surveils or searches their own library. Field of Ruin makes each opponent search (mandatory); Ghost Quarter only offers the search."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Recycle last. Preordain, Opt, Flow State, Glimpse the Cosmos, Accumulate Wisdom, Prophetic Titan, Castle Vantress and Spell Crumple all put cards on your bottom, under the card you set up.",
+        "Field of Ruin makes you search and shuffle too: use it before you've set up a card on the bottom. Ghost Quarter on an opponent's land doesn't make you search.",
+        "Miracles (Bonfire of the Damned, Thunderous Wrath) need to be the first card drawn that turn; Conjurer's Bauble on an opponent's turn can make that draw your first.",
+        "Torbran with Fiery Emancipation: the damaged player orders them, so expect 3x+2 per red source."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build; card_lookup for every card, rulings for River Song, Bonfire of the Damned and Fiery Emancipation",
+    "struck": [
+      "Ghost Quarter makes you search and shuffle (only the destroyed land's controller may search)"
+    ],
+    "corrected": [
+      "Field of Ruin is the deck's one mandatory Spoilers trigger, not only a hazard",
+      "Torbran and Fiery Emancipation: 3x+2 per red source, the damaged player orders them",
+      "Structure note arithmetic (26 to 28 is +2)",
+      "Added 'recycle last': card selection and Spell Crumple bury the set-up card"
+    ],
+    "repicked": [
+      {
+        "claim": "Ghost Quarter makes you search and shuffle (only the destroyed land's controller may search)",
+        "card": "Ghost Quarter",
+        "decision": "kept",
+        "reason": "Land removal that doesn't break your bottom setup when aimed at an opponent"
+      },
+      {
+        "claim": "Field of Ruin is the deck's one mandatory Spoilers trigger, not only a hazard",
+        "card": "Field of Ruin",
+        "decision": "kept",
+        "reason": "Guaranteed River trigger per opponent; use before setting up the bottom"
+      },
+      {
+        "claim": "Torbran and Fiery Emancipation: 3x+2 per red source, the damaged player orders them",
+        "card": "Fiery Emancipation",
+        "decision": "kept",
+        "reason": "Still triples every red source; the claim now states the real number"
+      },
+      {
+        "claim": "Structure note arithmetic (26 to 28 is +2)",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "Added 'recycle last': card selection and Spell Crumple bury the set-up card",
+        "decision": "no card",
+        "reason": "Sequencing note"
+      }
+    ],
+    "profile": [
+      "Mana rocks: met. Mind Stone is the one rock and cashes in for a card",
+      "Win turn 7-8: met. Turn 8 (untested)",
+      "Tutors: met. None",
+      "Mana profile consistency: met. Untapped duals; fetchlands left out on purpose because shuffles break the bottom setup",
+      "Export format archidekt: met"
+    ]
+  }
+}

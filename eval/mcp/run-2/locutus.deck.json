@@ -1,0 +1,1048 @@
+{
+  "name": "Locutus: The Collective",
+  "commander": [
+    "Locutus of Borg"
+  ],
+  "bracket": 2,
+  "description": "Exponential-spread artifact swarm. Small evasive artifact creatures hit, every hit makes a Borg that carries the same trigger, and the board doubles until it overruns the table.",
+  "structure": {
+    "Lands": 37,
+    "Mana": 9,
+    "Card Advantage": 8,
+    "Drones": 12,
+    "Evasion": 6,
+    "Multipliers": 7,
+    "Finishers": 4,
+    "Removal": 7,
+    "One-Sided Wipes": 2,
+    "Protection": 7
+  },
+  "winPlan": {
+    "primary": "Combat with a compounding artifact swarm: evasive 1/1 artifact creatures each make a Borg per hit under Locutus, token doublers and double strike multiply the hits, and One, Borg Evolved or Akroma's Will turns the swarm into lethal across the table.",
+    "turn": 8,
+    "backup": "Life loss that needs no combat damage: Bio-Asset Allocator drains 1 per attacking artifact creature even through blockers, Pactdoll Terror drains 1 per artifact that enters (every Borg token), and Throne of the God-Pharaoh drains for each tapped creature at your end step.",
+    "pieces": [
+      "Locutus of Borg",
+      "One, Borg Evolved",
+      "Akroma's Will",
+      "Primary Unimatrix Adjunct",
+      "Mondrak, Glory Dominus",
+      "Bio-Asset Allocator",
+      "Pactdoll Terror",
+      "Throne of the God-Pharaoh"
+    ],
+    "alternates": [
+      "Poison is not a plan here: only Skrelv's Hive and Mirrex make toxic Mites. Treat poison counters as incidental.",
+      "If the table is all fliers and wide boards, switch to the drain line: Bio-Asset Allocator plus Throne of the God-Pharaoh needs attacks, not hits."
+    ]
+  },
+  "cards": [
+    {
+      "name": "One, Borg Evolved",
+      "slot": "Finishers",
+      "note": "Team flying, double strike, menace, lifelink, ward 2: the closer"
+    },
+    {
+      "name": "Bio-Asset Allocator",
+      "slot": "Finishers",
+      "note": "Attack trigger drain: pays even when blocked"
+    },
+    {
+      "name": "Pactdoll Terror",
+      "slot": "Finishers",
+      "note": "Each artifact entering, Borg tokens included, drains each opponent 1"
+    },
+    {
+      "name": "Throne of the God-Pharaoh",
+      "slot": "Finishers",
+      "note": "End step drain equal to tapped creatures; no damage needed"
+    },
+    {
+      "name": "Mondrak, Glory Dominus",
+      "slot": "Multipliers",
+      "note": "Doubles all tokens"
+    },
+    {
+      "name": "Anointed Procession",
+      "slot": "Multipliers",
+      "note": "Doubles tokens; an enchantment, so it survives creature wipes"
+    },
+    {
+      "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+      "slot": "Multipliers",
+      "note": "Triples creature tokens; comes back as a land when it dies"
+    },
+    {
+      "name": "Delney, Streetwise Lookout",
+      "slot": "Multipliers",
+      "note": "Triggers of power-2-or-less creatures trigger twice; also evasion vs power 3+ blockers"
+    },
+    {
+      "name": "Primary Unimatrix Adjunct",
+      "slot": "Multipliers",
+      "note": "Double strike: two damage steps, two hit triggers"
+    },
+    {
+      "name": "Jurati, Cordial Queen",
+      "slot": "Multipliers",
+      "note": "One extra token copy per player hit per damage step"
+    },
+    {
+      "name": "Stridehangar Automaton",
+      "slot": "Multipliers",
+      "note": "Adds a flying Thopter to every artifact-token event"
+    },
+    {
+      "name": "Network Disruptor",
+      "slot": "Drones",
+      "note": "1 mana 1/1 flier; taps a blocker on entry"
+    },
+    {
+      "name": "Federation Probe",
+      "slot": "Drones",
+      "note": "1 mana 1/1 flier"
+    },
+    {
+      "name": "Silver Raven",
+      "slot": "Drones",
+      "note": "1 mana 1/1 flier, scry 1"
+    },
+    {
+      "name": "Swooping Lookout",
+      "slot": "Drones",
+      "note": "1 mana 1/2 flier with vigilance"
+    },
+    {
+      "name": "Hope of Ghirapur",
+      "slot": "Drones",
+      "note": "1 mana 1/1 flier; sacrifice to stop one player's noncreature spells"
+    },
+    {
+      "name": "Vault Skirge",
+      "slot": "Drones",
+      "note": "2 mana 1/1 flier with lifelink"
+    },
+    {
+      "name": "Malcator's Watcher",
+      "slot": "Drones",
+      "note": "2 mana 1/1 flier, replaces itself when it dies"
+    },
+    {
+      "name": "Assembly Specialist",
+      "slot": "Drones",
+      "note": "Two artifact bodies for 2"
+    },
+    {
+      "name": "Antagonist Incorporator",
+      "slot": "Drones",
+      "note": "Second copy of the commander's trigger for {1} per hit"
+    },
+    {
+      "name": "Sai, Master Thopterist",
+      "slot": "Drones",
+      "note": "Flying Thopter for every artifact spell"
+    },
+    {
+      "name": "Skrelv's Hive",
+      "slot": "Drones",
+      "note": "A free artifact creature every upkeep; enchantment, survives creature wipes"
+    },
+    {
+      "name": "Conquest Mission",
+      "slot": "Drones",
+      "note": "A Borg for every nontoken artifact that enters; enchantment"
+    },
+    {
+      "name": "Tetsuko Umezawa, Fugitive",
+      "slot": "Evasion",
+      "note": "1/1 Borgs can't be blocked"
+    },
+    {
+      "name": "Extraction Integrant",
+      "slot": "Evasion",
+      "note": "Team menace, shrinks blockers"
+    },
+    {
+      "name": "Skorpekh Lord",
+      "slot": "Evasion",
+      "note": "Team menace and +1/+0; unearth"
+    },
+    {
+      "name": "Borg Scout Sphere",
+      "slot": "Evasion",
+      "note": "Draws on entry; team flying once stationed to 6"
+    },
+    {
+      "name": "On the Shoulders of Giants",
+      "slot": "Evasion",
+      "note": "Historic creatures fly: every artifact creature"
+    },
+    {
+      "name": "Urza, Chief Artificer",
+      "slot": "Evasion",
+      "note": "Team menace, a growing Construct each end step, affinity"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana"
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana"
+    },
+    {
+      "name": "Talisman of Progress",
+      "slot": "Mana"
+    },
+    {
+      "name": "Talisman of Hierarchy",
+      "slot": "Mana"
+    },
+    {
+      "name": "Talisman of Dominance",
+      "slot": "Mana"
+    },
+    {
+      "name": "Fellwar Stone",
+      "slot": "Mana"
+    },
+    {
+      "name": "Etherium Sculptor",
+      "slot": "Mana",
+      "note": "Reducer that is an artifact creature"
+    },
+    {
+      "name": "Voyager Quickwelder",
+      "slot": "Mana",
+      "note": "Reducer that is an artifact creature"
+    },
+    {
+      "name": "Steelswarm Operator",
+      "slot": "Mana",
+      "note": "Flying artifact creature that taps for U toward artifact spells"
+    },
+    {
+      "name": "Co-Option Adjutant",
+      "slot": "Card Advantage",
+      "note": "Each artifact creature draws on hit"
+    },
+    {
+      "name": "Thopter Spy Network",
+      "slot": "Card Advantage",
+      "note": "Thopter each upkeep; draw once per player hit per damage step"
+    },
+    {
+      "name": "Reconnaissance Mission",
+      "slot": "Card Advantage",
+      "note": "May draw per creature that hits; cycles when dead"
+    },
+    {
+      "name": "Curiosity Crafter",
+      "slot": "Card Advantage",
+      "note": "Draw per creature token that hits; no max hand size"
+    },
+    {
+      "name": "Idol of Oblivion",
+      "slot": "Card Advantage",
+      "note": "Tap to draw on any turn you made a token"
+    },
+    {
+      "name": "Collective Override",
+      "slot": "Card Advantage",
+      "note": "With commander out: a Borg and a card per attacking creature"
+    },
+    {
+      "name": "Baleful Strix",
+      "slot": "Card Advantage",
+      "note": "Flying artifact carrier that draws on entry"
+    },
+    {
+      "name": "Losheel, Clockwork Scholar",
+      "slot": "Card Advantage",
+      "note": "Attacking artifact creatures take no combat damage; draw when artifact creatures enter"
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Removal"
+    },
+    {
+      "name": "Dispatch",
+      "slot": "Removal",
+      "note": "1 mana exile with three artifacts"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Removal"
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Removal"
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Removal"
+    },
+    {
+      "name": "Void Rend",
+      "slot": "Removal",
+      "note": "Can't be countered"
+    },
+    {
+      "name": "Deliver from Chaos",
+      "slot": "Removal",
+      "note": "Exile plus Borgs equal to mana value"
+    },
+    {
+      "name": "Their Name Is Death",
+      "slot": "One-Sided Wipes",
+      "note": "Destroys nonartifact creatures only"
+    },
+    {
+      "name": "Battle of Wolf 359",
+      "slot": "One-Sided Wipes",
+      "note": "-X/-X to nonartifact creatures, X = your artifact creatures"
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Protection",
+      "note": "Phasing: answers every wipe type; convoke"
+    },
+    {
+      "name": "Guardian of Faith",
+      "slot": "Protection",
+      "note": "Phasing for any number of other creatures, flash"
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Protection",
+      "note": "Phases out itself and one creature, flash, 2 mana"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Protection",
+      "note": "Indestructible, free with commander: destroy and damage only"
+    },
+    {
+      "name": "Akroma's Will",
+      "slot": "Protection",
+      "note": "Indestructible mode, or the finishing mode"
+    },
+    {
+      "name": "Dovin's Veto",
+      "slot": "Protection",
+      "note": "Counter: answers any wipe that is a noncreature spell"
+    },
+    {
+      "name": "Negate",
+      "slot": "Protection",
+      "note": "Counter: answers any wipe that is a noncreature spell"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Exotic Orchard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Arcane Sanctum",
+      "slot": "Lands"
+    },
+    {
+      "name": "Raffine's Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Caves of Koilos",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Adarkar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Morphic Pool",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sea of Clouds",
+      "slot": "Lands"
+    },
+    {
+      "name": "Vault of Champions",
+      "slot": "Lands"
+    },
+    {
+      "name": "Seachrome Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Concealed Courtyard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spire of Industry",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "note": "Bounce; can save Locutus from a wipe"
+    },
+    {
+      "name": "Urza's Saga",
+      "slot": "Lands",
+      "note": "Constructs, then TUTORS a 0-1 mana artifact (Sol Ring, Hope of Ghirapur)"
+    },
+    {
+      "name": "Inventors' Fair",
+      "slot": "Lands",
+      "note": "TUTOR: any artifact"
+    },
+    {
+      "name": "Mirrex",
+      "slot": "Lands",
+      "note": "Makes artifact creature tokens"
+    },
+    {
+      "name": "Darksteel Citadel",
+      "slot": "Lands",
+      "note": "Artifact land for metalcraft and affinity"
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "note": "Phases out one creature when it enters; can be put in from hand for {4} at instant speed"
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 5
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 3
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 3
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 6, 2026",
+      "title": "Lands",
+      "why": "37 lands. 20 multicolor sources mostly untapped, 6 utility lands that double as engine or protection cards, 11 basics weighted to white (Mondrak, Clever Concealment and Ojer Taq need WW).",
+      "in": [
+        "Command Tower",
+        "Exotic Orchard",
+        "Arcane Sanctum",
+        "Raffine's Tower",
+        "Watery Grave",
+        "Hallowed Fountain",
+        "Godless Shrine",
+        "Glacial Fortress",
+        "Isolated Chapel",
+        "Drowned Catacomb",
+        "Caves of Koilos",
+        "Underground River",
+        "Adarkar Wastes",
+        "Morphic Pool",
+        "Sea of Clouds",
+        "Vault of Champions",
+        "Seachrome Coast",
+        "Concealed Courtyard",
+        "Darkslick Shores",
+        "Spire of Industry",
+        "Otawara, Soaring City",
+        "Urza's Saga",
+        "Inventors' Fair",
+        "Mirrex",
+        "Darksteel Citadel",
+        "Talon Gates of Madara",
+        "Plains",
+        "Island",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Interaction and protection",
+      "why": "Removal at instant speed and cheap; two wipes that spare artifact creatures; protection chosen by wipe type: three phasing effects, two indestructible effects, two counterspells.",
+      "in": [
+        "Swords to Plowshares",
+        "Dispatch",
+        "Infernal Grasp",
+        "Anguished Unmaking",
+        "Generous Gift",
+        "Void Rend",
+        "Deliver from Chaos",
+        "Their Name Is Death",
+        "Battle of Wolf 359",
+        "Clever Concealment",
+        "Guardian of Faith",
+        "U.S.S. Defiant, Mirror Migrant",
+        "Flawless Maneuver",
+        "Akroma's Will",
+        "Dovin's Veto",
+        "Negate"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Mana and card advantage",
+      "why": "Mana: two-mana rocks for a turn-3 commander plus artifact cost reducers that are themselves artifact creatures. Card advantage: stacked draw on the same combat-damage trigger, plus draw that works without hits.",
+      "in": [
+        "Sol Ring",
+        "Arcane Signet",
+        "Talisman of Progress",
+        "Talisman of Hierarchy",
+        "Talisman of Dominance",
+        "Fellwar Stone",
+        "Etherium Sculptor",
+        "Voyager Quickwelder",
+        "Steelswarm Operator",
+        "Co-Option Adjutant",
+        "Thopter Spy Network",
+        "Reconnaissance Mission",
+        "Curiosity Crafter",
+        "Idol of Oblivion",
+        "Collective Override",
+        "Baleful Strix",
+        "Losheel, Clockwork Scholar"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Drones and evasion",
+      "why": "Engine roles: cheap carriers for turns 1-3 (nearly all with power 1+ and flying so they connect), then evasion for the whole class so tokens connect too.",
+      "in": [
+        "Network Disruptor",
+        "Federation Probe",
+        "Silver Raven",
+        "Swooping Lookout",
+        "Hope of Ghirapur",
+        "Vault Skirge",
+        "Malcator's Watcher",
+        "Assembly Specialist",
+        "Antagonist Incorporator",
+        "Sai, Master Thopterist",
+        "Skrelv's Hive",
+        "Conquest Mission",
+        "Tetsuko Umezawa, Fugitive",
+        "Extraction Integrant",
+        "Skorpekh Lord",
+        "Borg Scout Sphere",
+        "On the Shoulders of Giants",
+        "Urza, Chief Artificer"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Win pieces and multipliers",
+      "why": "Drill 6 order: win pieces first. Finishers end the game with or without combat damage; multipliers make each hit worth more Borgs.",
+      "in": [
+        "One, Borg Evolved",
+        "Bio-Asset Allocator",
+        "Pactdoll Terror",
+        "Throne of the God-Pharaoh",
+        "Mondrak, Glory Dominus",
+        "Anointed Procession",
+        "Ojer Taq, Deepest Foundation // Temple of Civilization",
+        "Delney, Streetwise Lookout",
+        "Primary Unimatrix Adjunct",
+        "Jurati, Cordial Queen",
+        "Stridehangar Automaton"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 6, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Combat with a compounding artifact swarm: evasive 1/1 artifact creatures each make a Borg per hit under Locutus, token doublers and double strike multiply the hits, and One, Borg Evolved or Akroma's Will turns the swarm into lethal across the table."
+    }
+  ],
+  "synergyPoints": [
+    "Locutus grants every artifact creature you control: 'Whenever this creature deals combat damage to a player, create a 1/1 colorless Borg artifact creature token.' The Borg tokens are artifact creatures, so they carry the same trigger: growth compounds.",
+    "The trigger needs damage, not size: a 1/1 that connects is worth exactly as much as a 5/5. So the deck runs many cheap evasive bodies instead of big ones (and skips 0-power carriers, which deal no damage).",
+    "Evasion for the whole class matters more than anthems: Tetsuko (power or toughness 1 or less can't be blocked), On the Shoulders of Giants (historic creatures fly), Extraction Integrant / Skorpekh Lord / Urza (menace), Borg Scout Sphere (flying at 6+).",
+    "Small bodies unlock Delney: abilities of creatures with power 2 or less trigger an additional time. That is why the deck plays no permanent +2 power anthems.",
+    "Stacked payoffs sit on the same hit: Co-Option Adjutant (draw), Antagonist Incorporator (pay 1, another Borg), Reconnaissance Mission and Curiosity Crafter (draw).",
+    "Multipliers: Mondrak and Anointed Procession double tokens, Ojer Taq triples creature tokens, Stridehangar adds a Thopter per token event, double strike (Primary Unimatrix Adjunct, One, Akroma's Will) gives two damage steps.",
+    "Reliability when hits fail: Bio-Asset Allocator (attack trigger drain), Pactdoll Terror (drain per artifact entering), Throne of the God-Pharaoh (drain per tapped creature), Thopter Spy Network and Skrelv's Hive (a body every upkeep).",
+    "Lifelink on Locutus, Vault Skirge and One keeps the life total healthy against the painlands, Talismans and Skrelv's Hive."
+  ],
+  "pool": [
+    {
+      "label": "Borg type and Borg-makers",
+      "query": "id<=wub f:commander -is:gamechanger (t:borg or o:borg)",
+      "slot": "Drones"
+    },
+    {
+      "label": "Payoffs on combat damage to a player (team-wide)",
+      "query": "id<=wub f:commander -is:gamechanger o:\"combat damage to a player\" (o:\"creatures you control\" or o:\"one or more\" or o:\"a creature you control\") -o:\"this creature deals combat damage to a player, \"",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Artifact-creature lords and granted abilities",
+      "query": "id<=wub f:commander -is:gamechanger (o:\"artifact creatures you control have\" or o:\"artifact creatures you control get\" or o:\"artifact creatures you control gain\" or o:\"artifact creatures you control can't be blocked\" or o:\"nonlegendary artifact creatures you control\") -t:borg",
+      "slot": "Evasion"
+    },
+    {
+      "label": "Tag probe: gives-flying (exemplar Cyberdrive Awakener, returned)",
+      "query": "!\"Cyberdrive Awakener\" otag:gives-flying",
+      "slot": "Evasion"
+    },
+    {
+      "label": "Team evasion by tag",
+      "query": "id<=wub f:commander -is:gamechanger (otag:gives-flying or otag:gives-menace or otag:gives-evasion) (o:\"creatures you control\" or o:\"each creature you control\") -o:\"target creature\"",
+      "slot": "Evasion"
+    },
+    {
+      "label": "Token doublers",
+      "query": "id<=wub f:commander -is:gamechanger (otag:token-doubler or o:\"twice that many of those tokens\" or o:\"those tokens plus\")",
+      "slot": "Multipliers"
+    },
+    {
+      "label": "Cheap artifact creature token makers",
+      "query": "id<=wub f:commander -is:gamechanger mv<=3 o:\"artifact creature token\" (o:create) -t:borg",
+      "slot": "Drones"
+    },
+    {
+      "label": "Cheap evasive artifact creatures",
+      "query": "id<=wub f:commander -is:gamechanger t:artifact t:creature mv<=2 (kw:flying or o:\"can't be blocked\" or kw:menace or kw:shadow or kw:skulk or kw:fear or kw:intimidate)",
+      "slot": "Drones"
+    },
+    {
+      "label": "Attack triggers (reliability step of the event chain)",
+      "query": "id<=wub f:commander -is:gamechanger ((otag:attack-trigger t:artifact) or o:\"whenever you attack\" or o:\"whenever one or more artifact creatures you control attack\" or o:\"whenever an artifact creature you control attacks\") (o:artifact or o:token or o:\"each opponent\") mv<=5",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Artifact cost reducers",
+      "query": "id<=wub f:commander -is:gamechanger (otag:cost-reducer-artifact OR o:\"artifact spells you cast cost\")",
+      "slot": "Mana"
+    },
+    {
+      "label": "Two-mana rocks",
+      "query": "id<=wub f:commander -is:gamechanger otag:mana-rock mv<=2",
+      "slot": "Mana"
+    },
+    {
+      "label": "Phasing",
+      "query": "id<=wub f:commander -is:gamechanger (otag:phasing or o:\"phase out\" or o:\"phases out\") (o:\"you control\") mv<=5",
+      "slot": "Protection"
+    },
+    {
+      "label": "Instant-speed indestructible and hexproof for the team",
+      "query": "id<=wub f:commander -is:gamechanger (t:instant or o:flash) (o:\"creatures you control gain indestructible\" or o:\"permanents you control gain\" or o:\"artifacts you control gain\" or o:\"artifacts you control have indestructible\" or o:\"artifacts you control gain indestructible\") mv<=4",
+      "slot": "Protection"
+    },
+    {
+      "label": "One-sided board wipes",
+      "query": "id<=wub f:commander -is:gamechanger otag:board-wipe (o:nonartifact or o:\"non-artifact\" or o:\"nontoken\" or o:\"your opponents control\" or o:\"you don't control\" or o:\"other creatures\")",
+      "slot": "One-Sided Wipes"
+    },
+    {
+      "label": "Cheap instant removal",
+      "query": "id<=wub f:commander -is:gamechanger otag:removal t:instant mv<=3 (o:\"target creature\" or o:\"target nonland permanent\" or o:\"target permanent\" or o:\"target artifact\" or o:\"target spell\")",
+      "slot": "Removal"
+    },
+    {
+      "label": "Counterspells",
+      "query": "id<=wub f:commander -is:gamechanger t:instant o:\"counter target\" mv<=3 (o:\"noncreature spell\" or o:\"counter target spell\")",
+      "slot": "Protection"
+    },
+    {
+      "label": "Artifact and token card draw",
+      "query": "id<=wub f:commander -is:gamechanger otag:card-advantage (o:\"artifact\" or o:\"token\") o:draw mv<=4 -t:land",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Finisher pass 1: team pump and double strike",
+      "query": "id<=wub f:commander -is:gamechanger (o:\"creatures you control get +\" or o:\"creatures you control gain double strike\" or o:\"artifact creatures you control get +\") (o:\"until end of turn\" or o:\"for each\") (t:instant or t:sorcery or o:flash or t:artifact) mv<=6",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Finisher pass 2: drain and scaling damage",
+      "query": "id<=wub f:commander -is:gamechanger (o:\"each opponent loses\" or o:\"damage to each opponent\" or o:\"gets +1/+1 for each\" or o:\"get +1/+1 for each\" or o:\"+X/+X\") (o:\"artifacts you control\" or o:\"artifact you control\" or o:\"creatures you control\" or o:\"attacking creature\") mv<=6 -t:land",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Utility lands",
+      "query": "id<=wub f:commander -is:gamechanger t:land (o:artifact or o:\"phase\" or o:\"can't be blocked\" or o:\"creature token\" or o:\"indestructible\") -o:\"enters tapped\"",
+      "slot": "Lands"
+    },
+    {
+      "label": "Multicolor land cycles",
+      "query": "id<=wub id>=2 f:commander -is:gamechanger t:land (is:shockland or is:fastland or is:painland or is:checkland or is:triland or is:tricycleland or is:filterland or is:bondland or is:canopyland or is:slowland)",
+      "slot": "Lands"
+    },
+    {
+      "label": "Any-color lands",
+      "query": "id<=wub f:commander -is:gamechanger t:land (o:\"commander's color identity\" or o:\"any color that a land an opponent controls could produce\" or o:\"any type that a land an opponent\")",
+      "slot": "Lands"
+    },
+    {
+      "label": "Commander name check",
+      "query": "locutus",
+      "slot": "Commander"
+    }
+  ],
+  "engine": {
+    "name": "Exponential spread",
+    "page": "engines/exponential-spread",
+    "roles": [
+      {
+        "role": "Cheap carriers",
+        "cards": [
+          "Network Disruptor",
+          "Federation Probe",
+          "Silver Raven",
+          "Swooping Lookout",
+          "Hope of Ghirapur",
+          "Vault Skirge",
+          "Malcator's Watcher",
+          "Assembly Specialist",
+          "Baleful Strix",
+          "Steelswarm Operator",
+          "Etherium Sculptor",
+          "Sai, Master Thopterist",
+          "Skrelv's Hive",
+          "Conquest Mission",
+          "Thopter Spy Network"
+        ]
+      },
+      {
+        "role": "Evasion for the class",
+        "cards": [
+          "Tetsuko Umezawa, Fugitive",
+          "On the Shoulders of Giants",
+          "Extraction Integrant",
+          "Skorpekh Lord",
+          "Urza, Chief Artificer",
+          "Borg Scout Sphere",
+          "Delney, Streetwise Lookout",
+          "One, Borg Evolved",
+          "Akroma's Will"
+        ]
+      },
+      {
+        "role": "Stacked payoffs on the same trigger",
+        "cards": [
+          "Antagonist Incorporator",
+          "Co-Option Adjutant",
+          "Reconnaissance Mission",
+          "Curiosity Crafter",
+          "Thopter Spy Network",
+          "Jurati, Cordial Queen"
+        ]
+      },
+      {
+        "role": "Multipliers",
+        "cards": [
+          "Mondrak, Glory Dominus",
+          "Anointed Procession",
+          "Ojer Taq, Deepest Foundation // Temple of Civilization",
+          "Stridehangar Automaton",
+          "Delney, Streetwise Lookout",
+          "Primary Unimatrix Adjunct",
+          "One, Borg Evolved",
+          "Akroma's Will"
+        ]
+      },
+      {
+        "role": "Reliability (value when hits fail)",
+        "cards": [
+          "Bio-Asset Allocator",
+          "Pactdoll Terror",
+          "Throne of the God-Pharaoh",
+          "Collective Override",
+          "Idol of Oblivion",
+          "Losheel, Clockwork Scholar"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Clever Concealment",
+          "Guardian of Faith",
+          "U.S.S. Defiant, Mirror Migrant",
+          "Talon Gates of Madara",
+          "Flawless Maneuver",
+          "Akroma's Will",
+          "Dovin's Veto",
+          "Negate",
+          "Otawara, Soaring City"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Locutus, the One Who Speaks",
+      "slot": "Commander",
+      "why": "The other card named Locutus. White-black only and an anthem, not an engine. Not used in the 99 either: its +1/+1 makes Borgs 2/2, which turns off Tetsuko."
+    },
+    {
+      "name": "Cybermen Squadron",
+      "slot": "Finishers",
+      "why": "Myriad on every nonlegendary artifact creature is the strongest single card the attack-trigger pass found, but it costs 7. Cut for curve; first card back in if games run long."
+    },
+    {
+      "name": "Sharding Sphinx",
+      "slot": "Multipliers",
+      "why": "A flying Thopter per hit, but 6 mana; Antagonist Incorporator does a similar job for 2."
+    },
+    {
+      "name": "Cyberdrive Awakener",
+      "slot": "Evasion",
+      "why": "Team flying at 6 mana; On the Shoulders of Giants does it for 3 and is not a creature."
+    },
+    {
+      "name": "Plated Onslaught",
+      "slot": "Finishers",
+      "why": "Cheap instant +2/+1, but it only adds damage; One and Akroma's Will add evasion and a second damage step too."
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Protection",
+      "why": "Phases attackers out at end of combat, which dodges sorcery-speed wipes, but it leaves no blockers and does not cover tokens made that combat."
+    },
+    {
+      "name": "Renewed Solidarity",
+      "slot": "Multipliers",
+      "why": "Copies tokens of one chosen type at end step; does nothing for the other token types. Stridehangar Automaton works on every artifact token."
+    },
+    {
+      "name": "Type-03 Borg Vessel",
+      "slot": "Mana",
+      "why": "Reducer on a 4-mana Spacecraft; the two-mana reducers are artifact creatures that also carry the trigger."
+    },
+    {
+      "name": "Class-4 Tactical Cube",
+      "slot": "Drones",
+      "why": "Two Borgs for 4, slow for a carrier; once stationed its +1/+1 makes Borgs 2/2, which turns off Tetsuko."
+    },
+    {
+      "name": "Teferi's Protection",
+      "slot": "Protection",
+      "why": "Game Changer: not allowed at Bracket 2."
+    },
+    {
+      "name": "Skullclamp",
+      "slot": "Card Advantage",
+      "why": "Looked up directly, not found by a query. It kills the bodies the engine wants alive; draw-on-hit keeps them."
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana",
+      "why": "0 power: deals no combat damage, so it never makes a Borg. Steelswarm Operator is a 1/1 flier that also makes mana."
+    },
+    {
+      "name": "Signal Pest",
+      "slot": "Drones",
+      "why": "0 power, so no hit trigger of its own."
+    },
+    {
+      "name": "Hive Mind Coprocessor",
+      "slot": "Card Advantage",
+      "why": "Draw on hit for 1 life each, at 5 mana; Co-Option Adjutant does it free at 4."
+    },
+    {
+      "name": "Bident of Thassa",
+      "slot": "Card Advantage",
+      "why": "Same draw text as Reconnaissance Mission for the same cost; Mission can cycle when it is the wrong card."
+    },
+    {
+      "name": "Tempered Steel",
+      "slot": "Multipliers",
+      "why": "+2/+2 makes Borgs 3/3: turns off both Tetsuko and Delney. The deck wins by number of hits, not size."
+    },
+    {
+      "name": "Exalted Sunborn",
+      "slot": "Multipliers",
+      "why": "Another doubler at 5 mana; the slot went to Delney, who doubles the trigger itself for 3."
+    },
+    {
+      "name": "Elspeth, Storm Slayer",
+      "slot": "Multipliers",
+      "why": "Doubler on a 5-mana planeswalker; Anointed Procession is cheaper."
+    },
+    {
+      "name": "Within Range",
+      "slot": "Finishers",
+      "why": "Each opponent loses life equal to creatures attacking them; Bio-Asset Allocator hits every opponent for every attacker and is an artifact creature."
+    },
+    {
+      "name": "Cyberman Patrol",
+      "slot": "Finishers",
+      "why": "Afflict 3 punishes blocks, but the deck would rather not be blocked at all."
+    },
+    {
+      "name": "Organic Extinction",
+      "slot": "One-Sided Wipes",
+      "why": "10 mana; improvise taps the artifacts that should be attacking."
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Removal",
+      "why": "Gives the opponent a land; Dispatch costs the same and has no drawback with three artifacts."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Protection",
+      "why": "UU is hard in a white-heavy three-colour base; Dovin's Veto and Negate cover wipes that are noncreature spells."
+    },
+    {
+      "name": "Emergency Regeneration",
+      "slot": "Protection",
+      "why": "Hexproof and indestructible for artifacts: covers destroy only, already covered by Flawless Maneuver and Akroma's Will."
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "why": "One creature unblockable for 4: the deck needs evasion for the class, not for one body."
+    },
+    {
+      "name": "Urza, Lord Protector",
+      "slot": "Mana",
+      "why": "Reducer, but not an artifact creature; the two artifact-creature reducers came first."
+    },
+    {
+      "name": "Chief Engineer",
+      "slot": "Mana",
+      "why": "Convoke for artifact spells taps the creatures that should be attacking."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening hand and turns 1-3",
+      "items": [
+        "Keep hands with 2-4 lands that can make **white plus one other colour** and at least one carrier or rock. Locutus needs W, U and B by turn 3-4.",
+        "Turn 1-2: a 1-mana flier or a rock. Turn 2 rock means **Locutus on turn 3**.",
+        "Etherium Sculptor or Voyager Quickwelder takes {1} off Locutus (he is an artifact spell): he costs {W}{U}{B}. A second reducer saves nothing more on him: there is no generic mana left.",
+        "Carriers with 1 power are the point. A creature that deals 0 damage makes no Borg."
+      ]
+    },
+    {
+      "title": "Sequencing with Locutus",
+      "items": [
+        "Cast Locutus **before combat**. Artifact creatures already on the battlefield have his ability at once, so they make Borgs that same attack. Locutus himself still can't attack the turn he arrives.",
+        "Borgs made by combat damage arrive after damage: they **do not attack in that combat**. Count next turn's attackers, not this turn's.",
+        "With double strike (Primary Unimatrix Adjunct, One, Akroma's Will first mode) each unblocked artifact creature hits in two damage steps and triggers twice. Borgs made in the first step are not attacking and add nothing in the second.",
+        "Antagonist Incorporator's extra Borg costs **{1} per trigger**. Leave mana open before attacking and decide how many to pay for.",
+        "Second main phase: new Borgs can be tapped to **station** Borg Scout Sphere (1 charge counter per power, sorcery speed). At 6 counters it is a creature and all artifact creatures fly.",
+        "Idol of Oblivion: tap it after combat on any turn you made a token."
+      ]
+    },
+    {
+      "title": "The size rule: stay small",
+      "items": [
+        "**Tetsuko**: creatures with power or toughness 1 or less can't be blocked. A 1/1 Borg qualifies; so does a 2/1 Borg under Skorpekh Lord (toughness 1).",
+        "**Delney**: abilities of creatures you control with power 2 or less trigger an additional time. A Borg's hit trigger from Locutus makes two Borgs. Locutus (3/3), Co-Option Adjutant (3/3) and Jurati (3/3) are too big to be doubled; their own hits trigger once.",
+        "Delney also doubles the granted draw (Co-Option Adjutant) and the granted drain (Bio-Asset Allocator) **for the small creatures that carry them**.",
+        "Delney checks power when the ability triggers (ruling 2024-02-02). Pumping a creature above 2 before damage loses the extra trigger."
+      ]
+    },
+    {
+      "title": "Token math: choose the order",
+      "items": [
+        "You control your own replacement effects, so you choose the order. **Add first, multiply after.**",
+        "Stridehangar Automaton first (+1 Thopter), then Mondrak or Anointed Procession (x2): N tokens become **2N + 2**. The other order gives 2N + 1.",
+        "Ojer Taq triples **creature** tokens only. Apply it last too: Stridehangar, then the doubler, then Ojer Taq.",
+        "Jurati and Thopter Spy Network trigger **once per player dealt damage, per damage step**, not once per creature. Spread attackers across all three opponents to get three triggers.",
+        "Reconnaissance Mission and Curiosity Crafter trigger once **per creature** that connects (Crafter: creature tokens only)."
+      ]
+    },
+    {
+      "title": "Closing the game (target turn 8)",
+      "items": [
+        "Main line: a board of evasive artifact creatures plus **One, Borg Evolved** (flying, double strike, menace, lifelink) or **Akroma's Will** with Locutus out (both modes: flying, vigilance, double strike, plus lifelink, indestructible, protection from each colour).",
+        "Backup when the table can block or fog: **Bio-Asset Allocator** (each attacking artifact creature drains each opponent 1, blocked or not), **Pactdoll Terror** (each artifact that enters, tokens included, drains each opponent 1) and **Throne of the God-Pharaoh** (end step: each opponent loses life equal to your tapped creatures).",
+        "Throne counts **tapped** creatures. Vigilance from One or Akroma's Will leaves attackers untapped: with Throne out, weigh which is worth more that turn.",
+        "Collective Override with Locutus out at declare-attackers: a Borg and a card for each attacking creature. Those Borgs are not attacking.",
+        "Bracket 2 floor is turn 8. If the deck is killing on turn 6 at your table, take out Delney or Ojer Taq first."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold **one phasing spell or one counterspell** from the moment the board is worth a wipe (about six artifact creatures).",
+        "Flawless Maneuver is free only while **you control a commander** (Locutus on the battlefield). Without him it costs {2}{W}.",
+        "Akroma's Will lets you choose both modes only while you control a commander.",
+        "Clever Concealment has convoke: untapped creatures pay for it, summoning-sick ones included. Creatures already tapped from attacking can't help, so after an all-out attack keep {2}{W}{W} or untapped tokens.",
+        "Hope of Ghirapur: after it deals combat damage to the player most likely to wipe, sacrifice it. That player can't cast noncreature spells until your next turn.",
+        "Don't dump the hand into a table holding wipes. Skrelv's Hive, Conquest Mission, Thopter Spy Network, Anointed Procession and On the Shoulders of Giants are enchantments: they rebuild after a creature wipe."
+      ]
+    },
+    {
+      "title": "Wipe types: what each protection card stops and does not stop",
+      "items": [
+        "**Clever Concealment** (phasing, any number of your nonland permanents): stops destroy, exile, -X/-X, sacrifice and damage. Does not stop: a counterspell on it. Cost: phased-out creatures can't block and are gone until your next turn.",
+        "**Guardian of Faith** (phasing, any number of *other creatures*): same coverage for creatures. Does not protect noncreature artifacts or enchantments, and Guardian itself stays behind.",
+        "**U.S.S. Defiant** (phasing): saves itself and **one** creature only. Pick the multiplier you can't replace (Mondrak, Delney), not the whole board.",
+        "**Talon Gates of Madara**: phases out one creature when it enters. Its {4} ability puts it onto the battlefield from your hand, and the card puts no sorcery-speed limit on that ability.",
+        "**Flawless Maneuver** and **Akroma's Will** (indestructible): stop destroy wipes and damage sweeps. They do **not** stop exile, -X/-X or sacrifice.",
+        "**Dovin's Veto** and **Negate**: stop any wipe that is a noncreature spell, whatever its type. They do not stop a wipe from a creature's enter trigger, an activated ability, or a spell that can't be countered.",
+        "**Otawara** (channel {3}{U}, {1} less per legendary creature you control): bounce Locutus in response to a wipe. Recasting him from hand pays no commander tax.",
+        "Ojer Taq returns as a land when it **dies**. Exile does not make it return.",
+        "Your own wipes are one-sided only for artifact creatures. **Their Name Is Death** and **Battle of Wolf 359** also hit your Sai, Tetsuko, Delney, Mondrak, Ojer Taq, Losheel, Curiosity Crafter, Guardian of Faith and Urza."
+      ]
+    },
+    {
+      "title": "Tell the table",
+      "items": [
+        "Tutors in the deck: **Urza's Saga** (chapter III finds an artifact with mana cost {0} or {1}: Sol Ring, Hope of Ghirapur, Throne is {2} so no) and **Inventors' Fair** (any artifact, needs three artifacts).",
+        "No Game Changers. No extra turns. No mass land destruction.",
+        "Skrelv's Hive and Mirrex make Mites with toxic 1. Say so when the first one connects; poison is incidental, not the plan."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-06",
+    "by": "Fresh subagent that had not seen the build; card_lookup and card_rulings only, no files",
+    "struck": [],
+    "notes": "42 claims checked, 42 hold, none struck. Wording notes from the auditor, not errors: (13) what matters is Stridehangar first; doubler and Ojer Taq can go in either order after it (6N+6 either way). (14) Jurati has no ruling of its own; the once-per-player-per-damage-step count rests on the Thopter Spy Network ruling and identical wording; Jurati needs an artifact token to target. (20) Throne also counts creatures tapped for station or convoke. (21) Collective Override counts every attacking creature, not only yours. (34) Ojer Taq returns tapped. (36) Urza's Saga searches, it does not target. Loop check on five suspicious pairs: none loops. Summoning-sick creatures paying station rests on the general rule (no tap symbol in the cost), not on a fetched ruling. Commander Spellbook was not consulted."
+  }
+}

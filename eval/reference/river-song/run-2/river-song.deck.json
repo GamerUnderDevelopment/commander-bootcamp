@@ -1,0 +1,777 @@
+{
+  "name": "River Song: Spoilers (run 2)",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "description": "Izzet commander-damage punisher. Opponents' own searches and scries grow River and hit them; draw triggers and equipment grow her further, and evasion lets her win on commander damage.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "cards": [
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "note": "Rock that cashes in for a card (profile: ramp that draws)"
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "note": "Fixing rock that sacrifices for a card (profile: ramp that draws)"
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana advantage",
+      "note": "Mana creature with flying; fixes both colors"
+    },
+    {
+      "name": "Solemn Simulacrum",
+      "slot": "Mana advantage",
+      "note": "A basic now, a card when it dies"
+    },
+    {
+      "name": "Burnished Hart",
+      "slot": "Mana advantage",
+      "note": "Two basics later; a body early"
+    },
+    {
+      "name": "Big Score",
+      "slot": "Mana advantage",
+      "note": "Discard one, draw two from the bottom, two Treasures"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Mana advantage",
+      "note": "Instant-speed Big Score"
+    },
+    {
+      "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+      "slot": "Mana advantage",
+      "note": "Goblin that makes Treasure on attack, then a loot, then Kiki"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "slot": "Mana advantage",
+      "note": "Menace; Treasure when your creatures connect; sacrifice Treasure to impulse-draw from the top"
+    },
+    {
+      "name": "Storm-Kiln Artist",
+      "slot": "Mana advantage",
+      "note": "Treasure on every instant or sorcery you cast"
+    },
+    {
+      "name": "Curiosity",
+      "slot": "Card advantage",
+      "note": "On River Song: draw a card every time she deals damage to an opponent, Spoilers triggers included"
+    },
+    {
+      "name": "Wan Shi Tong, Librarian",
+      "slot": "Card advantage",
+      "note": "Grows and draws a card whenever an opponent searches their library; deals no damage"
+    },
+    {
+      "name": "Future Sight",
+      "slot": "Card advantage",
+      "note": "You draw from the bottom, so the top card is a free extra card every turn"
+    },
+    {
+      "name": "The Reality Chip",
+      "slot": "Card advantage",
+      "note": "Play from the top while attached; cheap Future Sight"
+    },
+    {
+      "name": "Wizard Class",
+      "slot": "Card advantage",
+      "note": "No hand limit, level 2 draws two, level 3 puts a +1/+1 counter on River for every card drawn",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Experimental Augury",
+      "slot": "Card advantage",
+      "note": "Pick one of three, rest to the bottom in your order (your next draws); proliferates River's counters",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Stock Up",
+      "slot": "Card advantage",
+      "note": "Two of five to hand; you order the rest on the bottom, so you choose your next draws"
+    },
+    {
+      "name": "Impulse",
+      "slot": "Card advantage",
+      "note": "One of four; the rest go to the bottom in your order, which you draw next"
+    },
+    {
+      "name": "Faerie Mastermind",
+      "slot": "Card advantage",
+      "note": "Flash flier; draws when an opponent draws a second card"
+    },
+    {
+      "name": "Mystic Remora",
+      "slot": "Card advantage",
+      "note": "Early cards off opponents' noncreature spells"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Lightning Bolt",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "note": "Answers any permanent"
+    },
+    {
+      "name": "Pongify",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Blasphemous Act",
+      "slot": "Interaction",
+      "note": "Wipe; phase River out first (Slip Out the Back, Ripples) or she loses her counters"
+    },
+    {
+      "name": "Delayed Blast Fireball",
+      "slot": "Interaction",
+      "note": "One-sided: 2 (or 5 from foretell) to each opponent and their creatures"
+    },
+    {
+      "name": "Fiery Confluence",
+      "slot": "Interaction",
+      "note": "Small wipe, artifact removal, or 6 to each opponent"
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Interaction",
+      "note": "Phases River out and adds a counter; counters stay because she never leaves"
+    },
+    {
+      "name": "Ripples of Potential",
+      "slot": "Interaction",
+      "note": "Proliferate, then phase out what got a counter: protection that grows River"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction",
+      "note": "Hexproof and haste for River"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction",
+      "note": "Shroud and haste; attach Curiosity first, shroud stops your own auras"
+    },
+    {
+      "name": "Magmatic Hellkite",
+      "slot": "Plan",
+      "note": "Destroys a nonbasic; its controller searches (mandatory): a guaranteed trigger"
+    },
+    {
+      "name": "Torbran, Thane of Red Fell",
+      "slot": "Plan",
+      "note": "River is a red source: each Spoilers hit deals 2 more"
+    },
+    {
+      "name": "Solphim, Mayhem Dominus",
+      "slot": "Plan",
+      "note": "Spoilers damage is noncombat: doubled"
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Plan",
+      "note": "Doubles damage your sources deal to opponents"
+    },
+    {
+      "name": "Fiery Emancipation",
+      "slot": "Plan",
+      "note": "Triples your damage; an enchantment that survives creature wipes"
+    },
+    {
+      "name": "Fated Firepower",
+      "slot": "Plan",
+      "note": "+X to each hit on an opponent; proliferate adds fire counters"
+    },
+    {
+      "name": "Mechanized Warfare",
+      "slot": "Plan",
+      "note": "+1 to each red-source hit; enchantment"
+    },
+    {
+      "name": "Spiked Corridor // Torture Pit",
+      "slot": "Plan",
+      "note": "Torture Pit: +2 to noncombat damage to opponents; enchantment"
+    },
+    {
+      "name": "Commander's Plate",
+      "slot": "Plan",
+      "note": "+3/+3 on River raises every Spoilers hit by 3; protection from white, black and green"
+    },
+    {
+      "name": "Champion's Helm",
+      "slot": "Plan",
+      "note": "+2/+2 and hexproof on a legendary River"
+    },
+    {
+      "name": "Brotherhood Regalia",
+      "slot": "Plan",
+      "note": "River can't be blocked and has ward 2; equip legendary for 1"
+    },
+    {
+      "name": "Bessie, the Doctor's Roadster",
+      "slot": "Plan",
+      "note": "Attacks and makes River unblockable"
+    },
+    {
+      "name": "Flux Channeler",
+      "slot": "Plan",
+      "note": "Proliferate on every noncreature spell"
+    },
+    {
+      "name": "Tezzeret's Gambit",
+      "slot": "Plan",
+      "note": "Draw two, proliferate"
+    },
+    {
+      "name": "Thrummingbird",
+      "slot": "Plan",
+      "note": "Proliferate on combat damage"
+    },
+    {
+      "name": "Iron Man, Armored Avenger",
+      "slot": "Plan",
+      "note": "A +1/+1 counter on River for every card you draw"
+    },
+    {
+      "name": "Spark Double",
+      "slot": "Plan",
+      "note": "Copy River without the legend rule and with an extra counter: two Spoilers triggers per search"
+    },
+    {
+      "name": "Chandra's Ignition",
+      "slot": "Plan",
+      "note": "Finisher: River deals her power to each opponent and each other creature"
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Plan",
+      "note": "Finisher: X to several targets; amplifiers apply"
+    },
+    {
+      "name": "Banefire",
+      "slot": "Plan",
+      "note": "Finisher: uncounterable at X 5 or more"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands"
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands"
+    },
+    {
+      "name": "Opal Palace",
+      "slot": "Lands",
+      "note": "Recast River with extra +1/+1 counters"
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands",
+      "note": "Each player searches for a basic: a Spoilers trigger from every opponent",
+      "also": [
+        "Plan"
+      ]
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 14
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 11
+    },
+    {
+      "name": "Stark's Ingenuity",
+      "slot": "Plan",
+      "note": "Draw X now; every later draw puts a +1/+1 counter on River (enchant River)"
+    },
+    {
+      "name": "Baxter, Fly in the Ointment",
+      "slot": "Plan",
+      "note": "Grows on every draw; gives each creature with a counter flying when it enters or attacks, River included"
+    },
+    {
+      "name": "Kid Loki",
+      "slot": "Plan",
+      "note": "Any creature you put a +1/+1 counter on this turn has hexproof: protects River on the turns she grows"
+    },
+    {
+      "name": "Conjurer's Bauble",
+      "slot": "Plan",
+      "note": "Puts a graveyard card on the bottom, then draws it at once (River draws from the bottom): an instant Regrowth"
+    },
+    {
+      "name": "Barkform Harvester",
+      "slot": "Plan",
+      "note": "{2}: put a graveyard card on the bottom, so it's your next draw; reach blocker"
+    },
+    {
+      "name": "Jace, Arcane Strategist",
+      "slot": "Plan",
+      "note": "Second draw each turn puts a +1/+1 counter on River; -7 makes your creatures unblockable"
+    }
+  ],
+  "maybeboard": [],
+  "structureWhy": "Default template kept unchanged (one engine). River costs 3 and the deck runs X spells and 5-6 mana amplifiers, so 38 lands and 10 mana pieces stay.",
+  "winPlan": {
+    "primary": "River grows from opponents' own searches and scries (fetches, ramp, tutors; Magmatic Hellkite and Field of Ruin force one), from draw triggers (Iron Man, Stark's Ingenuity, Wizard Class, Jace) and equipment. Each Spoilers hit is her power; amplifiers raise it, but the damaged player chooses the order (double, then +2). With evasion (Brotherhood Regalia, Baxter, Bessie crewed by another creature) she wins on commander damage; Chandra's Ignition ends it.",
+    "turn": 8,
+    "backup": "Combat: River unblockable (Brotherhood Regalia, Bessie) with equipment, and Spark Double as a second River. Comet Storm and Banefire as X finishers through the amplifiers.",
+    "pieces": [
+      "River Song",
+      "Torbran, Thane of Red Fell",
+      "Fiery Emancipation",
+      "Commander's Plate",
+      "Chandra's Ignition",
+      "Spark Double",
+      "Curiosity"
+    ],
+    "afterWipe": "The amplifier enchantments survive (Fiery Emancipation, Fated Firepower, Mechanized Warfare, Torture Pit); Comet Storm and Banefire deal X through them without creatures. Recast River (3 plus commander tax) and rebuild. Honestly burn plus a rebuild, not a reliable win."
+  },
+  "winAfterWipe": "Fiery Emancipation, Fated Firepower, Mechanized Warfare and Torture Pit are enchantments and stay; Comet Storm and Banefire deal X through them without creatures. River returns from the command zone (Opal Palace adds counters) and the forced-search lands keep triggering her.",
+  "engine": {
+    "name": "Opponent-action punisher plus power growth: each opponent search, scry or surveil grows River and hits that player for her power; draw triggers and equipment grow her further, and evasion turns her into a commander-damage threat. Only Magmatic Hellkite and Field of Ruin force a search; the rest of the Spoilers value comes from opponents' own fetches, ramp and tutors.",
+    "roles": [
+      {
+        "role": "Forced searches (mandatory)",
+        "cards": [
+          "Magmatic Hellkite",
+          "Field of Ruin"
+        ]
+      },
+      {
+        "role": "Damage amplifiers",
+        "cards": [
+          "Torbran, Thane of Red Fell",
+          "Solphim, Mayhem Dominus",
+          "Twinflame Tyrant",
+          "Fiery Emancipation",
+          "Fated Firepower",
+          "Mechanized Warfare",
+          "Spiked Corridor // Torture Pit"
+        ]
+      },
+      {
+        "role": "Power growth",
+        "cards": [
+          "Iron Man, Armored Avenger",
+          "Stark's Ingenuity",
+          "Baxter, Fly in the Ointment",
+          "Wizard Class",
+          "Jace, Arcane Strategist",
+          "Flux Channeler",
+          "Thrummingbird",
+          "Tezzeret's Gambit",
+          "Commander's Plate",
+          "Champion's Helm"
+        ]
+      },
+      {
+        "role": "Evasion and protection",
+        "cards": [
+          "Brotherhood Regalia",
+          "Bessie, the Doctor's Roadster",
+          "Kid Loki",
+          "Swiftfoot Boots",
+          "Lightning Greaves",
+          "Slip Out the Back",
+          "Ripples of Potential"
+        ]
+      },
+      {
+        "role": "Bottom-draw value",
+        "cards": [
+          "Conjurer's Bauble",
+          "Barkform Harvester",
+          "Impulse",
+          "Stock Up",
+          "Experimental Augury"
+        ]
+      }
+    ]
+  },
+  "synergyPoints": [
+    "River Song draws every card from the bottom of your library, so cards that put the rest on the bottom in any order (Impulse, Stock Up, Experimental Augury) choose your next draws.",
+    "Because draws come from the bottom, the top card stays put: Future Sight and The Reality Chip turn it into a free extra card each turn.",
+    "Spoilers adds the counter first, then deals damage equal to River's power, so each hit is one bigger than the last. Equipment power counts too.",
+    "Spoilers damage is noncombat damage from a red source: Torbran, Solphim, Torture Pit and Mechanized Warfare all apply.",
+    "Land destruction that lets its controller search for a basic forces a Spoilers trigger on that player; Field of Ruin makes every player search."
+  ],
+  "pool": [
+    {
+      "label": "Commander trigger: forces opponents to search",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"its controller may search\" or o:\"that player may search\" or o:\"target player searches\" or o:\"controller searches\" or o:\"each player may search\" or o:\"each opponent may search\" or o:\"each player searches\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander trigger: forces opponents to scry or surveil",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"each player scries\" or o:\"each opponent scries\" or o:\"target player scries\" or o:\"target opponent scries\" or o:\"each player surveils\" or o:\"each opponent surveils\" or o:\"target player surveils\" or o:\"each other player scries\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Same trigger: other search punishers",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"opponent searches\" or o:\"opponent scries\" or o:\"opponent surveils\" or o:\"player searches their library\" or o:\"whenever a player searches\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander static: draw from the bottom (set up the bottom)",
+      "query": "id<=ur f:commander -is:gamechanger o:\"bottom of your library in any order\" -t:land mv<=4",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Commander static: play from the untouched top",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"play lands and cast spells from the top of your library\" or o:\"cast spells from the top of your library\" or o:\"play cards from the top of your library\" or o:\"you may cast the top card of your library\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Spoilers damage amplifiers",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"would deal damage to an opponent\" or o:\"would deal noncombat damage\" or o:\"deals that much damage plus\" or o:\"deals double that damage\" or o:\"deals triple that damage\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spoilers counters: proliferate and counters",
+      "query": "id<=ur f:commander -is:gamechanger (o:proliferate or o:\"put a +1/+1 counter on target creature\" or o:\"twice that many +1/+1 counters\" or o:\"additional +1/+1 counter\") mv<=4",
+      "slot": "Plan"
+    },
+    {
+      "label": "Protection",
+      "query": "id<=ur f:commander -is:gamechanger (otag:protects-creature or otag:hexproof-granting or otag:phasing or o:\"gains hexproof\" or o:\"phase out\" or o:\"gains indestructible\") (t:instant or t:artifact or t:enchantment) mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Removal and counterspells",
+      "query": "id<=ur f:commander -is:gamechanger (otag:removal or otag:counterspell) (t:instant or t:sorcery) mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Wipes",
+      "query": "id<=ur f:commander -is:gamechanger otag:sweeper",
+      "slot": "Interaction"
+    },
+    {
+      "label": "X damage finishers",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"each opponent\" or o:\"any target\" or o:\"target player\") o:\"damage\" (o:\"X damage\" or o:\"damage equal\") (t:instant or t:sorcery)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Ramp that draws or adds a body",
+      "query": "id<=ur f:commander -is:gamechanger (otag:ramp or otag:treasure-generator) (o:\"draw\" or t:creature) -t:land mv<=4",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card draw engines",
+      "query": "id<=ur f:commander -is:gamechanger otag:draw (otag:repeatable-draw or o:\"whenever\" or o:\"at the beginning\") -t:land mv<=4",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Doctor Who legends (thematic check)",
+      "query": "\"River Song\" or \"Doctor\" t:legendary id<=ur f:commander -is:gamechanger s:who",
+      "slot": "Plan"
+    }
+  ],
+  "considered": [
+    {
+      "name": "Kozilek's Command",
+      "slot": "Plan",
+      "why": "The only card that makes a target player scry, but it needs {C}{C}; too few colorless sources."
+    },
+    {
+      "name": "From the Ashes",
+      "slot": "Plan",
+      "why": "Destroys all nonbasic lands: mass land destruction, banned at Bracket 2."
+    },
+    {
+      "name": "Noble Benefactor",
+      "slot": "Plan",
+      "why": "Every opponent gets a free tutor; the trigger isn't worth handing them their best card."
+    },
+    {
+      "name": "Boldwyr Heavyweights",
+      "slot": "Plan",
+      "why": "Each opponent puts a creature onto the battlefield; too much value for them."
+    },
+    {
+      "name": "Sandworm",
+      "slot": "Plan",
+      "why": "Five mana for the same land destruction Magmatic Hellkite does for four."
+    },
+    {
+      "name": "Experimental Frenzy",
+      "slot": "Card advantage",
+      "why": "Stops you casting from hand, where River's bottom draws go."
+    },
+    {
+      "name": "Magus of the Future",
+      "slot": "Card advantage",
+      "why": "Same effect as Future Sight on a fragile body."
+    },
+    {
+      "name": "One with the Multiverse",
+      "slot": "Card advantage",
+      "why": "Eight mana."
+    },
+    {
+      "name": "Sensei's Divining Top",
+      "slot": "Card advantage",
+      "why": "Arranges the top three, but River draws from the bottom."
+    },
+    {
+      "name": "River Song's Diary",
+      "slot": "Card advantage",
+      "why": "Thematic, but slow and random."
+    },
+    {
+      "name": "Mana Drain",
+      "slot": "Interaction",
+      "why": "Counterspell does the job; kept the curve lower."
+    },
+    {
+      "name": "Artist's Talent",
+      "slot": "Plan",
+      "why": "+2 only at level 3 (5 more mana); Torture Pit gives +2 for 4."
+    },
+    {
+      "name": "Gratuitous Violence",
+      "slot": "Plan",
+      "why": "Twinflame Tyrant doubles for the same cost on a flying body."
+    },
+    {
+      "name": "Tekuthal, Inquiry Dominus",
+      "slot": "Plan",
+      "why": "Doubles proliferate, but the deck runs only four proliferate cards."
+    },
+    {
+      "name": "Lyla, Holographic Assistant",
+      "slot": "Plan",
+      "why": "Same counter-per-draw as Iron Man, without flying."
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Interaction",
+      "why": "Indestructible only; Swiftfoot Boots and phasing cover more."
+    },
+    {
+      "name": "Sword of Truth and Justice",
+      "slot": "Plan",
+      "why": "Needs combat damage; Commander's Plate adds more power for less."
+    },
+    {
+      "name": "Palladium Myr",
+      "slot": "Mana advantage",
+      "why": "Plain mana creature; Storm-Kiln Artist turns spells into Treasure."
+    },
+    {
+      "name": "Hedron Archive",
+      "slot": "Mana advantage",
+      "why": "Four mana; Mind Stone and Commander's Sphere draw for less."
+    }
+  ],
+  "fieldOrders": [
+    {
+      "title": "How River works",
+      "items": [
+        "**Meet in Reverse**: you draw from the bottom of your library. Put what you want next on the bottom (Impulse, Stock Up, Experimental Augury order the rest).",
+        "**Spoilers**: each time an opponent searches, scries or surveils, River gets a +1/+1 counter, then deals damage equal to her power to that player.",
+        "Fetchlands, ramp spells and tutors at the table all trigger her. Each trigger is bigger than the last."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 3: River with protection mana up, or hold her until Swiftfoot Boots or Slip Out the Back is ready.",
+        "Put Curiosity on River before Lightning Greaves: shroud stops your own auras.",
+        "Land destruction targets an opponent's best nonbasic; they choose whether to search, but most will take the basic.",
+        "Before a wipe, phase River out with Slip Out the Back or Ripples of Potential so she keeps her counters."
+      ]
+    },
+    {
+      "title": "Bracket 2 notes",
+      "items": [
+        "No Game Changers, no tutors, no infinite combos. Land destruction here is single-target and offers a basic; tell the table before game one."
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "First build (run 2 of 3)",
+      "why": "Built from one prompt: River Song, Bracket 2, all other decisions mine. Default template with one plan pool.",
+      "in": [],
+      "out": []
+    }
+  ],
+  "checklist": [
+    {
+      "title": "How River works",
+      "items": [
+        "River draws from the bottom of your library. Whenever an opponent scries, surveils or searches their library, she gets a +1/+1 counter, then deals damage equal to her power to that player.",
+        "Only Magmatic Hellkite and Field of Ruin make an opponent search; elsewhere, opponents trigger her with their own fetches, ramp and tutors."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Put Curiosity or Stark's Ingenuity on River before Lightning Greaves: shroud stops you targeting her.",
+        "Damage to an opponent is their event: they choose the order of +2 and x2 amplifiers, so expect double then +2.",
+        "Fiery Emancipation also triples damage your sources deal to you and your permanents (Chandra's Ignition, Shivan Reef).",
+        "Blasphemous Act kills River and her counters; phase her out first with Slip Out the Back or Ripples of Potential.",
+        "Bessie needs another creature to crew it; if River crews, she's tapped.",
+        "Shuffles (Scalding Tarn, Prismatic Vista, Solemn Simulacrum, Burnished Hart) scramble the bottom order Impulse and Stock Up set up."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build; card_lookup for every card and considered card, rulings for River Song and the amplifiers",
+    "struck": [
+      "Search forcers: 8 of 10 only offer the search ('may search'); once River is out opponents decline",
+      "Wan Shi Tong is an extra Spoilers carrier (it draws, deals no damage)"
+    ],
+    "corrected": [
+      "Unexpected Windfall is a second Big Score, not an instant version",
+      "The Reality Chip costs about the same as Future Sight",
+      "Future Sight cards aren't free",
+      "Considered: Tekuthal (five proliferate cards), Artist's Talent (6 more mana), Sandworm (optional search)",
+      "Amplifier order in winPlan (double, then +2)",
+      "Bessie needs another creature to crew",
+      "Chaos Warp replacement, Fiery Emancipation self-damage, shuffle caveat for bottom ordering",
+      "After-wipe: the search lands are one-shot"
+    ],
+    "repicked": [
+      {
+        "claim": "Search forcers: 8 of 10 only offer the search ('may search'); once River is out opponents decline",
+        "card": "Cleansing Wildfire, Geomancer's Gambit, Price of Freedom, Sundering Eruption, Avengers Disassembled, Krenko's Buzzcrusher, Ghost Quarter, Volatile Fault",
+        "decision": "swapped",
+        "reason": "Searched for mandatory forcers: only Field of Ruin, Magmatic Hellkite and Kozilek's Command exist in UR. The 8 became Stark's Ingenuity, Baxter, Kid Loki, Conjurer's Bauble, Barkform Harvester, Jace, Arcane Strategist, an Island and a Mountain"
+      },
+      {
+        "claim": "Wan Shi Tong is an extra Spoilers carrier (it draws, deals no damage)",
+        "card": "Wan Shi Tong, Librarian",
+        "decision": "kept",
+        "reason": "Card advantage on opponents' searches"
+      },
+      {
+        "claim": "Unexpected Windfall is a second Big Score, not an instant version",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "The Reality Chip costs about the same as Future Sight",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "Future Sight cards aren't free",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "Considered: Tekuthal (five proliferate cards), Artist's Talent (6 more mana), Sandworm (optional search)",
+        "decision": "no card",
+        "reason": "Cut reasons corrected"
+      },
+      {
+        "claim": "Amplifier order in winPlan (double, then +2)",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "Bessie needs another creature to crew",
+        "card": "Bessie, the Doctor's Roadster",
+        "decision": "kept",
+        "reason": "Still evasion for River"
+      },
+      {
+        "claim": "Chaos Warp replacement, Fiery Emancipation self-damage, shuffle caveat for bottom ordering",
+        "decision": "no card",
+        "reason": "Field Orders notes"
+      },
+      {
+        "claim": "After-wipe: the search lands are one-shot",
+        "decision": "no card",
+        "reason": "After-wipe text rewritten"
+      }
+    ],
+    "profile": [
+      "Mana rocks: met. Mind Stone and Commander's Sphere each sacrifice to draw",
+      "Win turn 7-8: met. Turn 8 (untested)",
+      "Tutors: met. None",
+      "Mana profile consistency: met",
+      "Export format archidekt: met"
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+<header class="band"><div class="wrap lcars">
+  <div class="elbow" aria-hidden="true"></div>
+  <div>
+    <div class="topbar" aria-hidden="true" id="topbar"></div>
+    <h1 id="title"></h1>
+    <p class="sub" id="desc"></p>
+    <div class="figs" id="figs"></div>
+  </div>
+</div></header>
+
+<main>
+<section class="band" style="padding-top:0" id="winsec"><div class="wrap">
+  <div class="card"><h2>How this deck wins</h2><div id="win"></div></div>
+  <div class="card" id="poolcard" style="margin-top:20px"><h2>Synergy points and card pool</h2><div id="pool"></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="card">
+    <h2>Mana curve</h2>
+    <div class="chips" id="curvechips" role="group" aria-label="Curve view" style="margin-bottom:6px"></div>
+    <div class="curve" id="curve"></div>
+    <div class="xl" id="xl"></div>
+    <div class="legend" id="legend"></div>
+    <p class="note" id="curvenote"></p>
+  </div>
+  <div class="card">
+    <h2>Colored pips</h2>
+    <div class="pipbar" id="pipbar"></div>
+    <p class="note" id="piptext"></p>
+    <h2 style="margin-top:20px">Land sources</h2>
+    <div id="lands"></div>
+    <p class="note" id="landnote"></p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="card"><h2>Slots</h2><div id="slots"></div></div>
+  <div class="card"><h2>Synergy coverage</h2><div id="syn"></div><p class="note" id="synnote"></p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Deck list</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filter by synergy"></div>
+  <div id="list"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="checksec"><div class="wrap">
+  <h2>Pilot checklist</h2>
+  <div class="checks" id="checks"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="gamesec"><div class="wrap">
+  <h2>Games</h2>
+  <div id="games"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="histsec"><div class="wrap">
+  <h2>Deck changes</h2>
+  <div id="history"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Archidekt export</h2>
+  <div class="copyrow"><button type="button" id="copyexp">Copy list</button><span class="note" id="copymsg" style="margin:0" aria-live="polite"></span></div>
+  <textarea id="exp" readonly aria-label="Archidekt import list"></textarea>
+  <p class="note">The first category in brackets is the card's main slot; any after it are other slots it covers. The maybeboard stays out of the deck count and price.</p>
+</div></section>
+</main>
+
+<footer class="band" style="padding-top:0"><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const D=__DATA__, M=__META__;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const SLOTS=Object.entries(M.structure).filter(([k])=>k!=="Lands");
+const CATS=[["Commander",M.commander.length],...SLOTS];
+const LANDS=M.structure.Lands??38;
+const ID=M.identity.length?M.identity:["C"];
+const syms=m=>(m.match(/\{[^}]+\}/g)||[]).map(x=>x.slice(1,-1));
+const COL={W:["White","var(--w)"],U:["Blue","var(--u)"],B:["Black","var(--b)"],R:["Red","var(--r)"],G:["Green","var(--g)"]};
+const ICON={
+ W:['#f3e9b5','<circle cx="12" cy="12" r="4.2" fill="#1a1814"/><g stroke="#1a1814" stroke-width="2" stroke-linecap="round"><path d="M12 3.2v3M12 17.8v3M3.2 12h3M17.8 12h3M5.8 5.8l2.1 2.1M16.1 16.1l2.1 2.1M5.8 18.2l2.1-2.1M16.1 7.9l2.1-2.1"/></g>'],
+ U:['#a9c8f2','<path d="M12 4c-2.8 4.3-5 7-5 9.6A5 5 0 0 0 17 13.6C17 11 14.8 8.3 12 4z" fill="#0b1f4a"/>'],
+ B:['#c7bcc9','<path d="M12 4.5c-4 0-6.5 2.7-6.5 6 0 2.2 1.1 3.6 2.4 4.4V18h2v-2h1.1v2h2v-2h1.1v2h2v-3.1c1.3-.8 2.4-2.2 2.4-4.4 0-3.3-2.5-6-6.5-6z" fill="#1b141c"/><circle cx="9.4" cy="11" r="1.6" fill="#c7bcc9"/><circle cx="14.6" cy="11" r="1.6" fill="#c7bcc9"/>'],
+ R:['#f5a98a','<path d="M13 3.5c.8 3-1.8 4.2-2.3 6.6-.6-.9-.8-1.9-.6-3-2.8 2-4.1 4.7-4.1 7.2a6 6 0 0 0 12 .2c0-3.3-2.3-4.9-2.2-7.7-1 1-1.5 2-1.4 3.2-1.3-2.1.7-4.2-1.4-6.5z" fill="#1a110e"/>'],
+ G:['#a3d3a8','<path d="M12 3.5 6.5 12h3L6 17.5h5V20.5h2V17.5h5L14.5 12h3z" fill="#0f2414"/>']
+};
+const pip=s=>{
+  if(ICON[s])return `<svg viewBox="0 0 24 24" aria-label="${s}"><circle cx="12" cy="12" r="11" fill="${ICON[s][0]}"/>${ICON[s][1]}</svg>`;
+  const hy=s.split("/");
+  if(hy.length===2&&ICON[hy[0]]&&ICON[hy[1]])return `<svg viewBox="0 0 24 24" aria-label="${esc(s)}"><path d="M12 1a11 11 0 0 0 0 22z" fill="${ICON[hy[0]][0]}"/><path d="M12 1a11 11 0 0 1 0 22z" fill="${ICON[hy[1]][0]}"/><text x="12" y="16" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="9" fill="#1a1a1a">${esc(s)}</text></svg>`;
+  return `<svg viewBox="0 0 24 24" aria-label="${esc(s)}"><circle cx="12" cy="12" r="11" fill="#cbc5c0"/><text x="12" y="16.5" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="${s.length>1?11:14}" fill="#1a1a1a">${esc(s)}</text></svg>`;
+};
+const manaHTML=m=>`<span class="mana" aria-label="${esc(m)}">${syms(m).map(pip).join("")}</span>`;
+const colorsIn=c=>[..."WUBRG"].filter(k=>syms(c.m).some(s=>s.split("/").includes(k)));
+const colorOf=c=>{const k=colorsIn(c);return k.length>1?"gold":k.length?k[0].toLowerCase():"c"};
+const WIN=new Set((M.winPlan?.pieces||[]).map(x=>x.toLowerCase()));
+const SYN={},SYNL={};
+(M.synergies||[]).forEach((s,i)=>{const re=new RegExp(s.pattern,"im");const f=s.field||"o";const raw=c=>f==="t"?c.t:f==="n"?c.n:f==="to"?c.t+"\n"+c.o:c.o;const txt=c=>s.strip?raw(c).replace(/\([^)]*\)/g,""):raw(c);SYN["s"+i]=c=>c.v>=(s.minMv??0)&&c.c!=="Lands"&&re.test(txt(c));SYNL["s"+i]=s.label});
+if(WIN.size){SYN.win=c=>WIN.has(c.n.toLowerCase());SYNL.win="Win plan"}
+const core=D.filter(c=>c.c!=="Lands"&&c.c!=="Maybeboard");
+const landCards=D.filter(c=>c.c==="Lands");
+const landCount=landCards.reduce((a,c)=>a+(c.q||1),0);
+const nonCmd=core.filter(c=>c.c!=="Commander");
+const avgOf=a=>a.length?(a.reduce((s,c)=>s+c.v,0)/a.length).toFixed(2):"0";
+$("topbar").textContent=M.topbar||`BRACKET ${M.bracket??"?"} · ${ID.join("")}`;
+$("title").textContent=M.title;
+$("desc").textContent=M.description||"";
+document.title=M.title+" deck sheet";
+if(M.palette)Object.entries(M.palette).forEach(([k,v])=>document.documentElement.style.setProperty("--"+k,v));
+const synKeys=Object.keys(SYN);
+$("figs").innerHTML=[
+ [(core.reduce((a,c)=>a+(c.q||1),0)+landCount)+" / 100","cards in the deck"],
+ [avgOf(nonCmd),"average mana value, commander excluded"],
+ ...synKeys.slice(0,2).map(k=>[core.filter(SYN[k]).length,SYNL[k]])
+].map(([a,b])=>`<div><span class="fig-num">${esc(a)}</span><small>${esc(b)}</small></div>`).join("");
+/* win plan */
+const FLOOR={1:9,2:8,3:6,4:4,5:1};
+if(M.winPlan?.primary){
+ const wt=M.winPlan.turn,fl=FLOOR[M.bracket??2];
+ $("win").innerHTML=`${wt!=null?`<p class="lab" style="color:${wt<fl?"var(--r)":"var(--pe)"};margin:0 0 6px">Target: ${esc(M.turnLabel||("turn "+wt))} · Bracket ${esc(M.bracket??2)} floor: turn ${fl}${wt<fl?" · plays above bracket":""}</p>`:""}<p><b>Primary.</b> ${esc(M.winPlan.primary)}</p>${M.winPlan.backup?`<p><b>Backup.</b> ${esc(M.winPlan.backup)}</p>`:""}${M.winPlan.afterWipe?`<p><b>After our own wipe.</b> ${esc(M.winPlan.afterWipe)}</p>`:""}${(M.winPlan.alternates||[]).map(a=>`<p><b>Alternate.</b> ${esc(a)}</p>`).join("")}${WIN.size?`<p class="note">Pieces: ${[...(M.winPlan.pieces||[])].map(esc).join(", ")}</p>`:""}`;
+}else $("win").closest(".card").remove();
+if((M.synergyPoints||[]).length||(M.pool||[]).length){
+ $("pool").innerHTML=`${(M.synergyPoints||[]).length?`<ul>${M.synergyPoints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${(M.pool||[]).length?`<p class="note">Pool queries</p><ul>${M.pool.map(q=>`<li><a href="${esc(q.url)}">${esc(q.label)}</a> <span class="note" style="font-family:monospace">${esc(q.query)}</span></li>`).join("")}</ul>`:""}`;
+}else $("poolcard").remove();
+if(!M.winPlan?.primary&&!(M.synergyPoints||[]).length&&!(M.pool||[]).length)$("winsec").remove();
+/* curve */
+const CV={all:["All cards",c=>true],noint:["Without interaction",c=>c.c!=="Interaction"]};
+let cv="noint";
+const drawCurve=()=>{
+ $("curvechips").innerHTML=Object.entries(CV).map(([k,[l]])=>`<button type="button" data-k="${k}" aria-pressed="${cv===k}">${l}</button>`).join("");
+ const pool=core.filter(CV[cv][1]);
+ const keys=["w","u","b","r","g","gold","c"];
+ const bins=[...Array(9)].map(()=>Object.fromEntries([...keys,"t"].map(k=>[k,0])));
+ pool.forEach(c=>{const b=bins[Math.min(c.v,8)];b[colorOf(c)]++;b.t++});
+ const mx=Math.max(1,...bins.map(b=>b.t));
+ $("curvenote").textContent=`${pool.length} cards shown, average mana value ${avgOf(pool.filter(c=>c.c!=="Commander"))} without the commander.`;
+ $("curve").innerHTML=bins.map(b=>`<div class="col" title="${b.t} cards">${b.t?`<b style="bottom:${b.t/mx*100}%">${b.t}</b>`:""}${keys.map(k=>b[k]?`<div class="seg" style="height:${b[k]/mx*100}%;background:var(--${k})"></div>`:"").join("")}</div>`).join("");
+ $("xl").innerHTML=bins.map((b,i)=>`<span>${i===8?"8+":i}</span>`).join("");
+};
+$("curvechips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cv=b.dataset.k;drawCurve()});
+drawCurve();
+$("legend").innerHTML=[...ID.filter(k=>COL[k]).map(k=>COL[k]),["Multicolor","var(--gold)"],["Colorless","var(--c)"]].map(([l,c])=>`<span><i style="background:${c}"></i>${l}</span>`).join("");
+/* pips */
+const pc={};ID.forEach(k=>{if(COL[k])pc[k]=0});
+core.forEach(c=>syms(c.m).forEach(s=>s.split("/").forEach(x=>{if(x in pc)pc[x]+=(c.q||1)})));
+const tot=Object.values(pc).reduce((a,b)=>a+b,0)||1;
+$("pipbar").innerHTML=Object.keys(pc).map(k=>pc[k]?`<span style="width:${pc[k]/tot*100}%;background:${COL[k][1]}">${k} ${pc[k]}</span>`:"").join("");
+const top=Object.keys(pc).sort((a,b)=>pc[b]-pc[a])[0];
+$("piptext").textContent=Object.keys(pc).length?Object.keys(pc).map(k=>`${pc[k]} ${COL[k][0].toLowerCase()}`).join(", ")+` pips.${Object.keys(pc).length>1?` ${COL[top][0]} carries ${Math.round(pc[top]/tot*100)}% of the color weight.`:""}`:"Colorless deck.";
+const BASIC={W:"Plains",U:"Island",B:"Swamp",R:"Mountain",G:"Forest"};
+const makes=(c,k)=>c.t.includes(BASIC[k])||c.o.includes("{"+k+"}")||/any color|commander's color identity|basic land card/i.test(c.o)||(/Search your library/.test(c.o)&&c.o.includes(BASIC[k]));
+$("lands").innerHTML=Object.keys(pc).map(k=>{const n=landCards.filter(c=>makes(c,k)).reduce((a,c)=>a+(c.q||1),0);return `<div class="row"><span>${COL[k][0]} sources</span><div class="meter"><i style="width:${Math.min(n/LANDS,1)*100}%;background:${COL[k][1]}"></i></div><span>${n}</span></div>`}).join("");
+$("landnote").textContent=`Lands that can make or fetch each color, out of ${landCount}. Fetch lands count for every color they can find.`;
+/* slots */
+const cnt=k=>core.filter(c=>c.c===k).reduce((a,c)=>a+(c.q||1),0);
+$("slots").innerHTML=[["Lands",landCount,LANDS],...CATS.map(([k,t])=>[k,cnt(k),t])].map(([l,h,t])=>`<div class="row"><span>${esc(l)}</span><div class="meter"><i class="${h>=t?"full":""}" style="width:${t?Math.min(h/t,1)*100:0}%"></i></div><span>${h} / ${t}</span></div>`).join("");
+$("syn").innerHTML=synKeys.map(k=>{const n=core.filter(SYN[k]).length;return `<div class="row"><span>${esc(SYNL[k])}</span><div class="meter"><i style="width:${n/core.length*100}%"></i></div><span>${n} / ${core.length}</span></div>`}).join("")||`<p class="note">Add "synergies" to the deck file to track themes here.</p>`;
+$("synnote").textContent=(M.synergies||[]).filter(s=>s.help).map(s=>`${s.label}: ${s.help}`).join(" ");
+/* list */
+let filt=null;
+const drawChips=()=>{$("chips").innerHTML=[["all","All cards"],...Object.entries(SYNL)].map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${(filt||"all")===k}">${esc(l)}</button>`).join("")};
+const extraCats=[...new Set(core.map(c=>c.c).filter(c=>!CATS.some(x=>x[0]===c)))];
+const drawList=()=>{
+ $("list").innerHTML=[...CATS.map(x=>x[0]),...extraCats,"Lands","Maybeboard"].map(cat=>{
+  const mb=cat==="Maybeboard";
+  const all=D.filter(c=>c.c===cat);
+  if(!all.length&&mb)return "";
+  const cs=all.filter(c=>!filt||SYN[filt](c));
+  const have=all.reduce((a,c)=>a+(c.q||1),0);
+  const tgt=cat==="Lands"?LANDS:(CATS.find(x=>x[0]===cat)||[0,"?"])[1];
+  const lk=M.links?.[cat];
+  return `<div class="cat"><h3>${esc(cat)} <span>${lk?`<a href="${esc(lk)}" style="color:inherit;margin-right:12px">Scryfall ↗</a>`:""}${mb?have+" cards, not counted":have+" / "+tgt}</span></h3>${cs.length?cs.map(c=>`<div class="cardrow" tabindex="0" role="button" aria-expanded="false"><div><span class="nm">${c.q>1?c.q+"× ":""}${esc(c.n)}</span>${c.opt?`<span class="opt">${esc(c.opt)}</span>`:""}</div>${manaHTML(c.m)}<div class="meta"><span>${esc(c.t)}</span>${c.also?`<span>Also: ${esc(c.also)}</span>`:""}${cat==="Lands"||!synKeys.length?"":`<span class="dots">${synKeys.map(k=>`<span class="dot ${SYN[k](c)?"on":""}">${esc(SYNL[k])}</span>`).join("")}</span>`}</div><div class="ot">${c.note?esc(c.note)+"\n\n":""}${esc(c.o)}\n<a href="${esc(c.u)}">Open on Scryfall</a></div></div>`).join(""):`<div class="empty">No cards here match this filter.</div>`}</div>`}).join("");
+};
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filt=b.dataset.k==="all"?null:b.dataset.k;drawChips();drawList()});
+const toggle=r=>{r.classList.toggle("open");r.setAttribute("aria-expanded",r.classList.contains("open"))};
+$("list").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".cardrow");if(r)toggle(r)});
+$("list").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("cardrow")){e.preventDefault();toggle(e.target)}});
+drawChips();drawList();
+/* checklist: **bold** in items */
+const rich=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+if((M.checklist||[]).length)$("checks").innerHTML=M.checklist.map(g=>`<div class="card"><h3>${esc(g.title)}</h3><ul>${g.items.map(i=>`<li>${rich(i)}</li>`).join("")}</ul></div>`).join("");
+else $("checksec").remove();
+/* history: newest first */
+const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+if((M.history||[]).length)$("history").innerHTML=M.history.map(h=>`<div class="card hist"><div class="lab hd"><span>${esc(h.date)}</span><b>${esc(h.title)}</b></div>${h.why?`<p>${esc(h.why)}</p>`:""}${(h.in||[]).length||(h.out||[]).length?`<div class="io"><div><span class="lab in">In</span><ul>${li(h.in)}</ul></div><div><span class="lab outl">Out</span><ul>${li(h.out)}</ul></div></div>`:""}</div>`).join("");
+else $("histsec").remove();
+/* games */
+if((M.games||[]).length)$("games").innerHTML=M.games.map(g=>`<div class="card hist"><div class="lab hd"><span>${esc(g.date)}</span><b>${esc(g.result)}</b></div>${g.notes?`<p>${esc(g.notes)}</p>`:""}</div>`).join("");
+else $("gamesec").remove();
+/* export */
+$("exp").value=M.export;
+$("copyexp").addEventListener("click",async()=>{const msg=$("copymsg");try{await navigator.clipboard.writeText($("exp").value);msg.textContent="Copied."}catch(e){$("exp").focus();$("exp").select();msg.textContent="Selected. Press Ctrl+C or Cmd+C to copy."}});
+$("foot").textContent=`Card text from Scryfall, fetched ${M.fetched}. Tap a card to read its text.`;
+}
+</script>

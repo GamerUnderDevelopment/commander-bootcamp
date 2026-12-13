@@ -1,0 +1,1237 @@
+{
+  "name": "River Song: Spoilers",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 7,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 30
+  },
+  "winPlan": {
+    "pieces": [
+      "River Song",
+      "Eager Construct",
+      "Field of Ruin",
+      "Hired Giant",
+      "Panharmonicon",
+      "Conjurer's Closet",
+      "Wizard's Staff",
+      "Solphim, Mayhem Dominus",
+      "Chandra's Ignition",
+      "Brotherhood Regalia"
+    ],
+    "primary": "Spoilers burn. Keep River Song on the battlefield from turn 3 and make opponents scry or search every turn (Eager Construct, Myr Custodian, Hired Giant, land swaps, Field of Ruin), repeating the best enablers with blink, Panharmonicon and Crucible of Worlds. Each trigger adds a counter and deals her power to the player who scried or searched. From a 2/2 with no multiplier and no other damage, three opponents at 40 life die on about the 15th evenly spread trigger; a trigger doubler or damage multiplier cuts that. Most enablers are 'may', so a player in range can refuse: finish that player with Field of Ruin, Magmatic Hellkite or Ingenious Mastery (not optional), Chandra's Ignition or commander damage.",
+    "turn": 8,
+    "backup": "Commander damage and one big hit. River Song keeps her counters, so make her unblockable (Brotherhood Regalia, Sonic Screwdriver) for 21 commander damage, or cast Chandra's Ignition so she deals her power to each opponent at once. Both only convert counters she has already earned.",
+    "afterWipe": "Wave Goodbye returns only creatures without a +1/+1 counter, so River Song stays if she already has one (Slip Out the Back in response gives her one); the bounced enablers are recast for their enter triggers. Chandra's Ignition spares River Song as its source but kills your other creatures once her power reaches their toughness, so after it only the noncreature path is left. That path survives both: Field of Ruin with Crucible of Worlds, Cleansing Wildfire, Geomancer's Gambit, Price of Freedom, Sundering Eruption, Avengers Disassembled and Ingenious Mastery, with Fiery Emancipation, Conjurer's Closet, Panharmonicon and the Equipment still on the battlefield. If River Song herself is lost, The Ozolith holds her counters until she is recast.",
+    "alternates": [
+      "Deadeye Navigator paired with Eager Construct or Hired Giant: each {1}{U} is up to three more triggers, limited by mana",
+      "Wan Shi Tong, Librarian grows and draws on every opponent search and attacks in the air"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Eager Construct",
+      "slot": "Plan",
+      "note": "Enabler: on entering, each player may scry 1, so up to three Spoilers triggers for 2 mana. Best blink target."
+    },
+    {
+      "name": "Myr Custodian",
+      "slot": "Plan",
+      "note": "Enabler: you scry 2, then each opponent may scry 1."
+    },
+    {
+      "name": "Magmatic Hellkite",
+      "slot": "Plan",
+      "note": "Enabler: destroys a nonbasic land; its controller searches for a basic (not optional)."
+    },
+    {
+      "name": "Krenko's Buzzcrusher",
+      "slot": "Plan",
+      "note": "Enabler: up to one nonbasic land per player is replaced by a basic its controller may search for. Choose none of your own."
+    },
+    {
+      "name": "Cleansing Wildfire",
+      "slot": "Plan",
+      "note": "Enabler: land swap, its controller may search for a basic; draws a card."
+    },
+    {
+      "name": "Geomancer's Gambit",
+      "slot": "Plan",
+      "note": "Enabler: land swap, its controller may search for a basic; draws a card."
+    },
+    {
+      "name": "Price of Freedom",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Enabler: destroys an opponent's artifact or land; its controller may search for a basic; draws a card."
+    },
+    {
+      "name": "Sundering Eruption // Volcanic Fissure",
+      "slot": "Plan",
+      "also": [
+        "Lands"
+      ],
+      "note": "Enabler or a red land. The spell side also stops creatures without flying from blocking this turn."
+    },
+    {
+      "name": "Ghostly Flicker",
+      "slot": "Plan",
+      "note": "Repeater: blinks two of Eager Construct, Myr Custodian, Hired Giant, Vessel of Endless Rest. Never River Song: her counters are lost."
+    },
+    {
+      "name": "Displace",
+      "slot": "Plan",
+      "note": "Repeater: blinks up to two enabler creatures."
+    },
+    {
+      "name": "Conjurer's Closet",
+      "slot": "Plan",
+      "note": "Repeater: blinks one enabler creature at each of your end steps."
+    },
+    {
+      "name": "Deadeye Navigator",
+      "slot": "Plan",
+      "note": "Repeater: paired with an enabler, {1}{U} blinks it. Mana-limited, not a loop."
+    },
+    {
+      "name": "Panharmonicon",
+      "slot": "Plan",
+      "note": "Doubles the enter triggers of the enabler creatures and artifacts."
+    },
+    {
+      "name": "Starfield Vocalist",
+      "slot": "Plan",
+      "note": "Doubles enter triggers; warp {1}{U} for a one-turn burst."
+    },
+    {
+      "name": "Crucible of Worlds",
+      "slot": "Plan",
+      "note": "Repeater: replays Field of Ruin, Demolition Field, Ghost Quarter and Volatile Fault from the graveyard as the land drop."
+    },
+    {
+      "name": "Wizard's Staff",
+      "slot": "Plan",
+      "note": "Trigger doubler: equipped creature's triggered abilities trigger an additional time. Equip costs {3} (River Song is not a Wizard)."
+    },
+    {
+      "name": "Roaming Throne",
+      "slot": "Plan",
+      "note": "Trigger doubler: name Rogue, Human or Time Lord."
+    },
+    {
+      "name": "Strionic Resonator",
+      "slot": "Plan",
+      "note": "{2}, tap: copy one Spoilers trigger."
+    },
+    {
+      "name": "Echo, Perceptive Prodigy",
+      "slot": "Plan",
+      "note": "{1}, tap: copy one Spoilers trigger (creature source)."
+    },
+    {
+      "name": "Solphim, Mayhem Dominus",
+      "slot": "Plan",
+      "note": "Amplifier: doubles noncombat damage to opponents; Spoilers damage is noncombat."
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Plan",
+      "note": "Amplifier: doubles damage your sources deal to opponents."
+    },
+    {
+      "name": "Commander's Plate",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Amplifier: +3/+3 is 3 more damage on every trigger; protection from white, black and green."
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "note": "Rock that draws: sacrifice it for a card late."
+    },
+    {
+      "name": "Commander's Sphere",
+      "slot": "Mana advantage",
+      "note": "Rock that draws: sacrifice it for a card at no mana cost."
+    },
+    {
+      "name": "Midnight Clock",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Rock that draws: refills the hand with seven cards at twelve counters. It shuffles your hand and graveyard into the library first."
+    },
+    {
+      "name": "Preordain",
+      "slot": "Card advantage",
+      "note": "Scry 2 then draw: put the card you want on the bottom and draw it."
+    },
+    {
+      "name": "Opt",
+      "slot": "Card advantage",
+      "note": "Scry 1 then draw from the bottom."
+    },
+    {
+      "name": "Serum Visions",
+      "slot": "Card advantage",
+      "note": "Draw, then scry 2 to set the next two draws."
+    },
+    {
+      "name": "Deliberate",
+      "slot": "Card advantage",
+      "note": "Instant scry 2 then draw."
+    },
+    {
+      "name": "Scour All Possibilities",
+      "slot": "Card advantage",
+      "note": "Scry 2 then draw, with flashback."
+    },
+    {
+      "name": "Ingenious Mastery",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "For {2}{U}: draw three, and one opponent creates two Treasures and scries 2 (one Spoilers trigger, not optional)."
+    },
+    {
+      "name": "Conjurer's Bauble",
+      "slot": "Card advantage",
+      "note": "Puts a card from your graveyard on the bottom, then draws it."
+    },
+    {
+      "name": "Cybernetic Specialist",
+      "slot": "Card advantage",
+      "note": "{1}, tap: a card from your graveyard goes to the bottom of your library and is your next draw."
+    },
+    {
+      "name": "Tomb Trawler",
+      "slot": "Card advantage",
+      "note": "{2}: a card from your graveyard goes to the bottom of your library; no tap, so it works more than once a turn."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction",
+      "note": "Hexproof for River Song. Stops targeted removal only."
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Interaction",
+      "note": "Flash, indestructible: answers destroy wipes and damage. Not exile, -X/-X or sacrifice."
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Interaction",
+      "note": "Phasing: answers every wipe type and adds a counter. River Song is gone until your next turn."
+    },
+    {
+      "name": "Ripples of Potential",
+      "slot": "Interaction",
+      "note": "Phasing: proliferate, then River Song (with a counter) phases out."
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Interaction",
+      "note": "Flash, phases itself and River Song out."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Negate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Pongify",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Resculpt",
+      "slot": "Interaction",
+      "note": "Exiles an artifact or creature."
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Training Center",
+      "slot": "Lands"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverpyre Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Frostboil Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Cascade Bluffs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ]
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Enabler: every player searches for a basic, so three Spoilers triggers, none optional. You search and shuffle too."
+    },
+    {
+      "name": "Demolition Field",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Enabler: the land's controller may search for a basic. Your own search is optional; skip it to keep your library order."
+    },
+    {
+      "name": "Ghost Quarter",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Enabler: the land's controller may search for a basic."
+    },
+    {
+      "name": "Volatile Fault",
+      "slot": "Lands",
+      "also": [
+        "Plan",
+        "Mana advantage"
+      ],
+      "note": "Enabler: that player may search for a basic; you make a Treasure."
+    },
+    {
+      "name": "Petrified Field",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Returns Field of Ruin from the graveyard to hand."
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Protection: {4} puts it onto the battlefield from hand at instant speed and phases River Song out."
+    },
+    {
+      "name": "Rivendell",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "{1}{U}: scry 2 picks the next draws. Enters tapped without a legendary creature."
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Protection: hexproof and indestructible for River Song until end of turn."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 8
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Izzet Locket",
+      "slot": "Mana advantage",
+      "note": "Rock that draws: taps for {U} or {R}; four hybrid mana, tap and sacrifice draws two cards."
+    },
+    {
+      "name": "Champion's Helm",
+      "slot": "Interaction",
+      "also": [
+        "Plan"
+      ],
+      "note": "Hexproof for River Song (she is legendary) and +2/+2, so 2 more damage on every trigger. Equip {1}. Stops opponents' targeted removal only; your own spells and abilities can still target her."
+    },
+    {
+      "name": "Brotherhood Regalia",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Backup win: River Song can't be blocked, for commander damage, with ward {2}. Equip legendary creature {1}. Unlike shroud, it leaves her targetable by Chandra's Ignition and your protection."
+    },
+    {
+      "name": "Avengers Disassembled",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Enabler: destroy target land, its controller may search for a basic. Optional second mode deals 3 damage to each creature, yours and River Song included; choose it only when she has toughness above 3."
+    },
+    {
+      "name": "Hired Giant",
+      "slot": "Plan",
+      "note": "Enabler: each other player may search for a land and put it onto the battlefield. It is a 'may', and it ramps every opponent who accepts."
+    },
+    {
+      "name": "Fiery Emancipation",
+      "slot": "Plan",
+      "note": "Amplifier: triples damage your sources deal to any permanent or player, your own creatures included (Chandra's Ignition and Avengers Disassembled hit your board three times as hard). Survives creature wipes."
+    },
+    {
+      "name": "Chandra's Ignition",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Finisher for counters already earned: River Song deals her power to each opponent and each other creature, yours included. It targets her."
+    },
+    {
+      "name": "Sonic Screwdriver",
+      "slot": "Mana advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Rock that feeds the win. Each ability needs the tap, so one a turn and no mana that turn: {2} scry 1 picks the next draw; {3} makes River Song unblockable for commander damage (it targets her); {1} untaps Strionic Resonator, 3 mana in all for one more copied trigger."
+    },
+    {
+      "name": "Treasure Map // Treasure Cove",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Not a rock until it transforms: {1}, tap: scry 1 (picks the next draw). The third use turns it into a land and makes three Treasures."
+    },
+    {
+      "name": "Lwaxana Troi, Charming Guest",
+      "slot": "Plan",
+      "note": "Trigger doubler: {2}, tap, targeting River Song; her triggers fire an additional time for as long as Lwaxana stays tapped. Not usable the turn Lwaxana enters."
+    },
+    {
+      "name": "The Ozolith",
+      "slot": "Plan",
+      "also": [
+        "Interaction"
+      ],
+      "note": "When River Song leaves the battlefield with counters, The Ozolith gets the same counters. At the beginning of your combat you may move all of them onto a target creature, so she must be back on the battlefield first. Phasing does not trigger it."
+    },
+    {
+      "name": "Wave Goodbye",
+      "slot": "Interaction",
+      "note": "Returns each creature without a +1/+1 counter to hand. River Song stays only if she already has a counter. Every other creature of yours without one goes back to hand; the enablers are recast."
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Bounce, not removal: returns an opponent's permanent to hand, or River Song in response to a wipe (her counters are lost)."
+    },
+    {
+      "name": "Wan Shi Tong, Librarian",
+      "slot": "Card advantage",
+      "also": [
+        "Plan"
+      ],
+      "note": "Draws a card and grows whenever an opponent searches their library. Searches only: the land swaps, Hired Giant and Field of Ruin feed it; the scry enablers do not."
+    },
+    {
+      "name": "Vessel of Endless Rest",
+      "slot": "Mana advantage",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Rock with a one-time rebuy: on entering, target a card in your own graveyard; it goes to the bottom of your library and is your next draw. Blink it to repeat."
+    },
+    {
+      "name": "Thassa, Deep-Dwelling",
+      "slot": "Plan",
+      "note": "Repeater: blinks one other creature at each of your end steps. Indestructible; not a creature in this deck (it needs devotion to blue of five)."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Mana Geode",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "Lightning Greaves",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "Whispersilk Cloak",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    },
+    {
+      "name": "Boldwyr Heavyweights",
+      "note": "Cut: Drill 8 re-picks after the claims audit"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "Corrected after the audit (the earlier reason claimed only seven blue-red rocks do a second job; the saved rock query returns 38). One engine, so the default template, moved for the curve: River Song costs 3 and most of the deck costs 1-4, so 37 lands and 7 mana cards instead of 38 and 10. The player's profile bars plain rocks, and the rocks that do a second job mostly cost 3, the same turn River Song wants to be cast; I took the seven I rated best and gave the other slots to the plan pool (30), because the engine needs about 15 ways to make opponents scry or search plus the cards that repeat them. This is a judgment call, not a shortage of rocks."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 8: card notes corrected after the claims audit",
+      "why": "Same cards, re-added only to rewrite notes the audit corrected (C3, C5, C6, C7, C8, C10, C13 and the weak-fit remarks on Wan Shi Tong, Otawara, Vessel of Endless Rest and Thassa). Each card's reason for its slot was re-checked and still holds.",
+      "in": [
+        "Hired Giant",
+        "Fiery Emancipation",
+        "Chandra's Ignition",
+        "Sonic Screwdriver",
+        "Treasure Map // Treasure Cove",
+        "Lwaxana Troi, Charming Guest",
+        "The Ozolith",
+        "Wave Goodbye",
+        "Otawara, Soaring City",
+        "Wan Shi Tong, Librarian",
+        "Vessel of Endless Rest",
+        "Thassa, Deep-Dwelling"
+      ],
+      "out": [
+        "Hired Giant",
+        "Fiery Emancipation",
+        "Chandra's Ignition",
+        "Sonic Screwdriver",
+        "Treasure Map // Treasure Cove",
+        "Lwaxana Troi, Charming Guest",
+        "The Ozolith",
+        "Wave Goodbye",
+        "Otawara, Soaring City",
+        "Wan Shi Tong, Librarian",
+        "Vessel of Endless Rest",
+        "Thassa, Deep-Dwelling"
+      ]
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 8 re-picks after the claims audit",
+      "why": "Audit S2: Mana Geode's slot rested on a false claim that only seven blue-red rocks do a second job; the saved rock query (38 results, re-run) has better ones, and Izzet Locket draws two. Audit C4: shroud stops the deck's own Chandra's Ignition, The Ozolith, Lwaxana Troi, equip abilities and every targeted protection piece, so both shroud Equipment go: Champion's Helm (hexproof, +2/+2) and Brotherhood Regalia (ward {2}, can't be blocked) let my own spells and abilities target River Song. Weak fit agreed: Boldwyr Heavyweights gives each opponent a creature of their choice and was only sound with Wave Goodbye in hand; Avengers Disassembled is a land swap with an optional sweep.",
+      "in": [
+        "Izzet Locket",
+        "Champion's Helm",
+        "Brotherhood Regalia",
+        "Avengers Disassembled"
+      ],
+      "out": [
+        "Mana Geode",
+        "Lightning Greaves",
+        "Whispersilk Cloak",
+        "Boldwyr Heavyweights"
+      ]
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: lands",
+      "why": "Consistency profile: thirteen untapped two-color lands, fifteen basics (Field of Ruin and Demolition Field make you search for one, and the check lands want basic types), and nine utility lands that each fill a deck role. River Song must land on turn 3, so no land enters tapped without a condition the deck usually meets.",
+      "in": [
+        "Steam Vents",
+        "Volcanic Island",
+        "Sulfur Falls",
+        "Shivan Reef",
+        "Training Center",
+        "Stormcarved Coast",
+        "Spirebluff Canal",
+        "Riverglide Pathway // Lavaglide Pathway",
+        "Riverpyre Verge",
+        "Frostboil Snarl",
+        "Cascade Bluffs",
+        "Fiery Islet",
+        "Command Tower",
+        "Field of Ruin",
+        "Demolition Field",
+        "Ghost Quarter",
+        "Volatile Fault",
+        "Petrified Field",
+        "Talon Gates of Madara",
+        "Otawara, Soaring City",
+        "Rivendell",
+        "Plaza of Heroes",
+        "Island",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: mana, card advantage, interaction",
+      "why": "Mana: only rocks that also draw, scry (which picks the next draw under Meet in Reverse) or recur a card, per the player's profile. Card advantage: scry-then-draw spells, graveyard-to-bottom recursion and the one other payoff for opponent searches. Interaction: protection chosen by wipe type (three phasing effects, indestructible, shroud, hexproof), five counterspells, three removal spells and a wipe River Song survives.",
+      "in": [
+        "Mind Stone",
+        "Commander's Sphere",
+        "Sonic Screwdriver",
+        "Treasure Map // Treasure Cove",
+        "Vessel of Endless Rest",
+        "Midnight Clock",
+        "Mana Geode",
+        "Preordain",
+        "Opt",
+        "Serum Visions",
+        "Deliberate",
+        "Scour All Possibilities",
+        "Ingenious Mastery",
+        "Wan Shi Tong, Librarian",
+        "Conjurer's Bauble",
+        "Cybernetic Specialist",
+        "Tomb Trawler",
+        "Lightning Greaves",
+        "Swiftfoot Boots",
+        "Mithril Coat",
+        "Slip Out the Back",
+        "Ripples of Potential",
+        "U.S.S. Defiant, Mirror Migrant",
+        "Counterspell",
+        "Negate",
+        "Swan Song",
+        "Arcane Denial",
+        "An Offer You Can't Refuse",
+        "Pongify",
+        "Rapid Hybridization",
+        "Resculpt",
+        "Wave Goodbye"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Drill 6: plan pool",
+      "why": "Win pieces first, then each engine role: ways to make opponents scry or search, cards that repeat them, trigger doublers that work on River Song, power and damage amplifiers, and the backup finishers.",
+      "in": [
+        "Eager Construct",
+        "Myr Custodian",
+        "Hired Giant",
+        "Boldwyr Heavyweights",
+        "Magmatic Hellkite",
+        "Krenko's Buzzcrusher",
+        "Cleansing Wildfire",
+        "Geomancer's Gambit",
+        "Price of Freedom",
+        "Sundering Eruption // Volcanic Fissure",
+        "Ghostly Flicker",
+        "Displace",
+        "Conjurer's Closet",
+        "Thassa, Deep-Dwelling",
+        "Deadeye Navigator",
+        "Panharmonicon",
+        "Starfield Vocalist",
+        "Crucible of Worlds",
+        "Wizard's Staff",
+        "Roaming Throne",
+        "Strionic Resonator",
+        "Lwaxana Troi, Charming Guest",
+        "Echo, Perceptive Prodigy",
+        "Solphim, Mayhem Dominus",
+        "Twinflame Tyrant",
+        "Fiery Emancipation",
+        "Commander's Plate",
+        "Chandra's Ignition",
+        "Whispersilk Cloak",
+        "The Ozolith"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "One engine, so the default template, moved for the curve: River Song costs 3 and most of the deck costs 1-4, so 37 lands and 7 mana cards instead of 38 and 10. The player's profile bars plain mana rocks, and only seven rocks in blue-red also scry, draw or recur a card; the three freed slots and the land slot go to the plan pool (30), because the engine needs about 15 ways to make opponents scry or search plus the cards that repeat them."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Spoilers pays per event, not per turn: each time one opponent scries, surveils or searches, River Song gets a +1/+1 counter and then deals damage equal to her power to that player. Every trigger is bigger than the last (from a 2/2: 3, 4, 5, ...). The damage goes to the player who scried or searched, so it cannot be moved around: three opponents at 40 life need about 15 evenly spread triggers with no multiplier and no other damage.",
+    "Opponents rarely scry or search on demand, so the deck forces it: 'each player/each opponent may scry' creatures, land-swap effects that hand the land's controller a basic-land search, and Field of Ruin (every player searches, no 'may').",
+    "Twelve of the 15 enablers say 'may'. Only Field of Ruin, Magmatic Hellkite and Ingenious Mastery force the trigger, so the last points on a player who refuses come from those three, Chandra's Ignition or commander damage.",
+    "One effect that touches all three opponents is three separate triggers. Blink, ETB doublers and land recursion repeat those effects.",
+    "River Song is the only damage source, and her counters are the whole clock: protect her with phasing, hexproof and counterspells; never blink her (counters are lost).",
+    "Meet in Reverse: the draw comes from the bottom of the library. Your own scry puts the card you want on the bottom, so 'scry N' reads 'choose your next draws'. A card put on the bottom from the graveyard is the next card drawn.",
+    "Trigger doublers that work on River Song herself (Wizard's Staff, Roaming Throne naming Rogue, Human or Time Lord, Lwaxana Troi, Strionic Resonator, Echo) and damage multipliers (Solphim, Twinflame Tyrant, Fiery Emancipation) multiply each trigger.",
+    "Event chain. Before the trigger: an effect makes an opponent scry or search (enabler), or they do it on their own with fetch lands, ramp and tutors. The trigger: counter, then damage (payoff). After: counters persist, so power pumps and damage multipliers amplify every later trigger, and a large unblockable River Song is a commander-damage clock. No card in the deck pays off when no opponent scries or searches; that reliability step rests on the table's own play."
+  ],
+  "engine": {
+    "name": "Punisher snowball: one creature whose trigger fires on opponents' scry/surveil/search and grows itself each time (no Field Manual engine page fits; exponential-spread does not apply because nothing River Song creates carries the trigger)",
+    "roles": [
+      {
+        "role": "Enablers: make opponents scry or search",
+        "cards": [
+          "Eager Construct",
+          "Myr Custodian",
+          "Hired Giant",
+          "Magmatic Hellkite",
+          "Krenko's Buzzcrusher",
+          "Cleansing Wildfire",
+          "Geomancer's Gambit",
+          "Price of Freedom",
+          "Sundering Eruption // Volcanic Fissure",
+          "Avengers Disassembled",
+          "Ingenious Mastery",
+          "Field of Ruin",
+          "Demolition Field",
+          "Ghost Quarter",
+          "Volatile Fault"
+        ]
+      },
+      {
+        "role": "Repeaters: blink, ETB doublers, recursion",
+        "cards": [
+          "Ghostly Flicker",
+          "Displace",
+          "Conjurer's Closet",
+          "Thassa, Deep-Dwelling",
+          "Deadeye Navigator",
+          "Panharmonicon",
+          "Starfield Vocalist",
+          "Crucible of Worlds",
+          "Petrified Field",
+          "Cybernetic Specialist",
+          "Tomb Trawler",
+          "Conjurer's Bauble",
+          "Vessel of Endless Rest"
+        ]
+      },
+      {
+        "role": "Trigger doublers on River Song",
+        "cards": [
+          "Wizard's Staff",
+          "Roaming Throne",
+          "Lwaxana Troi, Charming Guest",
+          "Strionic Resonator",
+          "Echo, Perceptive Prodigy"
+        ]
+      },
+      {
+        "role": "Amplifiers: power and damage",
+        "cards": [
+          "Commander's Plate",
+          "Champion's Helm",
+          "Solphim, Mayhem Dominus",
+          "Twinflame Tyrant",
+          "Fiery Emancipation"
+        ]
+      },
+      {
+        "role": "Stacked payoff on opponent searches",
+        "cards": [
+          "Wan Shi Tong, Librarian"
+        ]
+      },
+      {
+        "role": "Finishers for counters already earned",
+        "cards": [
+          "Chandra's Ignition",
+          "Brotherhood Regalia",
+          "Sonic Screwdriver"
+        ]
+      },
+      {
+        "role": "Protection for River Song by wipe type",
+        "cards": [
+          "Slip Out the Back",
+          "Ripples of Potential",
+          "U.S.S. Defiant, Mirror Migrant",
+          "Talon Gates of Madara",
+          "Mithril Coat",
+          "Champion's Helm",
+          "Swiftfoot Boots",
+          "Plaza of Heroes",
+          "The Ozolith"
+        ]
+      },
+      {
+        "role": "Bottom-of-library setup (Meet in Reverse)",
+        "cards": [
+          "Preordain",
+          "Opt",
+          "Serum Visions",
+          "Deliberate",
+          "Scour All Possibilities",
+          "Treasure Map // Treasure Cove",
+          "Rivendell",
+          "Sonic Screwdriver"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: Meet in Reverse (2 results)",
+      "query": "id<=UR f:commander (keyword:\"meet in reverse\" or o:\"meet in reverse\" or o:\"from the bottom of your library\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: Spoilers, and other payoffs on the same events (2 results)",
+      "query": "id<=UR f:commander (keyword:\"spoilers\" or o:\"spoilers\" or o:\"whenever an opponent scries\" or o:\"whenever an opponent searches\" or o:\"whenever an opponent surveils\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enablers: make opponents scry or surveil (28 results, mostly your-own-scry noise)",
+      "query": "id<=UR f:commander -is:gamechanger (o:\"each player\" or o:\"target player\" or o:\"target opponent\" or o:\"each opponent\" or o:\"each other player\" or o:\"any number of target players\" or o:\"that player\" or o:\"an opponent\") (o:scry or o:scries or o:surveil)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enablers: opponent-scry wordings, tight (7 results)",
+      "query": "id<=UR f:commander -is:gamechanger (o:scries or o:surveils or o:\"they scry\" or o:\"may scry\" or o:\"they surveil\" or o:\"controller scr\" or o:\"controller surveil\" or o:\"player scr\" or o:\"opponent scr\" or o:\"opponent surveil\" or o:\"player surveil\" or o:\"owner scr\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enablers: make opponents search their library (19 results)",
+      "query": "id<=UR f:commander -is:gamechanger (o:\"opponent searches\" or o:\"player searches\" or o:\"opponent scries\" or o:\"whenever a player scries\" or o:\"search their library\" or o:\"searches their library\" or o:\"search his or her library\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Repeaters: blink (exemplar Ghostly Flicker, otag:flicker probed; 78 results)",
+      "query": "id<=UR f:commander -is:gamechanger (otag:flicker or o:\"then return it to the battlefield\" or o:\"then return that card to the battlefield\" or o:\"return those cards to the battlefield\") -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Trigger doublers and ability copiers (no otag found; 26 results)",
+      "query": "id<=UR f:commander -is:gamechanger (o:\"triggers an additional time\" or o:\"copy target triggered ability\" or o:\"copy target activated or triggered ability\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Damage multipliers (exemplar Fiery Emancipation, otag:damage-doubler and otag:damage-multiplier probed; 51 results)",
+      "query": "id<=UR f:commander -is:gamechanger (otag:damage-doubler or otag:damage-multiplier or o:\"deals double that damage\" or o:\"deals triple that damage\" or o:\"that much damage plus\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Finishers, second pass: a creature deals damage equal to its power (14 results)",
+      "query": "id<=UR f:commander -is:gamechanger (o:\"damage equal to its power\" or o:\"damage equal to target creature you control's power\" or o:\"damage equal to that creature's power\") (o:\"each opponent\" or o:\"any target\" or o:\"target player\" or o:\"each player\") -t:creature",
+      "slot": "Plan"
+    },
+    {
+      "label": "Land recursion for Field of Ruin (9 results)",
+      "query": "id<=UR f:commander -is:gamechanger (o:\"land card from your graveyard\" or o:\"play lands from your graveyard\" or o:\"land cards from your graveyard\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Meet in Reverse: put a card on the bottom of your library, then draw it (35 results)",
+      "query": "id<=UR f:commander -is:gamechanger o:\"on the bottom of\" (o:\"from your graveyard\" or o:\"from a graveyard\" or o:\"card from your hand\" or o:\"cards from your hand\" or o:\"target card\") -t:land",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Cheap scry-and-draw (exemplar Preordain, otag:cantrip probed; 8 results)",
+      "query": "id<=UR f:commander -is:gamechanger (t:instant or t:sorcery) mv<=2 o:scry o:draw",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Mana rocks that also scry, draw or add counters (exemplar Mind Stone, otag:mana-rock probed; 38 results)",
+      "query": "id<=UR f:commander -is:gamechanger otag:mana-rock mv<=3 (o:scry or o:draw or o:surveil or o:\"+1/+1 counter\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Ramp creatures, 3 mana or less (203 results, first 60 read)",
+      "query": "id<=UR f:commander -is:gamechanger otag:ramp t:creature mv<=3 -otag:mana-rock",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Protection for River Song (exemplar Lightning Greaves, otag:protects-creature and otag:gives-shroud probed; 123 results, first 100 read)",
+      "query": "id<=UR f:commander -is:gamechanger (otag:protects-creature or otag:gives-shroud or otag:gives-hexproof) mv<=3 (t:artifact or t:instant or t:enchantment)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Phasing (otag:phasing from the tag registry; 28 results)",
+      "query": "id<=UR f:commander -is:gamechanger (otag:phasing or o:\"phases out\" or o:\"phase out\") mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Counterspells (exemplar Counterspell, otag:counterspell probed; 244 results, first 30 read)",
+      "query": "id<=UR f:commander -is:gamechanger otag:counterspell mv<=3 t:instant",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Cheap removal (otag:removal from the registry; 142 results, first 40 read)",
+      "query": "id<=UR f:commander -is:gamechanger otag:removal (t:instant or t:sorcery) mv<=2 -otag:counterspell -otag:burn",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Wipes that spare River Song (otag:board-wipe from the registry; 130 results, first 30 read)",
+      "query": "id<=UR f:commander -is:gamechanger (otag:board-wipe or otag:sweeper) (o:\"you don't control\" or o:\"your opponents control\" or o:\"owners' hands\" or o:\"each other creature\" or o:\"each creature without\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Blue-red dual lands (44 results)",
+      "query": "id=UR f:commander -is:gamechanger t:land",
+      "slot": "Lands"
+    },
+    {
+      "label": "Utility lands: scry, protection, recursion (41 results)",
+      "query": "id<=UR f:commander -is:gamechanger t:land (o:scry or o:\"can't be countered\" or o:\"hexproof\" or o:\"return target land card\" or o:\"phase\" or o:\"proliferate\" or o:\"legendary creature\")",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Makes opponents scry or search",
+      "pattern": "(each player|each opponent|each other player|its controller|that land's controller|that player|and they) (may )?(scr|search)",
+      "help": "Each opponent who scries or searches is one Spoilers trigger"
+    },
+    {
+      "label": "Bottom of library",
+      "pattern": "on the bottom of (your|its owner's) library",
+      "help": "Under Meet in Reverse the bottom card is the next draw"
+    },
+    {
+      "label": "Your scry",
+      "pattern": "scry \\d",
+      "help": "Put the card you want on the bottom and draw it"
+    },
+    {
+      "label": "Trigger doubler",
+      "pattern": "triggers an additional time|copy target (activated or )?triggered ability"
+    },
+    {
+      "label": "Damage multiplier",
+      "pattern": "deals (double|triple) that damage"
+    },
+    {
+      "label": "Blink",
+      "pattern": "exile[^.]*then return (it|that card|those cards) to the battlefield"
+    },
+    {
+      "label": "Protects River Song",
+      "pattern": "hexproof|shroud|indestructible|phases? out"
+    }
+  ],
+  "considered": [
+    {
+      "name": "Boldwyr Heavyweights",
+      "slot": "Plan",
+      "why": "Cut after the audit. Each opponent may put a creature of their choice onto the battlefield for three optional triggers; only sound with Wave Goodbye in hand."
+    },
+    {
+      "name": "Whispersilk Cloak",
+      "slot": "Plan",
+      "why": "Cut after the audit. Shroud stops the deck's own Chandra's Ignition, The Ozolith, Lwaxana Troi, equip abilities and targeted protection from targeting River Song. Brotherhood Regalia gives can't be blocked without that."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction",
+      "why": "Cut after the audit, for the same shroud conflict. Champion's Helm gives hexproof and +2/+2."
+    },
+    {
+      "name": "Mana Geode",
+      "slot": "Mana advantage",
+      "why": "Cut after the audit. One scry 1 on entering does not draw, trigger River Song or feed the win; Izzet Locket draws two."
+    },
+    {
+      "name": "Seer's Lantern",
+      "slot": "Mana advantage",
+      "why": "Repeatable scry 1 for {2} and the tap, but it taps for colorless only and Sonic Screwdriver already does this job; Izzet Locket fixes colors and draws."
+    },
+    {
+      "name": "Noble Benefactor",
+      "slot": "Plan",
+      "why": "When it dies each player may search for any card: up to three triggers, but it hands every opponent a tutor and needs a way to die. The player avoids tutors."
+    },
+    {
+      "name": "Sandworm",
+      "slot": "Plan",
+      "why": "Five mana for one optional search. Cleansing Wildfire does the same for two and draws a card."
+    },
+    {
+      "name": "From the Ashes",
+      "slot": "Plan",
+      "why": "Destroys all nonbasic lands. Mass land destruction is out at Bracket 2. Seen in search results."
+    },
+    {
+      "name": "Kozilek's Command",
+      "slot": "Plan",
+      "why": "Target player scries X for one trigger, at {X}{C}{C}. Ingenious Mastery gives the same single trigger for {2}{U} and draws three."
+    },
+    {
+      "name": "Model of Unity",
+      "slot": "Plan",
+      "why": "Opponents scry only after a vote, and the deck has no voting cards. Seen in search results."
+    },
+    {
+      "name": "Arcum Dagsson",
+      "slot": "Plan",
+      "why": "Makes an opponent search only if there is an artifact creature of theirs to target. Seen in search results."
+    },
+    {
+      "name": "Saheeli Rai",
+      "slot": "Plan",
+      "why": "Her -2 copies an enabler for one turn. From 3 loyalty that is one use, a +1, and a second use that takes her to 0. Conjurer's Closet and Thassa repeat every turn."
+    },
+    {
+      "name": "Gratuitous Violence",
+      "slot": "Plan",
+      "why": "Doubles creature damage for {2}{R}{R}{R}. Twinflame Tyrant doubles for {3}{R}{R}, and Fiery Emancipation triples."
+    },
+    {
+      "name": "The Temporal Anchor",
+      "slot": "Card advantage",
+      "why": "Six mana ({3}{U}{U}{U}) for scry 2 each upkeep; too slow next to one- and two-mana scry spells."
+    },
+    {
+      "name": "Junktroller",
+      "slot": "Card advantage",
+      "why": "Graveyard-to-bottom with no mana cost, but four mana and a defender. Cybernetic Specialist and Tomb Trawler cost two."
+    },
+    {
+      "name": "Raise the Palisade",
+      "slot": "Interaction",
+      "why": "One-sided bounce naming Time Lord for five mana. Wave Goodbye costs four."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "why": "A plain rock; the player's profile bars rocks that do nothing else for the plan."
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana advantage",
+      "why": "A plain rock; the player's profile bars rocks that do nothing else for the plan."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "**Turn 3: River Song**, with cheap scry spells on turns 1-2 to line up land drops. She has to be on the battlefield before anything else matters.",
+        "**Turns 4-6: one enabler a turn**, cheapest first (Eager Construct, Cleansing Wildfire, Myr Custodian, Hired Giant), with one blue mana open for Slip Out the Back or Swan Song when you can.",
+        "**Then a repeater or a doubler**: Conjurer's Closet or Thassa on Eager Construct, Crucible of Worlds with Field of Ruin, Wizard's Staff or Lwaxana Troi on River Song. A damage multiplier comes last; it is worth most when the triggers are already large.",
+        "Every trigger resolves on its own: counter first, then damage at the new power, to the player who scried or searched. Three opponents scrying off one Eager Construct is three triggers, each one point bigger.",
+        "**'May' means they can refuse.** Twelve of the 15 enablers let the opponent decline, and a player in range will. Field of Ruin, Magmatic Hellkite and Ingenious Mastery give no choice: save one of them, Chandra's Ignition or an unblockable attack for the last points on each player.",
+        "Spread the land swaps around the table and aim them at utility lands. **Never repeat Crucible of Worlds land swaps on a player who is out of basics**: that is a land lock, and it is outside Bracket 2."
+      ]
+    },
+    {
+      "title": "Meet in Reverse",
+      "items": [
+        "You draw from the **bottom**. When you scry, put the card you want on the bottom; cards left on top are effectively gone.",
+        "Cybernetic Specialist, Tomb Trawler, Conjurer's Bauble and Vessel of Endless Rest put a card from your graveyard on the bottom: it is your next draw. Rebuy Cleansing Wildfire this way.",
+        "**Field of Ruin makes you search and shuffle too**, which wipes out any bottom you set up. Use it before you scry, not after. Demolition Field's search is optional for you.",
+        "Midnight Clock's twelfth counter shuffles your hand and graveyard into the library before you draw seven."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold **Chandra's Ignition** for the turn it kills or nearly kills. It damages every other creature, your own included, and with Fiery Emancipation out that damage to your own board is tripled too. Expect to lose your creatures.",
+        "**Avengers Disassembled**: the 3-damage mode is optional. Choose it only when River Song has toughness above 3 and you can afford to lose your small creatures.",
+        "Hold a phasing spell or a counterspell from the moment River Song has four or more counters.",
+        "**Never blink River Song.** Ghostly Flicker, Displace, Conjurer's Closet, Thassa and Deadeye Navigator return a new object with no counters. Blink the enablers."
+      ]
+    },
+    {
+      "title": "Protection: what each card does not stop",
+      "items": [
+        "**Phasing** (Slip Out the Back, Ripples of Potential, U.S.S. Defiant, Talon Gates of Madara): answers destroy, exile, -X/-X and sacrifice wipes and targeted removal. Cost: River Song is gone until your next turn, so she misses every trigger in between. Ripples of Potential only phases out a permanent that already had a counter. Phasing does not trigger The Ozolith.",
+        "**Mithril Coat** (indestructible): stops destroy effects and damage. Does not stop exile, -X/-X, sacrifice or bounce.",
+        "**Champion's Helm and Swiftfoot Boots** (hexproof): stop opponents' targeted removal only. No help against any wipe.",
+        "**Brotherhood Regalia** (ward {2}): an opponent can pay {2} and target her anyway. No help against any wipe.",
+        "**Plaza of Heroes**: hexproof and indestructible until end of turn; covers destroy wipes and targeted removal, not exile, -X/-X or sacrifice.",
+        "**Commander's Plate**: protection from white, black and green only. No help against blue or red removal or colorless effects.",
+        "**Counterspell and Arcane Denial** answer any wipe that is a spell. Negate and An Offer You Can't Refuse miss creature spells; Swan Song misses creatures, artifacts and planeswalkers.",
+        "**The Ozolith** does not save River Song. It gets her counters when she leaves the battlefield; at the beginning of your combat you may move all of them (all or none) onto a target creature. Recast her first.",
+        "**Otawara** can return River Song to hand in response to a wipe and she is recast without commander tax, but her counters are lost unless The Ozolith is out."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "River Song is the only source of damage in the main plan. Without her the deck is a pile of small creatures: recast her before anything else.",
+        "Graveyard hate turns off Crucible of Worlds and the graveyard-to-bottom cards, not the main plan.",
+        "Hired Giant ramps every opponent who accepts, and Ingenious Mastery gives one opponent two Treasures; choose the player who is furthest behind for the Treasures.",
+        "**Wave Goodbye returns your own creatures without a +1/+1 counter too**: the enablers (the point: recast them), but also Roaming Throne, Solphim, Twinflame Tyrant, Lwaxana Troi (her doubling ends), Echo, Deadeye Navigator, Starfield Vocalist, Cybernetic Specialist, Tomb Trawler, and Wan Shi Tong unless he has a counter. River Song goes too if she has no counter yet.",
+        "**Bracket 2 table talk:** tell the table the deck swaps nonbasic lands for basics one at a time, that Hired Giant gives each opponent a land search, and that it runs no tutors of its own, no Game Changers and no infinite combos. Deadeye Navigator with an enabler is limited by mana."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build (read only the deck file)",
+    "struck": [
+      "S1: '13 triggers from a 2/2 is 117 damage across the table' is not a kill count; three opponents at 40 need about 15 evenly spread triggers",
+      "S2: 'only seven rocks in blue-red also scry, draw or recur a card'; the saved rock query returns 38"
+    ],
+    "corrected": [
+      "C1: Wave Goodbye spares River Song only if she already has a +1/+1 counter",
+      "C2: bounced enablers are recast only after Wave Goodbye; Chandra's Ignition kills them",
+      "C3: Fiery Emancipation triples Chandra's Ignition damage to your own creatures too",
+      "C4: shroud also stops Chandra's Ignition, The Ozolith, Lwaxana Troi and every targeted protection piece; Greaves moves only at sorcery speed",
+      "C5: every Sonic Screwdriver ability needs the tap; untapping Strionic Resonator is 3 mana for one more copy",
+      "C6: Treasure Map's scry costs {1} and the tap, and it is not a rock until it transforms",
+      "C7: Lwaxana Troi costs {2} and the tap, targets, and cannot be used the turn she enters",
+      "C8: The Ozolith is a targeted 'may' at the beginning of your combat, all counters or none; phasing does not trigger it",
+      "C9: 'thirteen untapped two-color lands' is overstated; several are conditional, and Demolition Field's search for you is 'may'",
+      "C10: Wave Goodbye also returns Lwaxana Troi, Echo, Deadeye Navigator, Starfield Vocalist, Cybernetic Specialist, Tomb Trawler, and Wan Shi Tong without a counter",
+      "C11: Avengers Disassembled's damage mode is optional, so it was not a valid reason to cut the card",
+      "C12: Saheeli Rai can use -2 twice with one +1 between",
+      "C13: Hired Giant 'opponents rarely say no' is opinion; 12 of 15 enablers are 'may' and the win plan did not say how to finish a player who refuses"
+    ],
+    "repicked": [
+      {
+        "claim": "S1: '13 triggers from a 2/2 is 117 damage across the table' is not a kill count; three opponents at 40 need about 15 evenly spread triggers",
+        "decision": "no card",
+        "reason": "Win plan and synergy point rewritten to about 15 evenly spread triggers. Target stays turn 8, untested."
+      },
+      {
+        "claim": "S2: 'only seven rocks in blue-red also scry, draw or recur a card'; the saved rock query returns 38",
+        "card": "Mana Geode",
+        "decision": "swapped",
+        "reason": "Re-ran the saved rock query (38). Mana Geode out, Izzet Locket in: colored mana and sacrifice to draw two. Seer's Lantern looked up and cut (colorless, duplicates Sonic Screwdriver). The slot count stays 7 with a corrected reason in structureWhy."
+      },
+      {
+        "claim": "C1: Wave Goodbye spares River Song only if she already has a +1/+1 counter",
+        "card": "Wave Goodbye",
+        "decision": "kept",
+        "reason": "Still the cheapest one-sided reset and it returns the enablers for recasting; the condition is now in the note, the after-wipe line and the Field Orders."
+      },
+      {
+        "claim": "C2: bounced enablers are recast only after Wave Goodbye; Chandra's Ignition kills them",
+        "card": "Chandra's Ignition",
+        "decision": "kept",
+        "reason": "Its slot reason is the one-shot finisher, which holds. The after-wipe line now says only the noncreature path is left after it."
+      },
+      {
+        "claim": "C3: Fiery Emancipation triples Chandra's Ignition damage to your own creatures too",
+        "card": "Fiery Emancipation",
+        "decision": "kept",
+        "reason": "Triple damage on every Spoilers trigger is its reason and holds; note and Field Order now say it triples the damage to your own board."
+      },
+      {
+        "claim": "C4: shroud also stops Chandra's Ignition, The Ozolith, Lwaxana Troi and every targeted protection piece; Greaves moves only at sorcery speed",
+        "card": "Lightning Greaves",
+        "decision": "swapped",
+        "reason": "Both shroud Equipment are out. Lightning Greaves for Champion's Helm (hexproof, +2/+2, equip {1}); Whispersilk Cloak for Brotherhood Regalia (can't be blocked, ward {2}, equip legendary {1}). River Song stays targetable by my own cards."
+      },
+      {
+        "claim": "C5: every Sonic Screwdriver ability needs the tap; untapping Strionic Resonator is 3 mana for one more copy",
+        "card": "Sonic Screwdriver",
+        "decision": "kept",
+        "reason": "Still a rock that grants unblockable for the commander-damage backup and picks draws; note now states one ability a turn and the real cost."
+      },
+      {
+        "claim": "C6: Treasure Map's scry costs {1} and the tap, and it is not a rock until it transforms",
+        "card": "Treasure Map // Treasure Cove",
+        "decision": "kept",
+        "reason": "Kept as draw selection that becomes three Treasures and a land; note corrected."
+      },
+      {
+        "claim": "C7: Lwaxana Troi costs {2} and the tap, targets, and cannot be used the turn she enters",
+        "card": "Lwaxana Troi, Charming Guest",
+        "decision": "kept",
+        "reason": "A two-mana doubler that stays on; with the shroud Equipment gone she can always target River Song. Note corrected."
+      },
+      {
+        "claim": "C8: The Ozolith is a targeted 'may' at the beginning of your combat, all counters or none; phasing does not trigger it",
+        "card": "The Ozolith",
+        "decision": "kept",
+        "reason": "Still the only card that banks the counters when River Song is removed; with no shroud in the deck she is always a legal target. Note and Field Order corrected."
+      },
+      {
+        "claim": "C9: 'thirteen untapped two-color lands' is overstated; several are conditional, and Demolition Field's search for you is 'may'",
+        "decision": "no card",
+        "reason": "No land always enters tapped, so the lands stay; the conditions are listed in the profile line and the notes. History text cannot be edited."
+      },
+      {
+        "claim": "C10: Wave Goodbye also returns Lwaxana Troi, Echo, Deadeye Navigator, Starfield Vocalist, Cybernetic Specialist, Tomb Trawler, and Wan Shi Tong without a counter",
+        "card": "Wave Goodbye",
+        "decision": "kept",
+        "reason": "Field Order now lists every creature it returns."
+      },
+      {
+        "claim": "C11: Avengers Disassembled's damage mode is optional, so it was not a valid reason to cut the card",
+        "card": "Avengers Disassembled",
+        "decision": "swapped",
+        "reason": "The cut reason was wrong, so the card was re-weighed and put in for Boldwyr Heavyweights (the audit's weak fit): a land swap with an optional sweep."
+      },
+      {
+        "claim": "C12: Saheeli Rai can use -2 twice with one +1 between",
+        "decision": "no card",
+        "reason": "Cut reason reworded; she still loses to Conjurer's Closet and Thassa, which repeat every turn."
+      },
+      {
+        "claim": "C13: Hired Giant 'opponents rarely say no' is opinion; 12 of 15 enablers are 'may' and the win plan did not say how to finish a player who refuses",
+        "card": "Hired Giant",
+        "decision": "kept",
+        "reason": "Still the only enabler that offers all three opponents a search they want; the opinion is struck from the note and the win plan now names the mandatory enablers, Chandra's Ignition and commander damage as the way to finish a player who refuses."
+      }
+    ],
+    "notes": "Weak fits acted on: Mana Geode, Lightning Greaves, Whispersilk Cloak and Boldwyr Heavyweights swapped; the 'Reliability' role renamed 'Finishers for counters already earned' and the synergy points now say no card fills reliability; Otawara relabelled bounce; Thassa noted as not a creature. Kept against the audit: Wan Shi Tong (11 of the 15 enablers are searches) and U.S.S. Defiant (in for the two-mana flash phasing, not the body). Open caution from the audit: Crucible of Worlds with the sacrifice lands is a land destruction each turn and a lock on a player with no basics; a Field Order now forbids that line, and whether Bracket 2 tolerates the package is the player's call. Two-card infinites were checked from card text only.",
+    "profile": [
+      "No plain mana rocks: met after the swap. Mind Stone, Commander's Sphere, Izzet Locket and Midnight Clock draw; Sonic Screwdriver feeds the win; Treasure Map is selection and is not a rock until it transforms; Vessel of Endless Rest is marginal (a one-time rebuy unless blinked). Mana Geode was the miss and is out.",
+      "Prefer a cheap creature over a rock: missed. The first 60 of 203 ramp-creature results were read and none both ramps and feeds this plan, so the deck runs no ramp creature.",
+      "Target win turn 7-8: met on paper only. Turn 8, untested; it needs about 15 triggers across turns 4-8 with opponents accepting 'may' effects.",
+      "Tutors avoided: met. No tutor for the player. Hired Giant gives each opponent a land search; tell the table.",
+      "Mana profile consistency: met. No land always enters tapped; Stormcarved Coast, Rivendell, Spirebluff Canal, Sulfur Falls and Frostboil Snarl are conditional. No fetch lands, because a shuffle wipes a set-up bottom.",
+      "Export format archidekt: met. deck_export run in archidekt format and saved as river-song.archidekt.txt."
+    ]
+  }
+}

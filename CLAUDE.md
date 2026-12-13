@@ -15,8 +15,17 @@ Read in this order before doing any work:
 
 Commander Bootcamp: an MCP server plus a knowledge base that teach Magic:
 The Gathering players to build and command their own Commander decks. The
-existing server lives at `../mtg-deck-mcp` and is to be moved in (DESIGN.md,
-build order step 3).
+server lives in `mcp-server/` (moved in from `../mtg-deck-mcp` on 2026-12-06).
+Build it with `npm ci && npm run build` in `mcp-server/`; `.mcp.json`
+registers the build as the `mtg-deck` server.
+
+The server reads a **copy** of `RULES.md` and `field-manual/`, made by
+`npm run build`. After editing either, rebuild, run `npm run smoke-test`, and
+restart the session so the running server picks the change up. A new
+Field Manual folder is not served until it is added to the allowlist in
+`mcp-server/scripts/sync-content.mjs` and in `mcp-server/test/smoke.mjs`.
+`get_build_context` parses the Drills from `RULES.md` section 10: keep the
+`### Drill N. Title`, `Orders:` and `Read:` lines in that shape.
 
 ## Non-negotiable rules
 
@@ -43,6 +52,12 @@ is added.
 **Pattern pages are search filters, not checklists.** Each states its status,
 confirming instances, contrast cases, and what to check new material against.
 A finding that neither fulfills nor breaks a pattern doesn't need a note.
+
+**Every build ends with a fresh-agent claims audit.** Every build ends with a
+claims audit by a fresh agent that has not seen the build. The player has
+authorized this agent for every build; spawn it without asking. A self-check
+does not satisfy Drill 8. `deck_check` reports a build without one as an
+error.
 
 **Keep raw sources raw.** Files in `raw/` are never edited. Summaries and
 extractions go in the Field Manual with a link back to the source.

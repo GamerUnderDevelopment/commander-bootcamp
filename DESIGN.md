@@ -55,6 +55,8 @@ and the player-facing output.
 1. **Parity**: the MCP, run by whatever model the player connects, matches
    the reference session's quality 90% of the time on the same prompts.
    Measured by `eval/`, against a baseline of fresh reference-model runs.
+   Decided 2026-12-06: a run passes at or above the baseline mean (88.7 of
+   100 on the rubric); parity is 90% of MCP runs passing.
 2. **Compounding knowledge**: a Karpathy-style LLM wiki (the Field Manual)
    so rules, patterns and lessons are learned once and reused, instead of
    rediscovered every session.
@@ -139,8 +141,22 @@ into dated summaries.
 ## Build order
 
 1. Field Manual seeds (done in this handoff) and `RULES.md`.
-2. Baselines: measure fresh reference-model runs (`eval/baseline/`).
-3. Move `mtg-deck-mcp` in; add knowledge half, `get_build_context`, new checks.
+2. Baselines: measure fresh reference-model runs (`eval/baseline/`). Done
+   2026-12-06: mean 88.7.
+3. Move `mtg-deck-mcp` in (done 2026-12-06: `mcp-server/`, original `src/`
+   from `mtg-deck-mcp.zip`). Added the same day: the read-only knowledge half
+   (`scripts/sync-content.mjs` allowlist, `manual_*` tools, smoke test),
+   `get_build_context`, the Drills in `RULES.md` section 10 in place of the
+   hard-coded method, the `start_session` prompt with a locked `mode`, and the
+   `deck_check` drill checks. Still to do: `tag_probe`.
+   Added 2026-12-06 after the Sorin head-to-head: the fresh-agent audit is
+   mandatory and a missing one is a `deck_check` error; struck or corrected
+   claims need a re-pick decision; `commander_profile` leads with one query
+   per real keyword on the commander and `deck_check` warns when one is in
+   no saved query; the win plan must name a path that survives the deck's
+   own wipes; `card_lookup` prints stats for every face; rocks and tutors
+   are detected from the card's own text and judged from the card note; the
+   sheet defaults to a neutral layout; untested win turns are labeled.
 4. Run the MCP on `eval/prompts/`, score against the rubric, iterate.
 5. Name check before any public release: `npm view commander-bootcamp`, GitHub search.
 

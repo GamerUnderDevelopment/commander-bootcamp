@@ -1,0 +1,89 @@
+/* Deck sheet. The default is the neutral house layout: no corner frame, no colored bars, quiet palette.
+   A deck may change the palette (CSS variables) for a light nod to its commander (Standing Orders 8.4).
+   .theme-trek, at the end, is the Star Trek console look: used only for commanders printed in the Star Trek sets.
+   TYPE Barlow throughout; the Trek theme sets condensed caps (Antonio) for labels and figures
+   LAYOUT header with figures; curve + colors; slots + synergy; deck list by category; checklist; export; stacks under 600px */
+:root{color-scheme:dark;--head:Barlow,system-ui;--case:none;--bg:#121416;--panel:#1b1e22;--ink:#eceae4;--mute:#aab0b8;--or:#e6e0d2;--li:#9aa1ab;--pe:#a9bccf;--pc:#cfc8b8;--w:#f3e9b5;--u:#6aa8ff;--b:#a58fb5;--r:#ff7a4f;--g:#5fc27a;--gold:#d8b75a;--c:#9aa0ad;--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--pe)}
+.band{padding:clamp(18px,3vw,40px) max(4vw,14px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.fig-num,.lab{font-family:var(--head),"Arial Narrow",sans-serif;text-transform:var(--case);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,52px);margin:0;line-height:1.05;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 12px;font-weight:700;color:var(--or)}
+.elbow{display:none}
+.topbar{margin-bottom:10px;color:var(--mute);font:600 14px var(--head),sans-serif;letter-spacing:.08em}
+.sub{color:var(--mute);margin:8px 0 0;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:8px;margin-top:18px}
+.figs div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.fig-num{font-size:clamp(24px,4vw,40px);display:block;font-weight:700;white-space:nowrap}
+.figs small{color:var(--mute);font-size:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chips button{font:700 15px var(--head),sans-serif;letter-spacing:.06em;text-transform:var(--case);color:#000;background:var(--li);border:0;border-radius:22px;padding:10px 16px;min-height:44px;cursor:pointer;opacity:.6}
+.chips button[aria-pressed=true]{opacity:1;background:var(--or)}
+.chips button:focus-visible,.cardrow:focus-visible,.copyrow button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.curve{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;align-items:end;height:250px;border-bottom:2px solid var(--line);padding-top:34px;margin-top:8px}
+.col{display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.seg{width:100%}
+.seg:last-child{border-radius:6px 6px 0 0}
+.col b{position:absolute;left:0;right:0;text-align:center;font:700 18px var(--head),sans-serif;transform:translateY(-100%)}
+.xl{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;text-align:center;color:var(--mute);font-size:14px;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:3px}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.pipbar{display:flex;height:34px;margin:6px 0 4px;border-radius:17px;overflow:hidden}
+.pipbar span{display:flex;align-items:center;justify-content:center;font:700 15px var(--head),sans-serif;color:#000;white-space:nowrap;overflow:hidden}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.4em;gap:10px;align-items:center;margin:9px 0}
+.meter{height:14px;background:rgba(255,255,255,.08);position:relative;border-radius:7px;overflow:hidden}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--pe);border-radius:7px}
+.meter i.full{background:var(--or)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cat{margin-top:24px}
+.cat h3{font-size:20px;font-weight:700;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--line);padding:4px 0}
+.cat h3 span{font-weight:600}
+.cardrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 8px;border-bottom:1px solid var(--line);cursor:pointer}
+.cardrow:hover{background:rgba(201,156,207,.08)}
+.nm{font-weight:600}
+.opt{font-size:13px;color:var(--pc);margin-left:8px}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute)}
+.dots{display:inline-flex;gap:5px;flex-wrap:wrap}
+.dot{font:600 12px var(--head),sans-serif;letter-spacing:.05em;text-transform:var(--case);padding:1px 8px;border:1px solid var(--line);border-radius:10px;color:var(--mute)}
+.dot.on{border-color:transparent;color:#000;background:var(--pe)}
+.ot{grid-column:1/-1;display:none;font-size:15px;white-space:pre-line;background:#15141b;border-left:4px solid var(--or);border-radius:0 10px 10px 0;padding:8px 12px;margin-top:4px}
+.cardrow.open .ot{display:block}
+.mana{display:inline-flex;gap:2px;align-items:center;white-space:nowrap}
+.mana svg{width:20px;height:20px;display:block}
+.empty{color:var(--mute);font-style:italic;padding:10px 6px}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.checks h3{font-size:19px;margin:0 0 8px;color:var(--pc)}
+.checks ul{margin:0;padding-left:1.1em}
+.checks li{margin:6px 0}
+.checks b{color:#fff}
+#exp{width:100%;min-height:300px;background:#0a0a0d;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.copyrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+.copyrow button{font:700 15px var(--head),sans-serif;letter-spacing:.06em;text-transform:var(--case);color:#000;background:var(--or);border:0;border-radius:22px;padding:10px 18px;min-height:44px;cursor:pointer}
+footer{color:var(--mute);font-size:14px}
+.hist{margin-bottom:12px}
+.hist .hd{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-size:16px;color:var(--mute)}
+.hist .hd b{font-size:20px;color:var(--pc)}
+.hist p{margin:8px 0}
+.io{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.io ul{margin:6px 0 0;padding-left:1.1em}
+.io .lab{display:inline-block;color:#000;border-radius:12px;padding:1px 12px;font-weight:700}
+.io .in{background:var(--pe)}.io .outl{background:var(--li)}
+/* Star Trek console theme */
+:root.theme-trek{--head:Antonio;--case:uppercase;--bg:#000;--panel:#0e0e12;--ink:#f4f1ea;--mute:#b9b3c9;--or:#ff9c33;--li:#c99ccf;--pe:#9aa6ff;--pc:#ffb07a;--w:#f3e9b5;--u:#6aa8ff;--b:#a58fb5;--r:#ff7a4f;--g:#5fc27a;--gold:#d8b75a;--c:#9aa0ad;--line:rgba(201,156,207,.35)}
+.theme-trek h1,.theme-trek h2,.theme-trek h3,.theme-trek .fig-num,.theme-trek .lab{letter-spacing:.04em}
+.theme-trek .lcars{display:grid;grid-template-columns:clamp(70px,12vw,150px) minmax(0,1fr);gap:0 14px}
+.theme-trek .elbow{display:block;background:var(--or);border-radius:0 0 0 46px;min-height:100%}
+.theme-trek .topbar{height:22px;background:var(--or);border-radius:0 11px 11px 0;margin-bottom:14px;display:flex;justify-content:flex-end;align-items:center;padding:0 14px;color:#000;font:700 14px Antonio,sans-serif;letter-spacing:.12em}
+.theme-trek .figs div{border:0;border-left:6px solid var(--li);border-radius:0 14px 14px 0}
+.theme-trek .figs div:nth-child(2){border-color:var(--pe)}.theme-trek .figs div:nth-child(3){border-color:var(--pc)}.theme-trek .figs div:nth-child(4){border-color:var(--or)}
+.theme-trek .cat h3{font-size:22px;border-bottom:0;background:var(--li);color:#000;border-radius:0 18px 18px 0;padding:4px 16px}
+.theme-trek .cat:nth-of-type(2n) h3{background:var(--pe)}.theme-trek .cat:nth-of-type(3n) h3{background:var(--pc)}
+@media(max-width:600px){.row{grid-template-columns:7.5em minmax(0,1fr) 4.2em}.curve{height:190px;gap:4px}.xl{gap:4px}.theme-trek .lcars{grid-template-columns:40px minmax(0,1fr)}.theme-trek .elbow{border-radius:0 0 0 24px}}

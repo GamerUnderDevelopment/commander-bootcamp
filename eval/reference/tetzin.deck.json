@@ -1,0 +1,757 @@
+{
+  "name": "Tetzin, Gnome Champion (reference)",
+  "commander": [
+    "Tetzin, Gnome Champion"
+  ],
+  "bracket": 2,
+  "description": "Jeskai double-faced artifacts. Every double-faced artifact that enters (craft cards, Incubator tokens, double-faced rocks) mills three for Tetzin, usually finding an artifact; blink makes them enter again; craft turns Tetzin into the Colossus, which flips one more each time it attacks.",
+  "structure": {
+    "Incubate (double-faced tokens)": 8,
+    "Craft (enter twice)": 8,
+    "Double-faced mana": 8,
+    "Blink (enter again)": 9,
+    "Card advantage": 8,
+    "Payoffs": 8,
+    "Interaction": 8,
+    "Protection": 5,
+    "Lands": 37
+  },
+  "cards": [
+    {
+      "name": "Norn's Inquisitor",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 2 on entry; grows anything that transforms into a Phyrexian"
+    },
+    {
+      "name": "Chrome Host Seedshark",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Every noncreature spell incubates X: a double-faced artifact token per spell"
+    },
+    {
+      "name": "Eyes of Gitaxias",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 3 and draw"
+    },
+    {
+      "name": "Sunder the Gateway",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Removal for an artifact or enchantment that also incubates 2"
+    },
+    {
+      "name": "Phyrexian Awakening",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 4 on entry"
+    },
+    {
+      "name": "Corruption of Towashi",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 4; draws once a turn when a permanent transforms or enters transformed"
+    },
+    {
+      "name": "Progenitor Exarch",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 3 X times: X separate Tetzin triggers"
+    },
+    {
+      "name": "Essence of Orthodoxy",
+      "slot": "Incubate (double-faced tokens)",
+      "note": "Incubate 2 whenever it or another Phyrexian enters (Norn's Inquisitor, Seedshark, Exarch, Transplant Theorist)"
+    },
+    {
+      "name": "Inverted Iceberg",
+      "slot": "Craft (enter twice)",
+      "note": "Mill and draw; crafts into a 6/6"
+    },
+    {
+      "name": "Spring-Loaded Sawblades",
+      "slot": "Craft (enter twice)",
+      "note": "Flash removal for a tapped creature; crafts into a Vehicle"
+    },
+    {
+      "name": "Idol of the Deep King",
+      "slot": "Craft (enter twice)",
+      "note": "Flash 2 damage; crafts into Equipment"
+    },
+    {
+      "name": "Lodestone Needle",
+      "slot": "Craft (enter twice)",
+      "note": "Flash tap and stun; crafts into an explore engine"
+    },
+    {
+      "name": "Oteclan Landmark",
+      "slot": "Craft (enter twice)",
+      "note": "Scry 2; crafts into a flier that grants flying"
+    },
+    {
+      "name": "Master's Guide-Mural",
+      "slot": "Craft (enter twice)",
+      "note": "4/4 Golem on entry; crafts into a Golem factory"
+    },
+    {
+      "name": "Braided Net",
+      "slot": "Craft (enter twice)",
+      "note": "Taps a permanent three times; crafts into a draw engine"
+    },
+    {
+      "name": "Clay-Fired Bricks",
+      "slot": "Craft (enter twice)",
+      "note": "Plains to hand and 2 life; crafted, Cosmium Kiln makes two Gnomes (flipped by the Colossus it gives only the anthem)"
+    },
+    {
+      "name": "Eye of Ojer Taq",
+      "slot": "Double-faced mana",
+      "note": "Rock that triggers Tetzin on entry (profile: triggers the commander). Craft it; never let the Colossus flip it (Apex Observatory chooses its type only as it enters)"
+    },
+    {
+      "name": "Mystic Skull",
+      "slot": "Double-faced mana",
+      "note": "Rock that triggers Tetzin on entry (profile: triggers the commander)"
+    },
+    {
+      "name": "Foreboding Statue",
+      "slot": "Double-faced mana",
+      "note": "Mana creature that triggers Tetzin and flips into a 5/5"
+    },
+    {
+      "name": "Treasure Map",
+      "slot": "Double-faced mana",
+      "note": "Triggers Tetzin; scry, then three Treasures (a Colossus flip gives the land with no Treasures)"
+    },
+    {
+      "name": "Thousand Moons Smithy",
+      "slot": "Double-faced mana",
+      "note": "Triggers Tetzin; Gnome Soldier as big as your artifacts and creatures; flips to a land"
+    },
+    {
+      "name": "Golden Guardian",
+      "slot": "Double-faced mana",
+      "note": "Triggers Tetzin; dies into a land that makes two mana (fights your own creature to get there)"
+    },
+    {
+      "name": "Thaumatic Compass",
+      "slot": "Double-faced mana",
+      "note": "Triggers Tetzin; finds basics, flips to a land"
+    },
+    {
+      "name": "Matzalantli, the Great Door",
+      "slot": "Double-faced mana",
+      "note": "Triggers Tetzin; loots, flips to a big mana land"
+    },
+    {
+      "name": "Ghostly Flicker",
+      "slot": "Blink (enter again)",
+      "note": "Re-enters two artifacts: two Tetzin triggers"
+    },
+    {
+      "name": "Teleportation Circle",
+      "slot": "Blink (enter again)",
+      "note": "Blinks an artifact or creature each end step"
+    },
+    {
+      "name": "Felidar Guardian",
+      "slot": "Blink (enter again)",
+      "note": "Blinks any permanent you control"
+    },
+    {
+      "name": "Displacer Kitten",
+      "slot": "Blink (enter again)",
+      "note": "Every noncreature spell blinks a nonland permanent"
+    },
+    {
+      "name": "Brago, King Eternal",
+      "slot": "Blink (enter again)",
+      "note": "Combat damage blinks any number of nonland permanents"
+    },
+    {
+      "name": "Planar Incision",
+      "slot": "Blink (enter again)",
+      "note": "Blinks an artifact or creature with a counter"
+    },
+    {
+      "name": "Thassa, Deep-Dwelling",
+      "slot": "Blink (enter again)",
+      "note": "Blinks a creature each end step"
+    },
+    {
+      "name": "Flickerwisp",
+      "slot": "Blink (enter again)",
+      "note": "Blinks a permanent until the end step"
+    },
+    {
+      "name": "Ephemerate",
+      "slot": "Blink (enter again)",
+      "note": "Blinks a creature twice (rebound)"
+    },
+    {
+      "name": "The Everflowing Well",
+      "slot": "Card advantage",
+      "note": "Triggers Tetzin; mills two, draws two"
+    },
+    {
+      "name": "Brass's Tunnel-Grinder",
+      "slot": "Card advantage",
+      "note": "Triggers Tetzin; rummages, flips to a land"
+    },
+    {
+      "name": "Padeem, Consul of Innovation",
+      "slot": "Card advantage",
+      "note": "Artifacts have hexproof; draws in upkeep if you control the biggest artifact"
+    },
+    {
+      "name": "Rook Turret",
+      "slot": "Card advantage",
+      "note": "Loots whenever another artifact enters"
+    },
+    {
+      "name": "Transplant Theorist",
+      "slot": "Card advantage",
+      "note": "Loots whenever an artifact enters"
+    },
+    {
+      "name": "Tezzeret, Betrayer of Flesh",
+      "slot": "Card advantage",
+      "note": "Draw two; the first artifact activation each turn costs {2} less, so Tetzin's craft costs {2}"
+    },
+    {
+      "name": "Forensic Gadgeteer",
+      "slot": "Card advantage",
+      "note": "Clue per artifact spell (craft fodder); craft costs {1} less (it's an artifact's activated ability)"
+    },
+    {
+      "name": "Armor Wars",
+      "slot": "Card advantage",
+      "note": "Draw per artifact (each opponent draws one too), then damage"
+    },
+    {
+      "name": "Urza, Prince of Kroog",
+      "slot": "Payoffs",
+      "note": "Artifact creatures get +2/+2"
+    },
+    {
+      "name": "Tempered Steel",
+      "slot": "Payoffs",
+      "note": "Artifact creatures get +2/+2"
+    },
+    {
+      "name": "Master of Etherium",
+      "slot": "Payoffs",
+      "note": "Grows with artifacts; others +1/+1"
+    },
+    {
+      "name": "Optimus Prime, Hero",
+      "slot": "Payoffs",
+      "note": "Triggers Tetzin; bolsters every end step"
+    },
+    {
+      "name": "Arcee, Sharpshooter",
+      "slot": "Payoffs",
+      "note": "Triggers Tetzin; first strike, converts"
+    },
+    {
+      "name": "Simulacrum Synthesizer",
+      "slot": "Payoffs",
+      "note": "Constructs from artifacts with mana value 3+"
+    },
+    {
+      "name": "Salvation Engine",
+      "slot": "Payoffs",
+      "note": "Artifact creatures +2/+2; returns an artifact on attack"
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Assimilate Essence",
+      "slot": "Interaction",
+      "note": "Counter unless they pay {4}; if they pay, you incubate 2 (conditional enabler)"
+    },
+    {
+      "name": "Sunfall",
+      "slot": "Interaction",
+      "note": "Exiles all creatures, Tetzin and your flipped Phyrexians included; incubates X for you (X=0 makes a 0/0 Incubator if flipped)"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction",
+      "note": "Damage or destroy an artifact"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Protection",
+      "note": "Indestructible; free with your commander out"
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Protection",
+      "note": "Phasing: survives every wipe type"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection"
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Protection",
+      "note": "Phases out with a creature"
+    },
+    {
+      "name": "Akroma's Will",
+      "slot": "Protection"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Raugrin Triome",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tundra",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plateau",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sacred Foundry",
+      "slot": "Lands"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Arid Mesa",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clifftop Retreat",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Seachrome Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Inspiring Vantage",
+      "slot": "Lands"
+    },
+    {
+      "name": "Exotic Orchard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Needleverge Pathway // Pillarverge Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hengegate Pathway // Mistgate Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 6
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 6
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Halvar, God of Battle // Sword of the Realms",
+      "slot": "Payoffs",
+      "note": "Cast as Sword of the Realms: a double-faced artifact that triggers Tetzin. The Colossus can transform it into Halvar (double-faced cards can transform since the 2025 rules change, per Tetzin's ruling), giving equipped creatures double strike"
+    }
+  ],
+  "maybeboard": [],
+  "winPlan": {
+    "primary": "Wide artifact board: Incubators flipped into Phyrexian creatures, Gnomes, Golems and Constructs, pumped by Urza, Prince of Kroog, Tempered Steel and Master of Etherium, with the Golden-Gear Colossus attacking each turn to flip another double-faced artifact and make two Gnomes.",
+    "turn": 8,
+    "backup": "Colossus beats with trample and vigilance; Thousand Moons Smithy's Gnome Soldier and Master of Etherium grow with the artifact count.",
+    "pieces": [
+      "Tetzin, Gnome Champion",
+      "Urza, Prince of Kroog",
+      "Tempered Steel",
+      "Thousand Moons Smithy",
+      "Master's Guide-Mural"
+    ],
+    "afterWipe": "Unflipped Incubator tokens and noncreature double-faced artifacts (rocks, craft fronts) survive a creature wipe, along with Tempered Steel (an enchantment); flipped Phyrexians, Foreboding Statue and Golden Guardian die. Sunfall incubates X for you. Recast Tetzin (3 plus tax) to restart the mill engine; the Colossus needs a fresh craft. A rebuild more than a win."
+  },
+  "history": [
+    {
+      "date": "December 8, 2026",
+      "title": "Template changed",
+      "why": "8x8 (rule 12): three value sources (double-faced artifacts entering, crafting with six artifacts, the Colossus transforming), and the double-faced-artifact pool splits into groups that each need their own cards: Incubate tokens, craft cards, double-faced mana and blink. 37 lands for a 3-mana commander with mana pieces that trigger Tetzin; blink gets 9 and protection 5."
+    },
+    {
+      "date": "December 8, 2026",
+      "title": "First build",
+      "why": "Confirmation-round build by the reference session on the updated rules (12-14).",
+      "in": [],
+      "out": []
+    }
+  ],
+  "pool": [
+    {
+      "label": "Signature: double-faced artifacts",
+      "query": "id<=urw f:commander -is:gamechanger is:dfc t:artifact",
+      "slot": "Craft (enter twice)"
+    },
+    {
+      "label": "Signature: Incubator tokens (double-faced)",
+      "query": "id<=urw f:commander -is:gamechanger (keyword:incubate or o:incubate)",
+      "slot": "Incubate (double-faced tokens)"
+    },
+    {
+      "label": "Craft and transform payoffs",
+      "query": "id<=urw f:commander -is:gamechanger (o:\"transform target\" or o:\"transform another\" or o:\"transform up to\" or o:\"whenever a permanent you control transforms\")",
+      "slot": "Payoffs"
+    },
+    {
+      "label": "Blink",
+      "query": "id<=urw f:commander -is:gamechanger (otag:blink or otag:flicker) -is:dfc",
+      "slot": "Blink (enter again)"
+    },
+    {
+      "label": "Artifact anthems and counts",
+      "query": "id<=urw f:commander -is:gamechanger (o:\"artifact creatures you control get\" or o:\"for each artifact you control\") mv<=6",
+      "slot": "Payoffs"
+    },
+    {
+      "label": "Artifact-enter card draw",
+      "query": "id<=urw f:commander -is:gamechanger otag:draw (o:\"whenever an artifact\" or o:\"artifact you control enters\" or o:\"artifacts you control\") mv<=4",
+      "slot": "Card advantage"
+    }
+  ],
+  "engine": {
+    "name": "Double-faced artifact value engine: each double-faced artifact that enters mills three and usually finds an artifact card. Craft cards enter twice (cast, then crafted), Incubator tokens count, and blink re-enters nontoken ones. The Colossus transforms one more double-faced artifact and adds two Gnomes each time it enters or attacks.",
+    "roles": [
+      {
+        "role": "Makes the signature trigger fire: Incubate",
+        "cards": [
+          "Norn's Inquisitor",
+          "Chrome Host Seedshark",
+          "Eyes of Gitaxias",
+          "Sunder the Gateway",
+          "Phyrexian Awakening",
+          "Corruption of Towashi",
+          "Progenitor Exarch",
+          "Essence of Orthodoxy",
+          "Assimilate Essence",
+          "Sunfall"
+        ]
+      },
+      {
+        "role": "Makes the signature trigger fire: double-faced artifact cards",
+        "cards": [
+          "Inverted Iceberg",
+          "Spring-Loaded Sawblades",
+          "Idol of the Deep King",
+          "Lodestone Needle",
+          "Oteclan Landmark",
+          "Master's Guide-Mural",
+          "Braided Net",
+          "Clay-Fired Bricks",
+          "Eye of Ojer Taq",
+          "Mystic Skull",
+          "Foreboding Statue",
+          "Treasure Map",
+          "Thousand Moons Smithy",
+          "Golden Guardian",
+          "Thaumatic Compass",
+          "Matzalantli, the Great Door",
+          "The Everflowing Well",
+          "Brass's Tunnel-Grinder",
+          "Optimus Prime, Hero",
+          "Halvar, God of Battle // Sword of the Realms",
+          "Arcee, Sharpshooter"
+        ]
+      },
+      {
+        "role": "Re-enter (blink)",
+        "cards": [
+          "Ghostly Flicker",
+          "Teleportation Circle",
+          "Felidar Guardian",
+          "Displacer Kitten",
+          "Brago, King Eternal",
+          "Planar Incision",
+          "Thassa, Deep-Dwelling",
+          "Flickerwisp",
+          "Ephemerate"
+        ]
+      },
+      {
+        "role": "Payoffs",
+        "cards": [
+          "Urza, Prince of Kroog",
+          "Tempered Steel",
+          "Master of Etherium",
+          "Simulacrum Synthesizer",
+          "Salvation Engine"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Restoration Angel",
+      "slot": "Blink (enter again)",
+      "why": "Infinite blink loop with Felidar Guardian; Bracket 2 bans two-card infinites."
+    },
+    {
+      "name": "Sunbird Standard",
+      "slot": "Double-faced mana",
+      "why": "If the Colossus transforms it, Sunbird Effigy has no crafted cards and is 0/0."
+    },
+    {
+      "name": "Sol Ring // Sol Ring",
+      "slot": "Double-faced mana",
+      "why": "Reversible Secret Lair printing; Sol Ring is single-faced in its rules text, so it doesn't trigger Tetzin (and is a plain rock)."
+    },
+    {
+      "name": "Smuggler's Copter // Smuggler's Copter",
+      "slot": "Double-faced mana",
+      "why": "Same reversible-printing doubt."
+    },
+    {
+      "name": "Urza's Saga",
+      "slot": "Lands",
+      "why": "Chapter III is an artifact tutor; profile avoids tutors."
+    },
+    {
+      "name": "Excise the Imperfect",
+      "slot": "Interaction",
+      "why": "The Incubator goes to the opponent, not you."
+    },
+    {
+      "name": "Mastercraft Raptor // Saheeli's Lattice",
+      "slot": "Craft (enter twice)",
+      "why": "Crafts with Dinosaurs only."
+    },
+    {
+      "name": "Conjurer's Closet",
+      "slot": "Blink (enter again)",
+      "why": "Five mana for one end-step blink; Teleportation Circle costs four and also hits noncreature artifacts."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "How Tetzin works",
+      "items": [
+        "Whenever Tetzin or another double-faced artifact you control enters, mill three and you may put an artifact card from among them into your hand.",
+        "Incubator tokens are double-faced permanents (Norn's Inquisitor ruling), so every incubate triggers Tetzin.",
+        "Craft cards enter twice: when cast, and when crafted (exiled, then returned transformed).",
+        "Craft Tetzin with six artifacts from your battlefield or graveyard for {4}; the mill fills the graveyard with fodder. Tokens can be crafting fodder."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Don't blink tokens (Incubators, Gnomes): exiled tokens cease to exist.",
+        "Blinking a transformed permanent returns it front face up: blinking the Colossus gives you Tetzin back, and blinking a crafted back face returns the uncrafted front.",
+        "The Colossus transforming a craft card skips the craft but doesn't make it enter. Sunbird Standard was left out because its back face would be 0/0 with no crafted cards.",
+        "Fetch, then play: Tetzin's mill doesn't care about shuffles."
+      ]
+    },
+    {
+      "title": "Bracket 2 notes",
+      "items": [
+        "Restoration Angel was left out: with Felidar Guardian it loops forever."
+      ]
+    }
+  ],
+  "valueSources": [
+    {
+      "source": "Enter trigger: mill three, may take an artifact",
+      "needs": "Double-faced artifacts entering: craft cards (cast and crafted), Incubator tokens, double-faced rocks, blink"
+    },
+    {
+      "source": "Craft with six artifacts",
+      "needs": "Artifacts on the battlefield or in the graveyard; craft cost reducers (Tezzeret, Forensic Gadgeteer)"
+    },
+    {
+      "source": "The Golden-Gear Colossus",
+      "needs": "Double-faced artifacts with good back faces (Incubators, Sword of the Realms), anthems for the Gnome tokens"
+    }
+  ],
+  "signature": {
+    "ability": "Tetzin's enter trigger: mill three, may take an artifact",
+    "firedBy": "A double-faced artifact entering under your control: cast or crafted double-faced artifacts and incubate effects. Blink re-fires it only on a nontoken double-faced artifact (listed in the Re-enter role, not counted here).",
+    "enablers": [
+      "Norn's Inquisitor",
+      "Chrome Host Seedshark",
+      "Eyes of Gitaxias",
+      "Sunder the Gateway",
+      "Phyrexian Awakening",
+      "Corruption of Towashi",
+      "Progenitor Exarch",
+      "Essence of Orthodoxy",
+      "Inverted Iceberg",
+      "Spring-Loaded Sawblades",
+      "Idol of the Deep King",
+      "Lodestone Needle",
+      "Oteclan Landmark",
+      "Master's Guide-Mural",
+      "Braided Net",
+      "Clay-Fired Bricks",
+      "Eye of Ojer Taq",
+      "Mystic Skull",
+      "Foreboding Statue",
+      "Treasure Map",
+      "Thousand Moons Smithy",
+      "Golden Guardian",
+      "Thaumatic Compass",
+      "Matzalantli, the Great Door",
+      "The Everflowing Well",
+      "Brass's Tunnel-Grinder",
+      "Optimus Prime, Hero",
+      "Halvar, God of Battle // Sword of the Realms",
+      "Arcee, Sharpshooter"
+    ]
+  },
+  "claimsAudit": {
+    "date": "2026-12-08",
+    "by": "Fresh agent that had not seen the build; card_lookup for every card, rulings for Tetzin, Norn's Inquisitor, Felidar Guardian, Teleportation Circle and Sunfall",
+    "struck": [
+      "Goldbug converts into a draw engine (its draw needs an attacking Human; the deck has one)",
+      "Essence of Orthodoxy triggers on flipped Incubators (transforming isn't entering)"
+    ],
+    "corrected": [
+      "Tetzin 'returns an artifact' (it may, about 64% of triggers)",
+      "The Colossus flips one double-faced artifact per enter or attack, not all of them",
+      "After-wipe: only unflipped Incubators survive; Tempered Steel is an enchantment",
+      "Transforming rocks fire Tetzin only on entry",
+      "Padeem draws only with the biggest artifact; Armor Wars gives each opponent a card",
+      "Assimilate Essence and Sunfall are conditional enablers",
+      "Blink listed consistently as re-entry, not in the signature count",
+      "Colossus flips: Eye of Ojer Taq's Apex Observatory chooses no type; Cosmium Kiln makes no Gnomes; Treasure Map gives no Treasures; a 0-counter Incubator dies",
+      "Added: Tezzeret and Forensic Gadgeteer reduce craft costs"
+    ],
+    "repicked": [
+      {
+        "claim": "Goldbug converts into a draw engine (its draw needs an attacking Human; the deck has one)",
+        "card": "Goldbug, Humanity's Ally",
+        "decision": "swapped",
+        "reason": "Searched double-faced artifacts again: Halvar, God of Battle // Sword of the Realms enters as a double-faced artifact for 2 and flips into Halvar (double strike for equipped creatures) under the Colossus"
+      },
+      {
+        "claim": "Essence of Orthodoxy triggers on flipped Incubators (transforming isn't entering)",
+        "card": "Essence of Orthodoxy",
+        "decision": "kept",
+        "reason": "Still incubates whenever a Phyrexian enters: itself, Norn's Inquisitor, Seedshark, Exarch, Transplant Theorist"
+      },
+      {
+        "claim": "Tetzin 'returns an artifact' (it may, about 64% of triggers)",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "The Colossus flips one double-faced artifact per enter or attack, not all of them",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "After-wipe: only unflipped Incubators survive; Tempered Steel is an enchantment",
+        "decision": "no card",
+        "reason": "After-wipe text rewritten"
+      },
+      {
+        "claim": "Transforming rocks fire Tetzin only on entry",
+        "decision": "no card",
+        "reason": "Wording"
+      },
+      {
+        "claim": "Padeem draws only with the biggest artifact; Armor Wars gives each opponent a card",
+        "decision": "no card",
+        "reason": "Notes corrected; both keep their slots"
+      },
+      {
+        "claim": "Assimilate Essence and Sunfall are conditional enablers",
+        "card": "Sunfall",
+        "decision": "kept",
+        "reason": "The deck's one wipe; incubates for you even when Tetzin is exiled"
+      },
+      {
+        "claim": "Blink listed consistently as re-entry, not in the signature count",
+        "decision": "no card",
+        "reason": "Signature enablers now count 29 self-caused cards"
+      },
+      {
+        "claim": "Colossus flips: Eye of Ojer Taq's Apex Observatory chooses no type; Cosmium Kiln makes no Gnomes; Treasure Map gives no Treasures; a 0-counter Incubator dies",
+        "card": "Eye of Ojer Taq",
+        "decision": "kept",
+        "reason": "Craft it instead of flipping it; note added"
+      },
+      {
+        "claim": "Added: Tezzeret and Forensic Gadgeteer reduce craft costs",
+        "decision": "no card",
+        "reason": "Notes added"
+      }
+    ],
+    "profile": [
+      "Mana rocks: met. Every rock is a double-faced artifact that triggers Tetzin on entry; Treasure Map and Thaumatic Compass are flagged by the check only for their land back faces",
+      "Win turn 7-8: met. Turn 8 (untested)",
+      "Tutors: met. None; Urza's Saga left out for its artifact tutor",
+      "Mana profile consistency: met. Original duals, shocks, fetches, checklands, fastlands, Pathways, Triome",
+      "Export format archidekt: met"
+    ]
+  }
+}

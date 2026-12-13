@@ -14,4 +14,4 @@ type you control.
 custom role-based template with a 10–14 card token/drone package, so the
 shape is what the engine asks for, not a one-off.
 
-See also: [default.md](default.md), [8x8.md](8x8.md)
+See also: [index.md](index.md), [default.md](default.md), [8x8.md](8x8.md)

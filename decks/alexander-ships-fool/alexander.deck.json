@@ -1,0 +1,1425 @@
+{
+  "name": "Alexander, Ship's Fool: Aikido",
+  "commander": [
+    "Alexander, Ship's Fool"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 Boros aikido: pillowfort, redirects and retaliation around Alexander held back as a vigilant blocker and tapped at end of turn for table-wide draw and a random-opponent hit.",
+  "structure": {
+    "Lands": 37,
+    "Re-stackers": 6,
+    "Payloads": 9,
+    "Extra activations": 6,
+    "Amplifiers": 3,
+    "Draw payoffs": 7,
+    "Pillowfort": 9,
+    "Retaliation": 5,
+    "Backup clock": 1,
+    "Interaction": 7,
+    "Protection": 4,
+    "Mana": 5
+  },
+  "winPlan": {
+    "pieces": [
+      "Alexander, Ship's Fool",
+      "Penance",
+      "Scroll Rack",
+      "Draco",
+      "Drumbellower",
+      "Twinflame Tyrant"
+    ],
+    "primary": "Stacked-top burn from behind a fort: Alexander held untapped as a blocker, tapped at the end of an opponent's turn after a re-stacker (Penance, Scroll Rack, Brainstone, Conch Horn) puts a payload on top (Draco 16; Blazing Archon, Searing Wind, Gallifrey Falls // No More, Blasphemous Act 9). Each activation hits a random opponent for at least the payload's mana value (an opponent's revealed card can raise X) and draws the payload back; Penance re-stacks it every time, Scroll Rack once per untap. Extra activations (Drumbellower, Marvin, Thousand-Year Elixir, Magewright's Stone, Illusionist's Bracers, Village Bell-Ringer) and amplifiers (Torbran +2; Twinflame Tyrant and Gisela double; Fiery Emancipation and City on Fire triple) close the game.",
+    "turn": 14,
+    "backup": "Court of Ire: 7 to a chosen target at our upkeep while we are the monarch, so it finishes the player the random hits left low. Approach of the Second Sun: only unstacked Alexander activations dig toward the second cast (re-stacking draws the stacked card back, and Brainstone, Conch Horn, Reinforcements and Hall push it deeper), so pick it only in games where no re-stacker has shown up. Draw punishers (Razorkin Needlehead 3 per activation, Scrawling Crawler) add damage regardless.",
+    "afterWipe": "Blasphemous Act kills our creatures including Alexander; Gallifrey Falls exiles our small creatures (Drumbellower, Tataru, Razorkin, Irencrag, Baird) unless fused with No More. After our own wipe: Court of Ire (enchantment, 7 at our upkeep while monarch), Approach of the Second Sun (sorcery), and Penance and Scroll Rack stay on the board, so the recast Alexander (haste) resumes stacked hits the turn he lands.",
+    "alternates": [
+      "Retaliation: Deflecting Palm (back to the source's controller), Brash Taunter (to a target opponent) and Michiko Konda (sacrifice) punish attackers; Comeuppance kills attacking creatures but drains no one. Depends on opponents choosing to attack, so it is a side payoff, not a plan.",
+      "Big flier finish: Blazing Archon / Gisela / Draco cast late. Rejected as primary: needs 9+ mana and opponents' removal answers it."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Scroll Rack",
+      "slot": "Re-stackers",
+      "note": "{1},{T}: swap hand cards for the top cards, then stack the exiled ones in any order. Sets the payload on top and refills the hand. Not a mana rock."
+    },
+    {
+      "name": "Sensei's Divining Top",
+      "slot": "Re-stackers",
+      "note": "{1}: reorder top three so the highest mana value card is on top. Never use its {T} ability right before Alexander: it puts Top (mana value 1) on top of the library."
+    },
+    {
+      "name": "Brainstone",
+      "slot": "Re-stackers",
+      "note": "One-shot at instant speed: draw three, put two back in the order you choose, payload on top."
+    },
+    {
+      "name": "Reinforcements",
+      "slot": "Re-stackers",
+      "note": "Instant: up to three creature cards from our graveyard on top (Blazing Archon, Leashling, Draco after a wipe), then Alexander reveals the top one."
+    },
+    {
+      "name": "Draco",
+      "slot": "Payloads",
+      "note": "Mana value 16, the biggest payload. Costs 12 in a two-basic-type deck; rarely cast. Keep it in hand and re-stack it."
+    },
+    {
+      "name": "Blazing Archon",
+      "slot": "Payloads",
+      "also": [
+        "Pillowfort"
+      ],
+      "note": "Mana value 9; if cast, creatures can't attack you."
+    },
+    {
+      "name": "Searing Wind",
+      "slot": "Payloads",
+      "note": "Mana value 9; instant, 10 damage to any target as a finisher or removal."
+    },
+    {
+      "name": "Gallifrey Falls // No More",
+      "slot": "Payloads",
+      "also": [
+        "Interaction",
+        "Protection"
+      ],
+      "note": "Mana value 9 in the library (split card, probed mv=9). Gallifrey Falls: 4 to each creature (Alexander survives at 5 toughness). No More: phase out your creatures (protection against every wipe type)."
+    },
+    {
+      "name": "Blasphemous Act",
+      "slot": "Payloads",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Mana value 9, usually castable for 1-3. Kills Alexander too: cast only when the board is lost, then recast him (haste) with Penance still out."
+    },
+    {
+      "name": "Gisela, Blade of Goldnight",
+      "slot": "Payloads",
+      "also": [
+        "Amplifiers",
+        "Pillowfort"
+      ],
+      "note": "Mana value 7. Doubles damage to opponents and halves damage to you and your permanents."
+    },
+    {
+      "name": "City on Fire",
+      "slot": "Payloads",
+      "also": [
+        "Amplifiers"
+      ],
+      "note": "Mana value 8, convoke. Triples damage from our sources, including Alexander's hit."
+    },
+    {
+      "name": "Drumbellower",
+      "slot": "Extra activations",
+      "note": "Untaps our creatures in each other player's untap step: Alexander can tap once in every opponent's turn, not once a round."
+    },
+    {
+      "name": "Thousand-Year Elixir",
+      "slot": "Extra activations",
+      "note": "{1},{T}: untap Alexander for a second activation. Also lets a freshly cast Marvin-style or recast creature use {T} abilities at once (Alexander already has haste)."
+    },
+    {
+      "name": "Magewright's Stone",
+      "slot": "Extra activations",
+      "note": "{1},{T}: untap a creature with a {T} ability: Alexander. Not a mana rock."
+    },
+    {
+      "name": "Illusionist's Bracers",
+      "slot": "Extra activations",
+      "note": "Equip Alexander: every activation is copied. Activate a re-stacker between the copy and the original resolving to stack the payload again."
+    },
+    {
+      "name": "Village Bell-Ringer",
+      "slot": "Extra activations",
+      "note": "Flash: tap Alexander, then flash this in to untap him (after blocks, or at end of turn for a second hit). 1/4 blocker."
+    },
+    {
+      "name": "Torbran, Thane of Red Fell",
+      "slot": "Amplifiers",
+      "note": "+2 to each hit from a red source we control (Alexander is red-white, so red)."
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Amplifiers",
+      "note": "Doubles damage from our sources to opponents. 3/5 flying blocker."
+    },
+    {
+      "name": "Fiery Emancipation",
+      "slot": "Amplifiers",
+      "note": "Triples damage from our sources; also a 6-mana-value payload."
+    },
+    {
+      "name": "Gleaming Splendor",
+      "slot": "Draw payoffs",
+      "also": [
+        "Mana"
+      ],
+      "note": "Treasure when an opponent draws their second card in a turn: Alexander on an opponent's turn gives the active player their second card. Also {2}{W}: two players draw (deal-making)."
+    },
+    {
+      "name": "Smuggler's Share",
+      "slot": "Draw payoffs",
+      "note": "At each end step, draw a card for each opponent who drew two or more cards that turn: Alexander on an opponent's turn after their draw step makes it fire. Activate before that end step's trigger resolves."
+    },
+    {
+      "name": "Razorkin Needlehead",
+      "slot": "Draw payoffs",
+      "note": "1 damage to an opponent each time they draw: each Alexander activation pings all three."
+    },
+    {
+      "name": "Scrawling Crawler",
+      "slot": "Draw payoffs",
+      "note": "Each player draws at our upkeep; each opponent draw costs them 1 life, including Alexander's."
+    },
+    {
+      "name": "Irencrag Pyromancer",
+      "slot": "Draw payoffs",
+      "note": "3 damage to any target when we draw our second card in a turn: Alexander on our turn after the draw step, or Alexander plus Smuggler's Share or Trouble in Pairs on an opponent's turn. A 0/4 blocker; the 3 damage can kill an attacker."
+    },
+    {
+      "name": "Ghostly Prison",
+      "slot": "Pillowfort",
+      "note": "{2} per creature attacking you."
+    },
+    {
+      "name": "Norn's Annex",
+      "slot": "Pillowfort",
+      "note": "{W/P} per attacker: opponents can pay 2 life instead of mana, so it taxes life, not always mana."
+    },
+    {
+      "name": "Archangel of Tithes",
+      "slot": "Pillowfort",
+      "note": "{1} per attacker while untapped; a 3/5 flying blocker."
+    },
+    {
+      "name": "Baird, Steward of Argive",
+      "slot": "Pillowfort",
+      "note": "{1} per attacker; 2/4 vigilance blocker."
+    },
+    {
+      "name": "Windborn Muse",
+      "slot": "Pillowfort",
+      "note": "{2} per attacker; flying blocker."
+    },
+    {
+      "name": "Basilisk Collar",
+      "slot": "Pillowfort",
+      "note": "On Alexander: a 3/5 deathtouch vigilance blocker, and lifelink makes every Alexander hit gain that much life (lifelink applies to all damage he deals)."
+    },
+    {
+      "name": "Archon of Coronation",
+      "slot": "Pillowfort",
+      "note": "Makes us the monarch; while we are, damage doesn't cause us to lose life (a creature that hits us still takes the monarchy)."
+    },
+    {
+      "name": "Deflecting Palm",
+      "slot": "Retaliation",
+      "note": "Instant: prevent the next hit from a source you choose and deal that much to its controller."
+    },
+    {
+      "name": "Comeuppance",
+      "slot": "Retaliation",
+      "note": "Instant: prevent all damage to you this turn from sources you don't control; creature damage goes back to the creature, noncreature damage to its controller."
+    },
+    {
+      "name": "Brash Taunter",
+      "slot": "Retaliation",
+      "note": "Indestructible blocker: damage dealt to it is dealt to a target opponent. {2}{R},{T}: fight a big creature to redirect its power."
+    },
+    {
+      "name": "Elesh Norn // The Argent Etchings",
+      "slot": "Retaliation",
+      "note": "Front face only matters here: each time an opponent's source damages you or your permanents, its controller loses 2 unless they pay {1}. Their choice: assume they pay when they have spare mana. 3/5 vigilance blocker. Don't transform it: the back face's chapter III destroys our own enchantments and creatures."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Path to Exile",
+      "slot": "Interaction",
+      "note": "Its controller may search for a basic and shuffles their own library, not ours."
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Get Lost",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Stroke of Midnight",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Return to Dust",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Protection",
+      "note": "Free with Alexander out. Indestructible: stops destroy wipes and damage sweeps, not exile, -X/-X or sacrifice."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection",
+      "note": "Hexproof (not shroud): stops targeted removal, not wipes; our own equipment and Collar can still target Alexander."
+    },
+    {
+      "name": "Your Temple Is Under Attack",
+      "slot": "Protection",
+      "note": "Indestructible mode for destroy wipes; otherwise the deal mode (you and an opponent each draw two) is a political card."
+    },
+    {
+      "name": "Knight of the White Orchid",
+      "slot": "Mana",
+      "note": "Shuffles our library when it fetches: play it before stacking a payload."
+    },
+    {
+      "name": "Loyal Warhound",
+      "slot": "Mana",
+      "note": "Shuffles our library when it fetches: play it before stacking a payload. 3/1 vigilance."
+    },
+    {
+      "name": "Archaeomancer's Map",
+      "slot": "Mana",
+      "note": "Two Plains to hand on entry (shuffles: play before stacking), then free land drops while opponents have more lands. Not a mana rock."
+    },
+    {
+      "name": "Solemn Simulacrum",
+      "slot": "Mana",
+      "note": "Land on entry (shuffles: play before stacking), card when it dies; a chump blocker."
+    },
+    {
+      "name": "Rom and Leeta, Unlikely Pair",
+      "slot": "Mana",
+      "note": "Two tapped Treasures when we draw our second card in a turn: Alexander on our turn after the draw step."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sacred Foundry",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plateau",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clifftop Retreat",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spectator Seating",
+      "slot": "Lands",
+      "note": "Untapped in any multiplayer game (two or more opponents)."
+    },
+    {
+      "name": "Sundown Pass",
+      "slot": "Lands"
+    },
+    {
+      "name": "Battlefield Forge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Rugged Prairie",
+      "slot": "Lands"
+    },
+    {
+      "name": "Needleverge Pathway // Pillarverge Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunbillow Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunbaked Canyon",
+      "slot": "Lands"
+    },
+    {
+      "name": "Radiant Summit",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hall of Heliod's Generosity",
+      "slot": "Lands",
+      "also": [
+        "Re-stackers"
+      ],
+      "note": "{1}{W},{T}: put an enchantment card from our graveyard on top (City on Fire 8, Fiery Emancipation 6, Penance after removal). A seventh re-stacker, in the land slot."
+    },
+    {
+      "name": "Mikokoro, Center of the Sea",
+      "slot": "Lands",
+      "also": [
+        "Draw payoffs"
+      ],
+      "note": "{2},{T}: each player draws. Another table draw for the draw payoffs, at instant speed, without tapping Alexander."
+    },
+    {
+      "name": "Reliquary Tower",
+      "slot": "Lands",
+      "note": "No maximum hand size: the deck holds payloads and draws extra every turn cycle."
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 13
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 9
+    },
+    {
+      "name": "Conch Horn",
+      "slot": "Re-stackers",
+      "note": "One-shot at instant speed: draw two, then put a payload from hand on top right before Alexander's ability resolves. Not a mana rock."
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Protection",
+      "note": "Phasing: stops destroy, exile, -X/-X, sacrifice and damage wipes. Convoke taps creatures to pay, so if Alexander is already tapped pay with mana or other creatures."
+    },
+    {
+      "name": "Marvin, Murderous Mimic",
+      "slot": "Extra activations",
+      "note": "Has Alexander's tap ability while both are out: a second hit each round for {2}. Colorless, so Torbran doesn't add to Marvin's hit. Summoning sick until your next turn starts, so it can't tap in any opponent's end step in the round you cast it, unless Thousand-Year Elixir is out. Stack before each of the two taps."
+    },
+    {
+      "name": "Brave the Sands",
+      "slot": "Pillowfort",
+      "note": "Our creatures have vigilance and can each block one more creature: Alexander with Basilisk Collar blocks two attackers with deathtouch. Also counts toward Sphere of Safety."
+    },
+    {
+      "name": "Michiko Konda, Truth Seeker",
+      "slot": "Retaliation",
+      "note": "Whenever a source an opponent controls deals damage to us, that player sacrifices a permanent of their choice. Fixed target, no loop."
+    },
+    {
+      "name": "Penance",
+      "slot": "Re-stackers",
+      "note": "The deck's one free repeatable re-stacker: its cost puts a card from hand on top, at instant speed, so it can re-stack before every activation. The rider prevents the next damage from one red or black source you choose; it does nothing against green, white, blue or colorless attackers, so it is not a deterrent."
+    },
+    {
+      "name": "Leashling",
+      "slot": "Payloads",
+      "note": "Mostly a 6-mana-value payload held in hand. If cast ({6}), its ability (cost: put a card from hand on top) re-stacks once and returns Leashling to hand, which ends its 3/3 blocker role; one re-stack per cast. It can't stack itself."
+    },
+    {
+      "name": "Trouble in Pairs",
+      "slot": "Draw payoffs",
+      "note": "Draws us a card when an opponent draws their second card in a turn (forced by Alexander on their turn), and also when they attack us with two or more creatures or cast their second spell (their choice). It taxes nothing: a payoff, not a deterrent."
+    },
+    {
+      "name": "Tataru Taru",
+      "slot": "Draw payoffs",
+      "also": [
+        "Mana"
+      ],
+      "note": "One tapped Treasure a turn from any Alexander activation: on any turn at least two opponents draw off their own turn. Her entry draw for an opponent is optional ('may')."
+    },
+    {
+      "name": "Sphere of Safety",
+      "slot": "Pillowfort",
+      "note": "Tax is {X} per attacker, X = enchantments we control. The deck has 10 enchantment cards, but City on Fire and Fiery Emancipation are usually held, so expect X of about 2-5 on the battlefield: about a Ghostly Prison."
+    },
+    {
+      "name": "Approach of the Second Sun",
+      "slot": "Payloads",
+      "note": "Mana value 7 and the backup win: the first cast goes seventh from the top and gains 7. Only unstacked Alexander activations dig toward it; every re-stack, Brainstone, Conch Horn, Reinforcements or Hall of Heliod's Generosity pushes it deeper. Choose one plan per game once it is cast."
+    },
+    {
+      "name": "Court of Ire",
+      "slot": "Backup clock",
+      "note": "Makes us the monarch. At the beginning of our upkeep only: 2 damage to any target, or 7 while we are monarch. Aimed, so it can finish a chosen player. The monarchy invites attacks, against the fort posture: cast it only once the fort is up."
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "note": "Never aim it at our own permanent: it would shuffle our library and lose a stacked payload."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Palantír of Orthanc",
+      "note": "Cut: Conch Horn over Palantir; Clever Concealment note fixed"
+    },
+    {
+      "name": "Hidden Retreat",
+      "note": "Cut: Audit re-picks: Hidden Retreat, Reveille Squad, Boros Reckoner out"
+    },
+    {
+      "name": "Reveille Squad",
+      "note": "Cut: Audit re-picks: Hidden Retreat, Reveille Squad, Boros Reckoner out"
+    },
+    {
+      "name": "Boros Reckoner",
+      "note": "Cut: Audit re-picks: Hidden Retreat, Reveille Squad, Boros Reckoner out"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 13, 2026",
+      "title": "Template changed",
+      "why": "8x8 with eleven packages, not the default: Alexander's one ability has two value sources that share 0% of their search results (re-stackers/payloads for the damage half, draw payoffs for the table-draw half), and the player asked for all four aikido attributes, which need their own cards (pillowfort, retaliation). 37 lands, not 38: Alexander draws a card every activation and Mikokoro, Smuggler's Share and Trouble in Pairs add more; five land/treasure ramp pieces plus Tataru Taru and Gleaming Splendor make mana; the payloads are mostly held, not cast. After the claims audit (2026-12-13): Re-stackers 8 -> 6 (Hidden Retreat cut: it can't target an ability; Leashling refiled as a payload), Payloads 8 -> 9 (Leashling), Pillowfort 8 -> 9 (Brave the Sands for Reveille Squad), Retaliation 6 -> 5 and a 1-card Backup clock slot (Court of Ire is an upkeep clock, not retaliation). No structure saved in the profile; these numbers are the build's, not the player's."
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit corrections: card notes and Court of Ire's slot",
+      "why": "Claims audit 2026-12-13: rewrite overstated notes (Penance, Leashling, Trouble in Pairs, Tataru Taru, Sphere of Safety, Approach of the Second Sun, Court of Ire, Chaos Warp). Court of Ire is a proactive upkeep clock, not retaliation, so it moves to its own Backup clock slot. Same cards, notes only (re-added because deck_swap cannot edit a note in place).",
+      "in": [
+        "Penance",
+        "Leashling",
+        "Trouble in Pairs",
+        "Tataru Taru",
+        "Sphere of Safety",
+        "Approach of the Second Sun",
+        "Court of Ire",
+        "Chaos Warp"
+      ],
+      "out": [
+        "Penance",
+        "Leashling",
+        "Trouble in Pairs",
+        "Tataru Taru",
+        "Sphere of Safety",
+        "Approach of the Second Sun",
+        "Court of Ire",
+        "Chaos Warp"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit re-picks: Hidden Retreat, Reveille Squad, Boros Reckoner out",
+      "why": "Claims audit 2026-12-13. Hidden Retreat can only target an instant or sorcery spell (ruling 2004-10-04), so it can't re-stack for Alexander's ability: swapped for Marvin, Murderous Mimic (a second copy of the tap ability). Reveille Squad untaps only when an opponent chooses to attack us, which the fort exists to prevent: swapped for Brave the Sands (Alexander with Basilisk Collar blocks two). Boros Reckoner can target itself; with City on Fire or Fiery Emancipation and an indestructible effect (Flawless Maneuver is free) its trigger repeats with growing damage (rulings: it triggers even on lethal damage, any target): an unbounded three-card damage loop, not Bracket 2. Swapped for Michiko Konda, Truth Seeker, whose punishment has a fixed target (the attacker's controller).",
+      "in": [
+        "Marvin, Murderous Mimic",
+        "Brave the Sands",
+        "Michiko Konda, Truth Seeker"
+      ],
+      "out": [
+        "Hidden Retreat",
+        "Reveille Squad",
+        "Boros Reckoner"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Conch Horn over Palantir; Clever Concealment note fixed",
+      "why": "Signature chance was 37% by turn 5 with five hand-to-top re-stackers. Conch Horn is the sixth and last RW card that puts a card from hand on top (re-stacker query), and it works at instant speed; Palantir only scries and its draw-or-mill choice belongs to the opponent. Clever Concealment re-added to replace a muddled note.",
+      "in": [
+        "Conch Horn",
+        "Clever Concealment"
+      ],
+      "out": [
+        "Palantír of Orthanc",
+        "Clever Concealment"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Lands (consistency profile)",
+      "why": "Consistency profile: untapped duals over tapped ones; white pips run about 64% of colored pips (forts, removal), so basics lean Plains 13 / Mountain 9. No fetch lands: their shuffle would scramble a stacked payload (Standing Orders 4.8), and with only two dual-typed lands they would fix little. Three utility lands double as roles: Hall of Heliod's Generosity (re-stacker), Mikokoro (table draw for the draw payoffs), Reliquary Tower (Alexander and the draw payoffs fill the hand with held payloads).",
+      "in": [
+        "Command Tower",
+        "Sacred Foundry",
+        "Plateau",
+        "Clifftop Retreat",
+        "Spectator Seating",
+        "Sundown Pass",
+        "Battlefield Forge",
+        "Rugged Prairie",
+        "Needleverge Pathway // Pillarverge Pathway",
+        "Sunbillow Verge",
+        "Sunbaked Canyon",
+        "Radiant Summit",
+        "Hall of Heliod's Generosity",
+        "Mikokoro, Center of the Sea",
+        "Reliquary Tower",
+        "Plains",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Aikido shell: pillowfort, retaliation, interaction, protection, mana",
+      "why": "The four aikido attributes the player asked for, plus the mana, answers and protection the engine needs. Protection chosen by wipe type: indestructible for destroy, phasing for exile, -X/-X and sacrifice, hexproof for targeted removal.",
+      "in": [
+        "Ghostly Prison",
+        "Norn's Annex",
+        "Archangel of Tithes",
+        "Baird, Steward of Argive",
+        "Windborn Muse",
+        "Sphere of Safety",
+        "Basilisk Collar",
+        "Archon of Coronation",
+        "Deflecting Palm",
+        "Comeuppance",
+        "Brash Taunter",
+        "Boros Reckoner",
+        "Elesh Norn // The Argent Etchings",
+        "Court of Ire",
+        "Swords to Plowshares",
+        "Path to Exile",
+        "Generous Gift",
+        "Chaos Warp",
+        "Get Lost",
+        "Stroke of Midnight",
+        "Return to Dust",
+        "Flawless Maneuver",
+        "Clever Concealment",
+        "Swiftfoot Boots",
+        "Your Temple Is Under Attack",
+        "Knight of the White Orchid",
+        "Loyal Warhound",
+        "Archaeomancer's Map",
+        "Solemn Simulacrum",
+        "Rom and Leeta, Unlikely Pair"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Extra activations, amplifiers, draw payoffs",
+      "why": "Engine roles after the signature packages: more activations per turn cycle, bigger hits, and payoffs that turn the table's extra draws into our mana, cards and damage.",
+      "in": [
+        "Drumbellower",
+        "Thousand-Year Elixir",
+        "Magewright's Stone",
+        "Illusionist's Bracers",
+        "Village Bell-Ringer",
+        "Reveille Squad",
+        "Torbran, Thane of Red Fell",
+        "Twinflame Tyrant",
+        "Fiery Emancipation",
+        "Tataru Taru",
+        "Gleaming Splendor",
+        "Smuggler's Share",
+        "Trouble in Pairs",
+        "Razorkin Needlehead",
+        "Scrawling Crawler",
+        "Irencrag Pyromancer"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Re-stackers and payloads (signature packages)",
+      "why": "Drill 6 order: win pieces and the packages that fire the signature first. Re-stackers put a known card on top before Alexander reveals; payloads are the high-mana-value cards worth stacking that also do a job when cast.",
+      "in": [
+        "Penance",
+        "Hidden Retreat",
+        "Scroll Rack",
+        "Sensei's Divining Top",
+        "Leashling",
+        "Brainstone",
+        "Palantír of Orthanc",
+        "Reinforcements",
+        "Draco",
+        "Blazing Archon",
+        "Searing Wind",
+        "Gallifrey Falls // No More",
+        "Blasphemous Act",
+        "Approach of the Second Sun",
+        "Gisela, Blade of Goldnight",
+        "City on Fire"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Template changed",
+      "why": "8x8 with ten packages, not the default: Alexander's one ability has two value sources that share 0% of their search results (re-stackers/payloads for the damage half, draw payoffs for the table-draw half), and the player asked for all four aikido attributes, which need their own cards (pillowfort, retaliation). Packages that fire the signature come first (re-stackers 8, payloads 8). 37 lands, not 38: Alexander draws a card every activation and Mikokoro, Smuggler's Share and Trouble in Pairs add more, five land/treasure ramp pieces plus Tataru Taru and Gleaming Splendor make treasure; the payloads are mostly held as stack fodder rather than cast, so the castable curve tops out around 6. No structure saved in the profile; these numbers are the build's, not the player's."
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Alexander's tap reads the top card: put a high-mana-value card from hand on top first (Penance, Scroll Rack, Brainstone, Conch Horn) and the hit has a known floor; only its target stays random.",
+    "The card you stacked is the card you draw, so Penance (free, every activation) or Scroll Rack (once per untap) puts the same payload back for the next hit.",
+    "Every activation is also an extra draw for each opponent: off-turn draw payoffs (Tataru Taru, Smuggler's Share, Gleaming Splendor, Trouble in Pairs) turn the table's card into our mana and cards.",
+    "Vigilance and an instant-speed tap: Alexander blocks through each opponent's combat, then taps in that opponent's end step. Drumbellower untaps him in each other player's untap step; Marvin carries a second copy of the ability.",
+    "Pillowfort taxes and retaliation make attacking us a bad trade, so the table aims its creatures elsewhere while Alexander hands everyone a card."
+  ],
+  "valueSources": [
+    {
+      "source": "Tap ability, damage half: Alexander deals X to a random opponent, X = greatest mana value among the revealed top cards",
+      "needs": "Repeatable ways to put a known high-mana-value card from hand on top of the library (re-stackers), plus high-mana-value payload cards to stack",
+      "query": "id<=rw f:commander -is:gamechanger -t:land (o:\"put them back in any order\" or o:\"from your hand on top of your library\" or o:\"on top of your library in any order\" or o:\"put the exiled cards on top\" or o:\"graveyard on top of your library\")",
+      "shared": 0
+    },
+    {
+      "source": "Tap ability, draw half: each player draws a card (on any turn, at instant speed)",
+      "needs": "Payoffs that punish or profit from opponents drawing, especially off-turn and second-card-each-turn draws (Tataru Taru, Gleaming Splendor, Smuggler's Share, Trouble in Pairs, Razorkin Needlehead)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"whenever an opponent draws\" or o:\"whenever a player draws\" or o:\"second card each turn\" or o:\"whenever you draw a card\" or o:\"drew two or more cards\")",
+      "shared": 0
+    }
+  ],
+  "signature": {
+    "ability": "Alexander's tap with a stacked payload: reveal a known high-mana-value card on top of our library so X is at least that card's mana value",
+    "firedBy": "A re-stacker that puts a card from hand on top, used before Alexander's ability resolves, with a 6+ mana-value card in hand",
+    "enablers": [],
+    "routes": [
+      {
+        "label": "Hand-to-top re-stacker + a 6+ mana-value card in hand",
+        "parts": [
+          {
+            "label": "Re-stackers that put a card from hand on top unconditionally (Penance, Scroll Rack, Brainstone, Conch Horn)",
+            "cards": [
+              "Penance",
+              "Scroll Rack",
+              "Brainstone",
+              "Conch Horn"
+            ]
+          },
+          {
+            "label": "Payloads: mana value 6 or more (held, not cast)",
+            "cards": [
+              "Draco",
+              "Blazing Archon",
+              "Searing Wind",
+              "Gallifrey Falls // No More",
+              "Blasphemous Act",
+              "Approach of the Second Sun",
+              "Gisela, Blade of Goldnight",
+              "City on Fire",
+              "Fiery Emancipation",
+              "Leashling",
+              "Archon of Coronation"
+            ]
+          }
+        ]
+      }
+    ],
+    "conditional": [
+      {
+        "card": "Leashling",
+        "needs": "a 6-mana cast first; then one re-stack per cast, and it leaves the battlefield doing it (counted only as a payload above)"
+      },
+      {
+        "card": "Reinforcements",
+        "needs": "a creature payload already in our graveyard (Blazing Archon, Draco, Leashling, Gisela, Archon of Coronation)"
+      },
+      {
+        "card": "Hall of Heliod's Generosity",
+        "needs": "an enchantment payload in our graveyard (City on Fire, Fiery Emancipation)"
+      },
+      {
+        "card": "Sensei's Divining Top",
+        "needs": "a high-mana-value card among our top three; it reorders, it doesn't stack from hand"
+      }
+    ],
+    "byTurn": 5,
+    "repeatable": "Penance re-stacks before every activation for no mana (a card from hand). Scroll Rack re-stacks once per untap ({1},{T}), so it keeps up only with one activation a round. With Drumbellower's four activations a round, only Penance keeps up. Without either, Alexander still fires unstacked: X is the greatest mana value among the four revealed cards."
+  },
+  "engine": {
+    "name": "Stacked-top burn (no Field Manual engine page fits): linear, one hit per activation, sized by the card we stack; grows with extra activations and damage amplifiers, not by compounding",
+    "roles": [
+      {
+        "role": "Re-stackers (enabler: set the top card)",
+        "cards": [
+          "Penance",
+          "Scroll Rack",
+          "Brainstone",
+          "Conch Horn",
+          "Sensei's Divining Top",
+          "Reinforcements",
+          "Hall of Heliod's Generosity"
+        ]
+      },
+      {
+        "role": "Payloads (high mana value cards worth stacking, ideally useful when cast)",
+        "cards": [
+          "Draco",
+          "Blazing Archon",
+          "Searing Wind",
+          "Gallifrey Falls // No More",
+          "Blasphemous Act",
+          "Approach of the Second Sun",
+          "Gisela, Blade of Goldnight",
+          "City on Fire",
+          "Leashling"
+        ]
+      },
+      {
+        "role": "Extra activations (untap or copy the ability; reliability)",
+        "cards": [
+          "Drumbellower",
+          "Thousand-Year Elixir",
+          "Magewright's Stone",
+          "Illusionist's Bracers",
+          "Village Bell-Ringer",
+          "Marvin, Murderous Mimic"
+        ]
+      },
+      {
+        "role": "Damage amplifiers (after the hit)",
+        "cards": [
+          "Torbran, Thane of Red Fell",
+          "Twinflame Tyrant",
+          "Fiery Emancipation",
+          "Gisela, Blade of Goldnight",
+          "City on Fire"
+        ]
+      },
+      {
+        "role": "Draw payoffs (after the table draws)",
+        "cards": [
+          "Tataru Taru",
+          "Gleaming Splendor",
+          "Smuggler's Share",
+          "Trouble in Pairs",
+          "Razorkin Needlehead",
+          "Scrawling Crawler",
+          "Irencrag Pyromancer",
+          "Rom and Leeta, Unlikely Pair",
+          "Mikokoro, Center of the Sea"
+        ]
+      },
+      {
+        "role": "Aikido shell: pillowfort, retaliation, protection for Alexander",
+        "cards": [
+          "Ghostly Prison",
+          "Norn's Annex",
+          "Archangel of Tithes",
+          "Baird, Steward of Argive",
+          "Windborn Muse",
+          "Sphere of Safety",
+          "Basilisk Collar",
+          "Archon of Coronation",
+          "Brave the Sands",
+          "Deflecting Palm",
+          "Comeuppance",
+          "Brash Taunter",
+          "Elesh Norn // The Argent Etchings",
+          "Michiko Konda, Truth Seeker",
+          "Flawless Maneuver",
+          "Clever Concealment",
+          "Swiftfoot Boots",
+          "Your Temple Is Under Attack"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: vigilance (team vigilance and extra blocks for a held-back blocker; 17 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"creatures you control have vigilance\" or o:\"creatures you control gain vigilance\" or o:\"attacking doesn't cause\")",
+      "slot": "Pillowfort"
+    },
+    {
+      "label": "Commander keyword: haste (Alexander already has it; checked for haste+hexproof equipment only; 888 results, skimmed first page)",
+      "query": "id<=rw f:commander -is:gamechanger (keyword:haste or o:\"haste\")",
+      "slot": "Protection"
+    },
+    {
+      "label": "Tap ability, top half: re-stackers that put a card from hand or graveyard on top (phrase-only; 11 + 8 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"put them back in any order\" or o:\"from your hand on top of your library\" or o:\"on top of your library in any order\" or o:\"put the exiled cards on top\" or o:\"graveyard on top of your library\" or o:\"graveyard on top of its owner's library\")",
+      "slot": "Re-stackers"
+    },
+    {
+      "label": "Steering by scry: repeatable scry permanents, mana value 4 or less (otag:repeatable-scry, exemplar Crystal Ball probed 2026-12-13; 11 results)",
+      "query": "id<=rw f:commander -is:gamechanger otag:repeatable-scry -t:land -t:instant -t:sorcery mv<=4 (o:\"{T}:\" or o:\"beginning of your upkeep\" or o:\"beginning of your end step\" or o:\"{1}:\")",
+      "slot": "Re-stackers"
+    },
+    {
+      "label": "Payloads: mana value 9+ worth stacking (88 results 2026-12-13); second pass mv 7-8 for castable payloads",
+      "query": "id<=rw f:commander -is:gamechanger mv>=9 -t:land",
+      "slot": "Payloads"
+    },
+    {
+      "label": "Tap ability, reliability: untap Alexander or copy his ability (63 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"copy that ability\" or o:\"untap target creature\" or o:\"untap another target creature\" or o:\"untap all creatures you control\" or o:\"token that's a copy of equipped creature\" or o:\"activated abilities of creatures you control\")",
+      "slot": "Extra activations"
+    },
+    {
+      "label": "Tap ability, after the hit: damage amplifiers for a red source (38 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"would deal damage to an opponent\" or o:\"source you control would deal damage\" or o:\"deals that much damage plus\" or o:\"deals double that damage\" or o:\"deals triple that damage\") -o:\"combat damage\"",
+      "slot": "Amplifiers"
+    },
+    {
+      "label": "Tap ability, draw half: draw payoffs (mandatory: Alexander makes each player draw; 25 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"whenever an opponent draws\" or o:\"whenever a player draws\" or o:\"whenever each opponent draws\" or o:\"second card each turn\" or o:\"whenever you draw a card\" or o:\"drew two or more cards\")",
+      "slot": "Draw payoffs"
+    },
+    {
+      "label": "Reason to keep me around: monarch, group draw, gift (57 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"become the monarch\" or o:\"each player draws\" or o:\"each opponent draws\" or o:\"target opponent draws\" or o:\"each other player draws\" or keyword:gift)",
+      "slot": "Draw payoffs"
+    },
+    {
+      "label": "Backup clock: upkeep damage to a chosen target (29 results 2026-12-13)",
+      "query": "id<=rw f:commander -is:gamechanger o:\"at the beginning of your upkeep\" o:\"damage\" (o:\"any target\" or o:\"each opponent\" or o:\"target opponent\") -t:land",
+      "slot": "Backup clock"
+    },
+    {
+      "label": "Disincentive: pillowfort (otag:pillowfort, exemplar Ghostly Prison probed 2026-12-13; 43 results)",
+      "query": "id<=rw f:commander -is:gamechanger otag:pillowfort",
+      "slot": "Pillowfort"
+    },
+    {
+      "label": "Disincentive: deathtouch for the held-back blocker (9 results)",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"has deathtouch\" or o:\"have deathtouch\" or o:\"gains deathtouch\") (t:equipment or t:aura or t:enchantment or t:artifact)",
+      "slot": "Pillowfort"
+    },
+    {
+      "label": "Retaliation and redirects (94 results 2026-12-13); read 'any target' self-triggers for loops",
+      "query": "id<=rw f:commander -is:gamechanger (o:\"is dealt damage, it deals that much damage\" or o:\"redirect\" or o:\"damage that would be dealt to you\" or o:\"prevented this way\" or o:\"deals that much damage to that creature's controller\" or o:\"whenever a creature attacks you\" or o:\"whenever a source an opponent controls deals damage to you\")",
+      "slot": "Retaliation"
+    },
+    {
+      "label": "Interaction: spot removal mana value 4 or less (otag:removal, exemplar Swords to Plowshares; 232 results, read by EDHREC rank)",
+      "query": "id<=rw f:commander -is:gamechanger otag:removal (t:instant or t:sorcery or t:enchantment) mv<=4 (o:exile or o:destroy) (o:\"target creature\" or o:\"target nonland permanent\" or o:\"target permanent\" or o:\"target artifact or enchantment\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection: phasing and team indestructible/hexproof (otag:phasing, exemplar Clever Concealment; 45 results)",
+      "query": "id<=rw f:commander -is:gamechanger (otag:phasing or o:\"gain indestructible until end of turn\" o:\"creatures you control\" or o:\"hexproof and indestructible\") (t:instant or t:artifact or t:enchantment)",
+      "slot": "Protection"
+    },
+    {
+      "label": "Ramp that is not a plain rock: treasure, land search, mana creatures (otag:ramp -otag:mana-rock; 277 results, read by EDHREC rank)",
+      "query": "id<=rw f:commander -is:gamechanger otag:ramp -t:land mv<=4 -otag:mana-rock (o:\"treasure\" or o:\"search your library for\" o:\"land\" or o:\"add {\")",
+      "slot": "Mana"
+    },
+    {
+      "label": "Lands: untapped RW duals and Mountain Plains typed lands (consistency profile)",
+      "query": "id<=rw f:commander t:land (t:mountain t:plains or o:\"control a Mountain or a Plains\" or o:\"two or more other lands\" or o:\"two or more opponents\" or o:\"commander's color identity\")",
+      "slot": "Lands"
+    }
+  ],
+  "template": "8x8",
+  "packageWhy": {
+    "Re-stackers": "6, and only 4 of them (Penance, Scroll Rack, Brainstone, Conch Horn) put a card from hand on top unconditionally; those 4 are every such card in RW once Hidden Retreat (spells only) and Leashling (needs a 6-mana cast) are set aside. One of the 4 by turn 5 in about 41% of games. Sensei's Top and Reinforcements are conditional steering.",
+    "Payloads": "9 high-mana-value cards that also do a job (fort, wipe, finisher, amplifier, Leashling's one re-stack); with Fiery Emancipation and Archon of Coronation, 11 cards of 6+, so one is in hand by turn 5 in about 75% of games. The re-stacker, not the payload, is the limiting half.",
+    "Extra activations": "6 (Drumbellower, Thousand-Year Elixir, Magewright's Stone, Illusionist's Bracers, Village Bell-Ringer, Marvin): all work without an opponent's choice. One by turn 7 in about 61% of games; it roughly doubles the hit rate, which the win turn depends on.",
+    "Amplifiers": "3, plus Gisela and City on Fire filed as payloads, so 5 effective (about 55% by turn 7): one doubles or triples every later hit.",
+    "Draw payoffs": "7 (plus Rom and Leeta and Mikokoro): one by turn 7 in about 67% of games, after which every Alexander activation is asymmetric.",
+    "Pillowfort": "9 attack taxes and blockers (Penance and Trouble in Pairs no longer counted here): one by turn 7 in about 75% of games, so the deck is a bad attack target by the time Alexander has been out two turns.",
+    "Retaliation": "5 cards that respond to being attacked or damaged (Deflecting Palm, Comeuppance, Brash Taunter, Elesh Norn, Michiko Konda); all fire only if an opponent chooses to attack, so the package stays smaller than the deterrents.",
+    "Interaction": "7 spot answers plus Blasphemous Act and Gallifrey Falls filed as payloads: aikido answers only what threatens it, so well below the default 15.",
+    "Protection": "4 plus No More (fused half of a payload): covers destroy (Flawless Maneuver, Your Temple), exile, -X/-X and sacrifice (Clever Concealment, No More), and targeted removal (Swiftfoot Boots).",
+    "Mana": "5 land/treasure ramp plus Tataru Taru and Gleaming Splendor (filed as draw payoffs): one of the seven by turn 4 in about 55% of games, to land Alexander on turn 4-5 with a fort already out.",
+    "Backup clock": "1: Court of Ire, the aimed upkeep clock (7 a round while monarch) for finishing a chosen player and for winning after our own wipe. One copy because the monarchy it grants invites attacks."
+  },
+  "considered": [
+    {
+      "name": "Hidden Retreat",
+      "slot": "Re-stackers",
+      "why": "Cut after the audit: its ability targets an instant or sorcery spell (ruling: not abilities), so it can't re-stack for Alexander's tap unless a spell happens to be on the stack."
+    },
+    {
+      "name": "Palantír of Orthanc",
+      "slot": "Re-stackers",
+      "why": "Cut for Conch Horn: scry 2 only, and the opponent chooses between our draw and the mill-drain."
+    },
+    {
+      "name": "Crystal Ball",
+      "slot": "Re-stackers",
+      "why": "Scry 2 bottoms low cards but can't put a payload from hand on top."
+    },
+    {
+      "name": "Orcish Librarian",
+      "slot": "Re-stackers",
+      "why": "Exiles four of the top eight at random: loses payloads."
+    },
+    {
+      "name": "Tahngarth's Glare",
+      "slot": "Re-stackers",
+      "why": "The opponent orders our top three, not us."
+    },
+    {
+      "name": "Frantic Salvage",
+      "slot": "Re-stackers",
+      "why": "Four mana, artifacts only, one-shot."
+    },
+    {
+      "name": "Biblioplex Assistant",
+      "slot": "Re-stackers",
+      "why": "One instant or sorcery from the graveyard, once."
+    },
+    {
+      "name": "Lagonna-Band Storyteller",
+      "slot": "Re-stackers",
+      "why": "One enchantment from the graveyard on entry; Hall of Heliod's Generosity does it repeatedly from a land slot."
+    },
+    {
+      "name": "Darksteel Pendant",
+      "slot": "Re-stackers",
+      "why": "Scry 1 only."
+    },
+    {
+      "name": "Soulfire Eruption",
+      "slot": "Payloads",
+      "why": "Exiles our own top card per target, so it eats the stacked payload."
+    },
+    {
+      "name": "Darksteel Colossus",
+      "slot": "Payloads",
+      "why": "Pure payload (11); Draco (16) is bigger."
+    },
+    {
+      "name": "Scion of Draco",
+      "slot": "Payloads",
+      "why": "12 and castable for 8, but only vigilance/first strike for our colors; Draco is the bigger payload."
+    },
+    {
+      "name": "Explosive Singularity",
+      "slot": "Payloads",
+      "why": "Searing Wind does the same 10 damage at instant speed without tapping our blockers."
+    },
+    {
+      "name": "Emrakul, the Promised End",
+      "slot": "Payloads",
+      "why": "Gives the controlled opponent an extra turn afterwards; awkward for a deck that wants no attention."
+    },
+    {
+      "name": "Summon: Bahamut",
+      "slot": "Payloads",
+      "why": "Colorless 9 to cast; cut for Gallifrey Falls, which also protects."
+    },
+    {
+      "name": "Storm Herd",
+      "slot": "Payloads",
+      "why": "Sorcery-speed creature win that our own wipes undo."
+    },
+    {
+      "name": "Reveille Squad",
+      "slot": "Extra activations",
+      "why": "Cut after the audit: it untaps Alexander only when an opponent chooses to attack us, which the fort exists to prevent. Replaced by Marvin."
+    },
+    {
+      "name": "Rings of Brighthearth",
+      "slot": "Extra activations",
+      "why": "{2} per copy; Illusionist's Bracers copies for free."
+    },
+    {
+      "name": "Battlemage's Bracers",
+      "slot": "Extra activations",
+      "why": "{1} per copy; Illusionist's Bracers is free."
+    },
+    {
+      "name": "Helm of the Host",
+      "slot": "Extra activations",
+      "why": "4 to cast plus equip 5: nine mana before the first extra Alexander."
+    },
+    {
+      "name": "Staff of Domination",
+      "slot": "Extra activations",
+      "why": "{3} per untap."
+    },
+    {
+      "name": "Jandor's Saddlebags",
+      "slot": "Extra activations",
+      "why": "{3} per untap; Magewright's Stone is {1}."
+    },
+    {
+      "name": "Mechanized Warfare",
+      "slot": "Amplifiers",
+      "why": "Only +1."
+    },
+    {
+      "name": "Angrath's Marauders",
+      "slot": "Amplifiers",
+      "why": "Doubles and is a 7 payload, but 7 mana; Twinflame Tyrant doubles for 5. Part of the turn-gap option offered to the player."
+    },
+    {
+      "name": "Dictate of the Twin Gods",
+      "slot": "Amplifiers",
+      "why": "Symmetric: doubles attacks on us too."
+    },
+    {
+      "name": "Furnace of Rath",
+      "slot": "Amplifiers",
+      "why": "Symmetric, same problem."
+    },
+    {
+      "name": "Gratuitous Violence",
+      "slot": "Amplifiers",
+      "why": "RRR for creature-only doubling; Twinflame Tyrant covers it."
+    },
+    {
+      "name": "Thor, Asgard's Avenger",
+      "slot": "Amplifiers",
+      "why": "+1 only; Torbran gives +2."
+    },
+    {
+      "name": "Ro Laren, Double Agent",
+      "slot": "Draw payoffs",
+      "why": "2 to each opponent on our second draw each turn, but only fires on our turn; Irencrag Pyromancer is a 0/4 blocker. Part of the turn-gap option offered to the player."
+    },
+    {
+      "name": "Black Widow, Agile Avenger",
+      "slot": "Draw payoffs",
+      "why": "Trouble in Pairs does the same draw and more."
+    },
+    {
+      "name": "Psychosis Crawler",
+      "slot": "Draw payoffs",
+      "why": "5 mana for 1 per our draw; Razorkin pings three opponents per activation for 2 mana."
+    },
+    {
+      "name": "Mind's Eye",
+      "slot": "Draw payoffs",
+      "why": "Pay {1} per opponent draw: mana we want for forts and untaps."
+    },
+    {
+      "name": "Temple Bell",
+      "slot": "Draw payoffs",
+      "why": "Group draw without a payoff; Mikokoro does it from a land slot."
+    },
+    {
+      "name": "Kazuul, Tyrant of the Cliffs",
+      "slot": "Pillowfort",
+      "why": "The attacker may pay {3} to avoid the Ogre: optional."
+    },
+    {
+      "name": "Champions of Minas Tirith",
+      "slot": "Pillowfort",
+      "why": "6 mana and the opponent may pay to attack; Archon of Coronation is stronger."
+    },
+    {
+      "name": "Queen Mother Ramonda",
+      "slot": "Pillowfort",
+      "why": "Stops power-2-or-less attackers only."
+    },
+    {
+      "name": "Silent Arbiter",
+      "slot": "Pillowfort",
+      "why": "Also limits our blocks to one creature."
+    },
+    {
+      "name": "Archon of Absolution",
+      "slot": "Pillowfort",
+      "why": "{1} tax on a 3/2; the audit suggested it for Sphere of Safety, but Sphere taxes {2}+ with Brave the Sands adding an enchantment."
+    },
+    {
+      "name": "Ensnaring Bridge",
+      "slot": "Pillowfort",
+      "why": "Our hand is large, so it stops little."
+    },
+    {
+      "name": "Boros Reckoner",
+      "slot": "Retaliation",
+      "why": "Cut after the audit: it can target itself, and with City on Fire or Fiery Emancipation plus indestructible its trigger repeats with growing damage (an unbounded three-card loop, not Bracket 2)."
+    },
+    {
+      "name": "Spitemare",
+      "slot": "Retaliation",
+      "why": "Same 'any target' self-loop as Boros Reckoner."
+    },
+    {
+      "name": "Repercussion",
+      "slot": "Retaliation",
+      "why": "With Blasphemous Act it is a two-card table kill: not Bracket 2."
+    },
+    {
+      "name": "Judgment of Alexander",
+      "slot": "Retaliation",
+      "why": "Alexander has 3 power, so the return damage is small."
+    },
+    {
+      "name": "Karmic Justice",
+      "slot": "Retaliation",
+      "why": "'May destroy' only when an opponent destroys our noncreature permanent; narrow."
+    },
+    {
+      "name": "Divine Deflection",
+      "slot": "Retaliation",
+      "why": "X-cost; Deflecting Palm does it for 2."
+    },
+    {
+      "name": "Stuffy Doll",
+      "slot": "Retaliation",
+      "why": "One chosen player only, 5 mana."
+    },
+    {
+      "name": "Court of Embereth",
+      "slot": "Backup clock",
+      "why": "Its upkeep damage counts our creatures; an aikido board is small. Court of Ire's 7 is fixed."
+    },
+    {
+      "name": "Throne of the High City",
+      "slot": "Backup clock",
+      "why": "{4} and a land sacrificed for the monarchy alone."
+    },
+    {
+      "name": "Winds of Abandon",
+      "slot": "Interaction",
+      "why": "Sorcery; Swords and Path are instants."
+    },
+    {
+      "name": "Banishing Light",
+      "slot": "Interaction",
+      "why": "Returns when the enchantment is removed; Stroke of Midnight is permanent."
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction",
+      "why": "3 damage misses big attackers."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection",
+      "why": "Shroud stops our own Basilisk Collar and Illusionist's Bracers from equipping Alexander."
+    },
+    {
+      "name": "Robe of Stars",
+      "slot": "Protection",
+      "why": "Phasing on one creature per activation; Clever Concealment covers the board."
+    },
+    {
+      "name": "Restoration Magic",
+      "slot": "Protection",
+      "why": "Cut for Your Temple Is Under Attack, which doubles as a deal."
+    },
+    {
+      "name": "Claim Jumper",
+      "slot": "Mana",
+      "why": "Conditional and shuffles twice."
+    },
+    {
+      "name": "Burnished Hart",
+      "slot": "Mana",
+      "why": "Shuffles and costs 6 in total."
+    },
+    {
+      "name": "Monologue Tax",
+      "slot": "Mana",
+      "why": "Depends on opponents casting two spells a turn."
+    },
+    {
+      "name": "Keeper of the Accord",
+      "slot": "Mana",
+      "why": "4 mana and conditional."
+    },
+    {
+      "name": "Elegant Parlor",
+      "slot": "Lands",
+      "why": "Enters tapped; surveil 1 is minor."
+    },
+    {
+      "name": "Path of Ancestry",
+      "slot": "Lands",
+      "why": "Enters tapped."
+    },
+    {
+      "name": "Sacred Peaks",
+      "slot": "Lands",
+      "why": "Enters tapped with no extra job."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Tell the table first (Bracket 2)",
+      "items": [
+        "Say before the game: this deck stacks a big card on top of its library so Alexander's random hit is large (Draco is 16), and it has one 9-mana burst: Blasphemous Act with Brash Taunter on the board sends 13 to one opponent (more with City on Fire). No infinite combos: Boros Reckoner was cut because it could loop damage on itself with City on Fire and an indestructible effect."
+      ]
+    },
+    {
+      "title": "Turns 1-4: look harmless, build the fort",
+      "items": [
+        "Keep a hand with 3-5 lands and at least one fort piece or ramp piece. Draco and 9-drops in the opening hand are fine: they are ammunition, not dead cards.",
+        "Turns 1-2: land, then ramp (Knight of the White Orchid, Loyal Warhound) or a draw payoff (Tataru Taru, Gleaming Splendor). Sensei's Divining Top on turn 1 if nothing else.",
+        "Turns 2-3: first deterrent. Priority: Ghostly Prison, Archangel of Tithes, Baird, Norn's Annex, Windborn Muse. Penance is your engine, not a deterrent: play it when you have a spare turn.",
+        "Turn 4: a second fort piece, or Alexander if ramp hit. **Do not attack anyone.** Hold the payloads (Draco, Blazing Archon, Searing Wind, Gallifrey Falls, Blasphemous Act) in hand.",
+        "Play every shuffler before you stack anything: Knight of the White Orchid, Loyal Warhound, Archaeomancer's Map and Solemn Simulacrum shuffle your library when they fetch. Never aim Chaos Warp at your own permanent."
+      ]
+    },
+    {
+      "title": "Turn 5 on: when to use Alexander",
+      "items": [
+        "Cast Alexander on turn 5 (he has haste, but don't tap him on your own turn yet). **Hold him untapped as a blocker through every opponent's combat.** Blocking doesn't tap him.",
+        "**Without Drumbellower: tap him once a round, in the end step of the opponent who plays right before you.** He untaps in your untap step, so you block all round.",
+        "**With Drumbellower: tap him in every opponent's end step**, and also on your own turn after your draw step. Drumbellower untaps him in each other player's untap step: four hits a round, still untapped for each opponent's combat.",
+        "**Marvin, Murderous Mimic** has Alexander's ability too: tap Marvin in the same end step as Alexander for a second hit, starting from your next turn after you cast him (he is summoning sick in every opponent's end step of the round you cast him, unless Thousand-Year Elixir is out). Torbran doesn't add to Marvin's hit (Marvin is colorless).",
+        "Before every tap, **stack first**: put your biggest card in hand on top, let that resolve, then tap. Penance costs a card from hand and no mana, every time. Scroll Rack costs {1} and taps, so once per untap. Brainstone and Conch Horn are one-shots: save them for Draco or a 9.",
+        "Best ammunition: Draco (16), then any 9 (Blazing Archon, Searing Wind, Gallifrey Falls // No More, Blasphemous Act), City on Fire (8), Gisela or Approach (7). X is at least the stacked card; an opponent's revealed card can make it higher. You draw the card you stacked, so Penance puts the same Draco back every time.",
+        "With Smuggler's Share out, tap Alexander **in response to its end-step trigger**: the active opponent then has drawn two cards when it resolves, so you draw one. Gleaming Splendor (treasure) and Trouble in Pairs (draw) fire off the same activation on an opponent's turn. Tataru Taru makes a tapped Treasure from any activation.",
+        "With Illusionist's Bracers on him, each tap is copied. The copy resolves first: re-stack with Penance before the original resolves to hit twice with the payload.",
+        "Village Bell-Ringer has flash: tap Alexander, then flash it in to untap him for a second hit or a block.",
+        "Never use Sensei's Divining Top's tap ability right before Alexander: it puts Top (mana value 1) on top of your library.",
+        "Leashling: cast it only when you have no other re-stacker. Its ability puts a card from hand on top and returns Leashling to hand, so you lose the 3/3 blocker each time."
+      ]
+    },
+    {
+      "title": "What to hold up on opponents' turns",
+      "items": [
+        "From turn 5, keep {R}{W} open for Deflecting Palm, or {3}{W} for Comeuppance when someone has a big board that could swing at you.",
+        "Flawless Maneuver is free while Alexander is out: keep it in hand for a destroy wipe or a damage sweep.",
+        "Always keep one card in hand you are willing to stack: Penance's cost is a card from hand, not mana.",
+        "Keep 2 mana for Mikokoro in a late game: each player draws, which feeds every draw payoff without tapping Alexander."
+      ]
+    },
+    {
+      "title": "What not to answer",
+      "items": [
+        "**Don't remove creatures that are attacking other players.** Spend removal only on: a creature that ignores or pays through your fort to hit you, enchantment or artifact removal pointed at Penance or your forts, and a player one turn from winning.",
+        "Don't attack with Alexander or anything else unless a player is in lethal range of the attack. Vigilance means attacking wouldn't cost his block, but it makes you a target.",
+        "Don't cast payloads you are stacking unless casting changes the game: Blazing Archon when the table turns on you, Searing Wind to finish a player or kill a threat, Blasphemous Act only when the board is lost.",
+        "Cast Court of Ire only once the fort is up: the monarchy invites attacks. Its 7 at your upkeep is aimed, so use it to finish whoever Alexander's random hits left low.",
+        "Say who is ahead, often. Let the table trade with each other while Alexander hands everyone a card."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Blasphemous Act kills Alexander (13 damage to each creature). Cast Flawless Maneuver first (free with Alexander out): your creatures survive as indestructible.",
+        "Gallifrey Falls alone deals 4 to each creature: Alexander (5 toughness) survives, but Drumbellower, Tataru, Razorkin, Irencrag, Baird and other small creatures are exiled. Fused with No More from hand (9 mana, targeting your creatures), the ruling says they take the 4 and then phase out, so it is one-sided; they can't block or tap until your next turn.",
+        "Elesh Norn: never use her transform ability. The back face's chapter III destroys our own enchantments and creatures.",
+        "Opponents' choices: Elesh Norn's drain is skipped if they pay {1}; Norn's Annex can be paid in life; every attack tax is paid at their option. Count them as taxes, not locks.",
+        "Enchantment removal on Penance: Hall of Heliod's Generosity puts it back on top of your library, and the next Alexander activation draws it.",
+        "Archon of Coronation keeps damage from making you lose life only while you are the monarch, and commander damage is still tracked (ruling). A creature that connects takes the monarchy and ends the protection.",
+        "Approach of the Second Sun competes with stacking: each re-stack keeps it from rising. Once it is cast, stop re-stacking and let Alexander dig unstacked."
+      ]
+    },
+    {
+      "title": "Protection: what each card stops",
+      "items": [
+        "Flawless Maneuver, Your Temple Is Under Attack: indestructible. Stops destroy wipes and damage sweeps. **Does not stop** exile, -X/-X, sacrifice or bounce.",
+        "Clever Concealment, No More: phasing. Stops destroy, exile, -X/-X, sacrifice and damage. Cost: phased creatures can't block or tap until your next turn.",
+        "Swiftfoot Boots: hexproof on Alexander. Stops targeted removal only, **no** wipe. Not shroud, so Basilisk Collar and Illusionist's Bracers can still be equipped.",
+        "Nothing in the deck counters a spell: an opponent's counterspell, or 'each player sacrifices' with no phasing in hand, goes through."
+      ]
+    },
+    {
+      "title": "The real win turn",
+      "items": [
+        "Target: **turn 14 (untested)**, killing all three opponents (120 life) with our own damage. Games where opponents damage each other end sooner.",
+        "How: Alexander lands turn 5 and hits unstacked once a round (about 5 a hit, ~15 by turn 7). Holding a hand-to-top re-stacker plus a 6+ card: about 31% by turn 5, about half of games by turn 8. A typical stacked hit is 9 (Draco 16 is one card of eleven).",
+        "One hit a round at 9 needs 5 hits per 40-life opponent: 15 rounds, too slow. The deck needs an extra-activation card (about 61% by turn 7): with two hits a round plus Razorkin and Court of Ire it is about 23 a round from turn 9, so about turn 13, plus overkill wasted by random targeting: turn 14. Drumbellower or a doubler makes it turn 11-12; with neither, turn 17 or later.",
+        "Torbran with a doubler: the damaged opponent chooses the order (ruling), so expect 2X+2, not (X+2)x2.",
+        "Smallest change toward turn 12 (the player's choice): Ro Laren (2 to each opponent on our second draw each turn) and Angrath's Marauders (a second doubler that is also a 7 payload) in for Reinforcements and Sensei's Divining Top. Turn 7-8 is not reachable without leaving the aikido shell."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-13",
+    "by": "Fresh agent that had not seen the build (report: eval/mcp/aikido/alexander/audit.md)",
+    "struck": [
+      "Hidden Retreat is a free, instant-speed re-stacker / second Penance (it targets only instant or sorcery spells; ruling: not abilities)",
+      "Sphere of Safety: the deck runs about a dozen enchantments",
+      "Court of Ire as Retaliation"
+    ],
+    "corrected": [
+      "Leashling re-stacks for free and is a 3/3 blocker and a payload (one re-stack per 6-mana cast, ends the blocker role, counted twice)",
+      "Tataru Taru qualifies only on our turn or a third player's turn (any activation qualifies)",
+      "Penance as a pillowfort deterrent (red or black sources only)",
+      "Trouble in Pairs as pillowfort (it taxes nothing)",
+      "Approach backup: Alexander's draws dig to it (stacked activations don't; re-stackers push it deeper)",
+      "Each activation hits for the payload's mana value (at least that; opponents' cards can raise it)",
+      "Retaliation drain alternate (Comeuppance hits creatures, not players; Court of Ire not attack-driven)",
+      "Reveille Squad as an extra activation (fires only if an opponent attacks us)",
+      "Signature chance 42% by turn 5 (about 29-31%)",
+      "Penance, Hidden Retreat and Scroll Rack re-stack every activation (only Penance does; Scroll Rack once per untap)",
+      "Win turn 12 (arithmetic needs Drumbellower or a doubler; recomputed to turn 14)",
+      "Court of Ire 7 a turn (our upkeep only: once a round)"
+    ],
+    "repicked": [
+      {
+        "claim": "Hidden Retreat is a free, instant-speed re-stacker / second Penance (it targets only instant or sorcery spells; ruling: not abilities)",
+        "card": "Hidden Retreat",
+        "decision": "swapped",
+        "reason": "Searched the re-stacker query again: no other RW card puts a card from hand on top. Swapped for Marvin, Murderous Mimic, a second copy of Alexander's ability for {2} (Extra activations)."
+      },
+      {
+        "claim": "Sphere of Safety: the deck runs about a dozen enchantments",
+        "card": "Sphere of Safety",
+        "decision": "kept",
+        "reason": "Note corrected to X about 2-5 on the battlefield; still taxes about as much as Ghostly Prison, and Brave the Sands adds an enchantment. Archon of Absolution considered (only {1})."
+      },
+      {
+        "claim": "Court of Ire as Retaliation",
+        "card": "Court of Ire",
+        "decision": "kept",
+        "reason": "Refiled to a 1-card Backup clock slot: the aimed upkeep clock that finishes a chosen player and works after our own wipe. Retaliation's freed slot went to Michiko Konda (via the Boros Reckoner swap)."
+      },
+      {
+        "claim": "Leashling re-stacks for free and is a 3/3 blocker and a payload (one re-stack per 6-mana cast, ends the blocker role, counted twice)",
+        "card": "Leashling",
+        "decision": "kept",
+        "reason": "Refiled as a payload (6 mana value) and a conditional re-stacker; counted once in the signature route."
+      },
+      {
+        "claim": "Tataru Taru qualifies only on our turn or a third player's turn (any activation qualifies)",
+        "card": "Tataru Taru",
+        "decision": "kept",
+        "reason": "Understated, not wrong; note rewritten: one Treasure a turn from any activation."
+      },
+      {
+        "claim": "Penance as a pillowfort deterrent (red or black sources only)",
+        "card": "Penance",
+        "decision": "kept",
+        "reason": "Its slot reason is re-stacking, which holds; dropped from the Pillowfort count and note rewritten."
+      },
+      {
+        "claim": "Trouble in Pairs as pillowfort (it taxes nothing)",
+        "card": "Trouble in Pairs",
+        "decision": "kept",
+        "reason": "Its slot is Draw payoffs, which holds; dropped from the Pillowfort count and note rewritten."
+      },
+      {
+        "claim": "Approach backup: Alexander's draws dig to it (stacked activations don't; re-stackers push it deeper)",
+        "card": "Approach of the Second Sun",
+        "decision": "kept",
+        "reason": "Still a 7 payload; backup wording and note rewritten: choose one plan per game, Court of Ire is now the first backup."
+      },
+      {
+        "claim": "Each activation hits for the payload's mana value (at least that; opponents' cards can raise it)",
+        "decision": "no card",
+        "reason": "Win plan wording corrected."
+      },
+      {
+        "claim": "Retaliation drain alternate (Comeuppance hits creatures, not players; Court of Ire not attack-driven)",
+        "decision": "no card",
+        "reason": "Alternate rewritten; Comeuppance kept for killing attackers."
+      },
+      {
+        "claim": "Reveille Squad as an extra activation (fires only if an opponent attacks us)",
+        "card": "Reveille Squad",
+        "decision": "swapped",
+        "reason": "Swapped for Brave the Sands (Pillowfort): Alexander with Basilisk Collar blocks two attackers with deathtouch."
+      },
+      {
+        "claim": "Signature chance 42% by turn 5 (about 29-31%)",
+        "decision": "no card",
+        "reason": "Route recomputed with 4 unconditional re-stackers and 11 payloads, Leashling once: deck_check 31%."
+      },
+      {
+        "claim": "Penance, Hidden Retreat and Scroll Rack re-stack every activation (only Penance does; Scroll Rack once per untap)",
+        "decision": "no card",
+        "reason": "Repeatable text rewritten; Hidden Retreat is cut."
+      },
+      {
+        "claim": "Win turn 12 (arithmetic needs Drumbellower or a doubler; recomputed to turn 14)",
+        "decision": "no card",
+        "reason": "Recomputed against 120 life, typical 9 payload, Torbran ordering ruling: turn 14 (untested). The smallest change is offered to the player."
+      },
+      {
+        "claim": "Court of Ire 7 a turn (our upkeep only: once a round)",
+        "decision": "no card",
+        "reason": "Notes and backup text now say at our upkeep, once a round."
+      }
+    ],
+    "notes": "Bracket flag verified with card_rulings: Boros Reckoner's trigger fires even on lethal damage and can target any target including itself, so with City on Fire or Fiery Emancipation and an indestructible effect it loops with growing damage. Reckoner swapped for Michiko Konda. Blasphemous Act + Brash Taunter (13 to one opponent) is finite and is named in the field orders for the table.",
+    "profile": [
+      "Mana rocks: met. No noncreature artifact in the deck taps for mana.",
+      "Target win turn 7-8: missed. Turn 14 (untested); the player asked for a slower deliberate win. Smallest change toward turn 12 offered (Ro Laren and Angrath's Marauders for Reinforcements and Sensei's Top).",
+      "Tutors avoided: met. Only land fetches (Knight, Warhound, Map, Solemn).",
+      "Land destruction: met. None in the deck.",
+      "Mana profile consistency: met. Untapped or conditionally untapped duals, no fetches.",
+      "Export format archidekt: met. deck_export run in archidekt format and saved to alexander.archidekt.txt."
+    ]
+  }
+}

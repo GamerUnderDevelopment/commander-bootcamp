@@ -1,0 +1,546 @@
+{
+  "name": "River Song (run 3)",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "description": "Izzet punisher that grows itself: opponents' own searches and scries grow River and hit them; proliferate, draw triggers and amplifiers make each hit bigger; evasion and equipment finish on commander damage.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "primary": "Opponents' own fetches, ramp, tutors and scry grow River and hit them (Magmatic Hellkite, Field of Ruin and Ingenious Mastery force a trigger). Proliferate, draw triggers (Iron Man, Lyla, Stark's Ingenuity) and Spark Double make each hit bigger; amplifiers add more, with the damaged player choosing the order. River finishes on commander damage with Whispersilk Cloak, Baxter or Iron Man's flying; Comet Storm or Soul's Fire on River finishes a low player.",
+    "turn": 8,
+    "backup": "Commander damage with Whispersilk Cloak and Rogue's Passage; Comet Storm and Soul's Fire as burn.",
+    "pieces": [
+      "River Song",
+      "Torbran, Thane of Red Fell",
+      "Twinflame Tyrant",
+      "Comet Storm",
+      "Soul's Fire"
+    ],
+    "afterWipe": "Comet Storm, boosted by Fated Firepower or Mechanized Warfare (both enchantments), keeps dealing damage without creatures. Palantír of Orthanc is a card or life-loss trickle the opponent controls. Recast River (3 plus commander tax) and rebuild: burn plus a rebuild, not a reliable win."
+  },
+  "history": [
+    {
+      "date": "December 7, 2026",
+      "title": "Template changed",
+      "why": "Default template kept: three utility lands sacrifice themselves (Field of Ruin, Ghost Quarter, Volatile Fault), which argues for the full 38 lands."
+    },
+    {
+      "date": "December 7, 2026",
+      "title": "Run 3 draft",
+      "why": "Built by a parallel run of the reference session; device steps finished from the main session after a permission prompt went unanswered.",
+      "in": [],
+      "out": []
+    }
+  ],
+  "cards": [
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Silver Myr",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Iron Myr",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Goblin Electromancer",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Stormcatch Mentor",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Solemn Simulacrum",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Big Score",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Mind Stone",
+      "slot": "Mana advantage",
+      "note": "The one rock: cashes in for a card (profile: ramp that draws)"
+    },
+    {
+      "name": "Preordain",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Opt",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Impulse",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Stock Up",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Matoya, Archon Elder",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Ingenious Mastery",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Behold the Multiverse",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Tezzeret's Gambit",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Steady Progress",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Contentious Plan",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Negate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Reject Imperfection",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Fuel for the Cause",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Volt Charge",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Aetherize",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Anger of the Gods",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Ripples of Potential",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Dive Down",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Magmatic Hellkite",
+      "slot": "Plan"
+    },
+    {
+      "name": "Myr Custodian",
+      "slot": "Plan"
+    },
+    {
+      "name": "Experimental Augury",
+      "slot": "Plan"
+    },
+    {
+      "name": "Flux Channeler",
+      "slot": "Plan"
+    },
+    {
+      "name": "Tekuthal, Inquiry Dominus",
+      "slot": "Plan"
+    },
+    {
+      "name": "Inexorable Tide",
+      "slot": "Plan"
+    },
+    {
+      "name": "Sword of Truth and Justice",
+      "slot": "Plan"
+    },
+    {
+      "name": "Thrummingbird",
+      "slot": "Plan"
+    },
+    {
+      "name": "Expansion Algorithm",
+      "slot": "Plan"
+    },
+    {
+      "name": "Torbran, Thane of Red Fell",
+      "slot": "Plan"
+    },
+    {
+      "name": "Twinflame Tyrant",
+      "slot": "Plan"
+    },
+    {
+      "name": "Fated Firepower",
+      "slot": "Plan"
+    },
+    {
+      "name": "Mechanized Warfare",
+      "slot": "Plan"
+    },
+    {
+      "name": "Thor, Asgard's Avenger",
+      "slot": "Plan"
+    },
+    {
+      "name": "Hawkeye, Young Avenger",
+      "slot": "Plan"
+    },
+    {
+      "name": "Spark Double",
+      "slot": "Plan"
+    },
+    {
+      "name": "Palantír of Orthanc",
+      "slot": "Plan"
+    },
+    {
+      "name": "Whispersilk Cloak",
+      "slot": "Plan"
+    },
+    {
+      "name": "Fireshrieker",
+      "slot": "Plan"
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Plan"
+    },
+    {
+      "name": "Soul's Fire",
+      "slot": "Plan"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Volcanic Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fiery Islet",
+      "slot": "Lands"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Frostboil Snarl",
+      "slot": "Lands"
+    },
+    {
+      "name": "Prismatic Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Training Center",
+      "slot": "Lands"
+    },
+    {
+      "name": "Field of Ruin",
+      "slot": "Lands"
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "slot": "Lands"
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 11
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Iron Man, Armored Avenger",
+      "slot": "Plan",
+      "note": "Every draw puts a +1/+1 counter on River; attacking modified creatures gain flying"
+    },
+    {
+      "name": "Lyla, Holographic Assistant",
+      "slot": "Plan",
+      "note": "Every draw puts a +1/+1 counter on River"
+    },
+    {
+      "name": "Baxter, Fly in the Ointment",
+      "slot": "Plan",
+      "note": "Gives creatures with counters flying when it enters or attacks"
+    },
+    {
+      "name": "Conjurer's Bauble",
+      "slot": "Plan",
+      "note": "Puts a graveyard card on the bottom, then draws it at once (River draws from the bottom)"
+    },
+    {
+      "name": "Stark's Ingenuity",
+      "slot": "Plan",
+      "note": "Draw X now; every later draw puts a +1/+1 counter on River"
+    }
+  ],
+  "maybeboard": [],
+  "pool": [
+    {
+      "label": "Spoilers: forced opponent searches",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"its controller may search\" or o:\"that player may search\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spoilers: forced opponent scry or surveil",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"each player scries\" or o:\"each opponent scries\" or o:\"target opponent scries\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Counter growth and proliferate",
+      "query": "id<=ur f:commander -is:gamechanger o:proliferate",
+      "slot": "Plan"
+    },
+    {
+      "label": "Damage amplifiers",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"deals that much damage plus\" or o:\"deals double that damage\" or o:\"twice that much damage\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Ramp that isn't a plain rock",
+      "query": "id<=ur f:commander -is:gamechanger (otag:ramp or otag:mana-dork) -(t:artifact -t:creature)",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Meet in Reverse: bottom-of-library selection",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"bottom of your library in any order\" or (o:scry o:draw))",
+      "slot": "Card advantage"
+    }
+  ],
+  "engine": {
+    "name": "Punisher that grows itself: each opponent search, scry or surveil puts a +1/+1 counter on River and deals her power to that player. Proliferate, draw triggers and amplifiers make each hit bigger. Forced triggers are few (Magmatic Hellkite, Field of Ruin, Ingenious Mastery); the rest come from opponents' own searches.",
+    "roles": [
+      {
+        "role": "Forced searches and scry (mandatory)",
+        "cards": [
+          "Magmatic Hellkite",
+          "Field of Ruin",
+          "Ingenious Mastery"
+        ]
+      },
+      {
+        "role": "Counters, proliferate and copies",
+        "cards": [
+          "Experimental Augury",
+          "Flux Channeler",
+          "Tekuthal, Inquiry Dominus",
+          "Inexorable Tide",
+          "Thrummingbird",
+          "Expansion Algorithm",
+          "Spark Double",
+          "Sword of Truth and Justice",
+          "Iron Man, Armored Avenger",
+          "Lyla, Holographic Assistant",
+          "Stark's Ingenuity"
+        ]
+      },
+      {
+        "role": "Damage amplifiers",
+        "cards": [
+          "Torbran, Thane of Red Fell",
+          "Twinflame Tyrant",
+          "Fated Firepower",
+          "Mechanized Warfare",
+          "Thor, Asgard's Avenger",
+          "Hawkeye, Young Avenger"
+        ]
+      },
+      {
+        "role": "Evasion",
+        "cards": [
+          "Whispersilk Cloak",
+          "Baxter, Fly in the Ointment",
+          "Iron Man, Armored Avenger",
+          "Rogue's Passage",
+          "Fireshrieker"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Cyclonic Rift",
+      "slot": "Interaction",
+      "why": "Game Changer."
+    },
+    {
+      "name": "Fierce Guardianship",
+      "slot": "Interaction",
+      "why": "Game Changer."
+    },
+    {
+      "name": "Jeska's Will",
+      "slot": "Mana advantage",
+      "why": "Game Changer."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "How River works",
+      "items": [
+        "River draws from the bottom of your library. Whenever an opponent scries, surveils or searches their library, she gets a +1/+1 counter, then deals damage equal to her power to that player.",
+        "Only Magmatic Hellkite, Field of Ruin and Ingenious Mastery force a trigger; Myr Custodian's opponent scry is optional, so expect opponents to decline once River is out."
+      ]
+    },
+    {
+      "title": "Sequencing",
+      "items": [
+        "Lightning Greaves and Whispersilk Cloak give River shroud: move them off before casting Soul's Fire on her, enchanting her with Stark's Ingenuity, or equipping Sword of Truth and Justice or Fireshrieker. Swiftfoot Boots (hexproof) doesn't block your own targeting.",
+        "Damage to an opponent is their event: they choose the order of Torbran (+2) and Twinflame Tyrant (double), so expect 2P+2.",
+        "Field of Ruin, Magmatic Hellkite and the other land destruction need an opponent's nonbasic land to target."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-07",
+    "by": "Fresh agent that had not seen the build; card_lookup for every card, rulings for River Song, Torbran and Spark Double",
+    "struck": [
+      "After-wipe: Soul's Fire deals damage without creatures (it needs a creature you control)",
+      "After-wipe: Palantír of Orthanc deals damage (it causes life loss, and the opponent may let you draw instead)"
+    ],
+    "corrected": [
+      "After-wipe: Fated Firepower and Mechanized Warfare only boost damage",
+      "Description and win plan: land destruction 'forces searches' (only Field of Ruin and Magmatic Hellkite do; six are optional)",
+      "Engine role: Myr Custodian, Eager Construct and Ingenious Mastery force scry, not searches; two of the three are optional",
+      "Added shroud sequencing for Soul's Fire and equipment"
+    ],
+    "repicked": [
+      {
+        "claim": "After-wipe: Soul's Fire deals damage without creatures (it needs a creature you control)",
+        "card": "Soul's Fire",
+        "decision": "kept",
+        "reason": "River finisher while she's on the battlefield"
+      },
+      {
+        "claim": "After-wipe: Palantír of Orthanc deals damage (it causes life loss, and the opponent may let you draw instead)",
+        "card": "Palantír of Orthanc",
+        "decision": "kept",
+        "reason": "Card or life-loss trickle; listed honestly"
+      },
+      {
+        "claim": "After-wipe: Fated Firepower and Mechanized Warfare only boost damage",
+        "decision": "no card",
+        "reason": "After-wipe text rewritten"
+      },
+      {
+        "claim": "Description and win plan: land destruction 'forces searches' (only Field of Ruin and Magmatic Hellkite do; six are optional)",
+        "card": "Krenko's Buzzcrusher, Cleansing Wildfire, Price of Freedom, Geomancer's Gambit, Ghost Quarter, Volatile Fault",
+        "decision": "swapped",
+        "reason": "Searched for mandatory forcers: only Field of Ruin, Magmatic Hellkite and Kozilek's Command exist in UR. The six became Iron Man, Lyla, Baxter, Conjurer's Bauble, an Island and a Mountain"
+      },
+      {
+        "claim": "Engine role: Myr Custodian, Eager Construct and Ingenious Mastery force scry, not searches; two of the three are optional",
+        "card": "Eager Construct",
+        "decision": "swapped",
+        "reason": "Optional opponent scry was its only reason; replaced by Stark's Ingenuity. Myr Custodian kept for its own scry 2; Ingenious Mastery kept as the one mandatory scry"
+      },
+      {
+        "claim": "Added shroud sequencing for Soul's Fire and equipment",
+        "decision": "no card",
+        "reason": "Field Orders note"
+      }
+    ],
+    "profile": [
+      "Mana rocks: met. Mind Stone is the one rock and cashes in for a card",
+      "Win turn 7-8: met. Turn 8 (untested)",
+      "Tutors: met. None",
+      "Mana profile consistency: met. Untapped duals and fetches; three sacrifice lands named for their jobs",
+      "Export format archidekt: met"
+    ]
+  }
+}
