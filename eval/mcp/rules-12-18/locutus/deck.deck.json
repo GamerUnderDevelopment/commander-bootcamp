@@ -1,0 +1,224 @@
+{
+  "name": "Locutus: Resistance Is Futile",
+  "commander": [
+    "Locutus of Borg"
+  ],
+  "bracket": 2,
+  "description": "Esper artifact-creature assimilation: every artifact creature that connects makes another Borg.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": []
+  },
+  "cards": [],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 18, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Locutus grants the hit trigger to every artifact creature, and the Borg tokens are artifact creatures, so each token carries the trigger: two hits make two Borgs, next turn four attack (exponential spread).",
+    "The trigger needs hits, so team evasion for artifact creatures (menace from Extraction Integrant and Skorpekh Lord, flying from On the Shoulders of Giants, Borg Scout Sphere, Cyberdrive Awakener) is the enabler, plus cheap evasive artifact fliers.",
+    "Token doublers (Mondrak, Anointed Procession) double every Borg; double strike (Primary Unimatrix Adjunct, One, Borg Evolved, Akroma's Will) fires the hit trigger in each damage step.",
+    "Stacked payoffs on the same hit: Co-Option Adjutant and Hive Mind Coprocessor give each artifact creature a draw; Antagonist Incorporator a second Borg for {1}.",
+    "Reliability when hits fail: Bio-Asset Allocator (attack trigger drains 1 per artifact attacker) and Cyberman Patrol (afflict 3 when blocked).",
+    "Two one-sided wipes kill only nonartifact creatures, so the artifact army survives its own sweepers.",
+    "Protection by wipe type: phasing (Clever Concealment, Guardian of Faith, Galadriel's Dismissal) for exile, sacrifice and -X/-X; indestructible for destroy."
+  ],
+  "valueSources": [
+    {
+      "source": "Granted hit trigger: artifact creatures you control make a 1/1 Borg artifact creature token on combat damage to a player",
+      "needs": "Cheap artifact creatures (or makers of artifact creature tokens), evasion for artifact creatures, multipliers",
+      "query": "id<=wub f:commander -is:gamechanger (otag:synergy-artifact-creature or t:borg or o:\"artifact creatures you control\")"
+    },
+    {
+      "source": "Lifelink (on Locutus only)",
+      "needs": "Nothing: a life buffer on one 3/3. The deck builds no life-gain payoffs; Bio-Asset Allocator and the lifelink fliers are there for the combat plan.",
+      "query": "id<=wub f:commander -is:gamechanger (keyword:lifelink or o:\"lifelink\") (t:artifact or o:\"artifact creature\")",
+      "shared": 12
+    }
+  ],
+  "signature": {
+    "ability": "Artifact creatures you control have \"Whenever this creature deals combat damage to a player, create a 1/1 colorless Borg artifact creature token.\"",
+    "firedBy": "An artifact creature dealing combat damage to a player: it needs an artifact creature that connects, so evasion (flying, menace, can't be blocked) is the enabler",
+    "enablers": [],
+    "byTurn": 4
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: Lifelink (artifact side)",
+      "query": "id<=wub f:commander -is:gamechanger (keyword:lifelink or o:\"lifelink\") (t:artifact or o:\"artifact creature\")"
+    },
+    {
+      "label": "Engine: artifact-creature synergy and Borg (143, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (otag:synergy-artifact-creature or t:borg or o:\"artifact creatures you control\")"
+    },
+    {
+      "label": "Event chain, attack step: attack triggers on artifact creatures (84, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger otag:attack-trigger t:artifact t:creature"
+    },
+    {
+      "label": "Mana: artifact cost reducers, artifact mana creatures, Sol Ring (58, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (otag:cost-reducer-artifact or (otag:mana-dork t:artifact t:creature) or (otag:mana-rock mv<=1 o:\"{C}{C}\") or (t:artifact t:creature o:\"artifact creatures you control have\" o:\"add {C}\"))",
+      "slot": "Mana"
+    },
+    {
+      "label": "Card advantage: hit-draw, draw engines on artifacts, token-making walkers (270, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (((otag:curiosity or otag:gives-saboteur or otag:draw-engine) (o:artifact or o:\"creature you control\")) or (t:planeswalker otag:repeatable-artifact-tokens o:draw))",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Drones: cheap evasive artifact creatures and artifact creature token makers (171, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger ((t:artifact t:creature mv<=2 (keyword:flying or o:\"create\")) or (otag:repeatable-artifact-tokens o:\"artifact creature token\" -t:land) or (t:creature mv<=4 o:\"create\" o:\"artifact creature token\" o:flying))",
+      "slot": "Drones"
+    },
+    {
+      "label": "Evasion: team evasion and block punishers for artifact creatures (19, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (((otag:gives-evasion or otag:keyword-anthem or otag:gives-menace) (o:\"artifact creatures you control\" or o:\"historic creatures\")) or (o:\"artifact creatures you control have\" (o:flying or o:menace)))",
+      "slot": "Evasion"
+    },
+    {
+      "label": "Anthems and doublers (42, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (otag:token-doubler or ((otag:anthem or otag:power-boost-to-all) o:\"artifact creature\") or (o:\"each artifact creature you control\" o:\"+1/+1 counter\"))",
+      "slot": "Anthems and Doublers"
+    },
+    {
+      "label": "Finishers: team double strike, myriad, attack drain (4, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger ((otag:attack-trigger or otag:keyword-anthem) o:\"artifact creatures you control have\" (o:\"double strike\" or o:myriad or o:\"each opponent loses\"))",
+      "slot": "Finishers"
+    },
+    {
+      "label": "Removal: nonland and enchantment removal, plus 1-mana exile (433, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land mv<=4 (otag:removal-nonland or otag:removal-enchantment or (otag:removal-creature otag:removal-exile t:instant mv=1))",
+      "slot": "Removal"
+    },
+    {
+      "label": "One-sided wipes: nonartifact creatures only (9, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger otag:sweeper o:\"nonartifact creature\"",
+      "slot": "One-sided Wipes"
+    },
+    {
+      "label": "Protection: phasing and team indestructible (71, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger (otag:phasing or otag:gives-indestructible) (o:\"creatures you control\" or o:\"permanents you control\" or o:\"target player\" or o:\"artifact\") (t:instant or t:creature)",
+      "slot": "Protection"
+    },
+    {
+      "label": "Lands: Esper duals, fetches, verges, pathways, painlands, utility (274, 2026-12-18)",
+      "query": "id<=wub f:commander -is:gamechanger t:land (otag:cycle-dual-land or otag:cycle-fetchland or otag:cycle-verge or otag:nonbasic-basic-land-type or (otag:utility-land otag:removal-bounce) or name:pathway or o:\"{W} or {U}\" or o:\"{U} or {B}\" or o:\"{W} or {B}\" or o:\"one mana of any color\" or t:basic)",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Artifact creature",
+      "pattern": "Artifact Creature",
+      "field": "t",
+      "help": "Carries Locutus's hit trigger"
+    },
+    {
+      "label": "Makes artifact creature tokens",
+      "pattern": "artifact creature token",
+      "field": "o",
+      "help": "More carriers"
+    },
+    {
+      "label": "Team evasion",
+      "pattern": "artifact creatures you control (have|get .* and have)|historic creatures you control have flying",
+      "field": "o",
+      "help": "Gets the hits that fire the trigger"
+    },
+    {
+      "label": "Hit payoff",
+      "pattern": "deals? combat damage to a player",
+      "field": "o",
+      "help": "Stacks on the same hit"
+    },
+    {
+      "label": "Token doubler",
+      "pattern": "twice that many",
+      "field": "o",
+      "help": "Doubles each Borg"
+    }
+  ],
+  "engine": {
+    "name": "Exponential spread (Borg assimilation)",
+    "page": "engines/exponential-spread",
+    "roles": [
+      {
+        "role": "Cheap carriers (drones)",
+        "cards": [
+          "Vault Skirge",
+          "Swooping Lookout",
+          "Gold-Forged Thopteryx",
+          "Tidehollow Strix",
+          "Baleful Strix",
+          "Assembly Specialist",
+          "Riddle Gate Gargoyle",
+          "Hangarback Walker",
+          "Whirler Rogue",
+          "Sai, Master Thopterist",
+          "Conquest Mission",
+          "Antagonist Incorporator"
+        ]
+      },
+      {
+        "role": "Evasion for the class",
+        "cards": [
+          "Extraction Integrant",
+          "Skorpekh Lord",
+          "On the Shoulders of Giants",
+          "Borg Scout Sphere",
+          "Cyberdrive Awakener",
+          "Cyberman Patrol"
+        ]
+      },
+      {
+        "role": "Stacked payoffs on the same trigger",
+        "cards": [
+          "Co-Option Adjutant",
+          "Hive Mind Coprocessor",
+          "Research Thief",
+          "Thopter Spy Network",
+          "Antagonist Incorporator"
+        ]
+      },
+      {
+        "role": "Multipliers",
+        "cards": [
+          "Mondrak, Glory Dominus",
+          "Anointed Procession",
+          "Primary Unimatrix Adjunct",
+          "One, Borg Evolved",
+          "Akroma's Will",
+          "Cybermen Squadron"
+        ]
+      },
+      {
+        "role": "Reliability (attack and block triggers)",
+        "cards": [
+          "Bio-Asset Allocator",
+          "Cyberman Patrol"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Clever Concealment",
+          "Guardian of Faith",
+          "Galadriel's Dismissal",
+          "Flawless Maneuver",
+          "Unbreakable Formation",
+          "Paladin Danse, Steel Maverick",
+          "Akroma's Will"
+        ]
+      }
+    ]
+  }
+}

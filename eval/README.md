@@ -71,5 +71,50 @@ fix the rubric line.
 The rubric has no area yet for the player's saved requirements (a River Song
 run carried three rock-rule misses and lost no points).
 
+## Judging selection (blind head-to-head)
+
+Added 2026-12-18. To compare card selection, a fresh judge gets two builds
+of the same commander labeled A and B at random, with history and audit
+records stripped, and judges picks group by group. Give the judge these
+rules with the files:
+- **When two packages rely on each other, favor the half that works
+  alone.** Don't reward raw counts on the dependent half: a card that does
+  nothing without its partner is a dead draw. River Song: scry and surveil
+  permanents work on their own; a gift with nothing to give is dead. *Why: the judge rated the old
+  River Song build better for having 9 give-aways to 5; the player read the
+  new build as more consistent, because the extra gifts left the pilot
+  holding a gift with nothing to gift (2026-12-18).*
+- **Exchanges are conditional enablers** (Drill 3): they need a target the
+  opponent controls. Don't count them as give-aways.
+- **Count only effects an opponent can't decline** as reliable.
+
+The rubric has no selection line yet; record head-to-head verdicts beside
+the scores until one is added.
+
 The rubric is a draft. Tune it after the first few graded runs: if two builds
 the player judges equal score far apart, the rubric is wrong, not the builds.
+
+## Comparing rules versions (2026-12-19)
+
+A rule change stays only if it wins a comparison run this way. Set after the
+Nashi tuning rounds, where single builds, a hand-tuned deck as baseline and a
+commander the rules had been tuned on made results hard to read.
+
+1. **Name versions, not "old" and "new".** Every result names the rules
+   version (`builtWith` in the deck file; table in
+   [rules-snapshots/](rules-snapshots/README.md)).
+2. **Held-out commanders only.** Test on a commander that no page of RULES.md
+   or the Field Manual names. A commander whose lessons were written into the
+   rules is burned for comparisons: Nashi, Splinter, River Song, Tetzin,
+   Sorin, Grist, J. Jonah Jameson, Alexander, Locutus, Keene.
+3. **Two builds per version.** One build can't separate the rules from run
+   noise; two Nashi builds under 0.2.0 shared about 3/4 of their nonland
+   cards.
+4. **Same request, blind builders, one blind judge** ranking every list
+   together as plain card lists under random labels. Each build gets its own
+   fresh-agent audit first.
+5. **Hand-tuned decks are a reference, not a baseline.** A player's deck shows
+   what good looks like; versions are judged against each other.
+6. **Record** builds, audits, the key and the verdict under
+   `eval/mcp/<date>/`, with scores in that folder's `scores.md`.
+

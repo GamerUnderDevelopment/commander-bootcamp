@@ -1,0 +1,715 @@
+{
+ "deck": "dina-022a/deck.deck.json",
+ "fills": {
+  "Life-gain engines": [
+   {
+    "name": "Blight Mound",
+    "mv": 3.0,
+    "score": 4.542469342965139,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "South Wind Avatar",
+    "mv": 4.0,
+    "score": 4.1863806969423205,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gourmand's Talent",
+    "mv": 1.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+    "mv": 1.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Jerren, Corrupted Bishop // Ormendahl, the Corrupter",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Slimefoot, the Stowaway",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Kalitas, Traitor of Ghet",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Venerated Stormsinger",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Tivash, Gloom Summoner",
+    "mv": 5.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Deathgreeter",
+    "mv": 1.0,
+    "score": 3.9667496047357833,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Blood Artist",
+    "mv": 2.0,
+    "score": 3.8762428507779085,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Death drains": [
+   {
+    "name": "Zulaport Cutthroat",
+    "mv": 2.0,
+    "score": 3.642720994151768,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "mv": 3.0,
+    "score": 3.596138487805981,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Falkenrath Noble",
+    "mv": 4.0,
+    "score": 3.4498996001412716,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Enduring Tenacity",
+    "mv": 4.0,
+    "score": 3.417489396375427,
+    "points": [
+     "Drains on life gain",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "mv": 3.0,
+    "score": 3.3063606721470506,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "The Meathook Massacre",
+    "mv": 2.0,
+    "score": 3.166032582113243,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Elemental Time Flamingo",
+    "mv": 0.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Kalastria Highborn",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Drain payoffs": [
+   {
+    "name": "Vito, Thorn of the Dusk Rose",
+    "mv": 3.0,
+    "score": 3.794110845934327,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Professor Dellian Fel",
+    "mv": 4.0,
+    "score": 3.3323244340328824,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Defiling Daemogoth",
+    "mv": 5.0,
+    "score": 3.2433255124281635,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "mv": 3.0,
+    "score": 3.0,
+    "points": [
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Restless Bloodseeker // Bloodsoaked Reveler",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Scheming Silvertongue // Sign in Blood",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Chalice of Life // Chalice of Death",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Fodder": [
+   {
+    "name": "Pestilent Cauldron // Restorative Burst",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Eccentric Pestfinder // Turn Stones",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Beledros Witherbloom",
+    "mv": 7.0,
+    "score": 3.6829417374072113,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Sedgemoor Witch",
+    "mv": 3.0,
+    "score": 3.5141028638079863,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Pest Rescuer",
+    "mv": 3.0,
+    "score": 3.495633912471351,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Moseo, Vein's New Dean",
+    "mv": 3.0,
+    "score": 3.4275118473109867,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Card Advantage": [
+   {
+    "name": "Moldervine Reclamation",
+    "mv": 5.0,
+    "score": 3.558340810236578,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Cosmos Elixir",
+    "mv": 4.0,
+    "score": 3.214482124501804,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Hateful Eidolon",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Chevill, Bane of Monsters",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Fungal Plots",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gate to the Afterlife",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Glass-Cast Heart",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Mask of Griselbrand",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Mana Advantage": [
+   {
+    "name": "Idol of False Gods",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Druidic Satchel",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Chittering Dispatcher",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Pawn of Ulamog",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Prosperous Innkeeper",
+    "mv": 2.0,
+    "score": 2.8868946486216815,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gala Greeters",
+    "mv": 2.0,
+    "score": 2.419665304106373,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Deathrite Shaman",
+    "mv": 1.0,
+    "score": 2.3312726722703436,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Greenhouse Propagator",
+    "mv": 3.0,
+    "score": 2.3038596314741016,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Interaction": [
+   {
+    "name": "Aetherflux Reservoir",
+    "mv": 4.0,
+    "score": 3.41269081752644,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Savra, Queen of the Golgari",
+    "mv": 4.0,
+    "score": 3.2372581723870733,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Skirk Ridge Exhumer",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Makes creature fodder",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gumdrop Poisoner // Tempt with Treats",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Drains on life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Murderous Rider // Swift End",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Sanguinary Priest",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Sorin the Mirthless",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Makes creature fodder"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Cavalier of Night",
+    "mv": 5.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Invasion of Ulgrotha // Grandmother Ravi Sengir",
+    "mv": 5.0,
+    "score": 3,
+    "points": [
+     "Gains life repeatedly",
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Mortality Spear",
+    "mv": 4.0,
+    "score": 2.969254068383802,
+    "points": [
+     "Drains on life gain"
+    ],
+    "bar": "review-accept"
+   }
+  ],
+  "Protection": [
+   {
+    "name": "Infuse with Vitality",
+    "mv": 2.0,
+    "score": 2.6255330840398434,
+    "points": [
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Hostile Hostel // Creeping Inn",
+    "mv": 0.0,
+    "score": 2,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Eater of Virtue",
+    "mv": 1.0,
+    "score": 2,
+    "points": [
+     "Gains life repeatedly"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Feign Death",
+    "mv": 1.0,
+    "score": 2,
+    "points": [
+     "Pays off a creature dying"
+    ],
+    "bar": "pass"
+   }
+  ]
+ },
+ "picked": [
+  "Aetherflux Reservoir",
+  "Bastion of Remembrance",
+  "Beledros Witherbloom",
+  "Blight Mound",
+  "Blood Artist",
+  "Cauldron of Essence",
+  "Cavalier of Night",
+  "Chalice of Life // Chalice of Death",
+  "Chevill, Bane of Monsters",
+  "Chittering Dispatcher",
+  "Cosmos Elixir",
+  "Deathgreeter",
+  "Deathrite Shaman",
+  "Defiling Daemogoth",
+  "Druidic Satchel",
+  "Eater of Virtue",
+  "Eccentric Pestfinder // Turn Stones",
+  "Elemental Time Flamingo",
+  "Enduring Tenacity",
+  "Falkenrath Noble",
+  "Feign Death",
+  "Fungal Plots",
+  "Gala Greeters",
+  "Gate to the Afterlife",
+  "Glass-Cast Heart",
+  "Gourmand's Talent",
+  "Greenhouse Propagator",
+  "Gumdrop Poisoner // Tempt with Treats",
+  "Hateful Eidolon",
+  "Hostile Hostel // Creeping Inn",
+  "Idol of False Gods",
+  "Infuse with Vitality",
+  "Invasion of Ulgrotha // Grandmother Ravi Sengir",
+  "Jerren, Corrupted Bishop // Ormendahl, the Corrupter",
+  "Kalastria Highborn",
+  "Kalitas, Traitor of Ghet",
+  "Marauding Blight-Priest",
+  "Mask of Griselbrand",
+  "Moldervine Reclamation",
+  "Mortality Spear",
+  "Moseo, Vein's New Dean",
+  "Murderous Rider // Swift End",
+  "Pawn of Ulamog",
+  "Pest Rescuer",
+  "Pestilent Cauldron // Restorative Burst",
+  "Professor Dellian Fel",
+  "Prosperous Innkeeper",
+  "Restless Bloodseeker // Bloodsoaked Reveler",
+  "Sanguinary Priest",
+  "Savra, Queen of the Golgari",
+  "Scheming Silvertongue // Sign in Blood",
+  "Sedgemoor Witch",
+  "Skirk Ridge Exhumer",
+  "Slimefoot, the Stowaway",
+  "Sorin the Mirthless",
+  "South Wind Avatar",
+  "The Meathook Massacre",
+  "Tivash, Gloom Summoner",
+  "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+  "Venerated Stormsinger",
+  "Vito, Thorn of the Dusk Rose",
+  "Zulaport Cutthroat"
+ ],
+ "flags": {
+  "loop_excluded": [
+   "Bloodthirsty Conqueror",
+   "Exquisite Blood"
+  ],
+  "review_accepted": [
+   "Mortality Spear"
+  ]
+ }
+}

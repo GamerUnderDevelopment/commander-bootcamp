@@ -1,0 +1,406 @@
+import { type DeckFile, qty, turnLabel, BASICS, BRACKET_TURN_FLOOR, BRACKET_NAME, DEFAULT_STRUCTURE, SIGNATURE_CHANCE } from "./deck.js";
+import { lookup, get, ownText, type Card } from "./scryfall.js";
+import { engineRoles } from "./content.js";
+import { loadProfile, type Profile, playerStructure } from "./profile.js";
+
+export interface CheckResult { errors: string[]; warnings: string[]; info: string[]; profile: string[] }
+
+const front = (c: Card) => c.typeLine.split(" // ")[0];
+
+/** A mana rock: a noncreature artifact whose own text taps for mana. Reminder text is ignored, so a card that only
+ *  makes Treasure is not a rock, and mana creatures never are. */
+export function isRock(c: Card): boolean {
+  return /\bArtifact\b/.test(front(c)) && !/\b(Creature|Land)\b/.test(front(c)) && /\{T\}[^.\n:]*: Add /.test(ownText(c.oracle.split("\n//\n")[0]));
+}
+
+const LAND_WORDS = /\b(basic|land|plains|island|swamp|mountain|forest)\b/i;
+const BROAD_TYPES = /\b(creature|artifact|enchantment|instant|sorcery|planeswalker|permanent|legendary|nonland|noncreature)\b/i;
+
+/** What a card searches the library for, land searches left out. Empty when the card is not a tutor.
+ *  broad = it finds any card or a whole card type, which reads as a generic tutor. */
+export function tutorFinds(c: Card): { finds: string; broad: boolean }[] {
+  if (/\bLand\b/.test(front(c))) return [];
+  const out: { finds: string; broad: boolean }[] = [];
+  for (const m of ownText(c.oracle).matchAll(/search your library (?:and\/or graveyard )?for ([^.]*?)\bcards?\b( named)?/gi)) {
+    const finds = m[1].trim();
+    if (LAND_WORDS.test(finds)) continue;
+    const kind = finds.replace(/^(a|an|up to \w+|one|two|three|X|any number of)\b/i, "").trim();
+    out.push({ finds: m[2] ? `${finds} card named...` : `${finds} card`, broad: !m[2] && (kind === "" || BROAD_TYPES.test(kind)) });
+  }
+  return out;
+}
+
+/** The player's profile as a checklist for the Drill 8 audit. Each line says what to confirm and what the deck shows. */
+export function profileChecklist(deck: DeckFile, cards: Card[], p: Profile): string[] {
+  const out: string[] = [];
+  if (!Object.keys(p).length) return ["No profile saved. Ask the player for bracket, mana profile and requirements (player_profile)."];
+  const noteOf = (name: string) => deck.cards.find(dc => dc.name === name || dc.name.split(" // ")[0] === name.split(" // ")[0])?.note?.trim();
+  for (const r of p.requirements ?? []) {
+    const facts: string[] = [];
+    if (/mana rock|\brocks?\b/i.test(r)) {
+      const rocks = cards.filter(isRock);
+      if (!rocks.length) facts.push("no mana rocks in the deck");
+      else {
+        facts.push(`mana rocks in the deck (${rocks.length}); each needs a note naming what it does for the plan: draws, triggers the commander or an engine, feeds the win, or the named target it ramps into. A one-time draw on sacrifice counts only when the note names the deck trigger that drawing sets off`);
+        for (const c of rocks) {
+          const n = noteOf(c.name);
+          // The rock sacrifices itself to draw. "Sacrifice a Treasure: draw" is repeatable and does not match.
+          const self = c.name.split(" // ")[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          const oneDraw = new RegExp(`sacrifice (this \\w+|${self})[^.:]*: draw (a|one|two) cards?\\b`, "i").test(ownText(c.oracle));
+          facts.push(!n ? `rock ${c.name}: MISSED, no note` : `rock ${c.name}: "${n}"${oneDraw ? " (its only draw is one-time, on sacrifice: a miss unless the note names a deck trigger that drawing sets off)" : ""}`);
+        }
+      }
+    }
+    const turn = r.match(/win turn\s*(\d+)(?:\s*[-–]\s*(\d+))?/i);
+    if (turn) {
+      const lo = Number(turn[1]), hi = Number(turn[2] ?? turn[1]), t = deck.winPlan?.turn;
+      facts.push(t == null ? "the deck has no target turn" : `the deck targets ${turnLabel(deck)}: ${t >= lo && t <= hi ? "met" : "MISSED. Do not round the turn down, and do not only report the miss: name the smallest change that would close the gap (e.g. two more cheap ramp pieces, one more finisher) and let the player choose (Drill 4)"}`);
+    }
+    if (/tutor/i.test(r)) {
+      const tutors = cards.filter(c => tutorFinds(c).length);
+      if (!tutors.length) facts.push("no tutors in the deck (land searches are not tutors)");
+      for (const c of tutors) {
+        const t = tutorFinds(c), n = noteOf(c.name);
+        const shape = `finds ${t.map(x => x.finds).join(" and ")}; ${t.some(x => x.broad) ? "reads as generic" : "a narrow type"}`;
+        if (!n || !/\b(thematic|generic)\b/i.test(n)) facts.push(`tutor ${c.name} (${shape}): MISSED, the note must say thematic (what it finds and why that is the deck's theme) or generic`);
+        else facts.push(`tutor ${c.name} (${shape}): "${n}"${/\bgeneric\b/i.test(n) && !/\bthematic\b/i.test(n) ? " MISSED, a generic tutor" : ""}`);
+      }
+    }
+    out.push(facts.length ? `Requirement: ${r} [${facts.join("; ")}]` : `Not recognized; check by hand: ${r}`);
+  }
+  if (p.bracket != null && deck.bracket != null && p.bracket !== deck.bracket) out.push(`Bracket: profile says ${p.bracket}, the deck is ${deck.bracket}. Confirm the player chose this.`);
+  out.push(p.manaProfile ? `Mana profile: ${p.manaProfile}. Confirm the lands follow drills/mana-base for this profile.` : "Mana profile: not set. Ask the player (cost, consistency or basics).");
+  out.push(`Export format: ${p.exportFormat ?? "archidekt"}. Confirm deck_export ran in this format.`);
+  return out;
+}
+
+/** Validate a deck: card existence, legality, color identity, size, slot targets, bracket flags and the win plan. */
+export async function checkDeck(deck: DeckFile): Promise<CheckResult> {
+  const errors: string[] = [], warnings: string[] = [], info: string[] = [];
+  const names = [...deck.commander, ...deck.cards.map(c => c.name)];
+  const { cards, notFound } = await lookup(names);
+  for (const n of notFound) errors.push(`Not found on Scryfall: "${n}"`);
+
+  // Commander color identity.
+  const identity = new Set<string>();
+  for (const n of deck.commander) {
+    const c = get(cards, n);
+    c?.colorIdentity.forEach(x => identity.add(x));
+    if (c && !/Legendary/.test(c.typeLine) && !/can be your commander/i.test(c.oracle)) warnings.push(`${c.name} may not be a legal commander.`);
+  }
+  info.push(`Color identity: ${[...identity].join("") || "colorless"}`);
+
+  // Size.
+  const total = deck.commander.length + deck.cards.reduce((a, c) => a + qty(c), 0);
+  (total === 100 ? info : errors).push(`Deck size: ${total} / 100`);
+
+  // Per card.
+  const seen = new Map<string, number>();
+  const bracket = deck.bracket ?? 2;
+  const tutors: string[] = [], extraTurns: string[] = [], mld: string[] = [], gc: string[] = [];
+  for (const dc of deck.cards) {
+    const c = get(cards, dc.name);
+    if (!c) continue;
+    seen.set(c.name, (seen.get(c.name) ?? 0) + qty(dc));
+    if (c.commanderLegal !== "legal") errors.push(`${c.name} is ${c.commanderLegal} in Commander.`);
+    const off = c.colorIdentity.filter(x => !identity.has(x));
+    if (off.length) errors.push(`${c.name} is outside the commander's color identity (${off.join("")}).`);
+    if (c.gameChanger) gc.push(c.name);
+    if (tutorFinds(c).length) tutors.push(c.name);
+    if (/take an extra turn|extra turn after this one/i.test(c.oracle)) extraTurns.push(c.name);
+    if (/destroy all lands|each player sacrifices (all|\w+) lands/i.test(c.oracle)) mld.push(c.name);
+  }
+  for (const [n, k] of seen) if (k > 1 && !BASICS.has(n) && !/any number of cards named/i.test(get(cards, n)?.oracle ?? "")) errors.push(`${n} appears ${k} times (singleton).`);
+
+  // Bracket guidance (heuristic; read the official bracket article for edge cases).
+  if (gc.length) (bracket <= 2 ? errors : bracket === 3 && gc.length > 3 ? errors : info).push(`Game Changers (${gc.length}): ${gc.join(", ")}${bracket <= 2 ? " — not allowed at Bracket 1–2" : bracket === 3 ? " — Bracket 3 allows up to three" : ""}`);
+  if (extraTurns.length && bracket <= 3) warnings.push(`Extra-turn cards: ${extraTurns.join(", ")} (Bracket ${bracket} discourages chaining extra turns).`);
+  if (mld.length && bracket <= 3) errors.push(`Mass land denial: ${mld.join(", ")}`);
+  if (tutors.length) (bracket <= 2 && tutors.length > 2 ? warnings : info).push(`Tutors (${tutors.length}): ${tutors.join(", ")}`);
+  info.push("Two-card infinite combos are not checked automatically. Check suspicious pairs on Commander Spellbook.");
+
+  // Slots.
+  const counts: Record<string, number> = {};
+  for (const c of deck.cards) counts[c.slot] = (counts[c.slot] ?? 0) + qty(c);
+  for (const [slot, target] of Object.entries(deck.structure)) {
+    const have = counts[slot] ?? 0;
+    const line = `${slot}: ${have} / ${target}`;
+    (have === target ? info : warnings).push(line);
+  }
+  for (const slot of Object.keys(counts)) if (!(slot in deck.structure)) warnings.push(`Slot "${slot}" has ${counts[slot]} cards but no target in structure.`);
+
+  // Opening-hand odds (hypergeometric, 99-card library with the commander out).
+  const lands = deck.cards.filter(c => c.slot === "Lands").reduce((a, c) => a + qty(c), 0);
+  const lib = deck.cards.reduce((a, c) => a + qty(c), 0);
+  if (lib >= 7) {
+    const p = (k: number) => choose(lands, k) * choose(lib - lands, 7 - k) / choose(lib, 7);
+    const good = [2, 3, 4, 5].reduce((a, k) => a + p(k), 0);
+    const under3 = [0, 1, 2].reduce((a, k) => a + p(k), 0);
+    info.push(`Opening hands with 2-5 lands: ${(good * 100).toFixed(0)}%. With fewer than 3 lands: ${(under3 * 100).toFixed(0)}%.`);
+  }
+  // Win plan: start from the end.
+  const floor = BRACKET_TURN_FLOOR[bracket];
+  if (deck.winPlan?.primary && deck.winPlan.turn == null) warnings.push(`No winPlan.turn. Set the turn you expect to win from: Bracket ${bracket} (${BRACKET_NAME[bracket]}) games should last at least ${floor} turns.`);
+  if (deck.winPlan?.turn != null && floor && deck.winPlan.turn < floor) {
+    const fits = Object.entries(BRACKET_TURN_FLOOR).filter(([, f]) => deck.winPlan!.turn! >= f).map(([b]) => Number(b)).sort((a, b) => a - b)[0];
+    warnings.push(`Target win turn ${deck.winPlan.turn} is earlier than the Bracket ${bracket} floor of ${floor}. The deck plays like Bracket ${fits ?? 5} (${BRACKET_NAME[fits ?? 5]}).`);
+  }
+  if (!deck.winPlan?.primary) warnings.push("No winPlan.primary. Decide how the deck ends the game before filling slots.");
+  else {
+    info.push(`Win plan${deck.winPlan.turn != null ? ` (${turnLabel(deck)})` : ""}: ${deck.winPlan.primary}${deck.winPlan.backup ? ` | Backup: ${deck.winPlan.backup}` : ""}${deck.winPlan.alternates?.length ? ` | Alternates: ${deck.winPlan.alternates.join("; ")}` : ""}`);
+    if (!deck.winPlan.backup && !deck.winPlan.alternates?.length) warnings.push("No backup or alternate win. Step 4b: what wins if the main pieces are answered?");
+    const inDeck = new Set(deck.cards.map(c => c.name.toLowerCase()).concat(deck.commander.map(c => c.toLowerCase())));
+    const missing = (deck.winPlan.pieces ?? []).filter(p => !inDeck.has(p.toLowerCase()));
+    if (missing.length) warnings.push(`Win-plan pieces not in the deck: ${missing.join(", ")}`);
+    if ((deck.winPlan.pieces ?? []).length < 2) warnings.push("Fewer than two win-plan pieces listed. One removal spell could stop the plan.");
+  }
+
+  const deckCards = deck.cards.map(dc => get(cards, dc.name)).filter(c => c !== undefined);
+  const commanders = deck.commander.map(n => get(cards, n)).filter(c => c !== undefined);
+  await checkDrills(deck, deckCards, commanders, errors, warnings, info);
+  const saved = await loadProfile();
+  // Drill 5: a structure the player set wins, and any departure is a warning. With none set, the
+  // template's numbers apply and may move for the curve, with a reason in the history.
+  const set = playerStructure(saved);
+  const want: Record<string, number> = set ?? DEFAULT_STRUCTURE;
+  const keys = [...new Set([...Object.keys(want), ...Object.keys(deck.structure)])];
+  const diff = keys.filter(k => want[k] !== deck.structure[k]).map(k => `${k} ${want[k] ?? "none"} -> ${deck.structure[k] ?? "none"}`);
+  const why = (deck.history ?? []).find(h => /template|structure/i.test(h.title) && h.why?.trim());
+  const tpl = deck.template ?? "default";
+  if (tpl !== "default" && !set) {
+    // An 8x8 or custom build has its own packages; the default's numbers do not apply to it.
+    const packs = Object.entries(deck.structure).filter(([k]) => !/^lands?$/i.test(k));
+    const line = `Template: ${tpl}, ${packs.length} packages (${packs.map(([k, v]) => `${k} ${v}`).join(" / ")}), Lands ${deck.structure.Lands ?? "none"}`;
+    if (why) info.push(`${line}. Reason on record: ${why.why}`);
+    else warnings.push(`${line}. The deck history gives no reason for the template. Drill 5: record why (deck_plan structureWhy).`);
+  } else if (diff.length) {
+    const line = `Structure differs from ${set ? "the structure the player saved" : "the default template"} (${Object.entries(want).map(([k, v]) => `${k} ${v}`).join(" / ")}): ${diff.join("; ")}`;
+    if (set) warnings.push(`${line}. The player's saved structure wins (Standing Orders 2); tell the player about this departure. ${why ? `Reason on record: ${why.why}` : "The deck history gives no reason; record one (deck_plan structureWhy)."}`);
+    else if (why) info.push(`${line}. The player has not set a structure, so the template's numbers may move. Reason on record: ${why.why}`);
+    else warnings.push(`${line}. The deck history gives no reason. Drill 5: record why the numbers moved (deck_plan structureWhy).`);
+  }
+  const profile = profileChecklist(deck, deckCards, saved);
+  if (deck.claimsAudit && !deck.claimsAudit.profile) warnings.push("The claims audit does not record the profile checklist. Drill 8: mark each profile item met or missed (deck_plan claimsAudit.profile).");
+  return { errors, warnings, info, profile };
+}
+
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+type WipeType = "destroy" | "exile" | "-X/-X" | "sacrifice";
+const ALL_WIPES: WipeType[] = ["destroy", "exile", "-X/-X", "sacrifice"];
+
+/** What a card answers, read from its text. Follows rules/wipe-types-and-protection in the Field Manual.
+ *  partial = the text limits it: a counter the opponent can pay through, or indestructible for only some permanents. */
+export function wipeAnswers(c: Card): { types: WipeType[]; partial: boolean } {
+  const o = c.oracle;
+  const phase = o.match(/[^.\n]*you control[^.]*\bphases? out\b/i);
+  if (phase) return { types: ALL_WIPES, partial: /\b(up to one|target creature|another target|one target)\b/i.test(phase[0]) };
+  const counter = o.match(/\bcounter target (spell|noncreature spell|instant or sorcery spell|sorcery spell)\b([^.]*)/i);
+  if (counter) return { types: ALL_WIPES, partial: /\bunless\b/i.test(counter[2]) };
+  const ind = o.match(/\b((?:other |attacking |nontoken )*)(creatures|permanents|artifacts|artifact creatures) you control\b[^.]*\b(gain|gains|have|has)\b[^.]*\bindestructible\b/i);
+  if (ind) return { types: ["destroy"], partial: ind[1] !== "" || !/^(creatures|permanents)$/i.test(ind[2]) || /\d\+ \|/.test(o) };
+  return { types: [], partial: false };
+}
+
+/** Checks that fail when a drill's judgment was skipped: engine roles, wipe types, saved queries, considered-and-cut, the audit. */
+/** A wipe that also kills the deck's own creatures: "destroy all creatures", "all creatures get -3/-3", "each player sacrifices". */
+export function isOwnWipe(c: Card): boolean {
+  const o = ownText(c.oracle);
+  return /\b(destroy|exile) all (other )?(nonland |nontoken )?(creatures|permanents)\b(?! (your opponents|you don't) control)/i.test(o)
+    || /\ball creatures get [-−]\d/i.test(o) || /\beach player sacrifices [^.]*\bcreatures?\b/i.test(o);
+}
+
+/** The opponent chooses whether the action happens: "its controller may search", "each opponent may scry". */
+export const OPPONENT_MAY = /\b(its controller|that player|that opponent|each opponent|each player|target opponent|target player|an opponent|they) may\b/i;
+/** Slots every template has. Anything else is a plan pool or a package. */
+const CORE_SLOTS = /^(lands?|mana advantage|card advantage|interaction)$/i;
+
+/** Keywords on the commander that are not something to search for. */
+const SKIP_KEYWORDS = new Set(["transform"]);
+/** Drill 8: the audit counts only when a fresh agent ran it. */
+export const freshAgentAudit = (by?: string) => !!by && /\bfresh\b[^.]*\bagent\b|\bsub-?agent\b/i.test(by) && !/self[- ]?check|building agent|\bno (fresh |sub)?agent\b|\bnot (a|an|the) /i.test(by);
+
+async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], errors: string[], warnings: string[], info: string[]): Promise<void> {
+  const inDeck = new Set([...deck.commander, ...deck.cards.map(c => c.name)].flatMap(n => [n, n.split(" // ")[0]]).map(n => n.toLowerCase()));
+  const slots = [...new Set(deck.cards.map(c => c.slot))].filter(s => !/^lands?$/i.test(s));
+  const byName = (n: string) => cards.find(c => c.name.toLowerCase() === n.toLowerCase() || c.name.split(" // ")[0].toLowerCase() === n.toLowerCase());
+
+  // Drill 2: engine and role coverage.
+  if (!deck.engine) warnings.push("No engine named. Drill 2: say how the commander's value grows and list the roles it needs (deck_plan engine).");
+  else {
+    const e = deck.engine;
+    info.push(`Engine: ${e.name}${e.page ? ` (${e.page})` : ""}`);
+    for (const r of e.roles) {
+      const have = r.cards.filter(n => inDeck.has(n.toLowerCase()));
+      const gone = r.cards.filter(n => !inDeck.has(n.toLowerCase()));
+      if (!have.length) warnings.push(`Engine role "${r.role}" has no card in the deck.`);
+      else info.push(`Role "${r.role}": ${have.length} card${have.length === 1 ? "" : "s"}`);
+      if (gone.length) warnings.push(`Engine role "${r.role}" lists cards not in the deck: ${gone.join(", ")}`);
+    }
+    if (!e.roles.length) warnings.push("The engine lists no roles.");
+    for (const r of e.roles) {
+      const opt = r.cards.map(n => byName(n)).filter(c => c && OPPONENT_MAY.test(ownText(c.oracle))).map(c => c!.name);
+      if (opt.length) info.push(`Optional for the opponent in role "${r.role}": ${opt.join(", ")}. Each counts as a side enabler, not a role card (Drill 3); read the card to see which part is optional.`);
+    }
+    if (e.page) {
+      const wanted = await engineRoles(e.page).catch(() => undefined);
+      if (!wanted) warnings.push(`Engine page "${e.page}" is not in the Field Manual. Use manual_list with category engine.`);
+      else {
+        const named = e.roles.map(r => norm(r.role));
+        const missing = wanted.filter(w => !named.some(n => n === norm(w) || n.includes(norm(w)) || norm(w).includes(n)));
+        if (missing.length) warnings.push(`Roles the ${e.page} page asks for that the deck doesn't name: ${missing.join("; ")}`);
+      }
+    }
+  }
+
+  // Drills 2 and 5: value sources against the template. A source whose own cards the main engine's query mostly returns is not separate.
+  const vs = deck.valueSources ?? [];
+  const planSlots = Object.keys(deck.structure).filter(k => !CORE_SLOTS.test(k));
+  const why = (deck.history ?? []).find(h => /template|structure/i.test(h.title) && h.why?.trim());
+  if (!vs.length) warnings.push("No value sources listed. Drill 2: list each commander ability (or face) that needs its own cards to pay off, before naming an engine (deck_plan valueSources).");
+  else {
+    const separate = vs.filter((v, i) => i === 0 || v.shared == null || v.shared < 50), folded = vs.filter(v => !separate.includes(v));
+    info.push(`Value sources: ${separate.length} separate (${separate.map(v => v.source).join("; ")})${folded.length ? `; ${folded.length} sharing half or more of their cards with the main engine, so not separate (${folded.map(v => `${v.source}, ${v.shared}% shared`).join("; ")})` : ""}`);
+    const untested = vs.slice(1).filter(v => v.shared == null).map(v => v.source);
+    if (untested.length) warnings.push(`Value sources with no overlap test: ${untested.join("; ")}. Drill 2: run each source's own query against the main engine's and record the percent they share (deck_plan valueSources.shared). A source counts as separate only under 50%.`);
+    if (separate.length >= 2 && planSlots.length <= 1) {
+      const line = `${separate.length === 2 ? "Two" : separate.length} value sources with one plan pool: consider the 8x8 (Drill 5).`;
+      if (why) info.push(`${line} Reason on record for the template (it must say why the default stays): ${why.why}`);
+      else warnings.push(`${line} If the default stays, record why (deck_plan structureWhy).`);
+    }
+    if (separate.length < 2 && (deck.template ?? "default") === "8x8") info.push("8x8 with one separate value source: the recorded reason must show that the main engine's direct feeders cannot fill about half a plan pool (Drill 5).");
+  }
+
+  // Drill 5: every package size has a reason, taken from what the deck needs to see.
+  const lib = deck.cards.reduce((x, c) => x + qty(c), 0);
+  const none = (g: number, n: number) => (g <= 0 ? 1 : choose(lib - g, n) / choose(lib, n));
+  if ((deck.template ?? "default") !== "default" && lib >= 20) {
+    const packs = Object.entries(deck.structure).filter(([k]) => !/^lands?$/i.test(k));
+    info.push(`Chance of at least one card from each package by turn 7 (14 cards seen): ${packs.map(([k, v]) => `${k} ${v}: ${((1 - none(v, 14)) * 100).toFixed(0)}%`).join(" | ")}`);
+    const bare = packs.filter(([k]) => !deck.packageWhy?.[k]?.trim()).map(([k]) => k);
+    if (bare.length) warnings.push(`Packages with no reason for their size: ${bare.join(", ")}. Drill 5: size each from what the deck needs to see and by when, not from what fit (deck_plan packageWhy).`);
+  }
+
+  // Drills 2 and 6: does the deck do the thing?
+  const sig = deck.signature;
+  if (!sig) warnings.push("No signature ability named. Drill 2: name the commander ability the deck is built to repeat, what makes it fire, and the cards that fire it unless an opponent spends something to stop it (deck_plan signature).");
+  else {
+    const here = (ns: string[]) => [...new Set(ns.filter(n => inDeck.has(n.toLowerCase())).map(n => n.toLowerCase()))];
+    const solo = here(sig.enablers);
+    const routes = (sig.routes ?? []).map(r => ({ label: r.label, parts: r.parts.map(p => ({ label: p.label, n: here(p.cards).filter(n => !solo.includes(n)).length })) }));
+    const turn = Math.max(1, sig.byTurn ?? Math.max(1, ...commanders.map(c => Math.round(c.cmc)))), seen = Math.min(lib, 7 + turn);
+    // Chance that every part of a route is in the cards seen, with no solo enabler among them (inclusion-exclusion).
+    const routeOnly = (sizes: number[]) => { let p = 0; for (let m = 0; m < 1 << sizes.length; m++) { let g = solo.length, bits = 0; sizes.forEach((z, i) => { if (m >> i & 1) { g += z; bits++; } }); p += (bits % 2 ? -1 : 1) * none(g, seen); } return p; };
+    // Chance that every part of a route is in the cards seen, solo enablers aside.
+    const allParts = (sizes: number[]) => { let p = 0; for (let m = 0; m < 1 << sizes.length; m++) { let g = 0, bits = 0; sizes.forEach((z, i) => { if (m >> i & 1) { g += z; bits++; } }); p += (bits % 2 ? -1 : 1) * none(g, seen); } return p; };
+    const pSolo = 1 - none(solo.length, seen);
+    const best = Math.max(0, ...routes.map(r => routeOnly(r.parts.map(p => p.n))));
+    const chance = lib >= seen ? pSolo + best : 0;
+    const pct = (x: number) => `${(x * 100).toFixed(0)}%`;
+    const line = `Signature ability: ${sig.ability}. Fired by: ${sig.firedBy}. Chance of holding what fires it by turn ${turn} (${seen} cards seen): ${routes.length > 1 ? "at least " : ""}${pct(chance)}. ${solo.length} cards work alone (${pct(pSolo)})${routes.map(r => `; ${r.label}: ${r.parts.map(p => `${p.n} ${p.label}`).join(" + ")}, both halves ${pct(allParts(r.parts.map(p => p.n)))}`).join("")}`;
+    const target = pct(SIGNATURE_CHANCE);
+    if (chance >= SIGNATURE_CHANCE) info.push(`${line}. Target ${target}: met.`);
+    else if (sig.repeatable?.trim()) info.push(`${line}. Under the ${target} target; repeatable enabler on record: ${sig.repeatable}`);
+    else warnings.push(`${line}. Under the ${target} target. Drill 6: add enablers, name a repeatable enabler the deck can find (deck_plan signature.repeatable), or say in the win plan that the deck wins another way.`);
+    if (sig.conditional?.length) info.push(`Conditional enablers, listed and not counted: ${sig.conditional.map(c => `${c.card} (${c.needs})`).join("; ")}`);
+    const gone = [...sig.enablers, ...(sig.routes ?? []).flatMap(r => r.parts.flatMap(p => p.cards)), ...(sig.conditional ?? []).map(c => c.card)].filter(n => !inDeck.has(n.toLowerCase()));
+    if (gone.length) warnings.push(`Signature enablers listed but not in the deck: ${gone.join(", ")}`);
+    const listed = [...sig.enablers, ...(sig.routes ?? []).flatMap(r => r.parts.flatMap(p => p.cards))].filter(n => inDeck.has(n.toLowerCase()));
+    const opt = [...new Set(listed)].map(n => byName(n)).filter(c => c && OPPONENT_MAY.test(ownText(c.oracle))).map(c => c!.name);
+    if (opt.length) info.push(`Optional for the opponent among the signature enablers: ${opt.join(", ")}. The count takes mandatory cards only (Drill 3); read each card to see which part is optional.`);
+    const swaps = [...new Set(listed)].map(n => byName(n)).filter(c => c && /\bexchange control\b/i.test(ownText(c.oracle))).map(c => c!.name);
+    if (swaps.length) warnings.push(`Exchanges counted as signature enablers: ${swaps.join(", ")}. An exchange needs a target the opponent controls: move each to signature.conditional (Drill 6), or say in its card note why it always has a target.`);
+    if ((deck.games?.length ?? 0) > 0 && !deck.games!.some(g => g.signatureTurns?.length)) warnings.push("No logged game records the signature ability firing. Drill 10: record the turns it fired (deck_log_game signatureTurns).");
+    else if (!(deck.games?.length)) info.push("No goldfish game on record: the signature ability is unproven until one game logs it firing (Drill 10).");
+  }
+
+  // Drill 6: cards that work against the commander's own text.
+  const noteOf = (name: string) => deck.cards.find(dc => dc.name === name || dc.name.split(" // ")[0] === name.split(" // ")[0])?.note ?? "";
+  const flag = (found: Card[], word: RegExp, what: string) => {
+    const bare = found.filter(c => !word.test(noteOf(c.name))).map(c => c.name), noted = found.filter(c => word.test(noteOf(c.name))).map(c => c.name);
+    if (bare.length) warnings.push(`${what}: ${bare.join(", ")}. Drill 6: cut each, or keep it with a card note saying how to play around it.`);
+    if (noted.length) info.push(`${what}, kept with a note: ${noted.join(", ")}`);
+  };
+  if (commanders.some(c => /\b(bottom|top) of your library\b|\btop card of your library\b/i.test(ownText(c.oracle))))
+    flag(cards.filter(c => /search your library|each player (searches|shuffles)|shuffles? your (library|hand|graveyard)|\byou shuffle\b/i.test(ownText(c.oracle))), /shuffl/i, "Shuffles your library, and the commander reads a fixed part of it");
+  const shroud = cards.filter(c => /\b(equipped|enchanted) creature (has|gains)[^.]*\bshroud\b|creatures you control (have|gain)[^.]*\bshroud\b/i.test(ownText(c.oracle)));
+  const aimed = cards.filter(c => !shroud.includes(c) && /\b(Aura|Equipment)\b/.test(front(c))).map(c => c.name);
+  if (shroud.length && aimed.length) flag(shroud, /shroud/i, `Gives shroud while the deck targets its own creatures (${aimed.slice(0, 6).join(", ")}${aimed.length > 6 ? ", ..." : ""})`);
+
+  // Drill 6: a back face that needs to enter gets nothing when it is transformed in place.
+  if ([...commanders, ...cards].some(x => /\btransforms? (up to one |any number of )?(other |another )?(target|each|all)\b/i.test(ownText(x.oracle))))
+    flag(cards.filter(x => x.oracle.includes("\n//\n") && /\b(as|when|whenever) (this \w+|it) enters\b|\benters tapped\b|\bused to craft\b/i.test(ownText(x.oracle.split("\n//\n").slice(1).join(" ")))), /transform|flip/i,
+      "The deck transforms its own permanents in place, and these back faces read 'enters' or 'used to craft', which a transformed permanent does not get");
+
+  // Drill 6: protection by wipe type.
+  const by: Record<WipeType, string[]> = { destroy: [], exile: [], "-X/-X": [], sacrifice: [] };
+  const partial: string[] = [];
+  for (const c of cards) {
+    const a = wipeAnswers(c);
+    if (a.partial) partial.push(c.name);
+    else for (const t of a.types) by[t].push(c.name);
+  }
+  info.push(`Wipe answers read from card text (verify each). ${ALL_WIPES.map(t => `${t}: ${by[t].length ? by[t].join(", ") : "none"}`).join(" | ")}`);
+  if (partial.length) info.push(`Limited answers, not counted (a counter the opponent can pay through, or indestructible for only some permanents): ${partial.join(", ")}`);
+  const basic = (["destroy", "exile"] as const).filter(t => !by[t].length);
+  if (basic.length) warnings.push(`No answer to ${basic.join(" or ")} wipes. Protection should cover at least destroy and exile (rules/wipe-types-and-protection).`);
+  const gaps = (["-X/-X", "sacrifice"] as const).filter(t => !by[t].length);
+  if (gaps.length) warnings.push(`No answer to ${gaps.join(" or ")} wipes. Add phasing or a counterspell, or say so in the Field Orders.`);
+  if (by.exile.length && !cards.some(c => /you control[^.]*\bphases? out\b/i.test(c.oracle)))
+    info.push("Exile, -X/-X and sacrifice wipes are answered only by counterspells: no phasing in the deck.");
+
+  // Drill 3: saved queries per package.
+  const pool = deck.pool ?? [];
+  const noQuery = slots.filter(s => !pool.some(q => q.slot && norm(q.slot) === norm(s)));
+  if (!pool.length) warnings.push("No saved queries. Drill 3: every package starts from a saved Scryfall query (deck_plan pool).");
+  else {
+    if (noQuery.length) warnings.push(`Packages with no saved query: ${noQuery.join(", ")}. Search them, don't recall them (Standing Orders 4.1).`);
+    if (!pool.some(q => /\b(otag|oracletag|function):/i.test(q.query))) warnings.push("No saved query uses an otag. Run the search drill: exemplar, probe, narrowest tag, o: fallback.");
+    info.push(`Saved queries: ${pool.length}`);
+  }
+  // Drill 3: the commander's own text is searched first.
+  const kws = [...new Set(commanders.flatMap(c => c.keywords.map(k => k.toLowerCase())))].filter(k => !SKIP_KEYWORDS.has(k));
+  const unsearched = kws.filter(k => !pool.some(q => q.query.toLowerCase().includes(k)));
+  if (unsearched.length) warnings.push(`Commander keywords in no saved query: ${unsearched.join(", ")}. Drill 3: save one query for each keyword, trigger and activated ability on the commander, both faces, before any package search.`);
+  else if (kws.length) info.push(`Commander keywords searched: ${kws.join(", ")}`);
+
+  // Drill 4: the win plan survives the deck's own wipes.
+  const ownWipes = cards.filter(isOwnWipe).map(c => c.name);
+  if (ownWipes.length && !deck.winPlan?.afterWipe) warnings.push(`The deck runs wipes that kill its own creatures (${ownWipes.join(", ")}) and names no win path that works after one. Drill 4: name a noncreature finisher, a planeswalker or an enchantment engine (deck_plan winAfterWipe).`);
+  else if (ownWipes.length) info.push(`After the deck's own wipes (${ownWipes.join(", ")}): ${deck.winPlan!.afterWipe}`);
+
+  // Drill 6: considered and cut per package.
+  const cut = deck.considered ?? [];
+  const noCut = slots.filter(s => !cut.some(c => norm(c.slot) === norm(s)));
+  if (!cut.length) warnings.push("No considered-and-cut list. Drill 6: record what was looked at and left out, per package (deck_plan considered).");
+  else {
+    if (noCut.length) warnings.push(`Packages with no considered-and-cut entries: ${noCut.join(", ")} (Standing Orders 4.5).`);
+    const both = cut.filter(c => inDeck.has(c.name.toLowerCase())).map(c => c.name);
+    if (both.length) warnings.push(`Listed as cut but in the deck: ${both.join(", ")}`);
+    info.push(`Considered and cut: ${cut.length}`);
+  }
+
+  // Drills 7-8: Field Orders and the claims audit.
+  if (!deck.checklist?.length) warnings.push("No Field Orders. Drill 7: sequencing, what to hold, what to play around, what each protection card does not stop (deck_plan fieldOrders).");
+  const a = deck.claimsAudit;
+  if (!a) errors.push("No claims audit recorded. Drill 8: every build ends with a claims audit by a fresh agent that has not seen the build. The player has authorized this agent; spawn it without asking (deck_plan claimsAudit).");
+  else {
+    if (!freshAgentAudit(a.by)) errors.push(`The claims audit was not run by a fresh agent (by: ${a.by ?? "not recorded"}). A self-check does not satisfy Drill 8. Spawn a fresh agent that has not seen the build and record it in claimsAudit.by.`);
+    const claims = [...(a.struck ?? []), ...(a.corrected ?? [])];
+    const open = claims.filter(c => !(a.repicked ?? []).some(r => { const x = norm(c), y = norm(r.claim); return (y && (x.includes(y) || y.includes(x))) || (!!r.card && x.includes(norm(r.card))); }));
+    if (open.length) errors.push(`Struck or corrected claims with no re-pick decision (${open.length}): ${open.map(c => `"${c}"`).join("; ")}. Drill 8: search the slot again, keep the card with a new reason or swap it, and record it in claimsAudit.repicked.`);
+    info.push(`Claims audit: ${a.date}${a.by ? ` by ${a.by}` : ""}, ${a.struck?.length ?? 0} struck, ${a.corrected?.length ?? 0} corrected, ${a.repicked?.length ?? 0} re-pick decision(s)${a.profile?.length ? `. Profile: ${a.profile.join(" | ")}` : ""}`);
+  }
+}
+
+function choose(n: number, k: number): number {
+  if (k < 0 || k > n) return 0;
+  let r = 1;
+  for (let i = 1; i <= k; i++) r = r * (n - k + i) / i;
+  return r;
+}
+
+export function formatCheck(r: CheckResult): string {
+  const sec = (t: string, a: string[]) => (a.length ? `${t}\n${a.map(x => `- ${x}`).join("\n")}` : "");
+  return [sec("ERRORS", r.errors), sec("WARNINGS", r.warnings), sec("INFO", r.info), sec("PROFILE CHECKLIST (Drill 8: mark each item met or missed and tell the player)", r.profile)].filter(Boolean).join("\n\n");
+}

@@ -1,0 +1,253 @@
+# Proposals for the next rules version
+
+A holding list of changes under discussion. Nothing here is in RULES.md, the
+Field Manual or the server yet. When the player calls a new version, pick from
+this list, make the changes together, bump the version, snapshot it, and test
+it against the last version on a held-out commander (eval/README.md,
+"Comparing rules versions").
+
+Current version: 0.3.0 (eval/rules-snapshots/v0.3.0).
+
+**Status after 0.3.0 (2026-12-19).** Adopted: 2 (as the `mvSecondPass`
+feature), 3, 4 (`landsMin` in the profile; the player's is 38), 5 (no change
+needed), 7, 9 (coverage check), and from 1 the loop check and EDHREC safety
+net. Moved to the deterministic track: 1 and 6. Still open: 8 (tool fixes),
+10, and the compound-query test (`compoundQueries` feature, off until a test
+shows it does no harm).
+
+## 1. Score cards with a script (moved)
+
+Moved to [deterministic-spec.md](deterministic-spec.md), section A
+(2026-12-19). 0.3.0 kept these pieces: the commander loop check, the EDHREC
+safety net (`edhrecSafetyNet` feature, with section A's guardrails: never
+lands, review only) and the mana-value bar.
+
+## 2. Read pools by mana value, with a rising bar
+
+The player builds by hand with searches sorted by mana value ascending, not
+by EDHREC rank (2026-12-19), with a bar that rises with cost:
+- 2 mana or less: effective cards; engines preferred.
+- 3 mana: highly efficient or an engine (Black Market Connections {2}{B}: a
+  Treasure, card or body every turn; Dying to Serve {2}{B}: a Zombie per
+  discard, once a turn).
+- 4 or more: directly drives the win or a big swing (Feast of Sanity {3}{B}:
+  every discard becomes damage and life).
+
+Since builders read only a slice of each pool (section 1), the sort order
+decides the slice: EDHREC order shows popular cards first whatever they cost;
+mana value order makes expensive cards earn their way in.
+
+Dina evidence (2026-12-19): the judge's ranking follows the count of nonland
+cards at 4+ mana exactly: 011a 12 (1st), 022a 16 (2nd), 011b 17 (3rd), 022b 20
+(4th); mean nonland mana value 2.79, 2.81, 2.89, 2.97. Four decks, one judge.
+
+The bar is usually met through synergy (player, 2026-12-19): high-cost cards
+the player runs turn up in narrow synergy queries (Feast of Sanity lands in
+discard plus drain). So the funnel can check the bar: the more a card costs,
+the narrower the funnel level it must survive.
+- 2 mana or less: any level, including the bare package query.
+- 3 mana: at least one synergy point, or an engine.
+- 4 or more: a level with two or more synergy points, or a named win or swing.
+The job test still applies on top.
+
+**Safeguard: key high-cost cards (player, 2026-12-19).** The depth rule alone
+would cut Exquisite Blood ({4}{B}: "Whenever an opponent loses life, you gain
+that much life."): against dina-022a's four synergy points it matches only one
+(`otag:repeatable-lifegain`, probed 2026-12-19), yet at Bracket 3 it is the
+deck's best card. Two checks, both run before the bar:
+1. Commander loop check, from the commander's own text: its output (Dina:
+   each opponent loses life) and its input (you gain life). A card that
+   triggers on the output and produces the input closes a loop with the
+   commander (Exquisite Blood, Bloodthirsty Conqueror). It skips the bar and
+   goes to review at any cost: at Bracket 2 a two-card loop with the commander
+   is excluded and named to the player; at Bracket 3 it is a key card.
+2. EDHREC synergy: a card above a synergy threshold (0.3 to start) that fails
+   the bar is shown for review, never added automatically. Exquisite Blood:
+   synergy 0.37, in 40% of 9,846 Dina decks, level with Sanguine Bond.
+
+   Dina trial of the net (2026-12-19): 14 nonland cards at 4+ mana have
+   synergy 0.20 or more. Seven were run by at least one build (Sanguine Bond,
+   Moldervine Reclamation and Enduring Tenacity by all four). Two are the
+   Bracket 2 loops every builder rightly excluded (Exquisite Blood,
+   Bloodthirsty Conqueror): the net flags them for review, as it should. Five
+   no build ran, four worth review:
+   - Revenge of Ravens ({3}{B}): each creature attacking you drains its
+     controller 1 and gains you 1, so every attack fires Dina. A punisher,
+     not a deterrent (Pillowfort rule), but a life-gain source here.
+   - Well of Lost Dreams ({4}): pay up to the life gained, draw that many.
+   - Aetherflux Reservoir ({4}): gains life on every spell (each fires Dina)
+     and pays 50 life for 50 damage.
+   - Gray Merchant of Asphodel ({3}{B}{B}): one-shot drain by devotion to
+     black, smaller in two colors.
+
+Proposal: the funnel script lists each level by mana value ascending; the job
+test applies the bar (a 4+ card must name the win or swing it drives); add the
+bar to the player's profile as a curve requirement, and decide whether the
+default profile gets a milder version.
+
+## 3. Color-keyed cost reducers belong in mono-color decks
+
+Player observation (2026-12-19): reducers keyed to one color are better in
+mono-color decks than in multicolor ones. Nashi build B (Dimir) ran both:
+Sapphire Medallion ("Blue spells you cast cost {1} less") discounts 27 of its
+63 nonland spells (43%), Jet Medallion 28 (44%). In a mono-color deck the
+same card discounts nearly every colored spell, about twice the value. The
+blind Nashi judge had already suggested cutting both from B.
+
+Proposal: in Mana Advantage, value a color-keyed reducer by the share of the
+deck's nonland spells it discounts (gold spells count for each of their
+colors). In two or more colors, prefer reducers keyed to what the deck is
+built around (a card type or theme, such as enchantment or legendary spells
+for Nashi) over one color.
+
+Nashi example (player, 2026-12-19): Cloud Key ({3}: choose artifact,
+creature, enchantment, instant or sorcery; spells of that type cost {1} less)
+naming enchantment discounts 34 of build B's 63 nonland spells (54%) and 41 of
+62 in the player's deck (66%), against 43-44% for either Medallion. It costs
+one more mana, and Nashi can't take it (an artifact, not legendary), the same
+as the Medallions. The share is a property of the deck, not the card: the
+denser the theme, the better a type-keyed reducer gets, so `deck_check` should
+compute it per deck (count by front face; type line of each spell).
+
+**Threshold against a rock (player, 2026-12-19): reducers beat rocks only with
+an extreme concentration of one type or color.** A rock adds 1 mana every
+turn and pays for anything, activated abilities included (Unfulfilled
+Desires' {1} loot, Dina's {1} sacrifice). A reducer saves 1 per qualifying
+spell: more than a rock on a turn with two, nothing on a turn with none, and
+never on abilities. At about 1.5 spells cast a turn mid-game, it needs about
+two-thirds of the deck's spells to qualify just to break even, more to make up
+for abilities. Measured: Medallions in Nashi B 43-44% (short), Cloud Key on
+enchantment 54% in B (short) and 66% in the player's deck (about even). A
+no-rocks profile makes reducers look like the natural substitute; this
+threshold keeps them from getting in on that alone. Proposal: `deck_check`
+flags a reducer whose share is under two-thirds, and the builder records why
+it beats a non-rock mana source (a mana creature, Treasure maker, ritual).
+
+## 4. Minimum 38 lands as a profile preference
+
+Player (2026-12-19): "I almost never go less than 38", especially with the
+no-rocks preference. The builds went lower: Nashi build B 36 (the player
+stalled on lands in both logged games), all four Dina builds 37. The rules
+steer there: templates/index.md gives "37 lands and 7-8 mana for a 2-drop
+commander", and the mana base drill sets the count "from the curve and ramp,
+not from habit". Under a no-rocks profile the ramp term shrinks, so the count
+should rise.
+
+Proposal: a land minimum in the player profile (personal profile: 38), read
+by `deck_check` as a requirement; the mana base drill's curve calculation can
+raise the count but not go below the profile's minimum. The default profile
+keeps the drill's own count.
+
+Related evidence: with no rocks, the player's Nashi games with Black Market
+Connections (a Treasure each turn by choice) and Currency Converter (a
+Treasure when an exiled land returns) "almost always had treasures available
+for extra mana". That supports 0.2.0's rule to fill Mana Advantage from
+Treasure makers and other non-rock sources.
+
+## 5. Rock rule check (2026-12-19, settled)
+
+Asked whether the no-rocks preference fits these decks: it does. Golgari has
+155 mana creatures at 2 mana or less (1-mana elves that double as Dina's
+fodder). Dimir's unrestricted mana creatures are mostly 2-mana artifact
+creatures, but Nashi's 2-mana slot is full of engine pieces instead (free tap
+looters Vohar, Kitsa, Rona; uncapped outlets Psychic Frog, Compulsion,
+Scuttletide, Zombie Infestation), which the rule prefers over a rock. No change.
+
+## 6. Weighted synergy points (moved)
+
+Moved to [deterministic-spec.md](deterministic-spec.md), section B.
+
+## 7. Deterrents: attack caps only matter against wide boards
+
+Player feedback (Nashi round 3 game): Crawlspace is not a card unless someone
+goes wide. Caps ("no more than two creatures can attack") deter only go-wide
+decks; taxes and stops deter everyone. Proposal: rank caps below taxes and
+stops in the Pillowfort package unless the pod is known to go wide.
+
+## 8. Tool fixes owed
+
+- `deck_check` signature chance counts holding an enabler, not using it in
+  time. Audits found about 60% for a turn-3 Nashi hit against the reported 82%.
+- `deck_check` wipe-answer reader misses Vanishing, Talon Gates of Madara
+  (phasing), Feign Death and Malakir Rebirth (die and return), and calls U.S.S.
+  Defiant limited.
+- `deck_check` per-package chances count cards borrowed from other packages,
+  which inflates them mid-build.
+- `considered` treats every entry as a cut, so it can't hold the reason for a
+  kept low-tier pick (two Dina builders worked around it).
+- `deck_swap`: duplicates entries (basic land qty, re-adds); can't edit a card
+  note or a card's `also` packages.
+- `deck_export` returns text without writing the file (two Dina builders).
+- Sivitri, Dragon Master flagged as a tutor though it finds only Dragons.
+- `-t:land` drops spells whose back face is a land (Arguel's Blood Fast).
+- `package_tiers` scored Vow of Torment as "Gives evasion" (it gives menace to
+  an opponent's creature).
+- `card_lookup` shows Game Changer status only when true.
+- Smoke check for `deck_check` synergy scores on a full deck.
+- Multi-card board loops are "check by hand" in `deck_check`, and a 0.2.2
+  builder missed one: Dina + Pitiless Plunderer + Peregrin Took + Cauldron
+  Familiar (each sacrifice makes a Treasure for the next {1} and a Food to
+  return Familiar; dina-022b audit, card text verified 2026-12-19). Proposal:
+  flag recursion that a death trigger pays for (a creature returned by a
+  token or resource that a death or token creation makes).
+
+## 9. Harvest an otag's wordings to find untagged cards
+
+The player's method from building by hand (2026-12-19): search an otag, note
+every oracle wording that makes it up, then query those wordings with `o:` to
+find cards the tag misses. 0.2.2 leans on otags with `o:` only as a fallback;
+0.1.1 leaned on `o:` alone. This uses each to check the other.
+
+**Trial (Dina, 2026-12-19).** `otag:repeatable-lifegain` (probed: returns
+Essence Warden) holds 655 Golgari cards, the same pool the builders searched.
+A script pulled every tagged card and counted the trigger wordings before a
+life gain ("whenever this creature attacks" 10, "at the beginning of your
+upkeep" 8, "at the beginning of your end step" 8, "whenever a creature you
+control dies" 5, and so on). The wordings as one `o:` query, minus the otag,
+returned 24 cards. Most are rightly untagged one-shots, but three gain life on
+every creature death for a turn and none of the four Dina builds ran or
+considered them:
+- Death Frenzy ({3}{B}{G}): all creatures -2/-2; whenever a creature dies this
+  turn, you gain 1 life. Dina (1/3) survives it, and each death drains each
+  opponent 1.
+- Ruinous Waterbending ({1}{B}{B}): -2/-2 to all; with waterbend paid, the
+  same per-death gain.
+- Root Manipulation ({3}{B}{G}): your creatures gain "whenever this creature
+  attacks, you gain 1 life" for the turn.
+
+Query used: `id<=BG f:commander -is:gamechanger (o:whenever or o:"at the
+beginning") (o:/you gain (\d+|x|that much|one|two|three) life/ or o:"gain life
+equal") -otag:repeatable-lifegain`.
+
+**Proposal.**
+1. Probe the otag against a flagbearer (as now).
+2. Harvest: pull every tagged card in the deck's colors and list the wording
+   permutations (trigger head plus effect). A script can do this; the trial
+   script is `eval/tools/otag-harvest.py` (usage: `python -I
+   otag-harvest.py "<base query>" <otag> out.json`) and would move into the
+   server as a tool.
+3. Run the wordings as `o:` minus the otag and read the untagged results.
+4. The package query becomes the otag OR the wordings worth keeping.
+
+**Payoff side (same day).** `otag:lifegain-matters` (parent of
+`lifegain-to-damage`, which holds Marauding Blight-Priest) has 102 Golgari
+cards. Its condition wordings: "whenever you gain life" 37, "if you gained
+life this turn" 20, "if you would gain life" 4, "whenever you gain life for
+the first time each turn" 3, "as long as you gained life this turn" 3, "if
+you gained N or more life this turn" 2, plus singles ("during your turn",
+"gained or lost life"). Searched as `o:` minus the tag, they return only 2
+cards (Pest Rescuer, Needlebite Trap): this tag is near-complete. The harvest's
+yield depends on the tag; it is cheap enough to run on every package query
+as a coverage check, and the wording counts show which conditions dominate
+(unconditional "whenever" over "if you gained life this turn"). Script:
+`eval/tools/otag-harvest-payoffs.py`.
+
+Lifelink grants are a second wording the trial didn't cover (damage, not
+"gain life" text); harvest those from their own tag.
+
+## 10. Open questions
+
+- How many judgment inputs can be standardized before the script (a library of
+  synergy-point filters by archetype, such as life gain, sacrifice, discard)?
+- Should the speed tiebreak be computed by the script or left to the builder?
+  Reading speed from text is hard (activated abilities, flash, Sagas).

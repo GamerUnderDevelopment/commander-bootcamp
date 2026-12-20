@@ -1,0 +1,740 @@
+{
+ "deck": "dina-022b/deck.deck.json",
+ "fills": {
+  "Life gain sources": [
+   {
+    "name": "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+    "mv": 1.0,
+    "score": 5,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Bastion of Remembrance",
+    "mv": 3.0,
+    "score": 4.596138487805981,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Blight Mound",
+    "mv": 3.0,
+    "score": 4.542469342965139,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Pest Rescuer",
+    "mv": 3.0,
+    "score": 4.495633912471352,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Moseo, Vein's New Dean",
+    "mv": 3.0,
+    "score": 4.427511847310987,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "South Wind Avatar",
+    "mv": 4.0,
+    "score": 4.1863806969423205,
+    "points": [
+     "Gains life",
+     "Pays off deaths",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gourmand's Talent",
+    "mv": 1.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Scavenger's Talent",
+    "mv": 1.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Lucky the Pizza Dog",
+    "mv": 2.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Restless Bloodseeker // Bloodsoaked Reveler",
+    "mv": 2.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Boggart Mischief",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Drain amplifiers": [
+   {
+    "name": "Midnight Snack",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Vito, Thorn of the Dusk Rose",
+    "mv": 3.0,
+    "score": 3.794110845934327,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Enduring Tenacity",
+    "mv": 4.0,
+    "score": 3.417489396375427,
+    "points": [
+     "Pays off deaths",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Professor Dellian Fel",
+    "mv": 4.0,
+    "score": 3.3323244340328824,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Defiling Daemogoth",
+    "mv": 5.0,
+    "score": 3.2433255124281635,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Marauding Blight-Priest",
+    "mv": 3.0,
+    "score": 3.0,
+    "points": [
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Scheming Silvertongue // Sign in Blood",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Death payoffs": [
+   {
+    "name": "Criminal Enterprise",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Rakish Crew",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Slimefoot, the Stowaway",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Kamber, the Plunderer",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Pestbrood Sloth",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Venerated Stormsinger",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Moonstone Eulogist",
+    "mv": 5.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Shelob, Child of Ungoliant",
+    "mv": 6.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Board advantage": [
+   {
+    "name": "Jerren, Corrupted Bishop // Ormendahl, the Corrupter",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Meatsqueak, Hoard Lord",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Pestilent Cauldron // Restorative Burst",
+    "mv": 3.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Eccentric Pestfinder // Turn Stones",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Kalitas, Traitor of Ghet",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Tippy-Toe, Terrific Partner",
+    "mv": 4.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Aclazotz, Deepest Betrayal // Temple of the Dead",
+    "mv": 5.0,
+    "score": 4,
+    "points": [
+     "Gains life",
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Card advantage": [
+   {
+    "name": "Moldervine Reclamation",
+    "mv": 5.0,
+    "score": 3.558340810236578,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Stardew Valley",
+    "mv": 0.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Hateful Eidolon",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "The Underworld Cookbook",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Termagant Swarm",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Chevill, Bane of Monsters",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Fungal Plots",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Obsessive Pursuit",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Mana advantage": [
+   {
+    "name": "Beledros Witherbloom",
+    "mv": 7.0,
+    "score": 3.6829417374072113,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gala Greeters",
+    "mv": 2.0,
+    "score": 3.419665304106373,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Springjack Pasture",
+    "mv": 0.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gilded Goose",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Blisterpod",
+    "mv": 1.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Carrier Thrall",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Idol of False Gods",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Druidic Satchel",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Fae Offering",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Interaction": [
+   {
+    "name": "Aetherflux Reservoir",
+    "mv": 4.0,
+    "score": 3.41269081752644,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Savra, Queen of the Golgari",
+    "mv": 4.0,
+    "score": 3.2372581723870733,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "The Meathook Massacre",
+    "mv": 2.0,
+    "score": 3.166032582113243,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Skirk Ridge Exhumer",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gumdrop Poisoner // Tempt with Treats",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off life gain"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Murderous Rider // Swift End",
+    "mv": 3.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Sanguinary Priest",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Sorin the Mirthless",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Seize the Soul",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Makes creature tokens",
+     "Pays off deaths"
+    ],
+    "bar": "pass"
+   }
+  ],
+  "Protection": [
+   {
+    "name": "Campsite Cuisine",
+    "mv": 2.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   },
+   {
+    "name": "Gyome, Master Chef",
+    "mv": 4.0,
+    "score": 3,
+    "points": [
+     "Gains life",
+     "Makes creature tokens"
+    ],
+    "bar": "pass"
+   }
+  ]
+ },
+ "picked": [
+  "Aclazotz, Deepest Betrayal // Temple of the Dead",
+  "Aetherflux Reservoir",
+  "Bastion of Remembrance",
+  "Beledros Witherbloom",
+  "Blight Mound",
+  "Blisterpod",
+  "Boggart Mischief",
+  "Campsite Cuisine",
+  "Carrier Thrall",
+  "Chevill, Bane of Monsters",
+  "Criminal Enterprise",
+  "Defiling Daemogoth",
+  "Druidic Satchel",
+  "Eccentric Pestfinder // Turn Stones",
+  "Enduring Tenacity",
+  "Fae Offering",
+  "Fungal Plots",
+  "Gala Greeters",
+  "Gilded Goose",
+  "Gourmand's Talent",
+  "Gumdrop Poisoner // Tempt with Treats",
+  "Gyome, Master Chef",
+  "Hateful Eidolon",
+  "Idol of False Gods",
+  "Jerren, Corrupted Bishop // Ormendahl, the Corrupter",
+  "Kalitas, Traitor of Ghet",
+  "Kamber, the Plunderer",
+  "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+  "Lucky the Pizza Dog",
+  "Marauding Blight-Priest",
+  "Meatsqueak, Hoard Lord",
+  "Midnight Snack",
+  "Moldervine Reclamation",
+  "Moonstone Eulogist",
+  "Moseo, Vein's New Dean",
+  "Murderous Rider // Swift End",
+  "Obsessive Pursuit",
+  "Pest Rescuer",
+  "Pestbrood Sloth",
+  "Pestilent Cauldron // Restorative Burst",
+  "Professor Dellian Fel",
+  "Rakish Crew",
+  "Restless Bloodseeker // Bloodsoaked Reveler",
+  "Sanguinary Priest",
+  "Savra, Queen of the Golgari",
+  "Scavenger's Talent",
+  "Scheming Silvertongue // Sign in Blood",
+  "Seize the Soul",
+  "Shelob, Child of Ungoliant",
+  "Skirk Ridge Exhumer",
+  "Slimefoot, the Stowaway",
+  "Sorin the Mirthless",
+  "South Wind Avatar",
+  "Springjack Pasture",
+  "Stardew Valley",
+  "Termagant Swarm",
+  "The Meathook Massacre",
+  "The Underworld Cookbook",
+  "Tippy-Toe, Terrific Partner",
+  "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+  "Venerated Stormsinger",
+  "Vito, Thorn of the Dusk Rose"
+ ],
+ "flags": {
+  "loop_excluded": [
+   "Bloodthirsty Conqueror",
+   "Exquisite Blood"
+  ],
+  "review_accepted": []
+ }
+}

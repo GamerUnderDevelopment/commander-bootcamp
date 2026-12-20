@@ -1,0 +1,1418 @@
+{
+  "name": "Nashi, Keeper of Spare Cards",
+  "commander": [
+    "Nashi, Searcher in the Dark"
+  ],
+  "builtWith": {
+    "version": "0.2.0",
+    "content": "691006c0b68d",
+    "date": "December 19, 2026",
+    "note": "stamped after the build; built from the on-disk rules that became 0.2.0"
+  },
+  "bracket": 2,
+  "description": "Bracket 2 Dimir. Nashi stays a 2/2 and takes legendary and enchantment cards; spare cards are discarded into enchantment and legendary payoffs; deterrent pillowfort keeps attackers off.",
+  "structure": {
+    "Lands": 37,
+    "Nashi Connect": 9,
+    "Discard Outlets": 7,
+    "Discard Payoffs": 9,
+    "Pillowfort": 6,
+    "Card Advantage": 8,
+    "Mana Advantage": 8,
+    "Interaction": 10,
+    "Protection": 5
+  },
+  "winPlan": {
+    "pieces": [
+      "Faith of the Devoted",
+      "Feast of Sanity",
+      "Tinybones, Pocket Nuisance",
+      "Monument to Endurance",
+      "Psychic Frog",
+      "Key to the City"
+    ],
+    "primary": "Discard drain, turn 9 (untested): enchantment, legendary and artifact payoffs (Faith of the Devoted, Feast of Sanity, Tinybones, Pocket Nuisance, Monument to Endurance) turn spare cards discarded through repeatable outlets (Psychic Frog, Key to the City, the looters) into life loss for each opponent, while deterrents keep attackers off and Nashi refills the hand with legendary and enchantment cards. Arithmetic: with Faith and Tinybones out, each discard event takes about 3 from each opponent; three discards a turn plus Monument's 3 is about 12 a turn per opponent, so three turns of a full engine take 36, and 40 life needs a fourth engine turn (turn 10 from a turn-6 engine) unless Nashi, tokens, Feast or Syr Konrad add the last 4 or so; turn 9 leans on that extra damage (audit 2026-12-19). Turn 8 was the first estimate and was not supported by that count.",
+    "turn": 9,
+    "backup": "Token beats: Drake Haven, Dying to Serve, Mysterio's Mirage and The Raven Man turn discards into fliers and bodies that swing alongside an unblockable Nashi.",
+    "afterWipe": "The drain payoffs are enchantments (Faith of the Devoted, Feast of Sanity) and an artifact (Monument to Endurance); they survive creature wipes and keep draining off any discard outlet that survives (Key to the City, Currency Converter, channel lands).",
+    "alternates": [
+      "Nashi commander damage with unblockable granters (slow: 21 damage at 2 power)",
+      "Syr Konrad and Tinybones pinging every opponent off discards and graveyard traffic"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Faith of the Devoted",
+      "slot": "Discard Payoffs",
+      "note": "Win piece: each discard or cycle, pay {1} to drain each opponent for 2. Enchantment, survives creature wipes."
+    },
+    {
+      "name": "Feast of Sanity",
+      "slot": "Discard Payoffs",
+      "note": "Win piece: each discarded card deals 1 to any target and gains 1 life, no mana needed."
+    },
+    {
+      "name": "Tinybones, Pocket Nuisance",
+      "slot": "Discard Payoffs",
+      "note": "1 damage to each opponent whenever any player discards one or more cards (once per discard event, not per card)."
+    },
+    {
+      "name": "Monument to Endurance",
+      "slot": "Discard Payoffs",
+      "also": [
+        "Card Advantage",
+        "Mana Advantage"
+      ],
+      "note": "Each discard picks a mode not yet chosen that turn: draw, Treasure, or each opponent loses 3. Not a mana rock (it has no mana ability)."
+    },
+    {
+      "name": "Drake Haven",
+      "slot": "Discard Payoffs",
+      "note": "Pay {1} per discard or cycle for a 2/2 flying Drake: the backup plan's fliers."
+    },
+    {
+      "name": "Dying to Serve",
+      "slot": "Discard Payoffs",
+      "note": "One tapped 2/2 Zombie per turn in which you discard. Triggers once each turn."
+    },
+    {
+      "name": "Mysterio's Mirage",
+      "slot": "Discard Payoffs",
+      "note": "Your end step: a 3/3 Illusion if you discarded a card this turn."
+    },
+    {
+      "name": "The Raven Man",
+      "slot": "Discard Payoffs",
+      "note": "Each end step (any player's) in which a player discarded: a 1/1 flier that can't block. Legendary."
+    },
+    {
+      "name": "Syr Konrad, the Grim",
+      "slot": "Discard Payoffs",
+      "note": "Pings each opponent when another creature dies, when a creature card is discarded or milled (put into a graveyard from anywhere but the battlefield, so each creature card Nashi's hit mills counts), and when a creature card leaves your graveyard (Nashi only takes legendary creature cards). Legendary."
+    },
+    {
+      "name": "Key to the City",
+      "slot": "Nashi Connect",
+      "also": [
+        "Discard Outlets",
+        "Card Advantage"
+      ],
+      "note": "{T}, discard: Nashi can't be blocked. Each untap, pay {2} to draw. Outlet, connector and draw in one."
+    },
+    {
+      "name": "Thassa, God of the Sea",
+      "slot": "Nashi Connect",
+      "note": "{1}{U}: Nashi can't be blocked, every turn. Indestructible legendary enchantment; a creature only at devotion 5."
+    },
+    {
+      "name": "Kaito, Cunning Infiltrator",
+      "slot": "Nashi Connect",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "+1: Nashi can't be blocked, then loot. Gains loyalty when Nashi connects."
+    },
+    {
+      "name": "Security Bypass",
+      "slot": "Nashi Connect",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "Unblockable while Nashi attacks alone; she connives on each hit. Discard a land to the connive to keep her a 2/2 (a nonland discard adds a +1/+1 counter)."
+    },
+    {
+      "name": "The Destined Thief",
+      "slot": "Nashi Connect",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "{U}, {T}: Nashi can't be blocked. Loots whenever your creatures connect."
+    },
+    {
+      "name": "Writ of Passage",
+      "slot": "Nashi Connect",
+      "note": "Nashi can't be blocked while her power is 2 or less: the reason to keep her small. Forecast from hand in upkeep if needed."
+    },
+    {
+      "name": "Aqueous Form",
+      "slot": "Nashi Connect",
+      "note": "One mana, unconditional can't be blocked, scry 1 on attack."
+    },
+    {
+      "name": "Kitsa, Otterball Elite",
+      "slot": "Discard Outlets",
+      "note": "{T}: loot, no mana. Legendary."
+    },
+    {
+      "name": "Rona, Herald of Invasion // Rona, Tolarian Obliterator",
+      "slot": "Discard Outlets",
+      "note": "{T}: loot; untaps whenever you cast a legendary spell, so a legendary-heavy turn loots several times."
+    },
+    {
+      "name": "Vohar, Vodalian Desecrator",
+      "slot": "Discard Outlets",
+      "note": "{T}: loot; discarding an instant or sorcery drains each opponent for 1."
+    },
+    {
+      "name": "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+      "slot": "Discard Outlets",
+      "note": "{T}: loot; flips with five cards in the graveyard. The back face can recast a discarded madness or mayhem instant or sorcery."
+    },
+    {
+      "name": "Compulsion",
+      "slot": "Discard Outlets",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "{1}{U}, discard: draw. Sacrifice it to draw."
+    },
+    {
+      "name": "Currency Converter",
+      "slot": "Discard Outlets",
+      "note": "Loots for {2}; exiles discarded cards (a card leaving your graveyard, which fires Teval's Judgment and Fang) and turns them into Rogues or Treasures. Not a mana rock."
+    },
+    {
+      "name": "Psychic Frog",
+      "slot": "Discard Outlets",
+      "note": "Discard a card at instant speed for no mana: as many discards as you have cards, so payoffs fire on demand. Draws on combat damage."
+    },
+    {
+      "name": "Propaganda",
+      "slot": "Pillowfort",
+      "note": "Deterrent: {2} per creature attacking you."
+    },
+    {
+      "name": "Collective Restraint",
+      "slot": "Pillowfort",
+      "note": "Deterrent: {X} per attacker, X = basic land types among your lands. Island and Swamp make it {2}, the most this deck can reach (Watery Grave, Underground Sea and Sunken Hollow carry both types and Urborg makes every land a Swamp; a basic supplies only its own type)."
+    },
+    {
+      "name": "Lulu, Stern Guardian",
+      "slot": "Pillowfort",
+      "note": "Deterrent: whenever an opponent attacks you, stun one attacking creature. Legendary."
+    },
+    {
+      "name": "Sivitri, Dragon Master",
+      "slot": "Pillowfort",
+      "note": "Deterrent +1: attacking you or your planeswalkers costs 2 life per creature until your next turn. Tutor, narrow (Dragon cards only), not thematic: the deck runs no Dragons, so the -3 finds nothing and is never used. The -7 destroys all non-Dragon creatures, yours included: use it only when the drain enchantments can finish."
+    },
+    {
+      "name": "Fealty to the Realm",
+      "slot": "Pillowfort",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "Take an opponent's best attacker: it can't attack you, must attack others, and you become the monarch (a card each end step). If someone steals the monarchy they also get the creature."
+    },
+    {
+      "name": "Vow of Torment",
+      "slot": "Pillowfort",
+      "note": "Put it on an opponent's biggest attacker: that creature can't attack you (it gets +2/+2 and menace against the others)."
+    },
+    {
+      "name": "Oath of Jace",
+      "slot": "Card Advantage",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "Draw three, discard two: one extra card and two discard triggers. Legendary enchantment."
+    },
+    {
+      "name": "Tamiyo Meets the Story Circle",
+      "slot": "Card Advantage",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "II: discard any number, two Clues per card discarded. I: attackers get -2/-0 until your next turn."
+    },
+    {
+      "name": "Phyrexian Arena",
+      "slot": "Card Advantage",
+      "note": "A card each upkeep for 1 life."
+    },
+    {
+      "name": "Erebos, God of the Dead",
+      "slot": "Card Advantage",
+      "note": "{1}{B}, 2 life: draw. Indestructible legendary enchantment; opponents can't gain life."
+    },
+    {
+      "name": "Fang, Fearless l'Cie",
+      "slot": "Card Advantage",
+      "note": "Once a turn, draw when cards leave your graveyard: Nashi's take, Currency Converter exiles, mayhem casts, Ballad's take."
+    },
+    {
+      "name": "Seven of Nine, Unassimilated",
+      "slot": "Card Advantage",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "Draw each first main phase; loots until you control five differently named lands, then it is pure draw."
+    },
+    {
+      "name": "Ballad of the Black Flag",
+      "slot": "Card Advantage",
+      "also": [
+        "Mana Advantage"
+      ],
+      "note": "Three chapters each mill three and take a historic card (legendaries count); IV discounts historic spells by {2}."
+    },
+    {
+      "name": "Arguel's Blood Fast // Temple of Aclazotz",
+      "slot": "Card Advantage",
+      "note": "{1}{B}, 2 life: draw, repeatable. Legendary enchantment; flips to a land at 5 life or less."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana Advantage",
+      "note": "Mana rock, exempt under the profile: nets one extra mana from turn 1; its mana is colorless, so on turn 2 it adds Nashi plus a colorless-cost piece (Key to the City, Currency Converter, Page), not a colored looter or Aura."
+    },
+    {
+      "name": "Thieves' Tools",
+      "slot": "Mana Advantage",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "Treasure on entry; equipped Nashi can't be blocked while her power is 3 or less."
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana Advantage",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "Each first main phase choose any: Treasure (1 life), draw (2 life), 3/2 changeling (3 life)."
+    },
+    {
+      "name": "Prosperous Thief",
+      "slot": "Mana Advantage",
+      "note": "Nashi is a Ninja: every Nashi hit makes a Treasure. Ninjutsu {1}{U} is an alternate cost."
+    },
+    {
+      "name": "Jhoira's Familiar",
+      "slot": "Mana Advantage",
+      "note": "Historic spells (legendaries, artifacts, Sagas) cost {1} less; about half the spells qualify."
+    },
+    {
+      "name": "Page, Loose Leaf",
+      "slot": "Mana Advantage",
+      "note": "Legendary mana creature, {T}: add {C}. Grandeur never fires (singleton)."
+    },
+    {
+      "name": "Bone Miser",
+      "slot": "Mana Advantage",
+      "also": [
+        "Discard Payoffs",
+        "Card Advantage"
+      ],
+      "note": "Discard a land: {B}{B}; a creature: 2/2 Zombie; anything else: draw."
+    },
+    {
+      "name": "Teval's Judgment",
+      "slot": "Mana Advantage",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "When cards leave your graveyard, choose a mode not yet chosen this turn: draw, Treasure or 2/2. Nashi's take fires it."
+    },
+    {
+      "name": "Liliana of the Veil",
+      "slot": "Interaction",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "-2: target player sacrifices a creature. +1: each player discards, which feeds every discard payoff. Legendary."
+    },
+    {
+      "name": "Sinister Concoction",
+      "slot": "Interaction",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "{B}, 1 life, mill one, discard one, sacrifice: destroy target creature. One activation is a discard and a self-mill."
+    },
+    {
+      "name": "Oath of Liliana",
+      "slot": "Interaction",
+      "note": "Each opponent sacrifices a creature of their choice. Legendary enchantment, so Nashi can take it."
+    },
+    {
+      "name": "Sadistic Slash",
+      "slot": "Interaction",
+      "note": "-5/-5. Mayhem {1}{B}: discarded this turn, cast it from the graveyard; casting it from there is a card leaving your graveyard."
+    },
+    {
+      "name": "Murderous Compulsion",
+      "slot": "Interaction",
+      "note": "Destroy target tapped creature. Madness {1}{B}: discard it to an outlet and cast it."
+    },
+    {
+      "name": "Circular Logic",
+      "slot": "Interaction",
+      "note": "Counter unless they pay {1} per card in your graveyard. Madness {U}."
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction",
+      "note": "Instant creature kill for 2."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction",
+      "also": [
+        "Protection"
+      ],
+      "note": "Hard counter: also the answer to an enchantment wipe aimed at the drain engine."
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction",
+      "note": "Destroy a creature or an enchantment an opponent controls; you lose life equal to its mana value."
+    },
+    {
+      "name": "Into the Roil",
+      "slot": "Interaction",
+      "note": "Bounce any nonland permanent (artifacts included); kicked, draw a card."
+    },
+    {
+      "name": "Vanishing",
+      "slot": "Protection",
+      "note": "{U}{U}: Nashi phases out. Answers destroy, exile, -X/-X and sacrifice. Hold {U}{U} up on opponents' turns."
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Protection",
+      "note": "Each creature you control that attacks phases out at end of combat until your next untap: Nashi is safe from sorcery-speed wipes on opponents' turns. She can't block while phased out."
+    },
+    {
+      "name": "My Precious // Allure of Power",
+      "slot": "Protection",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "Equipped Nashi has hexproof and can't be blocked. Equip {2} plus 2 life. Legendary."
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Protection",
+      "note": "Flash: it and Nashi phase out until your next turn. Answers every wipe type once."
+    },
+    {
+      "name": "Lazotep Plating",
+      "slot": "Protection",
+      "note": "You and your permanents gain hexproof until end of turn: stops targeted removal on Nashi or the enchantments. Does not stop wipes."
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Interaction",
+        "Discard Outlets"
+      ],
+      "note": "Legendary. Channel discards it from hand: a discard trigger plus a bounce."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "Legendary. Channel discards it: mill three, return a creature or planeswalker card (a card leaving your graveyard)."
+    },
+    {
+      "name": "Geier Reach Sanitarium",
+      "slot": "Lands",
+      "also": [
+        "Discard Outlets"
+      ],
+      "note": "Legendary. {2},{T}: each player draws then discards. Symmetrical: opponents loot too; Tinybones pings off every player's discard."
+    },
+    {
+      "name": "Shizo, Death's Storehouse",
+      "slot": "Lands",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "Legendary. {B},{T}: Nashi (legendary) gains fear."
+    },
+    {
+      "name": "The Black Gate",
+      "slot": "Lands",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "Legendary. Pay 3 life or it enters tapped. {1}{B},{T}: target creature can't be blocked by the life leader's creatures."
+    },
+    {
+      "name": "Minas Morgul, Dark Fortress",
+      "slot": "Lands",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "Legendary, enters tapped (job: {3}{B},{T} gives Nashi a shadow counter, shadow for as long as it stays)."
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Lands",
+      "note": "Legendary. Every land is a Swamp: fixes black and Drowned Catacomb, Castle Locthwain, Gloomlake Verge."
+    },
+    {
+      "name": "Minamo, School at Water's Edge",
+      "slot": "Lands",
+      "note": "Legendary. {U},{T}: untap a legendary permanent (Kitsa, Rona, Vohar or Jace for a second loot)."
+    },
+    {
+      "name": "Barad-dûr",
+      "slot": "Lands",
+      "note": "Legendary. Untapped while you control a legendary creature."
+    },
+    {
+      "name": "Rivendell",
+      "slot": "Lands",
+      "note": "Legendary. Untapped while you control a legendary creature; scry 2 with one."
+    },
+    {
+      "name": "Oboro, Palace in the Clouds",
+      "slot": "Lands",
+      "note": "Legendary. {1}: return it to hand, then discard it to an outlet as a spare card or replay it."
+    },
+    {
+      "name": "Volrath's Stronghold",
+      "slot": "Lands",
+      "note": "Legendary. {1}{B},{T}: put a creature card from your graveyard on top of the library (a card leaving your graveyard)."
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunken Hollow",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Morphic Pool",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clearwater Pathway // Murkwater Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkwater Catacombs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Choked Estuary",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shipwreck Marsh",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gloomlake Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "also": [
+        "Nashi Connect"
+      ],
+      "note": "{4},{T}: Nashi can't be blocked."
+    },
+    {
+      "name": "Castle Locthwain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 5
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Cloak of Mists",
+      "slot": "Nashi Connect",
+      "note": "Enchanted Nashi can't be blocked, unconditionally."
+    },
+    {
+      "name": "Sword Coast Sailor",
+      "slot": "Nashi Connect",
+      "note": "Background (Nashi is not a 'choose a Background' commander, so it is cast as a plain enchantment): Nashi can't be blocked when she attacks a player no opponent has more life than. Attack the life leader."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Scuttletide",
+      "note": "Cut: Two more connectors for the signature"
+    },
+    {
+      "name": "Call the Bloodline",
+      "note": "Cut: Two more connectors for the signature"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 19, 2026",
+      "title": "Template changed",
+      "why": "Win turn set at 9 (untested) against the profile's 7-8 and the Bracket 2 floor of 8. Smallest change that could close the gap, offered to the player: cut Vow of Torment and Into the Roil for two more fliers off discards (Archfiend of Ifnir, Swarm, Being of Bees) so the token backup adds damage from turn 5; or accept turn 9 as the price of a pillowfort deck. 8x8 (proposal in place of player sign-off). Nashi has one commander value source whose feeders (legendary and enchantment cards) fill any pool, but the player directed two side themes that need their own cards: own-card discard (92 payoffs in Dimir, only 25% of them legendary or enchantment, so a separate group) and deterrent pillowfort. The legendary/enchantment density is not a package: it runs through every package as a synergy point, lands included (12 legendary lands). 37 lands, not 38: Nashi costs 2 and the curve tops at 5. Connect went from 7 to 9 and Outlets from 9 to 7 after deck_check put the signature enabler chance at 63%; outlets stay plentiful through cards filed in other packages. No saved player structure, so these are template numbers moved for the commander and the themes."
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Template changed",
+      "why": "8x8 (proposal in place of player sign-off). Nashi has one commander value source whose feeders (legendary and enchantment cards) fill any pool, but the player directed two side themes that need their own cards: own-card discard (92 payoffs in Dimir, only 25% of them legendary or enchantment, so a separate group) and deterrent pillowfort. The legendary/enchantment density is not a package: it runs through every package as a synergy point, lands included (12 legendary lands). 37 lands, not 38: Nashi costs 2 and the curve tops at 5. Connect went from 7 to 9 and Outlets from 9 to 7 after deck_check put the signature enabler chance at 63%; outlets stay plentiful through cards filed in other packages. No saved player structure, so these are template numbers moved for the commander and the themes."
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Two more connectors for the signature",
+      "why": "deck_check put the chance of holding a Nashi enabler at 63% against the 80% target. Discard sources are plentiful (about 21 counting cards filed elsewhere), so the two weakest outlets make room: Scuttletide (0/3 Crabs, no card or drain) and Call the Bloodline (once a turn). Cloak of Mists (3 points: enchantment, unconditional can't be blocked) and Sword Coast Sailor (4 points, top tier of Connect: legendary enchantment, can't be blocked when Nashi attacks the life leader or a player tied for it).",
+      "in": [
+        "Cloak of Mists",
+        "Sword Coast Sailor"
+      ],
+      "out": [
+        "Scuttletide",
+        "Call the Bloodline"
+      ]
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Lands: 12 legendary, Consistency duals, basics",
+      "why": "Lands scored against the synergy points: the 3-point legendary lands (Otawara, Takenuma, Geier Reach Sanitarium, Shizo, The Black Gate, Minas Morgul) and 2-point legendary lands that tap for colored mana untapped or nearly so (Urborg, Minamo, Barad-dur, Rivendell, Oboro, Volrath's Stronghold). Twelve legendary lands raise the share of the deck Nashi can take without a spell slot. The rest follow the Consistency profile: untapped duals, one fetch, Command Tower, Rogue's Passage as a land-slot connector, and basics for Collective Restraint's domain and Sunken Hollow.",
+      "in": [
+        "Otawara, Soaring City",
+        "Takenuma, Abandoned Mire",
+        "Geier Reach Sanitarium",
+        "Shizo, Death's Storehouse",
+        "The Black Gate",
+        "Minas Morgul, Dark Fortress",
+        "Urborg, Tomb of Yawgmoth",
+        "Minamo, School at Water's Edge",
+        "Barad-dûr",
+        "Rivendell",
+        "Oboro, Palace in the Clouds",
+        "Volrath's Stronghold",
+        "Underground Sea",
+        "Watery Grave",
+        "Polluted Delta",
+        "Drowned Catacomb",
+        "Underground River",
+        "Sunken Hollow",
+        "Darkslick Shores",
+        "Morphic Pool",
+        "Clearwater Pathway // Murkwater Pathway",
+        "Darkwater Catacombs",
+        "Choked Estuary",
+        "Shipwreck Marsh",
+        "Gloomlake Verge",
+        "Command Tower",
+        "Rogue's Passage",
+        "Castle Locthwain",
+        "Island",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Interaction and Protection",
+      "why": "Interaction from its tiers: Liliana of the Veil, Sinister Concoction and Oath of Liliana are 3-point cards (legendary or enchantment plus discard); Sadistic Slash, Murderous Compulsion and Circular Logic are discard-payoff removal (madness/mayhem: a spare card discarded becomes removal); Infernal Grasp, Counterspell, Feed the Swarm and Into the Roil are package-only cards taken over the remaining 3-pointers (Go-Shintai only kills toughness 1 with one Shrine; the Vows and Auras are weak answers) because they answer what the tiers did not: instant-speed creature kill, any spell, enchantments, any nonland permanent. Protection by wipe type: phasing covers destroy, exile, -X/-X and sacrifice (Vanishing, Teferi's Veil, U.S.S. Defiant); My Precious gives hexproof and can't-be-blocked; Lazotep Plating stops targeted removal on the enchantment engine.",
+      "in": [
+        "Liliana of the Veil",
+        "Sinister Concoction",
+        "Oath of Liliana",
+        "Sadistic Slash",
+        "Murderous Compulsion",
+        "Circular Logic",
+        "Infernal Grasp",
+        "Counterspell",
+        "Feed the Swarm",
+        "Into the Roil",
+        "Vanishing",
+        "Teferi's Veil",
+        "My Precious // Allure of Power",
+        "U.S.S. Defiant, Mirror Migrant",
+        "Lazotep Plating"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Pillowfort, Card Advantage, Mana Advantage",
+      "why": "Pillowfort: deterrents only (25 in Dimir); Vow of Torment from the top tier, then the strongest 2-point deterrents; Fealty to the Realm over War Tax for the monarch draw. Card Advantage: top-tier Oath of Jace, then 3-point legendary/enchantment repeatable draw (Tamiyo saga, Erebos, Fang, Seven of Nine, Ballad, Arguel's Blood Fast) and Phyrexian Arena (2 points, the best repeatable draw). Mana Advantage: Teval's Judgment from the top tier; the rest are the few non-rock extra-mana sources that fit: Thieves' Tools, Black Market Connections, Prosperous Thief (Treasure on every Nashi hit, she is a Ninja), Jhoira's Familiar (historic discount), Page (legendary mana creature), Bone Miser, plus Sol Ring.",
+      "in": [
+        "Propaganda",
+        "Collective Restraint",
+        "Lulu, Stern Guardian",
+        "Sivitri, Dragon Master",
+        "Fealty to the Realm",
+        "Vow of Torment",
+        "Oath of Jace",
+        "Tamiyo Meets the Story Circle",
+        "Phyrexian Arena",
+        "Erebos, God of the Dead",
+        "Fang, Fearless l'Cie",
+        "Seven of Nine, Unassimilated",
+        "Ballad of the Black Flag",
+        "Arguel's Blood Fast // Temple of Aclazotz",
+        "Sol Ring",
+        "Thieves' Tools",
+        "Black Market Connections",
+        "Prosperous Thief",
+        "Jhoira's Familiar",
+        "Page, Loose Leaf",
+        "Bone Miser",
+        "Teval's Judgment"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Nashi Connect and Discard Outlets",
+      "why": "Connect from its tiers: Thassa, Kaito, Cunning Infiltrator, Security Bypass, The Destined Thief are 4-point cards; Key to the City, Writ of Passage, Aqueous Form are 3-point cards chosen over the remaining 4-pointers (Sword Coast Sailor is conditional on the life leader; Evie Frye needs a creature discarded; Leonardo and Wesley are one-shot or narrow). Outlets from the 3-point tier (repeatable legendary looters and enchantment outlets) plus Currency Converter and Psychic Frog (2 points) for repeatable, cheap, instant-speed discards that beat the remaining 3-pointers at the job.",
+      "in": [
+        "Key to the City",
+        "Thassa, God of the Sea",
+        "Kaito, Cunning Infiltrator",
+        "Security Bypass",
+        "The Destined Thief",
+        "Writ of Passage",
+        "Aqueous Form",
+        "Kitsa, Otterball Elite",
+        "Rona, Herald of Invasion // Rona, Tolarian Obliterator",
+        "Vohar, Vodalian Desecrator",
+        "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+        "Compulsion",
+        "Scuttletide",
+        "Call the Bloodline",
+        "Currency Converter",
+        "Psychic Frog"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Win pieces and discard payoffs",
+      "why": "Drill 6 order: win pieces first. Filled from the Discard Payoffs tiers (top tiers: Syr Konrad 4 points; Faith, Feast, Tinybones, Drake Haven, Dying to Serve, Mysterio's Mirage, The Raven Man 3 points). Monument to Endurance is a 2-point pick taken for its three modes per turn (draw, Treasure, 3 life loss), much stronger than the remaining 3-point cards.",
+      "in": [
+        "Faith of the Devoted",
+        "Feast of Sanity",
+        "Tinybones, Pocket Nuisance",
+        "Monument to Endurance",
+        "Drake Haven",
+        "Dying to Serve",
+        "Mysterio's Mirage",
+        "The Raven Man",
+        "Syr Konrad, the Grim"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Template changed",
+      "why": "8x8 (proposal in place of player sign-off). Nashi has one commander value source whose feeders (legendary and enchantment cards) fill any pool, but the player directed two side themes that need their own cards: own-card discard (92 payoffs in Dimir, only 25% of them legendary or enchantment, so a separate group) and deterrent pillowfort. The legendary/enchantment density is not a package: it runs through every package as a synergy point, lands included. 37 lands, not 38: Nashi costs 2, the curve is low, and channel lands and Treasures add mana. No saved player structure, so these are template numbers moved for the commander and the themes."
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Legendary: Nashi can take it from a mill (lands included)",
+    "Enchantment: Nashi can take it from a mill",
+    "Gives Nashi evasion: only Nashi has to connect",
+    "Leaves-graveyard payoffs: Nashi moves the cards she takes out of the graveyard",
+    "Discards own cards: outlets, discard payoffs, madness and mayhem"
+  ],
+  "valueSources": [
+    {
+      "source": "Nashi's hit: mill that many, take legendary and/or enchantment cards",
+      "needs": "Legendary and enchantment cards (lands included) dense enough that a 2-card mill finds one, plus ways to make a 2-power Nashi connect",
+      "query": "id<=UB f:commander -is:gamechanger (t:legendary or t:enchantment)",
+      "shared": 100
+    },
+    {
+      "source": "Nashi's hit, second half: the cards she takes leave the graveyard (milled first, then put into hand)",
+      "needs": "Payoffs that trigger when cards leave your graveyard (Teval's Judgment shape)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:leaves-graveyard-trigger or o:\"leave your graveyard\" or o:\"leaves your graveyard\")",
+      "shared": 50
+    },
+    {
+      "source": "Player direction (not a commander ability): discard own spare cards",
+      "needs": "Repeatable discard outlets and payoffs for discarding (whenever you discard, madness, mayhem)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:self-discard-matters or (otag:discard-matters o:\"you discard\") or o:\"whenever you cycle or discard\" or o:\"whenever you discard\")",
+      "shared": 25
+    },
+    {
+      "source": "Player direction (not a commander ability): some pillowfort",
+      "needs": "Deterrents only: tax, cap, stop or stun attackers",
+      "query": "id<=UB f:commander -is:gamechanger (otag:pillowfort or otag:tax-attack or o:\"can't attack you\" or o:\"no more than one creature can attack\" or o:\"no more than two creatures can attack\" or (o:\"attacking you\" o:\"stun counter\")) -(o:\"attacks you\" o:\"loses\" -o:\"unless\")",
+      "shared": 56
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Legendary",
+      "pattern": "Legendary",
+      "field": "t",
+      "help": "Nashi can put it into hand from a mill",
+      "query": "t:legendary"
+    },
+    {
+      "label": "Enchantment",
+      "pattern": "Enchantment",
+      "field": "t",
+      "help": "Nashi can put it into hand from a mill",
+      "query": "t:enchantment"
+    },
+    {
+      "label": "Gives evasion",
+      "pattern": "can't be blocked|gains? (flying|shadow|menace)|has (flying|shadow)",
+      "field": "o",
+      "help": "Helps a 2/2 Nashi connect",
+      "query": "(otag:gives-evasion or otag:gives-unblockable or o:\"target creature can't be blocked\" or o:\"equipped creature can't be blocked\" or o:\"enchanted creature can't be blocked\" or o:\"creatures you control can't be blocked\")"
+    },
+    {
+      "label": "Leaves graveyard",
+      "pattern": "leaves? your graveyard",
+      "field": "o",
+      "help": "Fires when Nashi takes a card out of the mill",
+      "query": "(otag:leaves-graveyard-trigger or o:\"leave your graveyard\" or o:\"leaves your graveyard\")"
+    },
+    {
+      "label": "Discard",
+      "pattern": "discard|madness|mayhem|cycling|channel",
+      "field": "o",
+      "help": "Discards own cards or pays off a discard",
+      "query": "(otag:discard-outlet or otag:self-discard-matters or o:\"whenever you discard\" or o:\"whenever you cycle or discard\" or o:\"madness\" or o:\"mayhem\" or o:\"channel\")"
+    }
+  ],
+  "engine": {
+    "name": "Legendary-density hit engine with a discard side engine (no Field Manual page fits)",
+    "roles": [
+      {
+        "role": "Connectors: give Nashi evasion so a 2-power hit lands",
+        "cards": [
+          "Key to the City",
+          "Thassa, God of the Sea",
+          "Kaito, Cunning Infiltrator",
+          "Security Bypass",
+          "The Destined Thief",
+          "Writ of Passage",
+          "Aqueous Form",
+          "Cloak of Mists",
+          "Sword Coast Sailor",
+          "Thieves' Tools",
+          "My Precious",
+          "Rogue's Passage",
+          "Minas Morgul, Dark Fortress"
+        ]
+      },
+      {
+        "role": "Density: legendary and enchantment cards, lands included, so a 2-card mill finds a take",
+        "cards": [
+          "Otawara, Soaring City",
+          "Takenuma, Abandoned Mire",
+          "Urborg, Tomb of Yawgmoth",
+          "Oath of Jace",
+          "Erebos, God of the Dead",
+          "Teval's Judgment",
+          "Phyrexian Arena",
+          "Propaganda"
+        ]
+      },
+      {
+        "role": "Discard outlets: repeatable ways to discard spare cards",
+        "cards": [
+          "Kitsa, Otterball Elite",
+          "Rona, Herald of Invasion",
+          "Vohar, Vodalian Desecrator",
+          "Jace, Vryn's Prodigy",
+          "Compulsion",
+          "Currency Converter",
+          "Psychic Frog"
+        ]
+      },
+      {
+        "role": "Discard payoffs: drain, tokens or cards when you discard",
+        "cards": [
+          "Faith of the Devoted",
+          "Feast of Sanity",
+          "Tinybones, Pocket Nuisance",
+          "Monument to Endurance",
+          "Drake Haven",
+          "Dying to Serve",
+          "Mysterio's Mirage",
+          "The Raven Man",
+          "Syr Konrad, the Grim",
+          "Bone Miser"
+        ]
+      },
+      {
+        "role": "Deterrents: pillowfort that taxes, caps, stops or stuns attackers",
+        "cards": [
+          "Propaganda",
+          "Collective Restraint",
+          "Lulu, Stern Guardian",
+          "Sivitri, Dragon Master",
+          "Fealty to the Realm",
+          "Vow of Torment"
+        ]
+      },
+      {
+        "role": "Leaves-graveyard payoffs: fire when Nashi takes a card",
+        "cards": [
+          "Teval's Judgment",
+          "Fang, Fearless l'Cie",
+          "Syr Konrad, the Grim"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Nashi Connect: gives a creature evasion or can't-be-blocked (flagbearer Key to the City: otag:gives-unblockable, child of gives-evasion), permanents and lands only",
+      "query": "id<=UB f:commander -is:gamechanger (otag:gives-unblockable or otag:gives-evasion or o:\"can't be blocked\" or o:\"shadow counter\" or o:\"gains fear\") (t:equipment or t:aura or t:enchantment or t:legendary or t:artifact or t:land) -(t:instant -t:artifact) -t:sorcery",
+      "slot": "Nashi Connect"
+    },
+    {
+      "label": "Discard Outlets: repeatable or one-shot ways to discard your own cards (flagbearer Kitsa: otag:discard-outlet, repeatable-rummage, repeatable-loot), no instants or sorceries",
+      "query": "id<=UB f:commander -is:gamechanger -t:instant -t:sorcery (otag:discard-outlet or otag:repeatable-rummage or otag:repeatable-loot or keyword:connive or o:\"draw a card, then discard a card\" or o:\"discard a card:\" or o:\", discard a card\" or o:\"discard any number\" or o:\"each player discards\" or o:\"then discard\" or o:\"discard this card\")",
+      "slot": "Discard Outlets"
+    },
+    {
+      "label": "Discard Payoffs: pay off your own discards (flagbearer Drake Haven: otag:self-discard-matters; Faith of the Devoted is in discard-matters only)",
+      "query": "id<=UB f:commander -is:gamechanger -t:land (otag:self-discard-matters or (otag:discard-matters o:\"you discard\") or o:\"whenever you cycle or discard\" or o:\"cycle or discard another\" or o:\"whenever you discard\" or o:\"discarded a card this turn\" or (o:\"a player discarded\" o:\"end step\") or o:\"a player discards\" or o:\"creature card is put into a graveyard from anywhere\")",
+      "slot": "Discard Payoffs"
+    },
+    {
+      "label": "Pillowfort: deterrents only (flagbearer Propaganda: otag:tax-attack, child of pillowfort); punishers excluded by text",
+      "query": "id<=UB f:commander -is:gamechanger (otag:pillowfort or otag:tax-attack or o:\"can't attack you\" or o:\"no more than one creature can attack\" or o:\"no more than two creatures can attack\" or (o:\"attacking you\" o:\"stun counter\")) -(o:\"attacks you\" o:\"loses\" -o:\"unless\")",
+      "slot": "Pillowfort"
+    },
+    {
+      "label": "Card Advantage: extra cards (flagbearer Phyrexian Arena: otag:draw, draw-engine), plus monarch, Clues and mill-and-take",
+      "query": "id<=UB f:commander -is:gamechanger (-t:land or t:enchantment) (otag:draw or otag:card-advantage or otag:draw-engine or o:\"you become the monarch\" or o:investigate or o:\"pay 2 life: draw a card\" or (otag:self-mill o:\"into your hand\"))",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Mana Advantage: mana beyond a land a turn, no rocks except the exempt Sol Ring (flagbearer Teval's Judgment: otag:repeatable-treasures, ramp)",
+      "query": "id<=UB f:commander ((-is:gamechanger -t:land (otag:ramp or otag:adds-multiple-mana or otag:land-ramp or otag:repeatable-treasures or otag:cost-reducer or otag:refund or o:\"create a treasure\" or o:\"add {B}{B}\") -(t:artifact -t:creature o:\"{T}: add\")) or !\"Sol Ring\")",
+      "slot": "Mana Advantage"
+    },
+    {
+      "label": "Interaction: removal of every permanent type, edicts, counters and bounce (flagbearer Infernal Grasp: otag:removal-creature; Feed the Swarm: removal-enchantment)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:removal-creature or otag:removal-nonland or otag:removal-enchantment or otag:removal-artifact or otag:counterspell or otag:removal-planeswalker or o:\"sacrifices a creature\" or o:\"to its owner's hand\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection: phasing, hexproof, indestructible for your own permanents, and counters (flagbearer Teferi's Veil: otag:phasing)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:phasing or otag:gives-hexproof or otag:gives-indestructible or o:\"phase out\" or o:\"phases out\" or otag:counterspell) (o:\"you control\" or o:\"equipped creature\" or o:\"enchanted creature\" or o:\"target creature\" or o:\"counter target spell\")",
+      "slot": "Protection"
+    },
+    {
+      "label": "Lands, scored against the synergy points (legendary lands Nashi can take, channel lands that discard themselves, connector lands)",
+      "query": "id<=UB f:commander -is:gamechanger t:land",
+      "slot": "Lands"
+    },
+    {
+      "label": "Commander keyword: menace (menace granters and payoffs; none needed, Nashi has it)",
+      "query": "id<=UB f:commander -is:gamechanger (keyword:menace or o:\"gains menace\" or o:\"have menace\" or o:\"has menace\")"
+    },
+    {
+      "label": "Commander keyword: mill (self-mill legendary or enchantment cards)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:self-mill or o:\"you mill\") (t:legendary or t:enchantment)"
+    },
+    {
+      "label": "Leaves-graveyard payoffs (flagbearer Teval's Judgment: otag:leaves-graveyard-trigger), 18 in Dimir 2026-12-19",
+      "query": "id<=UB f:commander -is:gamechanger (otag:leaves-graveyard-trigger or o:\"leave your graveyard\" or o:\"leaves your graveyard\")"
+    }
+  ],
+  "template": "8x8",
+  "signature": {
+    "ability": "Nashi's hit: combat damage to a player mills that many cards and she takes the legendary and enchantment cards among them (or grows if she takes none)",
+    "firedBy": "Nashi dealing combat damage to a player; the enablers give her evasion (can't be blocked, fear, shadow, or a block restriction) so a blocker can't stop the hit",
+    "enablers": [
+      "Key to the City",
+      "Thassa, God of the Sea",
+      "Kaito, Cunning Infiltrator",
+      "The Destined Thief",
+      "Writ of Passage",
+      "Aqueous Form",
+      "Cloak of Mists",
+      "Sword Coast Sailor",
+      "Security Bypass",
+      "Thieves' Tools",
+      "My Precious",
+      "Rogue's Passage",
+      "Minas Morgul, Dark Fortress",
+      "Shizo, Death's Storehouse",
+      "The Black Gate"
+    ],
+    "conditional": [],
+    "byTurn": 3,
+    "repeatable": "Thassa, God of the Sea ({1}{U} each turn), Key to the City (each turn, for a discard), Kaito, Cunning Infiltrator (+1 each turn), The Destined Thief ({U} each turn); Aqueous Form, Cloak of Mists, Writ of Passage, Thieves' Tools and My Precious stay attached; Sword Coast Sailor is a permanent"
+  },
+  "packageWhy": {
+    "Nashi Connect": "9 here plus Thieves' Tools, My Precious, Rogue's Passage, Shizo, The Black Gate and Minas Morgul filed elsewhere: 15 evasion enablers, 82% to hold one by turn 3 (10 cards). Only 9 of them can make a turn-3 hit with Nashi cast on turn 2 and three lands (Key to the City, Kaito, Writ of Passage, Aqueous Form, Cloak of Mists, Sword Coast Sailor, Security Bypass, Shizo, The Black Gate): about 63%. Thassa ({2}{U} plus {1}{U}), The Destined Thief (summoning sick for its {T}), Thieves' Tools (cast plus equip {2}), My Precious, Rogue's Passage and Minas Morgul fire from turn 4-5 (audit 2026-12-19). Before that Nashi's own menace carries hits against small boards.",
+    "Discard Outlets": "7 here plus 12 cards filed elsewhere that also discard (Key, Kaito, Security Bypass, Destined Thief, Oath of Jace, Tamiyo, Seven of Nine, Liliana, Sinister Concoction and the three channel or loot lands): about 19 sources, so one is in the opening hand or first draws in about 85% of games. Outlets are the half that works alone (they loot even with no payoff), so with the cross-filed cards they stay the larger share.",
+    "Discard Payoffs": "9 here plus Bone Miser: 10 payoffs, one by turn 5 (12 cards seen) in about 75% of games and two by turn 8 (15 cards) in about 47%, which the turn-9 drain needs (audit 2026-12-19: was 'about 60%' and 'turn-8'). Payoffs are the dependent half (dead without an outlet), so the package is kept smaller than the outlets, and most payoffs also make bodies or cards on their own.",
+    "Pillowfort": "6 deterrents: one by turn 7 in about 60% of games. The player asked for 'some' pillowfort; Dimir has about 25 deterrents and only about 8 strong ones, so 6 is near the useful ceiling. Punishers are left out by rule.",
+    "Card Advantage": "8 here plus Key to the City, Compulsion, Monument, Fealty, Black Market Connections, Bone Miser and Teval's Judgment: 15 sources of extra cards, one by turn 4 (10 cards) in about 82% of games; 13 of them are repeatable (not Oath of Jace or Tamiyo), and one of those by turn 4 is about 77%. Discarding costs cards, so the deck needs the refill; Nashi's takes add more.",
+    "Mana Advantage": "7 non-rock sources plus the exempt Sol Ring, with Ballad's chapter IV and Monument's Treasure on top: one of the 8 by turn 4 in about 59% of games and by turn 7 in about 72%. The curve tops out at 5 and the payoffs need {1} per trigger (Faith, Drake Haven), so extra mana matters from turn 5; sized from that, not from the profile.",
+    "Interaction": "10 here plus Otawara's channel: one of the 11 by turn 4 in about 71% of games and by turn 7 in about 83%. Three of them (madness and mayhem) are also discard payoffs. Pillowfort covers attackers, so Interaction is aimed at engines and bombs.",
+    "Protection": "5 here plus Counterspell: one by turn 7 in about 60% of games. Kept small because the win runs on enchantments that survive creature wipes and Nashi costs only 2 to recast; Vanishing, Teferi's Veil and U.S.S. Defiant phase, which answers every wipe type."
+  },
+  "considered": [
+    {
+      "name": "Cultist of the Absolute",
+      "slot": "Nashi Connect",
+      "why": "4 points, but +3/+3 makes Nashi mill 5 and breaks Writ of Passage and Thieves' Tools, against the player's 'keep Nashi small'; its upkeep sacrifice also eats our own creatures."
+    },
+    {
+      "name": "Criminal Past",
+      "slot": "Nashi Connect",
+      "why": "4 points, but only menace (Nashi has it) and power from creature cards in the graveyard: grows her, no new evasion."
+    },
+    {
+      "name": "Eye of Nidhogg",
+      "slot": "Nashi Connect",
+      "why": "4 points; makes Nashi a 4/2 flier and goads her: bigger than the player wants and forced to attack."
+    },
+    {
+      "name": "Evie Frye",
+      "slot": "Nashi Connect",
+      "why": "4 points; makes a creature unblockable only when the looted discard is a creature card. Conditional; the looter role is covered."
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "slot": "Nashi Connect",
+      "why": "4 points; loot costs {2}{U} and the evasion is Thopter-only. Weaker than Kitsa or Rona at the job."
+    },
+    {
+      "name": "Wesley Crusher, Starfleet Cadet",
+      "slot": "Nashi Connect",
+      "why": "4 points; one-shot unblockable on entry for 4 mana."
+    },
+    {
+      "name": "Call of the Ring",
+      "slot": "Nashi Connect",
+      "why": "4 points; its evasion comes through the Ring's tempt levels and each draw costs 2 life; the unconditional Auras do the connecting job more simply."
+    },
+    {
+      "name": "Alien Symbiosis",
+      "slot": "Nashi Connect",
+      "why": "4 points; +1/+1 and menace, which Nashi already has: no new evasion and she grows."
+    },
+    {
+      "name": "Demonic Embrace",
+      "slot": "Nashi Connect",
+      "why": "4 points; +3/+1 flying grows Nashi to 5 power, against 'keep her small'."
+    },
+    {
+      "name": "Rousing Read",
+      "slot": "Nashi Connect",
+      "why": "4 points; flying plus +1/+1 (Nashi grows to 3, Writ stops working); the draw-two is good but Cloak of Mists does the connecting job better."
+    },
+    {
+      "name": "Ghostly Wings",
+      "slot": "Nashi Connect",
+      "why": "4 points; flying only, grows Nashi; its discard returns Nashi to hand (a protection trick) but the evasion is weaker than can't-be-blocked."
+    },
+    {
+      "name": "Jill, Shiva's Dominant",
+      "slot": "Nashi Connect",
+      "why": "4 points; the unblockable chapters need a {3}{U}{U} flip first. Too slow."
+    },
+    {
+      "name": "Sleeper's Robe",
+      "slot": "Nashi Connect",
+      "why": "Fear plus a draw on damage; black and artifact blockers stop it, while Cloak of Mists is unconditional for the same cost."
+    },
+    {
+      "name": "Silent Arbiter",
+      "slot": "Pillowfort",
+      "why": "Package-only deterrent with real Nashi synergy (one blocker cannot block menace), but it also limits our own attacks to one creature, which cuts the token backup plan."
+    },
+    {
+      "name": "Crawlspace",
+      "slot": "Pillowfort",
+      "why": "Caps attackers at two: does nothing against the one or two big threats a Bracket 2 table usually swings with."
+    },
+    {
+      "name": "War Tax",
+      "slot": "Pillowfort",
+      "why": "Deterrent, but costs {X}{U} on every opponent's turn; Propaganda and Collective Restraint tax for free."
+    },
+    {
+      "name": "Vow of Malice",
+      "slot": "Pillowfort",
+      "why": "Same lock as Vow of Torment on one creature; one Vow is enough."
+    },
+    {
+      "name": "Vow of Flight",
+      "slot": "Pillowfort",
+      "why": "Same lock as Vow of Torment; giving an opposing creature flying makes it harder for our tokens to block."
+    },
+    {
+      "name": "Koskun Falls",
+      "slot": "Pillowfort",
+      "why": "Propaganda tax, but its upkeep cost taps a creature, often Nashi, so she can't attack."
+    },
+    {
+      "name": "Ensnaring Bridge",
+      "slot": "Pillowfort",
+      "why": "Strong with an empty hand, but it stops our own Nashi (power 2) whenever the hand has fewer than two cards, and discarding empties the hand."
+    },
+    {
+      "name": "Web of Inertia",
+      "slot": "Pillowfort",
+      "why": "The opponent may exile a graveyard card to ignore it: optional, they decline it whenever it hurts them."
+    },
+    {
+      "name": "Strength of Lunacy",
+      "slot": "Discard Payoffs",
+      "why": "4 points (top tier), but it is a madness Aura that grows Nashi to 4 power and gives only protection from white; it breaks Writ of Passage."
+    },
+    {
+      "name": "Swarm, Being of Bees",
+      "slot": "Discard Payoffs",
+      "why": "3 points; a 2/2 flash flier recast for {B} by mayhem. Fine but makes no drain or card; the nine picks do more per discard."
+    },
+    {
+      "name": "Moonstone, Harsh Mistress",
+      "slot": "Discard Payoffs",
+      "why": "3 points; replays discarded cards, but a discard turned back into a card costs mana each time; Monument and Bone Miser give more."
+    },
+    {
+      "name": "Archfiend of Ifnir",
+      "slot": "Discard Payoffs",
+      "why": "Strong board control off discards, but 5 mana, nonlegendary, and the deck's 5-drop slots went to Syr Konrad and Bone Miser."
+    },
+    {
+      "name": "Midnight Oil",
+      "slot": "Discard Payoffs",
+      "why": "3 points; extra draws, but loses 1 life per discard: works against a deck that discards every turn."
+    },
+    {
+      "name": "Mystic Redaction",
+      "slot": "Discard Payoffs",
+      "why": "3 points; mills opponents on discard, which does not advance the drain plan."
+    },
+    {
+      "name": "Green Goblin, Back for More",
+      "slot": "Discard Payoffs",
+      "why": "3 points; 5 mana, its discard is optional and symmetrical value; Tinybones does more for 3."
+    },
+    {
+      "name": "Oskar, Rubbish Reclaimer",
+      "slot": "Discard Payoffs",
+      "why": "3 points; casting discarded cards needs mana each time; good but slow: {3}{U}{B}, less {1} per different mana value in your graveyard."
+    },
+    {
+      "name": "Scuttletide",
+      "slot": "Discard Outlets",
+      "why": "Cut for Cloak of Mists to raise the signature chance; 0/3 Crabs make no card or drain."
+    },
+    {
+      "name": "Call the Bloodline",
+      "slot": "Discard Outlets",
+      "why": "Cut for Sword Coast Sailor; once a turn and a 1/1 body only."
+    },
+    {
+      "name": "Malcolm, Alluring Scoundrel",
+      "slot": "Discard Outlets",
+      "why": "3 points; loots only on its own combat damage; Psychic Frog discards at will."
+    },
+    {
+      "name": "Jacob Hauken, Inspector",
+      "slot": "Discard Outlets",
+      "why": "4 points; exiles instead of discarding (no payoff fires) and the flip costs {4}{U}{U}."
+    },
+    {
+      "name": "Sanctum of Calm Waters",
+      "slot": "Discard Outlets",
+      "why": "4 points; with one Shrine it is a 4-mana loot each turn. Kitsa does it for 2."
+    },
+    {
+      "name": "Tortured Existence",
+      "slot": "Discard Outlets",
+      "why": "3 points; discards creature cards only."
+    },
+    {
+      "name": "Gran-Gran",
+      "slot": "Discard Outlets",
+      "why": "3 points; loots when tapped, which needs attacking or a tap outlet; Kitsa loots on demand."
+    },
+    {
+      "name": "The Ancient One",
+      "slot": "Discard Outlets",
+      "why": "3 points; loot costs {2}{U}{B} and the body can't attack until descend 8."
+    },
+    {
+      "name": "Thrór's Map",
+      "slot": "Discard Outlets",
+      "why": "3 points; {2} loot plus a basic land; fine but colorless rummage at 2 per use is slower than the creature looters."
+    },
+    {
+      "name": "Proft's Eidetic Memory",
+      "slot": "Card Advantage",
+      "why": "3 points; one card, then +1/+1 counters that grow Nashi against the player's 'keep her small'."
+    },
+    {
+      "name": "Kaito Shizuki",
+      "slot": "Card Advantage",
+      "why": "Strong (draw that keeps the card when you attacked), but its -7 emblem searches the library for creatures, a generic tutor the profile avoids."
+    },
+    {
+      "name": "Midnight Oil",
+      "slot": "Card Advantage",
+      "why": "Extra draw each turn, but it costs life on every discard in a discard deck."
+    },
+    {
+      "name": "Sword of the Animist",
+      "slot": "Mana Advantage",
+      "why": "Land per attack is real ramp, but +1/+1 makes Nashi 3 power and turns off Writ of Passage; on another attacker it rarely connects."
+    },
+    {
+      "name": "Goldvein Pick",
+      "slot": "Mana Advantage",
+      "why": "Treasure per hit, but +1/+1 grows Nashi; Prosperous Thief makes the same Treasure without equipping."
+    },
+    {
+      "name": "The Sibsig Ceremony",
+      "slot": "Mana Advantage",
+      "why": "3 points; cuts creature costs by 2 but destroys every creature we cast, Nashi included when recast."
+    },
+    {
+      "name": "Korlash, Heir to Blackblade",
+      "slot": "Mana Advantage",
+      "why": "3 points; grandeur needs a second copy (singleton), so it never ramps."
+    },
+    {
+      "name": "Tezzeret, Betrayer of Flesh",
+      "slot": "Mana Advantage",
+      "why": "3 points; the discount is for artifact abilities only, which the deck has few of."
+    },
+    {
+      "name": "Dark Ritual",
+      "slot": "Mana Advantage",
+      "why": "One-shot +2 mana; a repeatable source is worth more for a deck paying {1} per payoff trigger."
+    },
+    {
+      "name": "Hydro-Man, Fluid Felon",
+      "slot": "Mana Advantage",
+      "why": "He is a land that taps for {U} only from your end step until your next turn, so his mana arrives at instant speed only."
+    },
+    {
+      "name": "Go-Shintai of Hidden Cruelty",
+      "slot": "Interaction",
+      "why": "3 points; with one Shrine it destroys only toughness 1 or less."
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Interaction",
+      "why": "3 points; a -X/-X wipe that also kills Nashi and our token board."
+    },
+    {
+      "name": "Rankle, Master of Pranks",
+      "slot": "Interaction",
+      "why": "3 points; strong, but its edict and discard modes are 'each player', and a second 4-drop flier competes with the payoffs."
+    },
+    {
+      "name": "Witch-king of Angmar",
+      "slot": "Interaction",
+      "why": "3 points; punishes attackers after the damage lands; 5 mana."
+    },
+    {
+      "name": "Big Game Hunter",
+      "slot": "Interaction",
+      "why": "Madness {B} removal, but only for power 4 or greater."
+    },
+    {
+      "name": "Sandman's Quicksand",
+      "slot": "Interaction",
+      "why": "One-sided -2/-2 only by mayhem; hand-cast it kills our own small creatures and Nashi."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection",
+      "why": "Package-only hexproof; My Precious gives hexproof plus can't-be-blocked and is legendary."
+    },
+    {
+      "name": "Cloak of Invisibility",
+      "slot": "Protection",
+      "why": "3 points; phasing every other untap means Nashi spends every second turn phased out and can't attack."
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Protection",
+      "why": "One-shot phasing that adds a +1/+1 counter, growing Nashi."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "**Turn 1-2:** Sol Ring, Sinister Concoction, Currency Converter or a looter (Kitsa, Vohar, Rona, Jace). Cast Nashi on turn 2 when you hold an enabler for turn 3; otherwise a looter first.",
+        "**Turn 3:** put a connector on Nashi (Aqueous Form, Cloak of Mists, Writ of Passage) or use Key to the City or Kaito, and attack. Thassa ({2}{U} plus {1}{U}) and The Destined Thief (summoning sick for its {T}) can't make the hit on the turn they are cast. With Sword Coast Sailor or The Black Gate, attack the player with the most life.",
+        "**Take a card on every hit.** Nashi mills 2; about 57 of the 99 cards (45 spells and 12 lands) are legendary or enchantment, so a 2-card mill holds one about 82% of the time. Taking any card keeps her a 2/2; she grows only when you take nothing.",
+        "**Keep Nashi small.** Writ of Passage works only at power 2 or less, Thieves' Tools at 3 or less. When Security Bypass connives, discard a land to avoid the +1/+1 counter.",
+        "**Turn 4-5:** a deterrent first (Propaganda, Collective Restraint, Lulu), then drain payoffs (Faith of the Devoted, Feast of Sanity, Tinybones, Monument to Endurance).",
+        "**Turn 6-8, the win:** discard through outlets every turn with Faith's {1} open. Psychic Frog discards any number of cards at instant speed, so dump spare cards at the end of the opponent's turn before yours. Per discarded card: Faith (pay {1}) drains each opponent for 2, Feast deals 1 to any one target; per discard event Tinybones deals 1 to each opponent; once a turn Monument can make each opponent lose 3.",
+        "**Discard order:** madness cards first (Murderous Compulsion, Circular Logic: cast them for the madness cost), then Sadistic Slash (mayhem: cast it from the graveyard the same turn), then extra lands (with Bone Miser out a land discard adds {B}{B}), then channel lands from hand (Otawara, Takenuma) for their effect.",
+        "**Leaving the graveyard:** cards Nashi takes go from library to graveyard and then to hand, so Teval's Judgment, Fang and Syr Konrad (creature cards) trigger. Currency Converter exiling a discarded card and mayhem casts trigger them too. Madness discards go to exile, not the graveyard."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold {U}{U} for Vanishing on opponents' turns once Nashi carries Auras or Equipment: phasing keeps them attached.",
+        "Hold Counterspell for an enchantment wipe: it is the only clean answer to one, and the drain, pillowfort and Auras are all enchantments.",
+        "Hold a spare card or two for Psychic Frog or Key to the City instead of casting everything: spare cards are fuel.",
+        "Sivitri: use the +1 every turn. The -3 finds nothing (no Dragons). The -7 destroys all non-Dragon creatures, yours included; use it only when the enchantments can finish the game.",
+        "Fealty to the Realm: whoever becomes monarch controls the enchanted creature, so keep the deterrents up to keep the monarchy."
+      ]
+    },
+    {
+      "title": "What to play around",
+      "items": [
+        "Teferi's Veil phases out every creature of yours that attacked, at end of combat, until your next untap: Nashi and your tokens can't block on opponents' turns. Lulu and the taxes are the defense.",
+        "Symmetrical cards: Geier Reach Sanitarium and Liliana of the Veil's +1 make every player discard; Tinybones then pings each opponent for every player's discard.",
+        "Life payments add up: Phyrexian Arena, Erebos, Arguel's Blood Fast, Fang, Black Market Connections, Infernal Grasp, Feed the Swarm, My Precious's equip and The Black Gate. Faith of the Devoted and Feast of Sanity are the refill; stop paying life below 10 without a payoff out.",
+        "Polluted Delta shuffles your library: crack it before an Aqueous Form or Thassa scry, not after.",
+        "Collective Restraint counts basic land types among your lands: Island and Swamp make it {2} per attacker (Watery Grave, Underground Sea, Sunken Hollow, Urborg and basics supply them)."
+      ]
+    },
+    {
+      "title": "Wipe types and what protects against them",
+      "items": [
+        "**Destroy** (Wrath, Damnation): Vanishing, Teferi's Veil (if Nashi attacked), U.S.S. Defiant, Counterspell. Thassa and Erebos are indestructible. My Precious and Lazotep Plating do not stop it (hexproof only stops targeting).",
+        "**Exile:** Vanishing, Teferi's Veil, U.S.S. Defiant, Counterspell.",
+        "**-X/-X:** Vanishing, Teferi's Veil, U.S.S. Defiant, Counterspell.",
+        "**Sacrifice / edicts:** phasing answers a mass sacrifice; against a single edict, keep a spare body (tokens, Page, a looter) so Nashi isn't the only creature.",
+        "**Enchantment wipes:** only Counterspell and Circular Logic. After any creature wipe, the drain enchantments (Faith, Feast) and Monument keep working off Key to the City, Currency Converter and the channel lands.",
+        "Nashi costs only {U}{B}: recasting her after a wipe is cheap; commander tax adds {2} per recast."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-19",
+    "by": "Fresh agent that had not seen the build (Drill 8 claims auditor, blind)",
+    "struck": [],
+    "corrected": [
+      "Win plan arithmetic: 'roughly three turns' of a 12-a-turn engine takes 40 -> three turns take 36; turn 9 needs about 4 extra damage, pure engine count is turn 10. Also Monument is an artifact, not an enchantment/legendary payoff",
+      "Nashi Connect packageWhy / notes: '15 enablers, ~80% by turn 3' -> 82% is holding one; only 9 can make a turn-3 hit (about 63%); Thassa, Destined Thief, Thieves' Tools, My Precious, Rogue's Passage, Minas Morgul need turn 4-5",
+      "Field Orders turn 3: Thassa and The Destined Thief cannot enable the hit on the turn they are cast",
+      "Discard Payoffs packageWhy: two payoffs by turn 8 'about 60%' -> about 47%; drain turn is 9, not 8",
+      "Interaction packageWhy: 65%/80% -> 71%/83% for 11 answers",
+      "Card Advantage packageWhy: 'one repeatable source by turn 4 ~80%' -> 82% for any of 15, 77% for the 13 repeatable",
+      "Mana Advantage packageWhy: '8 non-rock sources (Sol Ring exempt)' -> 7 non-rock plus Sol Ring; 59% by turn 4",
+      "Collective Restraint note: basics do not supply both types; dual-typed lands and Urborg do",
+      "Syr Konrad note: also pings for each creature card milled and other creatures dying; Nashi only takes legendary creature cards",
+      "Sol Ring note: its colorless mana adds only a colorless-cost piece (Key, Currency Converter, Page) beside Nashi on turn 2",
+      "Considered Oskar: not a flat 5 mana; costs {1} less per different mana value in the graveyard"
+    ],
+    "repicked": [
+      {
+        "claim": "Nashi Connect packageWhy / notes: '15 enablers, ~80% by turn 3' -> 82% is holding one; only 9 can make a turn-3 hit (about 63%); Thassa, Destined Thief, Thieves' Tools, My Precious, Rogue's Passage, Minas Morgul need turn 4-5",
+        "card": "Thassa, God of the Sea",
+        "decision": "kept",
+        "reason": "Still a repeatable, indestructible connector from turn 4-5; the claim was about timing, not its job. Same for The Destined Thief, Thieves' Tools, My Precious, Rogue's Passage and Minas Morgul."
+      },
+      {
+        "claim": "Field Orders turn 3: Thassa and The Destined Thief cannot enable the hit on the turn they are cast",
+        "card": "The Destined Thief",
+        "decision": "kept",
+        "reason": "Unblockable granter and looter from the turn after it lands."
+      },
+      {
+        "claim": "Syr Konrad note: also pings for each creature card milled and other creatures dying; Nashi only takes legendary creature cards",
+        "card": "Syr Konrad, the Grim",
+        "decision": "kept",
+        "reason": "Correction widens its triggers; reason for the slot holds."
+      },
+      {
+        "claim": "Collective Restraint note: basics do not supply both types; dual-typed lands and Urborg do",
+        "card": "Collective Restraint",
+        "decision": "kept",
+        "reason": "Still {2} per attacker with an Island and a Swamp type; only the land list was wrong."
+      },
+      {
+        "claim": "Sol Ring note: its colorless mana adds only a colorless-cost piece (Key, Currency Converter, Page) beside Nashi on turn 2",
+        "card": "Sol Ring",
+        "decision": "kept",
+        "reason": "Exempt under the profile; turn-2 line narrowed to colorless pieces."
+      },
+      {
+        "claim": "Win plan arithmetic: 'roughly three turns' of a 12-a-turn engine takes 40 -> three turns take 36; turn 9 needs about 4 extra damage, pure engine count is turn 10. Also Monument is an artifact, not an enchantment/legendary payoff",
+        "decision": "no card",
+        "reason": "Win-plan wording; pieces unchanged. The win turn remains a profile miss."
+      },
+      {
+        "claim": "Discard Payoffs packageWhy: two payoffs by turn 8 'about 60%' -> about 47%; drain turn is 9, not 8",
+        "decision": "no card",
+        "reason": "Package size reason; the builder may want a 10th payoff (Archfiend of Ifnir or Swarm) if two-by-turn-8 matters."
+      },
+      {
+        "claim": "Interaction packageWhy: 65%/80% -> 71%/83% for 11 answers",
+        "decision": "no card",
+        "reason": "Understated odds; size stands."
+      },
+      {
+        "claim": "Card Advantage packageWhy: 'one repeatable source by turn 4 ~80%' -> 82% for any of 15, 77% for the 13 repeatable",
+        "decision": "no card",
+        "reason": "Size stands."
+      },
+      {
+        "claim": "Mana Advantage packageWhy: '8 non-rock sources (Sol Ring exempt)' -> 7 non-rock plus Sol Ring; 59% by turn 4",
+        "decision": "no card",
+        "reason": "Wording; size stands."
+      },
+      {
+        "claim": "Considered Oskar: not a flat 5 mana; costs {1} less per different mana value in the graveyard",
+        "card": "Oskar, Rubbish Reclaimer",
+        "decision": "no card",
+        "reason": "Considered card, not in the deck; the cut still holds on its per-cast mana."
+      }
+    ],
+    "notes": "0 struck, 11 corrected. No card lost its only reason. Bracket findings: none (no Game Changers flagged, no extra turns, no mass land destruction, no two-card combos found). Opponent-choice roles: Propaganda, Collective Restraint ('can't attack you unless their controller pays') and Sivitri +1 ('pays 2 life') can be paid through; Lulu's stun, Tinybones' ETB discard, Liliana +1, Geier Reach and Oath of Liliana's edict give no choice (Oath lets them pick which creature). Cards against the commander's text: Security Bypass connive adds a +1/+1 counter on a nonland discard (managed by discarding a land); Sivitri -7 destroys Nashi. Nashi's take moving cards out of the graveyard (for Teval's, Fang, Syr Konrad) has no official ruling; it follows from mill putting cards into the graveyard before Nashi puts them into hand.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is the only rock and is exempt; its note gives the reason. Monument, Currency Converter, Key to the City, U.S.S. Defiant have no mana ability; Page is a mana creature, not a rock.",
+      "Target win turn 7-8: MISSED. Deck says turn 9 (untested) and the engine arithmetic alone gives turn 10. Smallest change named by the builder: cut Vow of Torment and Into the Roil for Archfiend of Ifnir and Swarm, Being of Bees; or accept turn 9-10 as the pillowfort price. Player must choose.",
+      "Tutors avoided: met. Sivitri's -3 finds a Dragon card and the deck has none, so it never tutors; its note sorts it (narrow, not thematic, unused). No other tutors (Ballad, Takenuma and Nashi take from milled cards, not searches).",
+      "Bracket 2 land destruction (by hand): met. No land destruction of any kind.",
+      "Multi-card loops (by hand): met. None found; Minamo untapping a looter and Oboro bouncing itself are bounded, not loops.",
+      "Mana profile consistency: met. Original dual, shock, fetch, Pathway, check/slow/verge lands; Minas Morgul is the only always-tapped land and has a named job (shadow for Nashi); Barad-dur, Rivendell, The Black Gate, Choked Estuary and the checklands are conditional.",
+      "Export archidekt: met. export.txt in Archidekt format sits beside the deck."
+    ]
+  }
+}

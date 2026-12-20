@@ -1,0 +1,166 @@
+{
+  "name": "Alexander Aikido",
+  "commander": [
+    "Alexander, Ship's Fool"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 red-white aikido: pillowfort, redirects and retaliation around Alexander as an end-of-turn blocker and table-wide draw.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": [
+      "Alexander, Ship's Fool",
+      "Penance",
+      "Hidden Retreat",
+      "Leashling",
+      "Scroll Rack",
+      "Spiked Corridor // Torture Pit",
+      "Solphim, Mayhem Dominus",
+      "Fiery Emancipation",
+      "Dazzling Theater // Prop Room",
+      "Charred Foyer // Warped Space",
+      "Blasphemous Act"
+    ],
+    "primary": "Stacked reveal (proposed; player unavailable): Alexander plus a free tuck outlet (Penance, Hidden Retreat, Leashling, or Scroll Rack) keeps a mana value 7-10 card on top of my library, so every activation deals 7-10 to a random opponent and I draw the same card back. One amplifier (Torture Pit, Torbran, Solphim, Twinflame Tyrant, Fiery Emancipation, City on Fire) roughly doubles that, and Prop Room or Illusionist's Bracers or Rings of Brighthearth add activations. Opponents' 120 life goes in about two rounds once the engine plus one amplifier is down.",
+    "turn": 10,
+    "backup": "Retaliation: Brash Taunter and Stuffy Doll (both indestructible) turn damage into damage at an opponent: Pariah sends damage aimed at me onto them, and my own Blasphemous Act deals 13 to each, so 13 to a target opponent and 13 to the Doll's chosen player, before amplifiers. Kazuul tokens and Shattered Yard pings chip in.",
+    "afterWipe": "Blasphemous Act is itself a finisher with Brash Taunter or Stuffy Doll out (indestructible, they survive and fire). After any creature wipe the enchantment half of the engine stays: Penance or Hidden Retreat plus Torture Pit, Fiery Emancipation or City on Fire stay on the battlefield, and Alexander returns from the command zone for 7 and resumes the amplified ping at once (haste).",
+    "alternates": [
+      "Plan B (not chosen): retaliation-first, more redirects and Blasphemous Act copies around Brash Taunter and Stuffy Doll. Slower and reactive; it needs opponents to cooperate by attacking.",
+      "Plan C (not chosen): monarch and token beats (Court of Grace, Skyline Despot). Faster but threatening, which breaks the aikido attribute of a non-threatening presence."
+    ]
+  },
+  "cards": [],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 18, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Alexander's tap is instant speed and has vigilance: he blocks on opponents' turns, then taps at the end of the last opponent's turn and untaps on mine.",
+    "The damage reads the greatest mana value revealed, and I draw the card I revealed. Penance, Hidden Retreat and Leashling put a card from hand back on top for no mana, so one high-MV card in hand is reused every activation.",
+    "Rooms and split cards count both halves' mana value in the library (Room rulings, 2024-09-20): Charred Foyer // Warped Space is 10, Blasphemous Act 9, while each is cheap to cast.",
+    "Damage amplifiers multiply each activation: Alexander is a red source, so Torbran and Torture Pit add 2, Solphim and Twinflame Tyrant double, Fiery Emancipation and City on Fire triple.",
+    "Each activation draws every opponent a card: that is the political reason to keep me alive, and it pays Tataru Taru, Gleaming Splendor and Black Widow.",
+    "Aikido shell: attack taxes discourage attacks, redirects and reflectors (Stuffy Doll, Brash Taunter, Deflecting Palm) punish them, goad sends creatures elsewhere."
+  ],
+  "valueSources": [
+    {
+      "source": "Tap ability, part 1: each player draws a card (symmetric, instant speed)",
+      "needs": "More activations (untap and copy effects) and payoffs for opponents drawing off their own turn",
+      "query": "id<=WR f:commander -is:gamechanger (otag:copy-ability or o:\"untap target creature\" or o:\"untap each creature you control\" or o:\"whenever an opponent draws\" or o:\"draws their second card each turn\")",
+      "shared": 5
+    },
+    {
+      "source": "Tap ability, part 2: X damage to a random opponent, X = greatest mana value revealed",
+      "needs": "Ways to put a chosen card on top of my library at instant speed, cards with high mana value in the library (Rooms and split cards add both halves), and damage amplifiers",
+      "query": "id<=WR f:commander -is:gamechanger (otag:brainstorm or o:\"from your hand on top of your library\" or ((t:room or is:split) mv>=7) or otag:damage-multiplier)",
+      "shared": 0
+    },
+    {
+      "source": "Player direction: aikido (pillowfort, redirects, retaliation)",
+      "needs": "Attack taxes, damage reflection and redirect cards, goad",
+      "query": "id<=WR f:commander -is:gamechanger (otag:tax-attack or otag:aikido or otag:spite-damage or o:goad)",
+      "shared": 0
+    }
+  ],
+  "signature": {
+    "ability": "{T}: each player reveals and draws; Alexander deals X damage to a random opponent (X = greatest mana value revealed)",
+    "firedBy": "Activating Alexander, ideally at the end of the last opponent's turn after he has been available to block; extra activations from untap and copy effects",
+    "enablers": [
+      "Illusionist's Bracers",
+      "Rings of Brighthearth",
+      "Thousand-Year Elixir",
+      "Magewright's Stone",
+      "Dazzling Theater // Prop Room"
+    ],
+    "byTurn": 5,
+    "repeatable": "Dazzling Theater // Prop Room (untaps Alexander in every other player's untap step)"
+  },
+  "engine": {
+    "name": "Stacked reveal: top-of-library setup into a repeatable, amplified commander ping, inside an aikido pillowfort",
+    "roles": [
+      {
+        "role": "Top setup (put a chosen card on top at instant speed)",
+        "cards": [
+          "Penance",
+          "Hidden Retreat",
+          "Leashling",
+          "Scroll Rack",
+          "Sensei's Divining Top",
+          "Brainstone",
+          "Conch Horn",
+          "Moon-Blessed Cleric"
+        ]
+      },
+      {
+        "role": "Payloads (high mana value in the library, useful when cast)",
+        "cards": [
+          "Charred Foyer // Warped Space",
+          "Ticket Booth // Tunnel of Hate",
+          "Blasphemous Act",
+          "Gallifrey Falls // No More",
+          "Dusk // Dawn",
+          "Glassworks // Shattered Yard",
+          "Spiked Corridor // Torture Pit",
+          "City on Fire",
+          "Dazzling Theater // Prop Room"
+        ]
+      },
+      {
+        "role": "Amplifiers",
+        "cards": [
+          "Spiked Corridor // Torture Pit",
+          "Torbran, Thane of Red Fell",
+          "Solphim, Mayhem Dominus",
+          "Twinflame Tyrant",
+          "Fiery Emancipation",
+          "City on Fire"
+        ]
+      },
+      {
+        "role": "Extra activations",
+        "cards": [
+          "Dazzling Theater // Prop Room",
+          "Illusionist's Bracers",
+          "Rings of Brighthearth",
+          "Thousand-Year Elixir",
+          "Magewright's Stone"
+        ]
+      },
+      {
+        "role": "Disincentive (pillowfort)",
+        "cards": [
+          "Ghostly Prison",
+          "Sphere of Safety",
+          "Windborn Muse",
+          "Baird, Steward of Argive",
+          "Archangel of Tithes",
+          "Norn's Annex",
+          "Kazuul, Tyrant of the Cliffs",
+          "Archon of Absolution"
+        ]
+      },
+      {
+        "role": "Retaliation",
+        "cards": [
+          "Brash Taunter",
+          "Stuffy Doll",
+          "Pariah",
+          "Deflecting Palm",
+          "Comeuppance",
+          "Take the Bait",
+          "Boros Reckoner",
+          "Spitemare"
+        ]
+      }
+    ]
+  }
+}

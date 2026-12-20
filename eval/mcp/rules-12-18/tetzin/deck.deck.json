@@ -1,0 +1,1096 @@
+{
+  "name": "Tetzin, Gnome Champion - Golden Gears",
+  "commander": [
+    "Tetzin, Gnome Champion // The Golden-Gear Colossus"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 Jeskai artifacts: double-faced artifacts and artifact density to craft The Golden-Gear Colossus.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 27
+  },
+  "winPlan": {
+    "pieces": [
+      "Tetzin, Gnome Champion // The Golden-Gear Colossus",
+      "Tempered Steel",
+      "Urza, Prince of Kroog",
+      "Craterclaw Colossus",
+      "Akroma's Will",
+      "Master of Etherium"
+    ],
+    "primary": "Craft The Golden-Gear Colossus (turn 6) once Tetzin's mill has filled the graveyard with artifacts; attack with the 6/6 vigilance trample Colossus, its Gnome tokens and a flipped double-faced artifact (Iceberg Titan, Golem factory) under Tempered Steel / Urza, Prince of Kroog / Master of Etherium; Craterclaw Colossus or Akroma's Will closes the game turn 8 (untested).",
+    "turn": 8,
+    "backup": "No Colossus: go wide with Tetzin still milling. Thopters (Sai, Efficient Construction), Incubator Phyrexians, the Thousand Moons Smithy Gnome Soldier (P/T = artifacts and creatures) and Master's Guide-Mural Golems, then Craterclaw Colossus (+X/+0 and trample where X = artifacts) for one lethal swing.",
+    "afterWipe": "After your own Unstable Glyphbridge (each player keeps one creature with power 2 or less): spare Tetzin only if no anthem has raised its power above 2; otherwise spare a 2-power body and recast Tetzin. Rebuild from noncreature engines the wipe does not touch: Tempered Steel, Efficient Construction and Thopter Spy Network (enchantments), Master's Manufactory (noncreature artifact making 4/4 Golems), and craft Glyphbridge into the 5/3 flying Sandswirl Wanderglyph.",
+    "alternates": [
+      "Thousand Moons Smithy flipped to Barracks of the Thousand: every artifact or creature cast with its mana makes another scaling Gnome Soldier."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Tempered Steel",
+      "slot": "Plan",
+      "note": "Win piece: +2/+2 to every artifact creature, including Gnome, Thopter and Golem tokens. Enchantment, survives creature wipes."
+    },
+    {
+      "name": "Urza, Prince of Kroog",
+      "slot": "Plan",
+      "note": "Win piece: artifact creatures +2/+2."
+    },
+    {
+      "name": "Master of Etherium",
+      "slot": "Plan",
+      "note": "Other artifact creatures +1/+1; itself grows with the artifact count."
+    },
+    {
+      "name": "Chief of the Foundry",
+      "slot": "Plan",
+      "note": "Other artifact creatures +1/+1; colorless 3-drop body."
+    },
+    {
+      "name": "Craterclaw Colossus",
+      "slot": "Plan",
+      "note": "Finisher: on entering, your creatures gain trample and +X/+0 where X is the number of artifacts you control. Haste."
+    },
+    {
+      "name": "Akroma's Will",
+      "slot": "Plan",
+      "note": "Finisher or protection: with Tetzin/Colossus out choose both modes (flying, double strike, indestructible, protection from each color). Indestructible does not stop exile or sacrifice."
+    },
+    {
+      "name": "Thousand Moons Smithy // Barracks of the Thousand",
+      "slot": "Plan",
+      "note": "Double-faced artifact: fires Tetzin and makes a Gnome Soldier whose P/T equals your artifacts and creatures."
+    },
+    {
+      "name": "Master's Guide-Mural // Master's Manufactory",
+      "slot": "Plan",
+      "note": "Double-faced artifact: fires Tetzin and makes a 4/4 Golem. Best Colossus flip: Master's Manufactory makes a 4/4 Golem each turn an artifact entered (Gnome tokens count)."
+    },
+    {
+      "name": "Inverted Iceberg // Iceberg Titan",
+      "slot": "Plan",
+      "note": "1-for-1 cantrip that fires Tetzin; Colossus flip makes a 6/6 Iceberg Titan."
+    },
+    {
+      "name": "Oteclan Landmark // Oteclan Levitator",
+      "slot": "Plan",
+      "note": "1-mana double-faced artifact: fires Tetzin, scry 2. Colossus flip: 1/4 flier that gives an attacker flying."
+    },
+    {
+      "name": "Dire Flail // Dire Blunderbuss",
+      "slot": "Plan",
+      "note": "1-mana double-faced artifact. Colossus flip: Dire Blunderbuss, attack-trigger removal by sacrificing an artifact."
+    },
+    {
+      "name": "Clay-Fired Bricks // Cosmium Kiln",
+      "slot": "Plan",
+      "note": "Double-faced artifact: fires Tetzin, finds a basic Plains (land fetch, not a tutor). Colossus flip gives the Cosmium Kiln anthem but NO Gnomes: the Gnomes are an enter trigger and flipping in place is not entering."
+    },
+    {
+      "name": "Thraben Gargoyle // Stonewing Antagonizer",
+      "slot": "Plan",
+      "note": "1-mana double-faced artifact creature: early craft fodder; Colossus flip makes a 4/2 flier."
+    },
+    {
+      "name": "Crystal Fragments // Summon: Alexander",
+      "slot": "Plan",
+      "note": "1-mana double-faced artifact Equipment: fires Tetzin, cheap craft fodder."
+    },
+    {
+      "name": "Goldbug, Humanity's Ally // Goldbug, Scrappy Scout",
+      "slot": "Plan",
+      "note": "Double-faced artifact creature (either face fires Tetzin; cast converted for {W}{U})."
+    },
+    {
+      "name": "Arcee, Sharpshooter // Arcee, Acrobatic Coupe",
+      "slot": "Plan",
+      "note": "Double-faced artifact creature, first strike; cast converted for {R}{W}. Fires Tetzin."
+    },
+    {
+      "name": "Ratchet, Field Medic // Ratchet, Rescue Racer",
+      "slot": "Plan",
+      "note": "Double-faced artifact creature with lifelink; converting returns an artifact card from the graveyard (mana value up to life gained this turn)."
+    },
+    {
+      "name": "Toralf, God of Fury // Toralf's Hammer",
+      "slot": "Plan",
+      "note": "Cast as Toralf's Hammer ({1}{R}) to fire Tetzin: repeatable 3 damage, and +3/+0 on legendary Tetzin/Colossus. The God face is not an artifact."
+    },
+    {
+      "name": "Chrome Host Seedshark",
+      "slot": "Plan",
+      "note": "Every noncreature spell makes an Incubator (a double-faced artifact token), which fires Tetzin."
+    },
+    {
+      "name": "Norn's Inquisitor",
+      "slot": "Plan",
+      "note": "2-drop: Incubator on entering fires Tetzin; transformed Phyrexians get +1/+1 counters."
+    },
+    {
+      "name": "Marauding Dreadship",
+      "slot": "Plan",
+      "note": "Artifact Vehicle plus an Incubator on entering: two artifacts and one Tetzin trigger."
+    },
+    {
+      "name": "Sai, Master Thopterist",
+      "slot": "Plan",
+      "note": "Thopter for each artifact spell: craft fuel and chump-blockers."
+    },
+    {
+      "name": "Efficient Construction",
+      "slot": "Plan",
+      "note": "Thopter for each artifact spell; enchantment, survives creature wipes."
+    },
+    {
+      "name": "Third Path Iconoclast",
+      "slot": "Plan",
+      "note": "Soldier artifact token for each noncreature spell."
+    },
+    {
+      "name": "Saheeli, Sublime Artificer",
+      "slot": "Plan",
+      "note": "Servo artifact token for each noncreature spell; a noncreature engine that survives creature wipes."
+    },
+    {
+      "name": "Etherium Sculptor",
+      "slot": "Mana advantage",
+      "note": "Cheap artifact creature: artifact spells cost {1} less; counts toward craft."
+    },
+    {
+      "name": "Enthusiastic Mechanaut",
+      "slot": "Mana advantage",
+      "note": "2-mana 2/2 flying artifact creature; artifact spells cost {1} less."
+    },
+    {
+      "name": "Voyager Quickwelder",
+      "slot": "Mana advantage",
+      "note": "Artifact creature 2/4; artifact spells cost {1} less."
+    },
+    {
+      "name": "Foundry Inspector",
+      "slot": "Mana advantage",
+      "note": "Artifact creature 3/2; artifact spells cost {1} less."
+    },
+    {
+      "name": "Chief Engineer",
+      "slot": "Mana advantage",
+      "note": "Artifact spells have convoke: Gnome, Thopter and Servo tokens pay for artifacts."
+    },
+    {
+      "name": "Eye of Ojer Taq // Apex Observatory",
+      "slot": "Mana advantage",
+      "note": "Mana rock that fires Tetzin (double-faced artifact). NEVER flip it with the Colossus: Apex Observatory chooses a type from cards used to craft it, and with none it does nothing."
+    },
+    {
+      "name": "Sunbird Standard // Sunbird Effigy",
+      "slot": "Mana advantage",
+      "note": "Mana rock that fires Tetzin (double-faced artifact). NEVER flip it with the Colossus: Sunbird Effigy is 0/0 with no crafted cards and dies."
+    },
+    {
+      "name": "Foreboding Statue // Forsaken Thresher",
+      "slot": "Mana advantage",
+      "note": "Mana creature that fires Tetzin; flips itself into a 5/5 after three uses (or flip it with the Colossus)."
+    },
+    {
+      "name": "The Everflowing Well // The Myriad Pools",
+      "slot": "Card advantage",
+      "note": "Fires Tetzin; mill two, draw two (+1 card)."
+    },
+    {
+      "name": "Saheeli's Lattice // Mastercraft Raptor",
+      "slot": "Card advantage",
+      "note": "Fires Tetzin; discard one to draw two. Do not flip it (no Dinosaurs)."
+    },
+    {
+      "name": "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+      "slot": "Card advantage",
+      "note": "Fires Tetzin; rummage any number, draw one extra."
+    },
+    {
+      "name": "Braided Net // Braided Quipu",
+      "slot": "Card advantage",
+      "note": "Fires Tetzin; taps blockers/threats. Craft (or Colossus flip) into Braided Quipu: draw a card per artifact you control."
+    },
+    {
+      "name": "Mysterious Tome // Chilling Chronicle",
+      "slot": "Card advantage",
+      "note": "Fires Tetzin; repeatable draw/tap as it flips back and forth."
+    },
+    {
+      "name": "Ballad of the Black Flag",
+      "slot": "Card advantage",
+      "note": "Three chapters of mill three, take a historic card (artifacts are historic); chapter IV discounts historic spells by {2}."
+    },
+    {
+      "name": "Corruption of Towashi",
+      "slot": "Card advantage",
+      "note": "Incubate 4 fires Tetzin; draws once a turn whenever a permanent transforms (Colossus flips, Incubators, Transformers converting)."
+    },
+    {
+      "name": "Eyes of Gitaxias",
+      "slot": "Card advantage",
+      "note": "Incubate 3 (fires Tetzin) and draw a card."
+    },
+    {
+      "name": "Reckoner Bankbuster",
+      "slot": "Card advantage",
+      "note": "Colorless artifact: three draws for {2} each, then a Treasure and Pilot."
+    },
+    {
+      "name": "Thopter Spy Network",
+      "slot": "Card advantage",
+      "note": "Upkeep Thopter if you control an artifact; draw when artifact creatures connect (once per combat-damage step per player hit)."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Generous Gift",
+      "slot": "Interaction",
+      "note": "Destroys any permanent, including enchantments."
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "note": "Answers any permanent, including enchantments."
+    },
+    {
+      "name": "Get Lost",
+      "slot": "Interaction",
+      "note": "Creature, enchantment or planeswalker."
+    },
+    {
+      "name": "Prismari Command",
+      "slot": "Interaction",
+      "note": "Artifact removal plus 2 damage / loot / Treasure."
+    },
+    {
+      "name": "Rip Apart",
+      "slot": "Interaction",
+      "note": "3 damage or destroy an artifact or enchantment."
+    },
+    {
+      "name": "Sunder the Gateway",
+      "slot": "Interaction",
+      "note": "Destroys an opponent's nontoken artifact or enchantment and incubates 2 (fires Tetzin)."
+    },
+    {
+      "name": "Excise the Imperfect",
+      "slot": "Interaction",
+      "note": "Exiles any nonland permanent; the Incubator goes to its controller, not you."
+    },
+    {
+      "name": "Spring-Loaded Sawblades // Bladewheel Chariot",
+      "slot": "Interaction",
+      "note": "Flash, 5 damage to a tapped creature; fires Tetzin. Colossus flip: 5/5 Bladewheel Chariot."
+    },
+    {
+      "name": "Lodestone Needle // Guidestone Compass",
+      "slot": "Interaction",
+      "note": "Flash, taps an artifact or creature with two stun counters; fires Tetzin."
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "note": "Phasing: answers destroy, exile, -X/-X, sacrifice and damage wipes. Convoke with tokens."
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Interaction",
+      "note": "Free with a commander out. Indestructible stops destroy and damage wipes only, not exile, -X/-X or sacrifice."
+    },
+    {
+      "name": "Boros Charm",
+      "slot": "Interaction",
+      "note": "Permanents indestructible (destroy/damage only), or 4 to a player, or double strike."
+    },
+    {
+      "name": "Idol of the Deep King // Sovereign's Macuahuitl",
+      "slot": "Interaction",
+      "note": "Flash, 2 damage to any target; fires Tetzin. If flipped by the Colossus, Sovereign's Macuahuitl does not auto-attach (that is an enter trigger): pay equip {2}."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Steam Vents",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sacred Foundry",
+      "slot": "Lands"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands",
+      "note": "Shuffles: harmless here, Tetzin mills from an unknown top."
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Arid Mesa",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfur Falls",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clifftop Retreat",
+      "slot": "Lands"
+    },
+    {
+      "name": "Adarkar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shivan Reef",
+      "slot": "Lands"
+    },
+    {
+      "name": "Battlefield Forge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Seachrome Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Spirebluff Canal",
+      "slot": "Lands"
+    },
+    {
+      "name": "Inspiring Vantage",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hengegate Pathway // Mistgate Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Riverglide Pathway // Lavaglide Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Needleverge Pathway // Pillarverge Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Razortide Bridge",
+      "slot": "Lands",
+      "note": "Enters tapped; job: indestructible artifact for craft."
+    },
+    {
+      "name": "Silverbluff Bridge",
+      "slot": "Lands",
+      "note": "Enters tapped; job: indestructible artifact for craft."
+    },
+    {
+      "name": "Rustvale Bridge",
+      "slot": "Lands",
+      "note": "Enters tapped; job: indestructible artifact for craft."
+    },
+    {
+      "name": "Raugrin Triome",
+      "slot": "Lands",
+      "note": "Enters tapped; job: all three colors, cycling {3}."
+    },
+    {
+      "name": "Seat of the Synod",
+      "slot": "Lands",
+      "note": "Artifact land: counts for craft; dies to artifact wipes."
+    },
+    {
+      "name": "Great Furnace",
+      "slot": "Lands",
+      "note": "Artifact land: counts for craft."
+    },
+    {
+      "name": "Ancient Den",
+      "slot": "Lands",
+      "note": "Artifact land: counts for craft."
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 5
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 2
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Mana rock: profile exemption (nets +1 mana on turn 1). Colorless only, so it does not cast Tetzin ({U}{R}{W}) early; it pays for colorless artifacts and craft's {4}."
+    },
+    {
+      "name": "Unstable Glyphbridge // Sandswirl Wanderglyph",
+      "slot": "Interaction",
+      "note": "Wipe that fires Tetzin: each player keeps one creature with power 2 or less. You can spare Tetzin only if no anthem has pushed its power above 2 (Tempered Steel, Urza, Master of Etherium, Chief of the Foundry, Cosmium Kiln all do). Kills your other creatures; craft it into a 5/3 flier afterward."
+    },
+    {
+      "name": "Halvar, God of Battle // Sword of the Realms",
+      "slot": "Plan",
+      "note": "Cast as Sword of the Realms ({1}{W}) to fire Tetzin: +2/+0, vigilance, and the creature returns to hand if it dies. The God face (double strike for equipped creatures) is not an artifact and does not fire Tetzin."
+    },
+    {
+      "name": "Treasure Map // Treasure Cove",
+      "slot": "Mana advantage",
+      "note": "Fires Tetzin (double-faced artifact). Not a rock: {1},{T} scry 1 three times, then it flips and makes three Treasures; Treasure Cove trades Treasures for cards. Do not flip it with the Colossus early (skips the Treasures)."
+    },
+    {
+      "name": "Inspirit, Flagship Vessel",
+      "slot": "Plan",
+      "note": "Station it first: at 1+ charge it puts a +1/+1 counter or two charge counters on another artifact each combat; at 8+ other artifacts (only artifacts) gain hexproof and indestructible, which stops destroy wipes only."
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Proposal (player unavailable): default template with one plan pool. The overlap test lists craft as a separate source on paper (19% shared), but like extort on Sorin it needs no cards of its own: every card the main engine plays is itself an artifact, Tetzin's mill puts more artifact cards in the graveyard, and the Colossus's transform targets are 100% inside the main query. The main pool (76 double-faced artifacts and Incubator makers, after dropping reversible-print false positives) fills the 26-card plan pool several times over; the 2026-12-08 Tetzin 8x8 failed its audit for exactly this. Lands 38 -> 37 and plan 26 -> 27: the curve is low (most double-faced artifacts cost 1-3), four artifact cost reducers plus Sol Ring cover mana, and Tetzin's mill plus 10 draw cards smooth land drops. Lands: the three Bridges and Raugrin Triome are the only lands that always enter tapped (shocks, checklands and fastlands can enter tapped under conditions)."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Audit re-picks: corrected notes",
+      "why": "Fresh-agent claims audit struck the Sol Ring turn-2 claim and corrected the Glyphbridge, Halvar, Treasure Map and Inspirit notes. Cards kept with rewritten notes.",
+      "in": [
+        "Sol Ring",
+        "Unstable Glyphbridge // Sandswirl Wanderglyph",
+        "Halvar, God of Battle // Sword of the Realms",
+        "Treasure Map // Treasure Cove",
+        "Inspirit, Flagship Vessel"
+      ],
+      "out": [
+        "Sol Ring",
+        "Unstable Glyphbridge // Sandswirl Wanderglyph",
+        "Halvar, God of Battle // Sword of the Realms",
+        "Treasure Map // Treasure Cove",
+        "Inspirit, Flagship Vessel"
+      ]
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Remove duplicate Idol",
+      "why": "The earlier remove missed the full double-faced name; one copy with the flip note stays.",
+      "in": [],
+      "out": [
+        "Idol of the Deep King // Sovereign's Macuahuitl"
+      ]
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Lands (consistency profile) and Idol note",
+      "why": "Consistency profile: untapped duals (shocks, fetches, checks, pains, fastlands, Pathways) plus three indestructible artifact bridges and three artifact lands that count toward craft and Tetzin's artifact picks; the only tapped lands are the bridges (job: indestructible craft fodder) and Raugrin Triome (cycling). White is the heaviest color. Idol re-added with a flip note.",
+      "in": [
+        "Idol of the Deep King // Sovereign's Macuahuitl",
+        "Command Tower",
+        "Hallowed Fountain",
+        "Steam Vents",
+        "Sacred Foundry",
+        "Flooded Strand",
+        "Scalding Tarn",
+        "Arid Mesa",
+        "Glacial Fortress",
+        "Sulfur Falls",
+        "Clifftop Retreat",
+        "Adarkar Wastes",
+        "Shivan Reef",
+        "Battlefield Forge",
+        "Seachrome Coast",
+        "Spirebluff Canal",
+        "Inspiring Vantage",
+        "Hengegate Pathway // Mistgate Pathway",
+        "Riverglide Pathway // Lavaglide Pathway",
+        "Needleverge Pathway // Pillarverge Pathway",
+        "Razortide Bridge",
+        "Silverbluff Bridge",
+        "Rustvale Bridge",
+        "Raugrin Triome",
+        "Seat of the Synod",
+        "Great Furnace",
+        "Ancient Den",
+        "Plains",
+        "Island",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Mana advantage, card advantage, interaction",
+      "why": "From the saved mana (cost reducers, double-faced mana artifacts), card-advantage and removal/protection queries. Rocks are double-faced so each fires Tetzin (profile: ramp must trigger the commander). Removal favors cards that also hit enchantments and artifacts.",
+      "in": [
+        "Sol Ring",
+        "Etherium Sculptor",
+        "Enthusiastic Mechanaut",
+        "Voyager Quickwelder",
+        "Foundry Inspector",
+        "Chief Engineer",
+        "Eye of Ojer Taq // Apex Observatory",
+        "Sunbird Standard // Sunbird Effigy",
+        "Foreboding Statue // Forsaken Thresher",
+        "Treasure Map // Treasure Cove",
+        "The Everflowing Well // The Myriad Pools",
+        "Saheeli's Lattice // Mastercraft Raptor",
+        "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+        "Braided Net // Braided Quipu",
+        "Mysterious Tome // Chilling Chronicle",
+        "Ballad of the Black Flag",
+        "Corruption of Towashi",
+        "Eyes of Gitaxias",
+        "Reckoner Bankbuster",
+        "Thopter Spy Network",
+        "Swords to Plowshares",
+        "Generous Gift",
+        "Chaos Warp",
+        "Get Lost",
+        "Prismari Command",
+        "Rip Apart",
+        "Sunder the Gateway",
+        "Excise the Imperfect",
+        "Idol of the Deep King // Sovereign's Macuahuitl",
+        "Spring-Loaded Sawblades // Bladewheel Chariot",
+        "Lodestone Needle // Guidestone Compass",
+        "Unstable Glyphbridge // Sandswirl Wanderglyph",
+        "Clever Concealment",
+        "Flawless Maneuver",
+        "Boros Charm"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Plan pool: win pieces and engine roles",
+      "why": "Win pieces first (anthems, Craterclaw, Akroma's Will), then double-faced artifacts that fire Tetzin and flip well under the Colossus, Incubator makers, and artifact-token makers that fuel craft. All from the saved double-faced, artifact-token and anthem queries.",
+      "in": [
+        "Tempered Steel",
+        "Urza, Prince of Kroog",
+        "Master of Etherium",
+        "Chief of the Foundry",
+        "Craterclaw Colossus",
+        "Akroma's Will",
+        "Thousand Moons Smithy // Barracks of the Thousand",
+        "Master's Guide-Mural // Master's Manufactory",
+        "Inverted Iceberg // Iceberg Titan",
+        "Oteclan Landmark // Oteclan Levitator",
+        "Dire Flail // Dire Blunderbuss",
+        "Clay-Fired Bricks // Cosmium Kiln",
+        "Thraben Gargoyle // Stonewing Antagonizer",
+        "Crystal Fragments // Summon: Alexander",
+        "Goldbug, Humanity's Ally // Goldbug, Scrappy Scout",
+        "Arcee, Sharpshooter // Arcee, Acrobatic Coupe",
+        "Ratchet, Field Medic // Ratchet, Rescue Racer",
+        "Halvar, God of Battle // Sword of the Realms",
+        "Toralf, God of Fury // Toralf's Hammer",
+        "Chrome Host Seedshark",
+        "Norn's Inquisitor",
+        "Marauding Dreadship",
+        "Sai, Master Thopterist",
+        "Efficient Construction",
+        "Third Path Iconoclast",
+        "Saheeli, Sublime Artificer",
+        "Inspirit, Flagship Vessel"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Proposal (player unavailable): default template with one plan pool. The overlap test lists craft as a separate source on paper (19% shared), but like extort on Sorin it needs no cards of its own: every card the main engine plays is itself an artifact, Tetzin's mill puts more artifact cards in the graveyard, and the Colossus's transform targets are 100% inside the main query. The main pool (76 double-faced artifacts and Incubator makers, after dropping reversible-print false positives) fills the 26-card plan pool several times over; the 2026-12-08 Tetzin 8x8 failed its audit for exactly this. Lands 38 -> 37 and plan 26 -> 27: the curve is low (most double-faced artifacts cost 1-3), four artifact cost reducers plus Sol Ring cover mana, and Tetzin's mill plus 10 draw cards smooth land drops."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Tetzin's front face is the engine: every double-faced artifact or Incubator entering mills three and digs an artifact to hand, and fills the graveyard with craft material.",
+    "Craft with six artifacts counts graveyard artifact cards, so Tetzin's own mill pays for the craft; exile milled cards and tokens before real permanents.",
+    "Crafting ends the mill engine (Tetzin becomes the Colossus), so craft when the board is ready to attack, not as early as possible.",
+    "The Golden-Gear Colossus flips another double-faced artifact on enter and on each attack: Inverted Iceberg to a 6/6, Master's Guide-Mural to a Golem factory, Sawblades to a 5/5 vehicle, Incubators to Phyrexians. Transforming is not entering, so back-face enter triggers (Cosmium Kiln's Gnomes) do not fire.",
+    "Never flip Sunbird Standard or Eye of Ojer Taq with the Colossus: their back faces read cards 'used to craft' them, and with none Sunbird Effigy is 0/0.",
+    "Gnome, Thopter, Golem, Servo and Soldier tokens are artifact creatures: Tempered Steel, Urza, Prince of Kroog, Master of Etherium and Chief of the Foundry pump all of them, and Craterclaw Colossus turns the artifact count into a lethal trample swing."
+  ],
+  "template": "default",
+  "valueSources": [
+    {
+      "source": "Tetzin front face: whenever Tetzin or another double-faced artifact you control enters, mill three and take an artifact",
+      "needs": "Double-faced artifacts and Incubator makers (the Incubator token is a double-faced artifact)",
+      "query": "id<=WUR f:commander -is:gamechanger -is:reversible ((is:dfc t:artifact) or o:incubate)",
+      "shared": 100
+    },
+    {
+      "source": "Craft with six artifacts {4}: needs six other artifacts among permanents and/or graveyard",
+      "needs": "Artifact count: cheap artifacts, artifact tokens, artifacts milled into the graveyard",
+      "query": "id<=WUR f:commander -is:gamechanger t:artifact -t:land mv<=2 (otag:repeatable-artifact-tokens or otag:graveyard-fuel-artifact or o:\"create\" or is:dfc)",
+      "shared": 19
+    },
+    {
+      "source": "The Golden-Gear Colossus: on enter/attack, transform another double-faced artifact and make two Gnome artifact tokens",
+      "needs": "Double-faced artifacts whose back face is worth flipping (craft cards, Incubators)",
+      "query": "id<=WUR f:commander -is:gamechanger -is:reversible is:dfc t:artifact",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "Tetzin's enter trigger: mill three, put an artifact card from among them into hand",
+    "firedBy": "Tetzin or another double-faced artifact (including an Incubator token) entering under your control",
+    "enablers": [
+      "Inverted Iceberg",
+      "Oteclan Landmark",
+      "Dire Flail",
+      "Clay-Fired Bricks",
+      "Master's Guide-Mural",
+      "Thousand Moons Smithy",
+      "Goldbug, Humanity's Ally",
+      "Arcee, Sharpshooter",
+      "Ratchet, Field Medic",
+      "Thraben Gargoyle",
+      "Crystal Fragments",
+      "The Everflowing Well",
+      "Saheeli's Lattice",
+      "Brass's Tunnel-Grinder",
+      "Braided Net",
+      "Mysterious Tome",
+      "Eye of Ojer Taq",
+      "Sunbird Standard",
+      "Foreboding Statue",
+      "Treasure Map",
+      "Idol of the Deep King",
+      "Spring-Loaded Sawblades",
+      "Lodestone Needle",
+      "Unstable Glyphbridge",
+      "Norn's Inquisitor",
+      "Marauding Dreadship",
+      "Corruption of Towashi",
+      "Eyes of Gitaxias",
+      "Sunder the Gateway"
+    ],
+    "conditional": [
+      {
+        "card": "Chrome Host Seedshark",
+        "needs": "a noncreature spell cast after it (it has no enter trigger; each such spell makes an Incubator)"
+      },
+      {
+        "card": "Halvar, God of Battle",
+        "needs": "only when cast as Sword of the Realms (the artifact face); the God face is not an artifact"
+      },
+      {
+        "card": "Toralf, God of Fury",
+        "needs": "only when cast as Toralf's Hammer (the artifact face); the God face is not an artifact"
+      }
+    ],
+    "byTurn": 3
+  },
+  "pool": [
+    {
+      "label": "Craft keyword",
+      "query": "id<=WUR f:commander -is:gamechanger (keyword:craft or o:\"craft with\" or otag:graveyard-fuel-artifact)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Double-faced artifacts and Incubator makers (Tetzin trigger + Colossus transform targets)",
+      "query": "id<=WUR f:commander -is:gamechanger -is:reversible ((is:dfc t:artifact) or o:incubate or otag:synergy-transform)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Mill / dig for artifacts (Tetzin's mill, card flow)",
+      "query": "id<=WUR f:commander -is:gamechanger (otag:impulse-artifact or otag:graveyard-fuel-artifact or (otag:mill-self t:artifact) or o:\"mill three\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Vigilance / trample (Colossus keywords) and team trample",
+      "query": "id<=WUR f:commander -is:gamechanger ((t:artifact t:creature (keyword:vigilance or keyword:trample)) or (otag:power-boost-to-all (o:trample or o:vigilance)))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Artifact tokens (Gnomes, craft fuel)",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land (otag:repeatable-artifact-tokens or o:\"artifact creature token\") mv<=4",
+      "slot": "Plan"
+    },
+    {
+      "label": "Artifact-creature anthems",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land ((otag:anthem or otag:power-boost-to-all) (o:artifact or t:artifact))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Mana: artifact cost reducers and double-faced mana artifacts",
+      "query": "id<=WUR f:commander -is:gamechanger -is:reversible (otag:cost-reducer-artifact or o:\"artifact spells you cast cost\" or o:\"artifact spells you cast have convoke\" or (otag:utility-mana-rock is:dfc) or (otag:ramp t:artifact is:dfc) or !\"Sol Ring\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card advantage on artifacts and Incubators",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land ((otag:card-advantage or otag:draw or otag:impulse-artifact) (t:artifact or o:artifact or o:incubate))",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Removal that hits enchantments and artifacts too",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land (otag:removal-nonland or otag:disenchant-naturalize or otag:removal-enchantment or (otag:removal-creature (t:artifact or t:instant)) or o:\"exile target nonland permanent\" or o:\"destroy target permanent\") mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection by wipe type (phasing first, then indestructible)",
+      "query": "id<=WUR f:commander -is:gamechanger -t:land ((otag:phasing or otag:gives-indestructible) (o:\"you control\") or o:\"permanents you control phase out\") mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Lands: untapped Jeskai duals and artifact lands (consistency profile)",
+      "query": "id<=WUR f:commander t:land -t:basic (otag:dual-land or t:artifact or o:\"any color in your commander\")",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Double-faced / transform",
+      "pattern": "transform|craft with|More Than Meets the Eye|incubate",
+      "field": "o",
+      "help": "Fires Tetzin or is a Colossus transform target"
+    },
+    {
+      "label": "Artifact tokens",
+      "pattern": "artifact creature token|Thopter artifact|Servo artifact",
+      "field": "o"
+    },
+    {
+      "label": "Artifact anthem",
+      "pattern": "artifact creatures you control get|other artifact creatures you control get|number of artifacts you control",
+      "field": "o"
+    },
+    {
+      "label": "Mill / dig",
+      "pattern": "mill (a|two|three) card",
+      "field": "o"
+    }
+  ],
+  "engine": {
+    "name": "Double-faced artifact value engine into a crafted Colossus (no Field Manual page fits: the commander rewards one class entering, but what it creates (cards in hand) does not carry the trigger, so it grows linearly, not exponentially)",
+    "roles": [
+      {
+        "role": "Cheap double-faced artifacts (sources, turns 1-3)",
+        "cards": [
+          "Oteclan Landmark",
+          "Dire Flail",
+          "Crystal Fragments",
+          "Thraben Gargoyle",
+          "Inverted Iceberg",
+          "Clay-Fired Bricks",
+          "Spring-Loaded Sawblades",
+          "Lodestone Needle",
+          "Saheeli's Lattice",
+          "Treasure Map"
+        ]
+      },
+      {
+        "role": "Incubator makers (token double-faced artifacts)",
+        "cards": [
+          "Chrome Host Seedshark",
+          "Norn's Inquisitor",
+          "Marauding Dreadship",
+          "Corruption of Towashi",
+          "Eyes of Gitaxias",
+          "Sunder the Gateway"
+        ]
+      },
+      {
+        "role": "Craft fuel (repeatable artifact tokens: on cast, or Thopter Spy Network at upkeep)",
+        "cards": [
+          "Sai, Master Thopterist",
+          "Efficient Construction",
+          "Third Path Iconoclast",
+          "Saheeli, Sublime Artificer",
+          "Thopter Spy Network"
+        ]
+      },
+      {
+        "role": "Colossus transform targets with strong back faces",
+        "cards": [
+          "Inverted Iceberg",
+          "Master's Guide-Mural",
+          "Spring-Loaded Sawblades",
+          "Oteclan Landmark",
+          "Thraben Gargoyle",
+          "Unstable Glyphbridge",
+          "Foreboding Statue",
+          "Dire Flail"
+        ]
+      },
+      {
+        "role": "Artifact-creature anthems and finishers",
+        "cards": [
+          "Tempered Steel",
+          "Urza, Prince of Kroog",
+          "Master of Etherium",
+          "Chief of the Foundry",
+          "Craterclaw Colossus",
+          "Akroma's Will",
+          "Thousand Moons Smithy"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Clever Concealment",
+          "Flawless Maneuver",
+          "Boros Charm",
+          "Inspirit, Flagship Vessel"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Sunfall",
+      "slot": "Interaction",
+      "why": "Exile wipe that incubates for you, but it also exiles Tetzin and the deck's own board; Unstable Glyphbridge spares Tetzin and fires its trigger."
+    },
+    {
+      "name": "Phyrexian Awakening",
+      "slot": "Plan",
+      "why": "Incubate 4 for 3 mana but an enchantment with little else; Corruption of Towashi does the same and draws."
+    },
+    {
+      "name": "Seedpod Caretaker",
+      "slot": "Plan",
+      "why": "Only transforms an Incubator or adds a counter; too few Incubators to lean on."
+    },
+    {
+      "name": "Assimilate Essence",
+      "slot": "Interaction",
+      "why": "Soft counter the opponent can pay through; incubates only if they pay."
+    },
+    {
+      "name": "Tony Stark",
+      "slot": "Card advantage",
+      "why": "Digs for artifacts but its front face is not an artifact, so it never fires Tetzin."
+    },
+    {
+      "name": "Golden Guardian",
+      "slot": "Plan",
+      "why": "4-mana defender; needs a fight and a death to flip."
+    },
+    {
+      "name": "Cryptolith Fragment",
+      "slot": "Mana advantage",
+      "why": "Enters tapped and drains you as well as opponents; Eye of Ojer Taq and Sunbird Standard fix without the life loss."
+    },
+    {
+      "name": "Mystic Skull",
+      "slot": "Mana advantage",
+      "why": "Costs {1} per mana: nets nothing early."
+    },
+    {
+      "name": "Thaumatic Compass",
+      "slot": "Mana advantage",
+      "why": "{3} per basic land to hand is slow; Clay-Fired Bricks fetches on entering."
+    },
+    {
+      "name": "Optimus Prime, Hero",
+      "slot": "Plan",
+      "why": "6 mana; the deck's top end is already Craterclaw Colossus and the craft."
+    },
+    {
+      "name": "Prowl, Stoic Strategist",
+      "slot": "Plan",
+      "why": "4-mana double-faced artifact creature whose value needs opponents to replay exiled cards."
+    },
+    {
+      "name": "Anim Pakal, Thousandth Moon",
+      "slot": "Plan",
+      "why": "Needs non-Gnome attackers; Tetzin and the Colossus are Gnomes."
+    },
+    {
+      "name": "Ultron, Artificial Malevolence",
+      "slot": "Plan",
+      "why": "Copying double-faced artifacts is rules-heavy and unverified for Tetzin; left out rather than claimed."
+    },
+    {
+      "name": "Tempting Contract",
+      "slot": "Mana advantage",
+      "why": "Opponents may decline, and it is a plain 4-mana Treasure engine."
+    },
+    {
+      "name": "Stridehangar Automaton",
+      "slot": "Plan",
+      "why": "Good with Gnome tokens, but the anthem slots went to Tempered Steel, Urza and Master of Etherium, which pump every artifact creature, not only Thopters."
+    },
+    {
+      "name": "Reality Heist",
+      "slot": "Card advantage",
+      "why": "Strong artifact dig, but Tetzin's own mill already digs for artifacts; the slots went to cards that also fire Tetzin."
+    },
+    {
+      "name": "Smuggler's Copter",
+      "slot": "Card advantage",
+      "why": "Loot, not extra cards (and the search returned it only as a reversible print, not a real double-faced card)."
+    },
+    {
+      "name": "Return to Dust",
+      "slot": "Interaction",
+      "why": "Artifact/enchantment only; Generous Gift, Chaos Warp and Excise hit any permanent."
+    },
+    {
+      "name": "Dispatch",
+      "slot": "Interaction",
+      "why": "Metalcraft exile is good here but creature-only; flexible removal preferred."
+    },
+    {
+      "name": "Dawn's Truce",
+      "slot": "Interaction",
+      "why": "Hexproof does not stop wipes; indestructible only if an opponent gets a card."
+    },
+    {
+      "name": "Guardian of Faith",
+      "slot": "Interaction",
+      "why": "Phases creatures only; Clever Concealment phases artifacts and enchantments too."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turns 1-2: a 1-2 mana double-faced artifact (Oteclan Landmark, Dire Flail, Crystal Fragments, Inverted Iceberg) or a cost reducer. Play the cheap double-faced artifacts **after** Tetzin when you can afford to wait: each one cast with Tetzin out mills three and digs an artifact.",
+        "Turn 3: Tetzin (its own entering fires the trigger). Sol Ring makes only colorless, so it does not cast Tetzin early. Then chain double-faced artifacts and Incubator makers; Chrome Host Seedshark turns every later noncreature spell into an Incubator and another trigger.",
+        "Craft is sorcery speed, {4}, and needs six other artifacts among your permanents and/or graveyard. Spend graveyard artifact cards and tokens first, permanents last.",
+        "**Crafting ends the mill engine:** Tetzin becomes the Colossus and the front-face trigger is gone. Craft when you can attack that turn or next (around turn 6), not as soon as it is legal.",
+        "Colossus enters: flip Inverted Iceberg (6/6), Master's Guide-Mural (Golem factory), Spring-Loaded Sawblades (5/5 vehicle), Oteclan Landmark (flier-maker), Thraben Gargoyle (4/2 flier) or an Incubator. Each attack flips another and makes two more Gnomes.",
+        "Win turn: anthem on board (Tempered Steel, Urza, Master of Etherium, Chief of the Foundry), then Craterclaw Colossus (+X/+0 and trample, X = artifacts) or Akroma's Will (both modes with a commander out)."
+      ]
+    },
+    {
+      "title": "Never flip these with the Colossus",
+      "items": [
+        "Sunbird Standard: Sunbird Effigy is 0/0 with no crafted cards and dies.",
+        "Eye of Ojer Taq: Apex Observatory chooses a type shared by cards used to craft it; with none it does nothing.",
+        "Saheeli's Lattice: Mastercraft Raptor's power comes from crafted Dinosaurs: 0.",
+        "Clay-Fired Bricks: the flip gives the +1/+1 anthem but no Gnomes (enter trigger). Idol of the Deep King: Macuahuitl does not auto-attach. Treasure Map: flipping early skips the three Treasures."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold Clever Concealment (convoke with tokens) for the wipe; it is the only answer to exile, -X/-X and sacrifice wipes.",
+        "Hold Flawless Maneuver (free with a commander out) and Boros Charm for destroy wipes and damage sweepers.",
+        "Hold flash interaction (Idol, Sawblades, Lodestone Needle) for the opponent's turn; each still fires Tetzin.",
+        "Keep one or two threats in hand against a wipe-heavy table; Tempered Steel and Efficient Construction rebuild faster than creatures."
+      ]
+    },
+    {
+      "title": "Protection vs. wipe type",
+      "items": [
+        "Clever Concealment (phasing): destroy yes, exile yes, -X/-X yes, sacrifice yes, damage yes.",
+        "Flawless Maneuver / Akroma's Will / Boros Charm (indestructible): destroy yes, damage yes; exile NO, -X/-X NO, sacrifice NO.",
+        "Inspirit, Flagship Vessel at 8+ charge (station it first): other artifacts only gain hexproof and indestructible: destroy yes; exile, -X/-X, sacrifice NO.",
+        "Unstable Glyphbridge (your own wipe): Tetzin can be your spared creature only at power 2 or less (no anthem out). It kills your tokens and other creatures: cast it when behind, not when ahead."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Artifact removal and artifact wipes hit nearly every permanent, artifact lands included; spread across the bridges (indestructible) and basics.",
+        "Graveyard hate shrinks craft material; if a graveyard is exiled, craft from permanents and tokens.",
+        "Excise the Imperfect gives its target's controller an Incubator; aim it at something worth more than that token.",
+        "Thopter Spy Network draws once per combat-damage step per player hit, not once per combat."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-18",
+    "by": "Fresh general-purpose agent that had not seen the build (given only the deck file path); report in audit.md",
+    "struck": [
+      "Sol Ring speeds Tetzin to turn 2"
+    ],
+    "corrected": [
+      "Unstable Glyphbridge always spares Tetzin (only at power 2 or less; anthems push it above)",
+      "Halvar note: double strike is on the God face, not Sword of the Realms",
+      "Chrome Host Seedshark fires Tetzin by itself",
+      "Treasure Map is a mana rock",
+      "Inspirit gives counters each combat without stationing; its protection covers all permanents",
+      "Thopter Spy Network makes tokens on cast",
+      "Bridges and Triome are the only tapped lands"
+    ],
+    "repicked": [
+      {
+        "claim": "Sol Ring speeds Tetzin to turn 2",
+        "card": "Sol Ring",
+        "decision": "kept",
+        "reason": "Profile-exempt ramp; still pays colorless artifacts and craft's {4}. Note rewritten."
+      },
+      {
+        "claim": "Unstable Glyphbridge always spares Tetzin (only at power 2 or less; anthems push it above)",
+        "card": "Unstable Glyphbridge",
+        "decision": "kept",
+        "reason": "Still the deck's catch-up wipe and a Tetzin trigger; note, winAfterWipe and Field Orders now say Tetzin is spared only with no anthem out. Sunfall cut reason stands: Sunfall exiles Tetzin outright."
+      },
+      {
+        "claim": "Halvar note: double strike is on the God face, not Sword of the Realms",
+        "card": "Halvar, God of Battle",
+        "decision": "kept",
+        "reason": "Sword face is a 2-mana Tetzin trigger with +2/+0, vigilance and death-to-hand; note rewritten."
+      },
+      {
+        "claim": "Chrome Host Seedshark fires Tetzin by itself",
+        "card": "Chrome Host Seedshark",
+        "decision": "kept",
+        "reason": "Moved to conditional enablers; it still makes an Incubator off most of the deck's noncreature spells."
+      },
+      {
+        "claim": "Treasure Map is a mana rock",
+        "card": "Treasure Map",
+        "decision": "kept",
+        "reason": "Fires Tetzin on entering, then three Treasures and card draw; note rewritten as delayed mana."
+      },
+      {
+        "claim": "Inspirit gives counters each combat without stationing; its protection covers all permanents",
+        "card": "Inspirit, Flagship Vessel",
+        "decision": "kept",
+        "reason": "Note now says station first and that 8+ protects only other artifacts from destroy effects."
+      },
+      {
+        "claim": "Thopter Spy Network makes tokens on cast",
+        "card": "Thopter Spy Network",
+        "decision": "kept",
+        "reason": "Engine role renamed: repeatable artifact tokens (upkeep Thopter)."
+      },
+      {
+        "claim": "Bridges and Triome are the only tapped lands",
+        "decision": "no card",
+        "reason": "Wording corrected in structureWhy: they are the only lands that always enter tapped."
+      }
+    ],
+    "notes": "156 verified, 1 struck, 7 corrected. Bracket 2: no Game Changers, no two-card infinite combos. Rulings confirmed: Incubator tokens are transforming double-faced tokens (fire Tetzin); the Colossus transforming in place is not entering.",
+    "profile": [
+      "Mana rocks: met (Sol Ring exempt; Eye of Ojer Taq, Sunbird Standard and Treasure Map fire Tetzin)",
+      "Target win turn 7-8: met, turn 8 (untested)",
+      "Tutors avoided: met (Clay-Fired Bricks fetches a basic Plains, a land fetch)",
+      "Bracket 2 land destruction: met (none)",
+      "Multi-card board loops: met (none)",
+      "Mana profile consistency: met",
+      "Export format archidekt: met after deck_export in Drill 9"
+    ]
+  }
+}

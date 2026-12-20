@@ -1,0 +1,106 @@
+# Field Manual log
+
+Newest first. One short entry per change; roll the oldest into a dated
+summary once this passes ~40 entries.
+
+## 2026-12-14
+
+- rules/attack-trigger-conditions.md: new page. Attack-trigger conditions
+  are checked once (Raid Bombardment ruling); until-end-of-turn menace
+  counts in later combats (Pyreheart Wolf text); enters-attacking never
+  fires "attacks" (Kari Zev ruling). Two Jameson builds made the same
+  timing error. Linked from combat-damage-triggers and index.
+- RULES.md 6: loops that need three or more cards and a board (Aggravated
+  Assault with J. Jonah Jameson) don't break Bracket 2; name them to the
+  table. Playing them is a profile preference. Rocks and tutors are profile
+  findings, never bracket findings. Player ruling.
+- RULES.md Drill 8: the builder verifies each audit correction with the
+  tools before applying it (an aikido audit struck a true claim); the
+  auditor reports bracket and profile findings separately.
+- Server: named profiles. `profiles/default.json` ships the rules-only
+  profile (Aggravated-style loops allowed, tell the table); deck files
+  record the profile they were built under. Personal profile: Sol Ring
+  exempt from the rock rule; board loops avoided.
+
+## 2026-12-09
+
+- drills/search-drill.md: Incubator tokens added as the token-maker example
+  (a double-faced artifact token, so incubate fires Tetzin). Confirmed by the
+  player and by `t:incubator is:token`.
+
+## 2026-12-08
+- templates/index.md, templates/8x8.md, drills/search-drill.md (after the
+  four eval builds and the reference agent's feedback): value sources are
+  tested by search overlap; every package size needs a reason from what the
+  deck needs to see; exchanges are conditional, not give-aways; new section
+  on searching for token makers. Tetzin added as an instance. Back-face
+  facts (Apex Observatory, Sunbird Effigy, Cosmium Kiln) looked up before
+  they went into the Standing Orders.
+
+- templates/index.md, templates/8x8.md: the template is now picked from the
+  commander's value sources and the size of the main engine's pool, not from
+  one engine name. Why: all six River Song builds took the default with one
+  plan pool and each built around a different group of cards; the player
+  expected the 8x8. River Song added as an instance and as a starting package
+  list.
+- drills/search-drill.md: new step "Who chooses?" with the River Song
+  example (mandatory forcers 4, give-away cards 6, both probed 2026-12-08;
+  every card in the verb table looked up). Why: builds counted "may search"
+  cards as forcing a search. A two-card route is two packages, labeled by
+  everything it covers.
+- Cross-links added between the search drill and templates/index.
+- drills/search-drill.md, roles/tag-registry.md: struck the claim that no
+  otag exists for giving a permanent away. `donate` (16), `repeatable-scry`
+  (87) and `repeatable-surveil` (44) probed against Donate, Eyes Everywhere
+  and Think Tank in `id<=ur`. Eyes Everywhere added as a fifth card that
+  works alone. Why: the River Song eval build found the tags and the card.
+
+## 2026-12-07
+- rules/replacement-ordering.md: added a life-gain example (Angel of Vitality
+  with Boon Reflection: 1 becomes (1+1)x2 = 4), rulings checked today. An MCP
+  audit had struck this ordering as unverified; audits cite this page.
+
+## 2026-12-06 (night)
+- drills/search-drill.md: added "Search the commander's own text first" and
+  "Probe a stat" (loy=, pow=, tou=, mv= on an exact name; Sorin probes run
+  today). From the Sorin head-to-head: one build skipped the extort query,
+  the other couldn't state Sorin's loyalty.
+- drills/mana-base.md: a land that always enters tapped is fine in the
+  Consistency profile when it does a named second job (Bojuka Bog).
+- Added templates/index.md: name the engine, then pick the template (default
+  with one plan pool for one engine, 8x8 for several themes, the saved
+  structure wins). Linked from default, 8x8, the-collective and the index.
+  From the Sorin builds, which both left the default without saying so.
+- roles/tag-registry.md: added synergy-lifegain (Sanguine Bond, 170 in
+  id<=wb) and repeatable-lifegain (Soul Warden, 992), probed today; four
+  three guessed doubler tag names recorded as not found; life-doubler exists
+  but is a different thing.
+- RULES.md (bundled): fresh-agent audit mandatory and pre-authorized (5.3,
+  Drill 8), audit findings re-pick the slot, commander text searched first
+  (Drill 3), win plan survives the deck's own wipes and untested win turns
+  are labeled (Drill 4), rock and tutor judgment (Drill 8), neutral default
+  sheet (8.4).
+
+## 2026-12-07
+- templates/index.md and RULES.md Drill 5 (bundled): a structure counts as
+  the player's only when the player gave the numbers. Unset, the template's
+  numbers apply and move for the commander's curve with a recorded reason.
+  The profile now prints "Structure: not set (template default applies)".
+  From the Sorin rebuild, which stayed at 38/10 for a 2-mana commander.
+
+## 2026-12-06 (evening)
+- Added drills/mana-base.md: the land drill (pip-weighted sources, tapped-land cap,
+  lands that double as roles, safety notes) and three player-selected mana
+  profiles. Prompted by the head-to-head Grist builds; card facts verified.
+- Linked it from search-drill.md, RULES.md Drill 5 and Drill 6, and the player
+  profile (`manaProfile`).
+
+## 2026-12-06
+- Seeded from the claude.ai reference session (Picard and Locutus builds,
+  two live games, Aikido research). Pages: SCHEMA, index, drills/search-drill,
+  drills/event-chain, rules/* (5), roles/tag-registry, engines/exponential-spread,
+  templates/* (3), intel/aikido, intel/wipe-heavy-control.
+- Verified otags by probing: cost-reducer-artifact, cost-reducer, ramp,
+  mana-rock, board-wipe (= sweeper), token-doubler, phasing, removal,
+  attack-trigger. A combat-damage-trigger tag name was not found; find it on
+  Tagger before adding it.

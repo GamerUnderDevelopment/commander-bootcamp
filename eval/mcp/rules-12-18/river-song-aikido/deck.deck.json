@@ -1,0 +1,103 @@
+{
+  "name": "River Song: Spoilers Aikido",
+  "commander": [
+    "River Song"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 blue-red aikido / group hug. Gift opponents scry, surveil and search effects so Spoilers grows River Song and burns them; goad, bounce and pillowfort keep the table pointed elsewhere.",
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": []
+  },
+  "cards": [],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 18, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Spoilers grows River every time an opponent scries, surveils or searches, then burns that player for her full power: the damage ramps 3, 4, 5, 6... so each trigger is worth more than the last.",
+    "Gifts are the route: an upkeep scry/surveil permanent (Think Tank, Eyes Everywhere, Geist of the Archives) given to an opponent fires Spoilers every one of their turns without their consent. A route takes two cards: the permanent and the give-away.",
+    "Opponents' own fetchlands, tutors and land searches also fire Spoilers, so the deck does not have to make every trigger itself.",
+    "Meet in Reverse: anything I put on the bottom of my library in a chosen order (Impulse, Stock Up, my own scry-to-bottom) becomes my next draws, so selection turns into picked draws.",
+    "Aikido: the deck looks harmless (a 2/2 and enchantments that help opponents), taxes and redirects attacks with Propaganda-style walls, goad and curses, punishes attackers at instant speed, and keeps the table wanting it alive with gifts and card draw.",
+    "Group hug cards that make opponents search or scry are both the reason to keep me around and the damage source."
+  ],
+  "valueSources": [
+    {
+      "source": "Spoilers: opponent scries, surveils or searches",
+      "needs": "Cards that make opponents scry/surveil/search: permanents with mandatory upkeep/end-step scry or surveil to gift, ways to give them away, and single cards that force a search or scry",
+      "query": "id<=ur f:commander -is:gamechanger (((otag:repeatable-scry or otag:repeatable-surveil) (o:\"at the beginning of your upkeep\" or o:\"at the beginning of your end step\")) or otag:donate or o:\"its controller searches\" or o:\"each player searches\" or o:\"they scry\")"
+    },
+    {
+      "source": "Meet in Reverse: draws from the bottom",
+      "needs": "Effects that put cards on the bottom of my library in an order I choose (Impulse-style looks, self-scry), so my next draws are picked, not random",
+      "query": "id<=ur f:commander -is:gamechanger (o:\"on the bottom of your library in any order\" or o:\"bottom of your library in a random order\") -t:land",
+      "shared": 2
+    }
+  ],
+  "signature": {
+    "ability": "Spoilers: whenever an opponent scries, surveils or searches their library, River Song gets a +1/+1 counter and deals damage equal to her power to that player",
+    "firedBy": "An opponent scrying, surveilling or searching their library (mandatory text, or a gifted permanent whose trigger its controller cannot decline)",
+    "enablers": []
+  },
+  "engine": {
+    "name": "Linear growth burn (Spoilers): no engine page fits. River's counters compound per trigger but the gifted permanents do not create more of their class; each gifted permanent adds one trigger per its controller's turn.",
+    "roles": [
+      {
+        "role": "Gift permanents: mandatory scry/surveil each turn for their controller",
+        "cards": [
+          "Think Tank",
+          "Eyes Everywhere",
+          "Mystic Redaction",
+          "Geist of the Archives",
+          "Essence Anchor"
+        ]
+      },
+      {
+        "role": "Give-aways",
+        "cards": [
+          "Donate",
+          "Harmless Offering",
+          "Bazaar Trader",
+          "Rules of Acquisition"
+        ]
+      },
+      {
+        "role": "Single forced search/scry",
+        "cards": [
+          "Field of Ruin",
+          "Ingenious Mastery",
+          "Magmatic Hellkite"
+        ]
+      },
+      {
+        "role": "Damage amplifiers",
+        "cards": [
+          "Torbran, Thane of Red Fell",
+          "Fated Firepower"
+        ]
+      },
+      {
+        "role": "Aikido shell: deterrent, retaliation, reason to keep me",
+        "cards": [
+          "Propaganda",
+          "Aetherize",
+          "Curse of Verbosity"
+        ]
+      },
+      {
+        "role": "Protection for River",
+        "cards": []
+      }
+    ]
+  }
+}

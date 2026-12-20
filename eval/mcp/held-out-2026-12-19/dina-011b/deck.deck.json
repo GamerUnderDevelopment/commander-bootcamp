@@ -1,0 +1,1085 @@
+{
+  "name": "Dina, Soul Steeper: Golgari Drain",
+  "commander": [
+    "Dina, Soul Steeper"
+  ],
+  "bracket": 2,
+  "description": "Golgari life gain/drain: every life gain pings the table through Dina.",
+  "builtWith": {
+    "version": "0.1.1",
+    "content": "snapshot",
+    "date": "2026-12-19",
+    "note": "built from eval/rules-snapshots/v0.1.1 by a builder told to use only that snapshot"
+  },
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 9,
+    "Card advantage": 10,
+    "Interaction": 13,
+    "Plan": 30
+  },
+  "winPlan": {
+    "pieces": [
+      "Dina, Soul Steeper",
+      "Zulaport Cutthroat",
+      "Bastion of Remembrance",
+      "Marauding Blight-Priest",
+      "Sanguine Bond",
+      "Viscera Seer",
+      "Pest Rescuer"
+    ],
+    "primary": "Aristocrats drain: a sacrifice outlet (free: Viscera Seer, Woe Strider; {1} each: Dina; once a turn by tapping: High Market, Phyrexian Tower) plus repeatable fodder (Pests, Bitterblossom Faeries, Goats) with death-trigger drains and an amplifier out. One sacrifice with Zulaport Cutthroat out costs each opponent 2 (Zulaport's 1, then Dina's 1 off its gain); with Zulaport, Bastion of Remembrance and Marauding Blight-Priest it costs each opponent 6 (two drains, two gain events, each firing Dina and the Priest). A turn of 5-8 sacrifices with that board finishes a table already worn down.",
+    "turn": 8,
+    "backup": "Sanguine Bond, Vito or Enduring Tenacity plus repeatable gain (Food, Professor Dellian Fel's +2, Pest tokens): each gain hits one opponent for the full amount on top of Dina's 1 to each. Massacre Wurm or a large-X Meathook Massacre as a one-turn burst.",
+    "afterWipe": "The drain engine lives on noncreature permanents: Bastion of Remembrance, Cauldron of Essence, Funeral Room, Grave Venerations, Sanguine Bond, Moldervine Reclamation and Professor Dellian Fel (planeswalker, +2 gain 3 each turn; -6 emblem copies Sanguine Bond). The wipe itself drains: every creature of mine that dies to a destroy, -X/-X or sacrifice wipe fires the noncreature drains; if Dina dies in the same wipe, those gains do not fire her (a gain before she is recast triggers nothing). Blight Mound leaves Pests after the wipe resolves, and Professor Dellian Fel's +2 under Sanguine Bond keeps draining while Dina (2 plus tax) is recast.",
+    "alternates": [
+      "Proposed alternative A (not chosen): Food/Soul Warden go-wide with Sanguine Bond as the main finisher; slower, fewer gain events per turn",
+      "Proposed alternative B (not chosen): Dina commander damage through her sacrifice pump on big creatures; needs 21 damage from a 1/3 with no evasion, too fragile"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Blood Artist",
+      "slot": "Plan",
+      "note": "Death drain, any creature (also opponents'): each death targets a player for 1 and gains 1, which fires Dina"
+    },
+    {
+      "name": "Zulaport Cutthroat",
+      "slot": "Plan",
+      "note": "Death drain to each opponent on my creatures; its gain fires Dina"
+    },
+    {
+      "name": "Vengeful Bloodwitch",
+      "slot": "Plan",
+      "note": "Death drain (target opponent) on my creatures; its gain fires Dina"
+    },
+    {
+      "name": "Bastion of Remembrance",
+      "slot": "Plan",
+      "note": "Noncreature death drain: survives creature wipes; comes with a 1/1 to sacrifice"
+    },
+    {
+      "name": "Cauldron of Essence",
+      "slot": "Plan",
+      "note": "Noncreature death drain; sorcery-speed reanimation by sacrificing a creature (that sacrifice also drains)"
+    },
+    {
+      "name": "Funeral Room // Awakening Hall",
+      "slot": "Plan",
+      "note": "Noncreature death drain for 3; late game Awakening Hall returns every creature card from my graveyard"
+    },
+    {
+      "name": "Vindictive Vampire",
+      "slot": "Plan",
+      "note": "1 damage to each opponent and gain 1 on each other creature of mine dying"
+    },
+    {
+      "name": "Falkenrath Noble",
+      "slot": "Plan",
+      "note": "Flying Blood Artist: any creature dying drains 1 and gains 1"
+    },
+    {
+      "name": "Grave Venerations",
+      "slot": "Plan",
+      "note": "Noncreature death drain plus monarch card draw; while I'm the monarch, returns up to one creature card from my graveyard to my hand at my end step"
+    },
+    {
+      "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "slot": "Plan",
+      "note": "Another creature dying drains a target opponent 1 and gains 1; enters/attacks may sacrifice to draw"
+    },
+    {
+      "name": "Essence Warden",
+      "slot": "Plan",
+      "note": "Gain 1 whenever another creature enters (any player's): one Dina trigger per creature"
+    },
+    {
+      "name": "Prosperous Innkeeper",
+      "slot": "Plan",
+      "note": "Treasure on entry, then gain 1 per creature of mine entering"
+    },
+    {
+      "name": "Bogwater Lumaret",
+      "slot": "Plan",
+      "note": "Gain 1 on itself and each creature of mine entering"
+    },
+    {
+      "name": "Greenhouse Propagator",
+      "slot": "Plan",
+      "note": "Mana creature that gains 1 per creature of mine entering"
+    },
+    {
+      "name": "Marauding Blight-Priest",
+      "slot": "Plan",
+      "note": "Second copy of Dina's trigger: each gain event drains each opponent 1 more"
+    },
+    {
+      "name": "Starscape Cleric",
+      "slot": "Plan",
+      "note": "Copy of Dina's trigger on a 2-drop flier; offspring makes a 1/1 token copy with the same trigger"
+    },
+    {
+      "name": "Epicure of Blood",
+      "slot": "Plan",
+      "note": "Third copy of Dina's trigger"
+    },
+    {
+      "name": "South Wind Avatar",
+      "slot": "Plan",
+      "note": "Copy of Dina's trigger, and gains life equal to the dying creature's toughness when another creature of mine dies"
+    },
+    {
+      "name": "Sanguine Bond",
+      "slot": "Plan",
+      "note": "Noncreature: each gain hits target opponent for the full amount; survives creature wipes"
+    },
+    {
+      "name": "Vito, Thorn of the Dusk Rose",
+      "slot": "Plan",
+      "note": "Sanguine Bond on a 3-drop; {3}{B}{B} gives the team lifelink for a combat finish"
+    },
+    {
+      "name": "Enduring Tenacity",
+      "slot": "Plan",
+      "note": "Sanguine Bond text; when it dies as a creature it returns as an enchantment, so it survives one destroy, -X/-X or sacrifice wipe (not exile)"
+    },
+    {
+      "name": "Pest Rescuer",
+      "slot": "Plan",
+      "note": "A Pest each upkeep (each player's upkeep) when I have none: repeatable fodder that gains 1 on death; gains get +1"
+    },
+    {
+      "name": "Blight Mound",
+      "slot": "Plan",
+      "note": "Each nontoken creature of mine dying leaves a Pest that gains 1 when it dies"
+    },
+    {
+      "name": "Vinereap Mentor",
+      "slot": "Plan",
+      "note": "Food on entry and on death: two later gain events of 3"
+    },
+    {
+      "name": "Professor of Zoomancy",
+      "slot": "Plan",
+      "note": "4/3 body plus a Pest token"
+    },
+    {
+      "name": "Beledros Witherbloom",
+      "slot": "Plan",
+      "note": "A Pest at the beginning of every upkeep (every player's): repeatable fodder; flier"
+    },
+    {
+      "name": "Bitterblossom",
+      "slot": "Plan",
+      "note": "A 1/1 flier each of my upkeeps for 1 life: repeatable fodder; the life loss is mine, Dina only cares about gains"
+    },
+    {
+      "name": "Viscera Seer",
+      "slot": "Plan",
+      "note": "Free sacrifice outlet with scry: sacrifices at instant speed in response to removal or wipes"
+    },
+    {
+      "name": "Woe Strider",
+      "slot": "Plan",
+      "note": "Free sacrifice outlet plus a Goat to sacrifice; escapes from the graveyard"
+    },
+    {
+      "name": "Professor Dellian Fel",
+      "slot": "Plan",
+      "note": "Planeswalker: +2 gain 3 each turn (one Dina trigger), 0 draws, -3 removal, -6 emblem copies Sanguine Bond. Survives creature wipes"
+    },
+    {
+      "name": "Llanowar Elves",
+      "slot": "Mana advantage",
+      "note": "Turn-1 ramp that becomes fodder later (its death drains)"
+    },
+    {
+      "name": "Elvish Mystic",
+      "slot": "Mana advantage",
+      "note": "Turn-1 ramp that becomes fodder later"
+    },
+    {
+      "name": "Birds of Paradise",
+      "slot": "Mana advantage",
+      "note": "Turn-1 ramp, any color; fodder later"
+    },
+    {
+      "name": "Sakura-Tribe Elder",
+      "slot": "Mana advantage",
+      "note": "Sacrifices itself for a land: a free death trigger (drain plus Dina) with ramp attached. Its shuffle does not matter to Dina"
+    },
+    {
+      "name": "Wood Elves",
+      "slot": "Mana advantage",
+      "note": "Forest card onto the battlefield untapped (Bayou, or Overgrown Tomb if I pay 2 life) plus a body to sacrifice"
+    },
+    {
+      "name": "Nature's Lore",
+      "slot": "Mana advantage",
+      "note": "Forest card onto the battlefield untapped: Bayou, or Overgrown Tomb if I pay 2 life"
+    },
+    {
+      "name": "Farseek",
+      "slot": "Mana advantage",
+      "note": "Finds a Swamp card, including Bayou or Overgrown Tomb (tapped)"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Mana rock, kept under the profile's Sol Ring exemption: turn-1 play that makes one more mana than it costs; ramps Dina's {1} sacrifice activations and the 5-drop amplifiers"
+    },
+    {
+      "name": "Tireless Provisioner",
+      "slot": "Mana advantage",
+      "note": "Each land makes a Treasure (ramp) or a Food (a later gain of 3, one Dina trigger)"
+    },
+    {
+      "name": "Skullclamp",
+      "slot": "Card advantage",
+      "note": "Equip {1} to a 1-toughness token: it dies at once, draws two, and fires every death drain"
+    },
+    {
+      "name": "Grim Haruspex",
+      "slot": "Card advantage",
+      "note": "Draws when another nontoken creature of mine dies"
+    },
+    {
+      "name": "Midnight Reaper",
+      "slot": "Card advantage",
+      "note": "Draws (and pings me 1) when a nontoken creature of mine dies"
+    },
+    {
+      "name": "Moldervine Reclamation",
+      "slot": "Card advantage",
+      "note": "Each creature of mine dying gains 1 (a Dina trigger) and draws; noncreature, survives wipes"
+    },
+    {
+      "name": "Vampiric Rites",
+      "slot": "Card advantage",
+      "note": "{1}{B}, sacrifice: gain 1 (Dina trigger) and draw. Also an outlet"
+    },
+    {
+      "name": "Ravenous Squirrel",
+      "slot": "Card advantage",
+      "note": "Sacrifice outlet that gains 1 and draws; grows on each sacrifice"
+    },
+    {
+      "name": "Dina, Essence Brewer",
+      "slot": "Card advantage",
+      "note": "Draws on the first sacrifice each turn; {2},{T}, sacrifice: gain X life (a Dina trigger) and counters"
+    },
+    {
+      "name": "Deadly Dispute",
+      "slot": "Card advantage",
+      "note": "Sacrifice as a cost: death drains fire, draw two, Treasure"
+    },
+    {
+      "name": "Village Rites",
+      "slot": "Card advantage",
+      "note": "One-mana instant sacrifice: death drains fire, draw two; saves a creature from exile removal by sacrificing it first"
+    },
+    {
+      "name": "Liliana, Dreadhorde General",
+      "slot": "Card advantage",
+      "note": "Draws whenever a creature of mine dies; +1 makes Zombie fodder; -4 each player sacrifices two (my two drain)"
+    },
+    {
+      "name": "Assassin's Trophy",
+      "slot": "Interaction",
+      "note": "Any permanent an opponent controls; they may fetch a basic"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction",
+      "note": "Instant creature kill"
+    },
+    {
+      "name": "Go for the Throat",
+      "slot": "Interaction",
+      "note": "Instant nonartifact creature kill"
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction",
+      "note": "Creature or enchantment an opponent controls; costs life equal to its mana value"
+    },
+    {
+      "name": "Tragic Slip",
+      "slot": "Interaction",
+      "note": "One mana; -13/-13 after any creature died this turn, which this deck arranges at will"
+    },
+    {
+      "name": "Mortality Spear",
+      "slot": "Interaction",
+      "note": "Any nonland permanent; costs {B}{G} after I gained life this turn"
+    },
+    {
+      "name": "Deadly Rollick",
+      "slot": "Interaction",
+      "note": "Free exile removal while I control my commander"
+    },
+    {
+      "name": "Vraska, Golgari Queen",
+      "slot": "Interaction",
+      "note": "-3 kills a nonland permanent with mana value 3 or less; +2 sacrifices a permanent to gain 1 (Dina trigger) and draw"
+    },
+    {
+      "name": "Reclamation Sage",
+      "slot": "Interaction",
+      "note": "Artifact or enchantment removal on a body to sacrifice afterwards"
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Interaction",
+      "note": "Scalable -X/-X wipe that stays: my creatures dying drain each opponent 1, theirs dying gain me 1 (a Dina trigger each)"
+    },
+    {
+      "name": "Massacre Wurm",
+      "slot": "Interaction",
+      "note": "One-sided -2/-2; each opponent creature that dies costs its controller 2 life"
+    },
+    {
+      "name": "Heroic Intervention",
+      "slot": "Interaction",
+      "note": "Protection: hexproof and indestructible for my permanents. Stops destroy wipes and targeted removal; does not stop exile, -X/-X or sacrifice"
+    },
+    {
+      "name": "Golgari Charm",
+      "slot": "Interaction",
+      "note": "Regenerate my creatures (stops destroy only, and not wipes that say they can't be regenerated, e.g. Damnation), or destroy an enchantment, or -1/-1 to all creatures (mine too) to sweep tokens"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Overgrown Tomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bayou",
+      "slot": "Lands"
+    },
+    {
+      "name": "Woodland Cemetery",
+      "slot": "Lands"
+    },
+    {
+      "name": "Llanowar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Twilight Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkbore Pathway // Slitherbore Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Deathcap Glade",
+      "slot": "Lands"
+    },
+    {
+      "name": "Undergrowth Stadium",
+      "slot": "Lands"
+    },
+    {
+      "name": "Verdant Catacombs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Misty Rainforest",
+      "slot": "Lands"
+    },
+    {
+      "name": "Wooded Foothills",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands"
+    },
+    {
+      "name": "Phyrexian Tower",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Also a sacrifice outlet: {T}, sacrifice a creature: add {B}{B}"
+    },
+    {
+      "name": "High Market",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Also a sacrifice outlet that gains 1 life: death drains plus a Dina trigger from one tap"
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Also recursion: channel mills three, then returns a creature or planeswalker card from my graveyard to my hand"
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Lands",
+      "note": "Makes every land a Swamp: fixes black for Massacre Wurm and Liliana"
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Also removal: channel destroys an artifact, enchantment or nonbasic land an opponent controls"
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 9
+    },
+    {
+      "name": "Forest",
+      "slot": "Lands",
+      "qty": 8
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 19, 2026",
+      "title": "Lands: Consistency profile",
+      "why": "Consistency profile (player profile): untapped duals, fetches that find Bayou/Overgrown Tomb, and two lands that double as sacrifice outlets (Phyrexian Tower, High Market). Only Overgrown Tomb (unless 2 life paid), Woodland Cemetery, Deathcap Glade and Undergrowth Stadium (untapped with two or more opponents) can enter tapped, each conditionally. Black is the heavier color, so 9 Swamps to 8 Forests.",
+      "in": [
+        "Command Tower",
+        "Overgrown Tomb",
+        "Bayou",
+        "Woodland Cemetery",
+        "Llanowar Wastes",
+        "Twilight Mire",
+        "Darkbore Pathway // Slitherbore Pathway",
+        "Deathcap Glade",
+        "Undergrowth Stadium",
+        "Verdant Catacombs",
+        "Polluted Delta",
+        "Bloodstained Mire",
+        "Misty Rainforest",
+        "Wooded Foothills",
+        "Marsh Flats",
+        "Phyrexian Tower",
+        "High Market",
+        "Takenuma, Abandoned Mire",
+        "Urborg, Tomb of Yawgmoth",
+        "Boseiju, Who Endures",
+        "Swamp",
+        "Forest"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Mana, card advantage, interaction",
+      "why": "Mana from creatures that double as sacrifice fodder, per the profile's preference for creatures over rocks; card advantage that pays on death or sacrifice so the engine refuels itself; interaction chosen by target type plus two wipes that drain for me.",
+      "in": [
+        "Llanowar Elves",
+        "Elvish Mystic",
+        "Birds of Paradise",
+        "Sakura-Tribe Elder",
+        "Wood Elves",
+        "Nature's Lore",
+        "Farseek",
+        "Sol Ring",
+        "Tireless Provisioner",
+        "Skullclamp",
+        "Grim Haruspex",
+        "Midnight Reaper",
+        "Moldervine Reclamation",
+        "Vampiric Rites",
+        "Ravenous Squirrel",
+        "Dina, Essence Brewer",
+        "Deadly Dispute",
+        "Village Rites",
+        "Liliana, Dreadhorde General",
+        "Assassin's Trophy",
+        "Infernal Grasp",
+        "Go for the Throat",
+        "Feed the Swarm",
+        "Tragic Slip",
+        "Mortality Spear",
+        "Deadly Rollick",
+        "Vraska, Golgari Queen",
+        "Reclamation Sage",
+        "The Meathook Massacre",
+        "Massacre Wurm",
+        "Heroic Intervention",
+        "Golgari Charm"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Plan pool: drains, gain sources, amplifiers, outlets, fodder",
+      "why": "Win pieces and engine roles first (Drill 6 order). Every card here makes a life-gain event, multiplies one, sacrifices a creature for one, or supplies repeatable bodies to sacrifice. All verified with card_lookup.",
+      "in": [
+        "Blood Artist",
+        "Zulaport Cutthroat",
+        "Vengeful Bloodwitch",
+        "Bastion of Remembrance",
+        "Cauldron of Essence",
+        "Funeral Room // Awakening Hall",
+        "Vindictive Vampire",
+        "Falkenrath Noble",
+        "Grave Venerations",
+        "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+        "Essence Warden",
+        "Prosperous Innkeeper",
+        "Bogwater Lumaret",
+        "Greenhouse Propagator",
+        "Marauding Blight-Priest",
+        "Starscape Cleric",
+        "Epicure of Blood",
+        "South Wind Avatar",
+        "Sanguine Bond",
+        "Vito, Thorn of the Dusk Rose",
+        "Enduring Tenacity",
+        "Pest Rescuer",
+        "Blight Mound",
+        "Vinereap Mentor",
+        "Professor of Zoomancy",
+        "Beledros Witherbloom",
+        "Bitterblossom",
+        "Viscera Seer",
+        "Woe Strider",
+        "Professor Dellian Fel"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Template changed",
+      "why": "Default template kept with two value sources on record, because the second source is a converter inside the first engine, not a separate group of cards. Overlap test: Dina's sacrifice ability measured by fodder and death triggers shares 10% with otag:repeatable-lifegain, which formally makes it separate. But like extort on Sorin, any creature feeds it: it needs no cards of its own, and in this deck its only job is to turn a creature into a death trigger whose life gain fires Dina's drain. Its own payoff (+X/+0 on a 1/3) is not a plan (the player asked for gain/drain). The main engine pool fills many times over (655 repeatable life gain, 51 Soul Warden/Blood Artist effects, 19 gain-to-loss cards in BG). Numbers moved for the curve: Dina is a 2-drop and the deck averages near 3 mana, so 37 lands and 9 mana (Pip-light mana dorks that double as fodder, plus Treasure/Food makers in the plan). Interaction 13 instead of 15 because Professor Dellian Fel's -3 (Plan) and Boseiju's channel (Lands) add removal outside the 13 (the two wipes and Vraska are counted inside it), and the plan pool needs the room for fodder plus outlets: 30 plan cards."
+    },
+    {
+      "date": "December 19, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Life gain is the fuel: each separate gain event is one Dina drain on every opponent, so many small gains beat one big gain",
+    "Dina is her own sacrifice outlet: {1} turns any creature into a death trigger, and death triggers here gain life",
+    "Death-trigger drains (Blood Artist, Zulaport, Bastion) are double-dippers: they drain, then their life gain triggers Dina",
+    "Amplifiers that copy Dina's text (Marauding Blight-Priest, Starscape Cleric, Epicure of Blood, South Wind Avatar) add 1 per gain event per copy; Sanguine Bond, Vito and Enduring Tenacity turn each gain into that much loss on one opponent",
+    "Fodder that comes back: Pest tokens gain life when they die, Bitterblossom makes a body each of my upkeeps and Beledros each upkeep",
+    "Bracket 2 line: no card that says 'whenever an opponent loses life, you gain' (Exquisite Blood, Bloodthirsty Conqueror), which would loop infinitely with Dina"
+  ],
+  "valueSources": [
+    {
+      "source": "Whenever you gain life, each opponent loses 1 life",
+      "needs": "Repeatable life gain, ideally many small separate gain events (each event is one Dina trigger): death-trigger drains, Soul Warden effects, Pest tokens, Food",
+      "query": "id<=bg f:commander -is:gamechanger otag:repeatable-lifegain (655 results, 2026-12-19)",
+      "shared": 100
+    },
+    {
+      "source": "{1}, Sacrifice another creature: Dina gets +X/+0",
+      "needs": "Creatures to sacrifice; bodies that leave bodies behind or reward dying",
+      "query": "id<=bg f:commander -is:gamechanger (otag:leaves-body-behind OR otag:death-trigger) (874 results; 88 also in otag:repeatable-lifegain = 10%, 2026-12-19)",
+      "shared": 10
+    }
+  ],
+  "signature": {
+    "ability": "Whenever you gain life, each opponent loses 1 life",
+    "firedBy": "Any life-gain event on my side: death-trigger drains (Blood Artist line) when I sacrifice a creature, Soul Warden effects when my creatures enter, Pest tokens dying, Food, lifegain activations",
+    "enablers": [
+      "Blood Artist",
+      "Zulaport Cutthroat",
+      "Vengeful Bloodwitch",
+      "Bastion of Remembrance",
+      "Cauldron of Essence",
+      "Funeral Room // Awakening Hall",
+      "Vindictive Vampire",
+      "Falkenrath Noble",
+      "Grave Venerations",
+      "Essence Warden",
+      "Prosperous Innkeeper",
+      "Bogwater Lumaret",
+      "Greenhouse Propagator",
+      "Pest Rescuer",
+      "Blight Mound",
+      "Vinereap Mentor",
+      "Professor of Zoomancy",
+      "Beledros Witherbloom",
+      "South Wind Avatar",
+      "Professor Dellian Fel",
+      "Sephiroth, Fabled SOLDIER",
+      "Vampiric Rites",
+      "Ravenous Squirrel",
+      "Dina, Essence Brewer",
+      "Moldervine Reclamation",
+      "Tireless Provisioner",
+      "High Market",
+      "Vraska, Golgari Queen"
+    ],
+    "repeatable": "Almost every enabler is a permanent that fires on each death, entry or activation (Professor of Zoomancy makes one Pest on entry and Vinereap Mentor two Foods, each Food costing {2}); Pest Rescuer and Beledros make a Pest each upkeep, and Dina's own {1} sacrifice turns any creature into a death-trigger life gain"
+  },
+  "engine": {
+    "name": "Aristocrats into life-gain drain (no Field Manual engine page fits: exponential-spread needs created permanents that carry the trigger; here value grows linearly with each creature sacrificed and with each amplifier on board)",
+    "roles": [
+      {
+        "role": "Life-gain sources: death-trigger drains",
+        "cards": [
+          "Blood Artist",
+          "Zulaport Cutthroat",
+          "Vengeful Bloodwitch",
+          "Bastion of Remembrance",
+          "Cauldron of Essence",
+          "Funeral Room // Awakening Hall",
+          "Vindictive Vampire",
+          "Falkenrath Noble",
+          "Grave Venerations",
+          "Sephiroth, Fabled SOLDIER",
+          "The Meathook Massacre"
+        ]
+      },
+      {
+        "role": "Life-gain sources: entry triggers and tokens",
+        "cards": [
+          "Essence Warden",
+          "Prosperous Innkeeper",
+          "Bogwater Lumaret",
+          "Greenhouse Propagator",
+          "Pest Rescuer",
+          "Blight Mound",
+          "Vinereap Mentor",
+          "Professor of Zoomancy",
+          "Tireless Provisioner",
+          "Professor Dellian Fel"
+        ]
+      },
+      {
+        "role": "Amplifiers (more loss per gain event)",
+        "cards": [
+          "Marauding Blight-Priest",
+          "Starscape Cleric",
+          "Epicure of Blood",
+          "South Wind Avatar",
+          "Sanguine Bond",
+          "Vito, Thorn of the Dusk Rose",
+          "Enduring Tenacity"
+        ]
+      },
+      {
+        "role": "Sacrifice outlets",
+        "cards": [
+          "Dina, Soul Steeper",
+          "Viscera Seer",
+          "Woe Strider",
+          "High Market",
+          "Phyrexian Tower",
+          "Vampiric Rites",
+          "Ravenous Squirrel",
+          "Dina, Essence Brewer"
+        ]
+      },
+      {
+        "role": "Fodder (repeatable bodies)",
+        "cards": [
+          "Bitterblossom",
+          "Beledros Witherbloom",
+          "Pest Rescuer",
+          "Blight Mound",
+          "Woe Strider",
+          "Professor of Zoomancy",
+          "Sakura-Tribe Elder"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Heroic Intervention",
+          "Golgari Charm"
+        ]
+      }
+    ]
+  },
+  "template": "default",
+  "pool": [
+    {
+      "label": "Commander text: whenever you gain life (repeatable life gain)",
+      "query": "id<=bg f:commander -is:gamechanger otag:repeatable-lifegain",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander text: sacrifice another creature (fodder that leaves bodies or rewards dying)",
+      "query": "id<=bg f:commander -is:gamechanger (otag:leaves-body-behind OR otag:death-trigger)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Death and entry life gain (exemplars Blood Artist, Soul Warden, probed 2026-12-19: 51 results)",
+      "query": "id<=bg f:commander -is:gamechanger (otag:soul-warden-ability OR otag:blood-artist-ability)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Amplifiers: gain becomes loss (exemplar Marauding Blight-Priest in otag:lifegain-to-damage; 19 results)",
+      "query": "id<=bg f:commander -is:gamechanger (otag:lifegain-to-damage OR otag:lifegain-increaser OR (o:\"whenever you gain life\" o:\"opponent\"))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Life-gain payoffs, review pass (88 results)",
+      "query": "id<=bg f:commander -is:gamechanger otag:synergy-lifegain -otag:lifegain-to-damage",
+      "slot": "Plan"
+    },
+    {
+      "label": "Pest and Food creatures (fodder that gains)",
+      "query": "id<=bg f:commander -is:gamechanger (o:\"Pest creature token\" OR o:\"Food token\") t:creature",
+      "slot": "Plan"
+    },
+    {
+      "label": "Repeatable noncreature fodder makers",
+      "query": "id<=bg f:commander -is:gamechanger -t:creature (otag:repeatable-creature-tokens OR o:\"Pest creature token\") mv<=5",
+      "slot": "Plan"
+    },
+    {
+      "label": "Sacrifice outlets (exemplar Carrion Feeder: otag:free-sacrifice-outlet)",
+      "query": "id<=bg f:commander -is:gamechanger otag:free-sacrifice-outlet",
+      "slot": "Plan"
+    },
+    {
+      "label": "Bracket 2 loop screen: lose-to-gain cards that go infinite with Dina (2 results, both excluded)",
+      "query": "id<=bg f:commander o:\"loses life\" o:\"you gain\" (o:\"whenever an opponent\" OR o:\"whenever a player\" OR o:\"whenever one or more\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Ramp",
+      "query": "id<=bg f:commander -is:gamechanger otag:ramp mv<=3 (t:creature OR t:sorcery OR t:instant OR t:enchantment) -t:land",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card draw on death, sacrifice or life gain",
+      "query": "id<=bg f:commander -is:gamechanger (otag:draw-engine OR otag:repeatable-draw) (o:\"dies\" OR o:\"sacrifice\" OR o:\"gain life\" OR o:\"gained life\") mv<=5",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Board wipes",
+      "query": "id<=bg f:commander -is:gamechanger otag:board-wipe mv<=7",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Spot removal",
+      "query": "id<=bg f:commander -is:gamechanger otag:removal mv<=4 (t:instant OR t:sorcery)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection",
+      "query": "id<=bg f:commander -is:gamechanger (o:hexproof OR o:indestructible OR o:\"phase out\" OR o:regenerate) o:\"you control\" (t:instant OR t:sorcery)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Lands",
+      "query": "id<=bg f:commander t:land (o:\"{B}\" OR o:\"{G}\" OR o:\"sacrifice a creature\" OR t:swamp OR t:forest)",
+      "slot": "Lands"
+    }
+  ],
+  "considered": [
+    {
+      "name": "Exquisite Blood",
+      "slot": "Plan",
+      "why": "Bracket 2: with Dina it is a two-card infinite (gain -> opponents lose -> gain ...). Excluded"
+    },
+    {
+      "name": "Bloodthirsty Conqueror",
+      "slot": "Plan",
+      "why": "Bracket 2: same two-card infinite with Dina ('whenever an opponent loses life, you gain that much'). Excluded"
+    },
+    {
+      "name": "Vein Ripper",
+      "slot": "Plan",
+      "why": "Strong drain but {3}{B}{B}{B} six-drop; Epicure and Falkenrath Noble cover the role cheaper"
+    },
+    {
+      "name": "Defiant Bloodlord",
+      "slot": "Plan",
+      "why": "7 mana Sanguine Bond on a body; Sanguine Bond, Vito and Enduring Tenacity are cheaper"
+    },
+    {
+      "name": "Alhammarret's Archive",
+      "slot": "Plan",
+      "why": "Doubling the amount gained does not add Dina triggers (one per event); only helps Sanguine Bond. 5-mana artifact"
+    },
+    {
+      "name": "Honor Troll",
+      "slot": "Plan",
+      "why": "+1 per gain does not add Dina triggers; Pest Rescuer does the same and makes fodder"
+    },
+    {
+      "name": "Ayara, First of Locthwain",
+      "slot": "Plan",
+      "why": "{B}{B}{B} is hard on turn 3 in two colors; strong but the drain-on-entry only counts black creatures"
+    },
+    {
+      "name": "Vraan, Executioner Thane",
+      "slot": "Plan",
+      "why": "Triggers only once each turn; the unlimited drains are better for a sacrifice-chain turn"
+    },
+    {
+      "name": "Massacre Girl, Most Wanted",
+      "slot": "Plan",
+      "why": "5 mana, targets one opponent per death; Falkenrath Noble and Zulaport cover it cheaper"
+    },
+    {
+      "name": "Pest Infestation",
+      "slot": "Plan",
+      "why": "Good flexible fodder plus removal but XXG is expensive; repeatable Pest makers chosen instead"
+    },
+    {
+      "name": "Tend the Pests",
+      "slot": "Plan",
+      "why": "Needs a high-power creature to sacrifice for value; few in the deck"
+    },
+    {
+      "name": "Sweettooth Witch",
+      "slot": "Plan",
+      "why": "Food drain is mana-hungry: {2} and a Food for 2 life loss on one target, and the Food is spent without gaining life (no Dina trigger)"
+    },
+    {
+      "name": "Chainer's Torment",
+      "slot": "Plan",
+      "why": "Two gain events over two turns; slower than a permanent drain"
+    },
+    {
+      "name": "Carrion Feeder",
+      "slot": "Plan",
+      "why": "Free outlet but can't block; Viscera Seer and Woe Strider chosen (scry, Goat)"
+    },
+    {
+      "name": "Ashnod's Altar",
+      "slot": "Plan",
+      "why": "Mana outlet: the profile avoids rocks-like ramp that isn't needed, and colorless mana engines invite loops; Phyrexian Tower covers the role on a land"
+    },
+    {
+      "name": "Phyrexian Altar",
+      "slot": "Plan",
+      "why": "Same as Ashnod's Altar; loop risk with recursion at Bracket 2"
+    },
+    {
+      "name": "Gilded Goose",
+      "slot": "Mana advantage",
+      "why": "Food mana is slow; elves ramp a turn earlier"
+    },
+    {
+      "name": "Cultivate",
+      "slot": "Mana advantage",
+      "why": "Three mana; the deck wants turn-3 plays that are bodies"
+    },
+    {
+      "name": "Tireless Tracker",
+      "slot": "Card advantage",
+      "why": "Clues cost {2} each; sacrifice-based draw fits the engine better"
+    },
+    {
+      "name": "Greater Good",
+      "slot": "Card advantage",
+      "why": "Discard three is harsh with small creatures"
+    },
+    {
+      "name": "Dark Prophecy",
+      "slot": "Card advantage",
+      "why": "{B}{B}{B} and a life loss per draw; Moldervine Reclamation gains instead"
+    },
+    {
+      "name": "Foolish Fate",
+      "slot": "Interaction",
+      "why": "Fine (infusion drains 3), but Deadly Rollick is free and exiles"
+    },
+    {
+      "name": "Beast Within",
+      "slot": "Interaction",
+      "why": "Gives an opponent a 3/3; Assassin's Trophy does the job"
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "slot": "Interaction",
+      "why": "One-target protection that also gains 2; cut for a second mass protection piece (Golgari Charm)"
+    },
+    {
+      "name": "Toxic Deluge",
+      "slot": "Interaction",
+      "why": "Symmetric wipe that costs life; The Meathook Massacre does the same -X/-X and stays as a drain"
+    },
+    {
+      "name": "Damnation",
+      "slot": "Interaction",
+      "why": "Kills my board with no drain upside beyond the death triggers already on board; one-sided Massacre Wurm preferred"
+    },
+    {
+      "name": "Temple of Malady",
+      "slot": "Lands",
+      "why": "Always enters tapped; Consistency profile"
+    },
+    {
+      "name": "Grim Backwoods",
+      "slot": "Lands",
+      "why": "A third colorless utility land is too many; High Market gains life, which matters more here"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 1: mana creature or Sol Ring. Turn 2: Dina, or a drain (Zulaport, Blood Artist, Vengeful Bloodwitch) if Dina can wait.",
+        "Get one **death drain** and one **outlet** down before you start sacrificing. Dina's {1} is the outlet you always have.",
+        "Play Soul Warden effects (Essence Warden, Bogwater Lumaret, Prosperous Innkeeper, Greenhouse Propagator) before your other creatures, so each later creature is a Dina trigger.",
+        "Repeatable fodder (Bitterblossom, Pest Rescuer, Beledros) is your engine fuel: protect it more than any single body.",
+        "Each gain is one Dina trigger, however much is gained. Sacrifice creatures one at a time and let each death resolve, so every drain and every amplifier triggers separately.",
+        "Skullclamp on a 1-toughness token kills it at once: two cards plus every death drain, for {1}."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold an instant-speed outlet (free: Viscera Seer, Woe Strider; High Market needs an untapped land; Village Rites costs {B}) when you can: sacrifice in response to exile removal or an exile wipe so the creature still dies and drains.",
+        "Hold Heroic Intervention or Golgari Charm for a destroy wipe once the board is worth saving.",
+        "Hold the big amplifiers (Sanguine Bond, Epicure) until you can protect or cash them in the same turn if the table has removal up."
+      ]
+    },
+    {
+      "title": "What to play around",
+      "items": [
+        "**Rest in Peace / Leyline of the Void style graveyard exile** turns 'dies' into 'exiled': death drains stop. Remove it (Assassin's Trophy, Feed the Swarm, Reclamation Sage, Mortality Spear, Boseiju) before going off.",
+        "**Opponents who can't lose life or a 'your opponents can't gain life'** effect on you stops the engine; Erebos-type effects do. Kill them first.",
+        "Don't overextend into a known wipe: keep the noncreature drains (Bastion, Cauldron, Funeral Room, Grave Venerations, Sanguine Bond, Moldervine) on the table and fodder in hand.",
+        "Blood Artist, Falkenrath Noble and Sephiroth also trigger on opponents' creatures dying: aim your removal and wipes to add drains.",
+        "Bracket 2: this deck has no two-card infinite. Exquisite Blood and Bloodthirsty Conqueror were left out on purpose because they loop with Dina."
+      ]
+    },
+    {
+      "title": "Wipe types vs. this deck's protection",
+      "items": [
+        "**Destroy:** Heroic Intervention (indestructible) saves the board; Golgari Charm (regenerate) does too unless the wipe says creatures can't be regenerated (Damnation, Wrath of God). Death drains fire anyway on anything you choose to let die.",
+        "**Exile:** nothing here stops it. Sacrifice in response with a free outlet so the creatures die (and drain) first; noncreature drains survive a creature exile wipe.",
+        "**-X/-X:** Heroic Intervention and Golgari Charm do not stop it. The creatures die, so every death drain fires; the enchantment drains survive.",
+        "**Sacrifice:** nothing stops it; you choose the fodder, and each sacrifice drains.",
+        "Dina costs 2 plus tax: recast her after the wipe, then rebuild from the noncreature drains and Professor Dellian Fel."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-19",
+    "by": "Fresh agent that had not seen the build (blind Drill 8 auditor, v0.1.1 rules)",
+    "struck": [
+      "After-wipe plan: 'their gain fires Dina when she is recast' (a gain that happens while Dina is off the battlefield triggers nothing; replaced with the real post-wipe path: noncreature drains, Blight Mound Pests, Professor Dellian Fel +2 under Sanguine Bond)",
+      "Feed the Swarm: '(life I regain)' (nothing refunds the life paid)"
+    ],
+    "corrected": [
+      "Win plan: 'a free sacrifice outlet (Dina's {1}, ..., High Market, Phyrexian Tower)': only Viscera Seer and Woe Strider are free; Dina costs {1} each; the two lands tap, once a turn",
+      "Grave Venerations: returns up to one creature card to hand at MY end step while I'm the monarch (not 'each end step')",
+      "South Wind Avatar: gains life equal to the dying creature's toughness",
+      "Bitterblossom (note and synergy point): makes a Faerie at my upkeep only, not every upkeep",
+      "Wood Elves / Nature's Lore: Overgrown Tomb enters untapped only if I pay 2 life",
+      "Golgari Charm (note and Field Orders destroy line): regeneration fails against wipes that say 'can't be regenerated' (Damnation, Wrath of God); its -1/-1 mode hits my creatures too",
+      "Takenuma: channel mills three, then returns the card to hand",
+      "Signature 'repeatable': Professor of Zoomancy (one Pest on entry) and Vinereap Mentor (two Foods) are not repeatable",
+      "Lands history and notes.md: two lands double as sacrifice outlets (not three); five utility lands; Undergrowth Stadium is also conditionally tapped",
+      "Interaction size reason: the two wipes and Vraska are inside the 13; only Professor Dellian Fel's -3 and Boseiju sit outside",
+      "Field Orders 'Hold a free outlet': Village Rites costs {B}, High Market needs an untapped land",
+      "Considered Sweettooth Witch: sacrificing Food to it gains no life (no Dina trigger); {2} plus a Food for 2 loss on one target"
+    ],
+    "repicked": [
+      {
+        "claim": "After-wipe plan: 'their gain fires Dina when she is recast' (a gain that happens while Dina is off the battlefield triggers nothing; replaced with the real post-wipe path: noncreature drains, Blight Mound Pests, Professor Dellian Fel +2 under Sanguine Bond)",
+        "decision": "no card",
+        "reason": "Win-plan text; a post-wipe path still exists through noncreature drains, Blight Mound and Professor Dellian Fel"
+      },
+      {
+        "claim": "Feed the Swarm: '(life I regain)' (nothing refunds the life paid)",
+        "card": "Feed the Swarm",
+        "decision": "kept",
+        "reason": "Its reason is removal of a creature or enchantment; the struck aside was not why it is in the deck"
+      },
+      {
+        "claim": "Win plan: 'a free sacrifice outlet (Dina's {1}, ..., High Market, Phyrexian Tower)': only Viscera Seer and Woe Strider are free; Dina costs {1} each; the two lands tap, once a turn",
+        "decision": "no card",
+        "reason": "Wording of the win plan; every named outlet is still an outlet"
+      },
+      {
+        "claim": "Grave Venerations: returns up to one creature card to hand at MY end step while I'm the monarch (not 'each end step')",
+        "card": "Grave Venerations",
+        "decision": "kept",
+        "reason": "Still a noncreature death drain plus monarch draw and recursion to hand"
+      },
+      {
+        "claim": "South Wind Avatar: gains life equal to the dying creature's toughness",
+        "card": "South Wind Avatar",
+        "decision": "kept",
+        "reason": "Still a copy of Dina's trigger plus a gain event per death"
+      },
+      {
+        "claim": "Bitterblossom (note and synergy point): makes a Faerie at my upkeep only, not every upkeep",
+        "card": "Bitterblossom",
+        "decision": "kept",
+        "reason": "One fodder body per turn is still repeatable fodder"
+      },
+      {
+        "claim": "Wood Elves / Nature's Lore: Overgrown Tomb enters untapped only if I pay 2 life",
+        "card": "Wood Elves",
+        "decision": "kept",
+        "reason": "Still untapped ramp via Bayou, basic Forest, or Tomb for 2 life (same for Nature's Lore)"
+      },
+      {
+        "claim": "Golgari Charm (note and Field Orders destroy line): regeneration fails against wipes that say 'can't be regenerated' (Damnation, Wrath of God); its -1/-1 mode hits my creatures too",
+        "card": "Golgari Charm",
+        "decision": "kept",
+        "reason": "Still answers plain destroy wipes and offers enchantment removal"
+      },
+      {
+        "claim": "Takenuma: channel mills three, then returns the card to hand",
+        "card": "Takenuma, Abandoned Mire",
+        "decision": "kept",
+        "reason": "Untapped black land that still recurs a creature or planeswalker to hand"
+      },
+      {
+        "claim": "Signature 'repeatable': Professor of Zoomancy (one Pest on entry) and Vinereap Mentor (two Foods) are not repeatable",
+        "decision": "no card",
+        "reason": "Signature description; enabler count of 28 unchanged (no card counted twice, none depends on an opponent)"
+      },
+      {
+        "claim": "Lands history and notes.md: two lands double as sacrifice outlets (not three); five utility lands; Undergrowth Stadium is also conditionally tapped",
+        "decision": "no card",
+        "reason": "Count in the history and notes text; the lands are unchanged"
+      },
+      {
+        "claim": "Interaction size reason: the two wipes and Vraska are inside the 13; only Professor Dellian Fel's -3 and Boseiju sit outside",
+        "decision": "no card",
+        "reason": "Package-size reason rewritten; 13 interaction plus Dellian Fel and Boseiju still covers removal"
+      },
+      {
+        "claim": "Field Orders 'Hold a free outlet': Village Rites costs {B}, High Market needs an untapped land",
+        "decision": "no card",
+        "reason": "Pilot text"
+      },
+      {
+        "claim": "Considered Sweettooth Witch: sacrificing Food to it gains no life (no Dina trigger); {2} plus a Food for 2 loss on one target",
+        "decision": "no card",
+        "reason": "Cut card; corrected reason still supports leaving it out"
+      }
+    ],
+    "notes": "Bracket findings: no Game Changers; no two-card infinite. The lose-to-gain screen (id<=bg) returns only Exquisite Blood and Bloodthirsty Conqueror, both correctly excluded (Enduring Tenacity ruling confirms the Exquisite Blood loop). No card in the 99 turns opponent life loss into gain. No role depends on an opponent's choice. No card works against Dina's text. deck_check warnings on exile and -X/-X/sacrifice wipes stand and are answered in the Field Orders.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is the only rock, exempt by the requirement, and its note names what it ramps (Dina's {1} activations, 5-drop amplifiers)",
+      "Target win turn 7-8: met. Turn 8 (untested); the win-plan arithmetic (2 per sacrifice with Zulaport; 6 with Zulaport, Bastion and Blight-Priest) checks out against Dina's rulings",
+      "Tutors avoided: met. No tutors; Wood Elves, Nature's Lore, Farseek, Sakura-Tribe Elder and fetches search for lands only",
+      "Bracket 2 land destruction (check by hand): met. No land destruction; Boseiju and Assassin's Trophy can hit a nonbasic land once, no repeatable loop",
+      "Multi-card board loops (check by hand): met. None found; Cauldron of Essence recursion is sorcery-speed and costs {1}{B}{G}, Woe Strider escape exiles four cards, no mana altars",
+      "Mana profile Consistency: met. Original dual, shock, check, pain, filter, Pathway, fetches; no land always enters tapped",
+      "Export format archidekt: met. export.txt is in Archidekt format"
+    ]
+  }
+}
