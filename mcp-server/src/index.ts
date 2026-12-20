@@ -9,14 +9,18 @@ import { loadDeck, saveDeck, DEFAULT_STRUCTURE, type DeckFile } from "./deck.js"
 import { checkDeck, formatCheck } from "./check.js";
 import { archidektExport, plainExport } from "./export.js";
 import { summarizePlaytest } from "./playtest.js";
+import { buildStamp } from "./content.js";
 import { buildSheet } from "./sheet.js";
 import { registerKnowledge, sessionBrief, MODES } from "./knowledge.js";
-import { loadProfile, saveProfile, describeProfile, playerStructure, PROFILE_PATH } from "./profile.js";
+import { loadProfile, saveProfile, describeProfile, playerStructure, profilePath, PROFILE_PATH, resolveFeatures, FEATURES } from "./profile.js";
 import { categoryLinks } from "./links.js";
 import { commanderProfile } from "./commander.js";
 import { get } from "./scryfall.js";
+import { cardTags } from "./tags.js";
+import { packageTiers } from "./tiers.js";
+import { edhrecCards } from "./edhrec.js";
 
-const server = new McpServer({ name: "mtg-deck-mcp", version: "0.1.0" });
+const server = new McpServer({ name: "mtg-deck-mcp", version: "0.3.0" });
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
 const deckPath = z.string().describe("Path to a .deck.json file");
@@ -57,6 +61,87 @@ server.registerTool("card_rulings", {
   } catch (e) { return fail(e); }
 });
 
+server.registerTool("card_tags", {
+  title: "Card oracle tags",
+  description: "Drill 3, search drill step 2: every oracle tag (otag) on a flagbearer card, narrowest first, with parent tags and each tag's card count. From Scryfall's oracle-tags bulk file. Use a tag in an otag: query, then narrow it by the deck's shape.",
+  inputSchema: { names: z.array(z.string()).min(1).max(10) },
+}, async ({ names }) => {
+  try {
+    const { cards, notFound } = await lookup(names);
+    const out: string[] = [];
+    for (const n of names) {
+      const c = get(cards, n);
+      if (!c) continue;
+      if (!c.oracleId) { out.push(`${c.name}: no oracle id`); continue; }
+      const tags = await cardTags(c.oracleId);
+      out.push(`${c.name} (${tags.length} tags, narrowest first):\n${tags.map(t => `- ${t.slug}${t.parents.length ? ` (child of ${t.parents.join(", ")})` : ""}: ${t.count} cards${t.weight ? `, ${t.weight}` : ""}${t.description ? `. ${t.description}` : ""}`).join("\n") || "- none"}`);
+    }
+    if (notFound.length) out.push(`Not found: ${notFound.join(", ")}`);
+    return text(out.join("\n\n") + "\n\nCounts are across all cards. Probe a tag inside the deck's filters before relying on it: !\"<card>\" otag:<tag>.");
+  } catch (e) { return fail(e); }
+});
+
+server.registerTool("package_tiers", {
+  title: "Package tiers by synergy score",
+  description: "Drill 3, scored tiers: run a package query against the deck's synergy points and group the results by score. A card scores 1 for being in the package query plus 1 for each synergy point it matches. Points rank only cards that pass the package's job test: strike a card that doesn't do the job by the target turn (for advantage packages, more than one-for-one) whatever its score. Fill the package from the top tier down, choosing within a tier by how well each card does the package's job; then check the base-only list for a general card strong enough to earn a slot over a low scorer.",
+  inputSchema: {
+    query: z.string().describe("The package's compound query, with the deck's color, format and bracket filters"),
+    path: deckPath.optional().describe("Deck file whose synergy points (synergies with a query) to score against. Marks cards already in the deck"),
+    points: z.array(z.object({ label: z.string(), query: z.string() })).optional().describe("Synergy points to use instead of, or before the deck has, saved ones"),
+    show: z.number().int().min(5).max(100).optional().describe("Cards listed per tier, default 25"),
+  },
+}, async (a) => {
+  try {
+    const deck = a.path ? await loadDeck(resolve(a.path)) : undefined;
+    const points = a.points ?? (deck?.synergies ?? []).filter(s => s.query).map(s => ({ label: s.label, query: s.query! }));
+    if (!points.length) return text("No synergy points with a query. Pass points, or save them on the deck (deck_plan synergies with query).");
+    const inDeck = new Set((deck?.cards ?? []).flatMap(c => [c.name, c.name.split(" // ")[0]]).map(n => n.toLowerCase()));
+    const mark = (n: string) => inDeck.has(n.toLowerCase()) || inDeck.has(n.split(" // ")[0].toLowerCase()) ? " [in deck]" : "";
+    const show = a.show ?? 25;
+    const r = await packageTiers(a.query, points);
+    const out = [`Package query: ${r.total} cards. Points: ${points.map(p => `${p.label} ${r.counts[p.label]}`).join(", ")}.`];
+    for (let s = points.length + 1; s >= 2; s--) {
+      const t = (r.tiers.get(s) ?? []).sort((x, y) => x.card.cmc - y.card.cmc);
+      out.push(`\n${s} points (${s - 1} of ${points.length} synergy points): ${t.length}`);
+      for (const x of t.slice(0, show)) out.push(`- ${x.card.name} ${x.card.manaCost} (${x.card.typeLine}) [${x.hits.join(", ")}]${mark(x.card.name)}`);
+      if (t.length > show) out.push(`- ...${t.length - show} more`);
+      if (s === points.length + 1 && !t.length) out.push("- none: the full set of points strikes out, which is common");
+    }
+    out.push(`\n1 point (package only), most played first: ${r.total - [...r.tiers.values()].reduce((n, t) => n + t.length, 0)} or so`);
+    for (const c of r.baseOnly.slice(0, show)) out.push(`- ${c.name} ${c.manaCost} (${c.typeLine})${mark(c.name)}`);
+    out.push("\nStrike cards that fail the package's job test first (advantage packages: more than one-for-one by the target turn), whatever their score. Then pick from the top tier down; within a tier, prefer enablers with no per-turn cap when payoffs trigger per event, and break even ties by speed (+0.5 instant, +0.25 sorcery, 0 delayed). A pick below the top tier still holding a card that does the job needs a reason, and so does a high scorer kept over a clearly stronger package-only card (deck_plan considered).");
+    return text(out.join("\n"));
+  } catch (e) { return fail(e); }
+});
+
+server.registerTool("edhrec_check", {
+  title: "EDHREC safety net",
+  description: "Feature edhrecSafetyNet. After the packages are filled: list cards with high commander-specific EDHREC synergy that the deck leaves out, for review only. Never add a card because it is listed: it must come back from its package's query, pass the job test and beat a pick on the job. Never use it for lands. Strongest use: expensive cards the cost bar would cut, and cards that loop with the commander (check the bracket). EDHREC's endpoint is unofficial; if it fails, build without it.",
+  inputSchema: {
+    path: deckPath.describe("Deck file; its commander and cards are read"),
+    minSynergy: z.number().min(0).max(1).optional().describe("Synergy threshold, default 0.3 (inclusion with this commander minus inclusion in decks of its colors)"),
+  },
+}, async (a) => {
+  try {
+    const deck = await loadDeck(resolve(a.path));
+    if (!resolveFeatures(await loadProfile(deck.profile)).edhrecSafetyNet) return text("The edhrecSafetyNet feature is off for this deck's profile. Switch it on with player_profile features to use this check.");
+    const min = a.minSynergy ?? 0.3;
+    const { cards: ed, decks, cached } = await edhrecCards(deck.commander[0]);
+    const have = new Set(deck.cards.flatMap(c => [c.name, c.name.split(" // ")[0]]).map(n => n.toLowerCase()));
+    const cand = ed.filter(c => c.synergy >= min && !have.has(c.name.toLowerCase()) && !have.has(c.name.split(" // ")[0].toLowerCase()));
+    const { cards } = cand.length ? await lookup(cand.map(c => c.name)) : { cards: new Map() };
+    const rows = cand.map(c => ({ e: c, card: get(cards, c.name) })).filter(r => r.card && !/\bLand\b/.test(r.card.typeLine.split("//")[0]))
+      .sort((x, y) => y.e.synergy - x.e.synergy);
+    const line = (r: typeof rows[number]) => `- ${r.card!.name} ${r.card!.manaCost} (${r.card!.typeLine}): synergy ${r.e.synergy.toFixed(2)}, in ${(r.e.inclusion * 100).toFixed(0)}% of decks${r.card!.gameChanger ? " [GAME CHANGER]" : ""}`;
+    const hi = rows.filter(r => r.card!.cmc >= 4), lo = rows.filter(r => r.card!.cmc < 4);
+    const out = [`EDHREC, ${deck.commander[0]}: ${decks} decks${cached ? " (cached)" : ""}. Cards at synergy ${min} or more that this deck leaves out: ${rows.length}. Review only; nothing here is added automatically.`];
+    out.push(`\n4 mana or more (the cost bar may have cut these; check for loops with the commander and the bracket): ${hi.length}`, ...hi.map(line));
+    out.push(`\nUnder 4 mana: ${lo.length}`, ...lo.map(line));
+    out.push(deck.commander.length > 1 ? `\nOnly ${deck.commander[0]}'s page was read; partner pages differ.` : "");
+    return text(out.filter(Boolean).join("\n"));
+  } catch (e) { return fail(e); }
+});
+
 server.registerTool("deck_new", {
   title: "New deck file",
   description: "Drill 1: create the deck file, so later drills can save to it. Bracket and sheet look default to the player profile. Structure: the player's saved one if they set one, otherwise the default template. Pass the win plan from step 4.",
@@ -64,21 +149,24 @@ server.registerTool("deck_new", {
     path: deckPath, name: z.string(), commander: z.array(z.string()).min(1).max(2), bracket: z.number().int().min(1).max(5).optional(),
     winPrimary: z.string().optional(), winTurn: z.number().int().optional(), winBackup: z.string().optional(), winPieces: z.array(z.string()).optional(),
     structure: z.record(z.string(), z.number()).optional(), description: z.string().optional(),
+    profile: z.string().optional().describe("The player profile to build under: omit for the player's own, 'default' for the rules-only profile (building for someone with no saved preferences), or a saved profile's name"),
   },
 }, async (a) => {
   try {
-    const prof = await loadProfile();
+    const prof = await loadProfile(a.profile);
     const { cards, notFound } = await lookup(a.commander);
     if (notFound.length) return text(`Not created. Commander not found: ${notFound.join(", ")}`);
     const deck: DeckFile = {
       name: a.name, commander: a.commander.map(n => get(cards, n)?.name ?? n), bracket: a.bracket ?? prof.bracket ?? 2, description: a.description,
+      ...(a.profile && a.profile !== "personal" ? { profile: a.profile } : {}),
+      builtWith: { ...(await buildStamp()), date: today(), features: resolveFeatures(prof) },
       structure: a.structure ?? playerStructure(prof) ?? { ...DEFAULT_STRUCTURE },
       winPlan: { primary: a.winPrimary, turn: a.winTurn, backup: a.winBackup, pieces: a.winPieces ?? [] },
       cards: [], maybeboard: [], history: [{ date: today(), title: "Deck created", why: a.winPrimary ? `Win plan: ${a.winPrimary}` : undefined }],
       ...(prof.sheet?.palette ? { palette: prof.sheet.palette } : {}), ...(prof.sheet?.topbar ? { topbar: prof.sheet.topbar } : {}),
     };
     await saveDeck(resolve(a.path), deck);
-    return text(`Created ${resolve(a.path)} at Bracket ${deck.bracket}.${a.winPrimary ? "" : " No win plan yet: step 4 comes before filling slots."}`);
+    return text(`Created ${resolve(a.path)} at Bracket ${deck.bracket}, built with mtg-deck ${deck.builtWith!.version} (content ${deck.builtWith!.content}).${a.winPrimary ? "" : " No win plan yet: step 4 comes before filling slots."}`);
   } catch (e) { return fail(e); }
 });
 
@@ -109,7 +197,8 @@ server.registerTool("deck_plan", {
     winPrimary: z.string().optional(), winTurn: z.number().int().optional(), winBackup: z.string().optional(),
     winAfterWipe: z.string().optional().describe("Drill 4: the win path that works after the deck's own creature wipe (a noncreature finisher, a planeswalker or an enchantment engine)"),
     winAlternates: z.array(z.string()).optional(), winPieces: z.array(z.string()).optional(),
-    synergies: z.array(z.object({ label: z.string(), pattern: z.string().describe("Regex. For a tag labelled 'Gains life' the sheet uses its own pattern and ignores this one"), field: z.enum(["o", "t", "n", "to"]).optional(), minMv: z.number().optional(), help: z.string().optional() })).optional().describe("Sheet theme tags. Match a phrase, never a bare word like 'gain'"),
+    synergies: z.array(z.object({ label: z.string(), pattern: z.string().describe("Regex. For a tag labelled 'Gains life' the sheet uses its own pattern and ignores this one"), field: z.enum(["o", "t", "n", "to"]).optional(), minMv: z.number().optional(), help: z.string().optional(),
+      query: z.string().optional().describe("Drill 3: the synergy point as a Scryfall filter, e.g. 't:enchantment' or 'otag:gives-evasion'. Define it by what makes the commander better, not by what is loosely related. package_tiers and deck_check score cards with it") })).optional().describe("Synergy points: the sheet's theme tags, and with a query each, the filters package_tiers scores against. Match a phrase, never a bare word like 'gain'"),
   },
 }, async (a) => {
   try {
@@ -204,7 +293,7 @@ server.registerTool("deck_export", {
   inputSchema: { path: deckPath, format: z.enum(["archidekt", "plain"]).optional().describe("Defaults to the player profile, then archidekt") },
 }, async ({ path, format }) => {
   try {
-    const d = await loadDeck(resolve(path)), f = format ?? (await loadProfile()).exportFormat ?? "archidekt";
+    const d = await loadDeck(resolve(path)), f = format ?? (await loadProfile(d.profile)).exportFormat ?? "archidekt";
     return text(f === "plain" ? plainExport(d) : archidektExport(d));
   } catch (e) { return fail(e); }
 });
@@ -224,26 +313,35 @@ server.registerTool("playtest_summary", {
 
 server.registerTool("player_profile", {
   title: "Player profile",
-  description: `Step 5: read or update the player's saved preferences (bracket, structure, export format, mana profile, requirements, sheet look). Stored at ${PROFILE_PATH}. Call with no changes to read it. Lists replace the saved list.`,
+  description: `Step 5: read or update the player's saved preferences (bracket, structure, export format, mana profile, requirements, sheet look). Stored at ${PROFILE_PATH}. Call with no changes to read it. Lists replace the saved list. Pass profile to read or change another one: 'default' (rules only, ships with the server) or a saved name.`,
   inputSchema: {
+    profile: z.string().optional().describe("Which profile: omit for the player's own, 'default', or a saved name (created on first save)"),
     name: z.string().optional(), bracket: z.number().int().min(1).max(5).optional(),
     structure: z.record(z.string(), z.number()).optional().describe("Only when the player gives the numbers. Never save a template's default here: a saved structure blocks Drill 5's curve adjustment. Pass {} to clear it"),
     exportFormat: z.enum(["archidekt", "plain"]).optional(),
     manaProfile: z.enum(["cost", "consistency", "basics"]).optional().describe("Land philosophy; see field-manual/drills/mana-base.md"),
     requirements: z.array(z.string()).optional(), notes: z.array(z.string()).optional(),
     palette: z.record(z.string(), z.string()).optional(), topbar: z.string().optional(),
+    landsMin: z.number().int().min(30).max(45).optional().describe("Fewest lands a deck may run; the mana base drill can raise the count, never go below it"),
+    features: z.record(z.string(), z.boolean()).optional().describe(`Rules features to switch on or off for this profile (merged into the saved ones): ${Object.entries(FEATURES).map(([k, f]) => `${k} (default ${f.default ? "on" : "off"}): ${f.what}`).join("; ")}`),
   },
 }, async (a) => {
   try {
-    const p = await loadProfile();
-    const changed = Object.values(a).some(v => v !== undefined);
+    const p = await loadProfile(a.profile);
+    const changed = Object.entries(a).some(([k, v]) => k !== "profile" && v !== undefined);
     if (changed) {
-      for (const k of ["name", "bracket", "structure", "exportFormat", "manaProfile", "requirements", "notes"] as const) if (a[k] !== undefined) (p as any)[k] = a[k];
+      for (const k of ["name", "bracket", "structure", "exportFormat", "manaProfile", "requirements", "notes", "landsMin"] as const) if (a[k] !== undefined) (p as any)[k] = a[k];
+      if (a.features) {
+        const unknown = Object.keys(a.features).filter(k => !(k in FEATURES));
+        if (unknown.length) return text(`Not saved. Unknown features: ${unknown.join(", ")}. Known: ${Object.keys(FEATURES).join(", ")}.`);
+        p.features = { ...p.features, ...a.features };
+      }
       if (p.structure && !Object.keys(p.structure).length) delete p.structure;
       if (a.palette || a.topbar) p.sheet = { ...p.sheet, ...(a.palette ? { palette: a.palette } : {}), ...(a.topbar ? { topbar: a.topbar } : {}) };
-      await saveProfile(p);
+      await saveProfile(p, a.profile);
     }
-    return text(`${changed ? "Saved. " : ""}${describeProfile(p)}`);
+    if (!Object.keys(p).length && a.profile && a.profile !== "personal") return text(`No profile named "${a.profile}" at ${profilePath(a.profile)}. Save one by passing profile with the fields to set.`);
+    return text(`${changed ? "Saved. " : ""}${describeProfile(p, a.profile)}`);
   } catch (e) { return fail(e); }
 });
 

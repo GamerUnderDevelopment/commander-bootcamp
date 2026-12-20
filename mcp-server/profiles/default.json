@@ -1,0 +1,12 @@
+{
+  "name": "Default (rules only)",
+  "bracket": 2,
+  "exportFormat": "archidekt",
+  "requirements": [
+    "Multi-card loops that need a board (e.g. Aggravated Assault with J. Jonah Jameson and five or more menace attackers, each combat's Treasures paying for the next) are not a Bracket 2 violation: allowed, tell the table before the game (ruled 2026-12-14)"
+  ],
+  "notes": [
+    "The rules-only baseline: no personal preferences. Mana rocks and tutors are allowed wherever the bracket allows them; name every tutor to the table (Standing Orders 6).",
+    "Use it when building for someone with no saved profile, or to see a deck without the personal profile's preferences. No mana profile is set: ask the player."
+  ]
+}

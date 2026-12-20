@@ -4,7 +4,7 @@
 // a 429 limits access for 30 seconds, and continued overload can get the application banned.
 
 const API = "https://api.scryfall.com";
-const UA = "commander-bootcamp/0.1 (+https://github.com/GamerUnderDevelopment/commander-bootcamp)";
+export const UA = "commander-bootcamp/0.1 (+https://github.com/GamerUnderDevelopment/commander-bootcamp)";
 const MIN_GAP_MS = 550;
 const LOCKOUT_MS = 31_000;
 
@@ -26,6 +26,8 @@ export interface Card {
   faces: { name: string; typeLine: string; power?: string; toughness?: string; loyalty?: string; defense?: string }[];
   uri: string;
   layout: string;
+  /** Scryfall's oracle_id: the key for oracle tags. */
+  oracleId?: string;
 }
 
 let last = 0;
@@ -85,6 +87,7 @@ export function normalize(c: any): Card {
     faces: faces.map(f => ({ name: f.name, typeLine: f.type_line ?? "", power: f.power, toughness: f.toughness, loyalty: f.loyalty, defense: f.defense })),
     uri: String(c.scryfall_uri ?? "").split("?")[0],
     layout: c.layout,
+    oracleId: c.oracle_id ?? faces[0]?.oracle_id,
   };
 }
 

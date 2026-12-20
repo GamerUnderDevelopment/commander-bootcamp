@@ -6,6 +6,10 @@ export interface DeckFile {
   name: string;
   commander: string[];
   bracket?: number;
+  /** The player profile the deck is built under: "default", a saved name, or unset for the personal one. */
+  profile?: string;
+  /** The rules version that built the deck, stamped by deck_new: mtg-deck version and content hash. */
+  builtWith?: { version: string; content: string; date: string; note?: string; features?: Record<string, boolean> };
   theme?: string;
   description?: string;
   /** Target counts per slot. "Lands" is required. The commander is counted separately. */
@@ -53,7 +57,9 @@ export interface DeckFile {
   checklist?: { title: string; items: string[] }[];
   /** Theme tags for the sheet: a case-insensitive, multiline regex tested against oracle text (field "o"),
    *  type line ("t"), name ("n") or type line + newline + oracle ("to"). minMv filters by mana value. */
-  synergies?: { label: string; pattern: string; field?: "o" | "t" | "n" | "to"; minMv?: number; help?: string }[];
+  synergies?: { label: string; pattern: string; field?: "o" | "t" | "n" | "to"; minMv?: number; help?: string;
+    /** Drill 3: the Scryfall filter for this synergy point, used by package_tiers and deck_check's synergy scores. */
+    query?: string }[];
   /** CSS variable overrides for the sheet, e.g. { "or": "#33c3ff" }. */
   palette?: Record<string, string>;
   topbar?: string;

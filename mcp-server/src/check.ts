@@ -1,7 +1,8 @@
 import { type DeckFile, qty, turnLabel, BASICS, BRACKET_TURN_FLOOR, BRACKET_NAME, DEFAULT_STRUCTURE, SIGNATURE_CHANCE } from "./deck.js";
-import { lookup, get, ownText, type Card } from "./scryfall.js";
-import { engineRoles } from "./content.js";
-import { loadProfile, type Profile, playerStructure } from "./profile.js";
+import { lookup, get, ownText, search, type Card } from "./scryfall.js";
+import { engineRoles, buildStamp } from "./content.js";
+import { loadProfile, type Profile, playerStructure, resolveFeatures } from "./profile.js";
+import { cardScores } from "./tiers.js";
 
 export interface CheckResult { errors: string[]; warnings: string[]; info: string[]; profile: string[] }
 
@@ -38,7 +39,10 @@ export function profileChecklist(deck: DeckFile, cards: Card[], p: Profile): str
   for (const r of p.requirements ?? []) {
     const facts: string[] = [];
     if (/mana rock|\brocks?\b/i.test(r)) {
-      const rocks = cards.filter(isRock);
+      // A rock the requirement itself exempts by name (e.g. "Sol Ring is exempt") needs no note.
+      const exempt = (c: Card) => new RegExp(`${c.name.split(" // ")[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")} is exempt`, "i").test(r);
+      for (const c of cards.filter(c => isRock(c) && exempt(c))) facts.push(`rock ${c.name}: exempt by the requirement`);
+      const rocks = cards.filter(c => isRock(c) && !exempt(c));
       if (!rocks.length) facts.push("no mana rocks in the deck");
       else {
         facts.push(`mana rocks in the deck (${rocks.length}); each needs a note naming what it does for the plan: draws, triggers the commander or an engine, feeds the win, or the named target it ramps into. A one-time draw on sacrifice counts only when the note names the deck trigger that drawing sets off`);
@@ -88,6 +92,11 @@ export async function checkDeck(deck: DeckFile): Promise<CheckResult> {
     c?.colorIdentity.forEach(x => identity.add(x));
     if (c && !/Legendary/.test(c.typeLine) && !/can be your commander/i.test(c.oracle)) warnings.push(`${c.name} may not be a legal commander.`);
   }
+  const stamp = await buildStamp().catch(() => undefined);
+  if (deck.builtWith) {
+    const b = deck.builtWith;
+    info.push(`Built with mtg-deck ${b.version} (content ${b.content}, ${b.date})${b.features ? `, features ${Object.entries(b.features).map(([k, v]) => `${k} ${v ? "on" : "off"}`).join(", ")}` : ""}${b.note ? `: ${b.note}` : ""}.${stamp && (stamp.version !== b.version || stamp.content !== b.content) ? ` This server is ${stamp.version} (content ${stamp.content}); rules have changed since the build.` : ""}`);
+  } else info.push(`No build version recorded (deck made before versioning). This server is ${stamp?.version ?? "unknown"} (content ${stamp?.content ?? "unknown"}).`);
   info.push(`Color identity: ${[...identity].join("") || "colorless"}`);
 
   // Size.
@@ -157,8 +166,15 @@ export async function checkDeck(deck: DeckFile): Promise<CheckResult> {
 
   const deckCards = deck.cards.map(dc => get(cards, dc.name)).filter(c => c !== undefined);
   const commanders = deck.commander.map(n => get(cards, n)).filter(c => c !== undefined);
-  await checkDrills(deck, deckCards, commanders, errors, warnings, info);
-  const saved = await loadProfile();
+  const saved = await loadProfile(deck.profile);
+  const features = resolveFeatures(saved);
+  await checkDrills(deck, deckCards, commanders, errors, warnings, info, features);
+  // Land minimum from the profile: the mana base drill may raise the count, never go below it.
+  if (saved.landsMin != null) {
+    const lands = deck.cards.filter(dc => { const c = get(cards, dc.name); return c && /\bLand\b/.test(c.typeLine.split("//")[0]); }).reduce((a, c) => a + qty(c), 0);
+    (lands >= saved.landsMin ? info : warnings).push(`Lands: ${lands}, profile minimum ${saved.landsMin}${lands < saved.landsMin ? ". Add lands up to the minimum (mana base drill)." : "."}`);
+  }
+  if (deck.profile) info.push(`Built under the "${deck.profile}" profile; the checklist below reads that profile, not the personal one.`);
   // Drill 5: a structure the player set wins, and any departure is a warning. With none set, the
   // template's numbers apply and may move for the curve, with a reason in the history.
   const set = playerStructure(saved);
@@ -220,7 +236,7 @@ const SKIP_KEYWORDS = new Set(["transform"]);
 /** Drill 8: the audit counts only when a fresh agent ran it. */
 export const freshAgentAudit = (by?: string) => !!by && /\bfresh\b[^.]*\bagent\b|\bsub-?agent\b/i.test(by) && !/self[- ]?check|building agent|\bno (fresh |sub)?agent\b|\bnot (a|an|the) /i.test(by);
 
-async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], errors: string[], warnings: string[], info: string[]): Promise<void> {
+async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], errors: string[], warnings: string[], info: string[], features: Record<string, boolean> = {}): Promise<void> {
   const inDeck = new Set([...deck.commander, ...deck.cards.map(c => c.name)].flatMap(n => [n, n.split(" // ")[0]]).map(n => n.toLowerCase()));
   const slots = [...new Set(deck.cards.map(c => c.slot))].filter(s => !/^lands?$/i.test(s));
   const byName = (n: string) => cards.find(c => c.name.toLowerCase() === n.toLowerCase() || c.name.split(" // ")[0].toLowerCase() === n.toLowerCase());
@@ -357,6 +373,42 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
     if (noQuery.length) warnings.push(`Packages with no saved query: ${noQuery.join(", ")}. Search them, don't recall them (Standing Orders 4.1).`);
     if (!pool.some(q => /\b(otag|oracletag|function):/i.test(q.query))) warnings.push("No saved query uses an otag. Run the search drill: exemplar, probe, narrowest tag, o: fallback.");
     info.push(`Saved queries: ${pool.length}`);
+    // Scryfall applies "and" before "or": a bare top-level "or" drops the color and format filters from everything after it.
+    const topOr = (q: string) => { let d = 0, inQ = false; const s = q.toLowerCase(); for (let i = 0; i < s.length; i++) { const ch = s[i]; if (ch === '"') inQ = !inQ; if (inQ) continue; if (ch === "(") d++; else if (ch === ")") d--; else if (d === 0 && s.startsWith(" or ", i)) return true; } return false; };
+    const leaky = pool.filter(q => /\bid(entity)?\s*[<>=:]/i.test(q.query) && topOr(q.query)).map(q => q.label);
+    if (leaky.length) warnings.push(`Queries with an "or" outside parentheses: ${leaky.join("; ")}. Scryfall applies "and" before "or", so the color and format filters don't cover the part after the "or". Wrap everything after the filters in one pair of parentheses.`);
+    // Drill 3: on the 8x8, one compound query per package, and that query returns every card filed there.
+    if (["8x8", "custom"].includes(deck.template ?? "default")) {
+      const many = features.compoundQueries ? slots.filter(s => pool.filter(q => q.slot && norm(q.slot) === norm(s)).length > 1) : [];
+      if (many.length) warnings.push(`Packages with more than one saved query: ${many.join(", ")}. Drill 3: combine each package's searches into one compound query (OR the sub-queries).`);
+      const noTag = slots.filter(s => { const qs = pool.filter(q => q.slot && norm(q.slot) === norm(s)); return qs.length && !qs.some(q => /\b(otag|oracletag|function):/i.test(q.query)); });
+      if (noTag.length) warnings.push(`Package queries with no otag: ${noTag.join(", ")}. Drill 3: pick a flagbearer card that does the package's job, probe its otags, and narrow the tag to the deck's shape.`);
+      const missed: string[] = [];
+      for (const s of features.compoundQueries ? slots : []) {
+        const qs = pool.filter(q => q.slot && norm(q.slot) === norm(s));
+        const names = deck.cards.filter(c => norm(c.slot) === norm(s)).map(c => c.name.split(" // ")[0]);
+        if (!qs.length || !names.length) continue;
+        const q = `(${qs.map(x => `(${x.query})`).join(" or ")}) (${names.map(n => `!"${n.replace(/"/g, "")}"`).join(" or ")})`;
+        try {
+          const got = new Set((await search(q, 175, "name")).cards.flatMap(c => [c.name, c.name.split(" // ")[0]]).map(n => n.toLowerCase()));
+          const out = names.filter(n => !got.has(n.toLowerCase()));
+          if (out.length) missed.push(`${s}: ${out.join(", ")}`);
+        } catch { info.push(`Could not run the ${s} package query to check membership.`); }
+      }
+      if (missed.length) warnings.push(`Cards their package's query doesn't return (widen the query or move the card): ${missed.join(" | ")}.`);
+      // Drill 3, scored tiers: each card's synergy score.
+      const pts = (deck.synergies ?? []).filter(x => x.query).map(x => ({ label: x.label, query: x.query! }));
+      if (!pts.length) info.push("No synergy point has a Scryfall filter, so no synergy scores are listed (optional: deck_plan synergies[].query).");
+      else {
+        try {
+          const spells = cards.filter(c => !/\bLand\b/.test(c.typeLine) && !commanders.includes(c));
+          const sc = await cardScores(spells.map(c => c.name.split(" // ")[0]), pts);
+          const by = new Map<number, string[]>();
+          for (const c of spells) { const h = sc.get(c.name.split(" // ")[0].toLowerCase()) ?? []; (by.get(h.length + 1) ?? by.set(h.length + 1, []).get(h.length + 1)!).push(h.length ? `${c.name} [${h.join(", ")}]` : c.name); }
+          info.push(`Synergy scores (1 for the package plus 1 per point: ${pts.map(x => x.label).join(", ")}): ${[...by.keys()].sort((a, b) => b - a).map(k => `${k} points (${by.get(k)!.length}): ${by.get(k)!.join("; ")}`).join(" | ")}`);
+        } catch { info.push("Could not score cards against the synergy points."); }
+      }
+    }
   }
   // Drill 3: the commander's own text is searched first.
   const kws = [...new Set(commanders.flatMap(c => c.keywords.map(k => k.toLowerCase())))].filter(k => !SKIP_KEYWORDS.has(k));

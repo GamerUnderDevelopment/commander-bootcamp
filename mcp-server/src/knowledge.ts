@@ -4,7 +4,7 @@ import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { CATEGORIES, listPages, pageMeta, pageText, searchPages, drills, orderText, pagesMatching } from "./content.js";
 import { lookup, get, oneLine } from "./scryfall.js";
-import { loadProfile, describeProfile } from "./profile.js";
+import { loadProfile, describeProfile, resolveFeatures } from "./profile.js";
 
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
@@ -29,17 +29,18 @@ export async function sessionBrief(mode: Mode = "cadet"): Promise<string> {
 }
 
 /** One drill with the Standing Orders it cites, the pages it names and the pages that match the commander. */
-export async function buildContext(step: number, commander: string[] = []): Promise<string> {
-  const all = await drills();
+export async function buildContext(step: number, commander: string[] = [], profileName?: string): Promise<string> {
+  const profile = await loadProfile(profileName);
+  const features = resolveFeatures(profile);
+  const all = await drills(features);
   const drill = all.find(d => d.step === step);
   if (!drill) throw new Error(`No Drill ${step}. Drills run from 1 to ${all.length}.`);
   const out: string[] = [`# Build context: Drill ${drill.step}. ${drill.title}`, drill.body];
 
   // The profile rides along with every drill, so it arrives whether or not the agent asks for it.
-  const profile = await loadProfile();
-  out.push(`## Player profile\n\nThe player's saved preferences. They outrank the Field Manual (Standing Orders 2); say so when a choice departs from one.\n\n${Object.keys(profile).length ? describeProfile(profile) : "No profile saved. Ask the player for bracket, mana profile and requirements, and save them with player_profile.\n" + describeProfile(profile)}`);
+  out.push(`## Player profile\n\nThe player's saved preferences. They outrank the Field Manual (Standing Orders 2); say so when a choice departs from one.\n\n${Object.keys(profile).length ? describeProfile(profile, profileName) : "No profile saved. Ask the player for bracket, mana profile and requirements, and save them with player_profile.\n" + describeProfile(profile)}`);
 
-  const orders = (await Promise.all(drill.orders.map(orderText))).filter(Boolean) as string[];
+  const orders = (await Promise.all(drill.orders.map(r => orderText(r, features)))).filter(Boolean) as string[];
   if (orders.length) out.push(`## Standing Orders that apply\n\n${orders.join("\n\n")}`);
 
   const included = new Set<string>();
@@ -47,7 +48,7 @@ export async function buildContext(step: number, commander: string[] = []): Prom
     const meta = await pageMeta(id);
     if (!meta) return `(Page "${id}" is named by this drill but is not in the Field Manual.)`;
     included.add(meta.id);
-    return `<page id="${meta.id}">\n${(await pageText(meta.id)).trim()}\n</page>`;
+    return `<page id="${meta.id}">\n${(await pageText(meta.id, features)).trim()}\n</page>`;
   };
   if (drill.read.length) out.push(`## Field Manual pages for this drill\n\n${(await Promise.all(drill.read.map(page))).join("\n\n")}`);
 
@@ -73,10 +74,10 @@ export function registerKnowledge(server: McpServer): void {
   server.registerTool("get_build_context", {
     title: "Build context for a drill",
     description: "Call this before starting each drill. Returns the drill's instructions, the player's saved profile, the Standing Orders it cites, the Field Manual pages it names in full, and, when a commander is given, its live card text and the rule and engine pages that match it.",
-    inputSchema: { step: z.number().int().min(1).max(11).describe("Drill number, 1-11"), commander: z.array(z.string()).max(2).optional().describe("Commander name(s)") },
+    inputSchema: { step: z.number().int().min(1).max(11).describe("Drill number, 1-11"), commander: z.array(z.string()).max(2).optional().describe("Commander name(s)"), profile: z.string().optional().describe("The profile the deck is built under: omit for the player's own, 'default', or a saved name. Use the same one as deck_new") },
     annotations: readOnly,
-  }, async ({ step, commander }) => {
-    try { return text(await buildContext(step, commander)); } catch (e) { return fail(e); }
+  }, async ({ step, commander, profile }) => {
+    try { return text(await buildContext(step, commander, profile)); } catch (e) { return fail(e); }
   });
 
   server.registerTool("manual_list", {

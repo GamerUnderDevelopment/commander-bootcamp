@@ -3,3 +3,4 @@ dist/
 data/
 *.html
 !templates/*.html
+cache/

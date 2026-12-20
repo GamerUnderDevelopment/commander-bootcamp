@@ -13,7 +13,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // apart, this test fails instead of a new file being published quietly.
 const ALLOWED = [/^RULES\.md$/, /^field-manual\/index\.md$/, /^field-manual\/(drills|rules|roles|engines|templates|intel)\/[^/]+\.md$/];
 const KNOWLEDGE_TOOLS = ["get_build_context", "manual_list", "manual_page", "manual_search"];
-const WORKSHOP_TOOLS = ["card_lookup", "card_rulings", "commander_profile", "deck_check", "deck_export", "deck_log_game", "deck_new", "deck_plan", "deck_sheet", "deck_swap", "player_profile", "playtest_summary", "scryfall_links", "scryfall_search"];
+const WORKSHOP_TOOLS = ["card_lookup", "card_rulings", "card_tags", "commander_profile", "deck_check", "deck_export", "deck_log_game", "deck_new", "deck_plan", "deck_sheet", "deck_swap", "edhrec_check", "package_tiers", "player_profile", "playtest_summary", "scryfall_links", "scryfall_search"];
 const MUTATION_WORDS = ["write", "edit", "update", "delete", "append", "create", "modify", "patch", "remove", "set_", "ingest"];
 
 let failures = 0;
@@ -57,7 +57,7 @@ const knowledge = tools.filter(t => KNOWLEDGE_TOOLS.includes(t.name));
 check("every knowledge tool is annotated readOnlyHint", knowledge.length === KNOWLEDGE_TOOLS.length && knowledge.every(t => t.annotations?.readOnlyHint === true));
 const suspicious = knowledge.filter(t => MUTATION_WORDS.some(w => t.name.toLowerCase().includes(w)));
 check("no knowledge tool name suggests a write", suspicious.length === 0, suspicious.map(t => t.name).join(", "));
-check("no knowledge tool takes a file path", knowledge.every(t => !Object.keys(t.inputSchema?.properties ?? {}).some(k => /path|file|out/i.test(k))));
+check("no knowledge tool takes a file path", knowledge.every(t => !Object.keys(t.inputSchema?.properties ?? {}).some(k => k !== "profile" && /path|file|out/i.test(k))));
 
 // --- Pages.
 const list = textOf(await client.callTool({ name: "manual_list", arguments: {} }));
@@ -184,6 +184,17 @@ const rv8 = await run({ ...river, template: "8x8", structure: packs, packageWhy:
   cards: river.cards.map(c => c.slot === "Lands" ? c : { ...c, slot: Object.keys(packs)[slotOf[c.name] ?? 4] }) });
 check("an 8x8 build is not measured against the default template, and a repeatable source lifts the floor warning",
   /Template: 8x8, 4 packages[^\n]*Reason on record: Two value sources/.test(rv8) && !rv8.includes("Structure differs") && !rv8.includes("consider the 8x8") && /Under the 80% target; repeatable enabler on record/.test(rv8) && !warningsOf(rv8).includes("Under the 80% target") && !rv8.includes("Packages with no reason"), rv8);
+await client.callTool({ name: "player_profile", arguments: { profile: "smoke-compound", features: { compoundQueries: true } } });
+const rvPool = await run({ ...river, profile: "smoke-compound", template: "8x8", structure: packs, packageWhy: Object.fromEntries(Object.keys(packs).slice(1).map(k => [k, "Test reason"])),
+  cards: river.cards.map(c => c.slot === "Lands" ? c : { ...c, slot: Object.keys(packs)[slotOf[c.name] ?? 4] }),
+  pool: [{ label: "Give away", query: "o:\"gain control\" o:\"target opponent\"", slot: "Ways to give a permanent away" }, { label: "Donate", query: "!Donate", slot: "Ways to give a permanent away" },
+    { label: "Forcers", query: "id<=ur f:commander o:\"search their library\" or o:\"each opponent scries\"", slot: "Single-card forcers" }, { label: "Think", query: "!\"Think Tank\"", slot: "Permanents that make their controller scry, surveil or search" }] });
+check("an 8x8 package with two queries is told to combine them, and a card its package query misses is named",
+  /more than one saved query: Ways to give a permanent away/.test(warningsOf(rvPool)) && /package's query doesn't return[^\n]*Single-card forcers: Magmatic Hellkite/.test(warningsOf(rvPool)) && !/doesn't return[^\n]*Think Tank/.test(rvPool) && /Package queries with no otag: [^\n]*Single-card forcers/.test(warningsOf(rvPool)) && /an "or" outside parentheses: Forcers/.test(warningsOf(rvPool)), warningsOf(rvPool));
+await fs.rm(path.join(ROOT, "test", "fixtures", "profiles", "smoke-compound.json"), { force: true });
+const rvPoolOff = await run({ ...river, template: "8x8", structure: packs, cards: river.cards.map(c => c.slot === "Lands" ? c : { ...c, slot: Object.keys(packs)[slotOf[c.name] ?? 4] }),
+  pool: [{ label: "Give away", query: "o:\"gain control\"", slot: "Ways to give a permanent away" }, { label: "Donate", query: "!Donate", slot: "Ways to give a permanent away" }] });
+check("with compoundQueries off (the default), two queries in one package draw no warning", !/more than one saved query/.test(rvPoolOff), warningsOf(rvPoolOff));
 const tetzin = await run({ name: "Smoke Tetzin", commander: ["Tetzin, Gnome Champion // The Golden-Gear Colossus"], bracket: 2, structure: { Lands: 1, Plan: 3 },
   cards: [{ name: "Island", slot: "Lands" }, { name: "Sunbird Standard // Sunbird Effigy", slot: "Plan" }, { name: "Clay-Fired Bricks // Cosmium Kiln", slot: "Plan", note: "Never flip with the Colossus: craft it" }, { name: "Puca's Mischief", slot: "Plan" }],
   signature: { ability: "Enter trigger", firedBy: "a double-faced artifact enters", enablers: ["Sunbird Standard", "Puca's Mischief"] } });
@@ -203,6 +214,10 @@ const fresh = await run({ ...sorin, winPlan: { ...sorin.winPlan, afterWipe: "San
   claimsAudit: { ...sorin.claimsAudit, by: "Fresh agent that had not seen the build", repicked: [{ claim: "Fumigate gains life before it destroys", card: "Fumigate", decision: "kept", reason: "Still the cheapest wipe that gains life" }] } });
 check("a fresh-agent audit with re-pick decisions passes", !/claims audit|re-pick decision \(/i.test(errorsOf(fresh)) && fresh.includes("1 re-pick decision(s)") && fresh.includes("After the deck's own wipes (Fumigate)") && fresh.includes("Commander keywords searched"), errorsOf(fresh));
 const look = textOf(await client.callTool({ name: "card_lookup", arguments: { names: ["Sorin of House Markov", "Pristine Talisman"] } }));
+const tagsOut = textOf(await client.callTool({ name: "card_tags", arguments: { names: ["Prosperous Thief"] } }));
+check("card_tags lists a flagbearer's oracle tags with parents and counts", /- repeatable-treasures[^\n]*: \d+ cards/.test(tagsOut) && /combat-ramp \(child of ramp\)/.test(tagsOut), tagsOut.slice(0, 400));
+const tiersOut = textOf(await client.callTool({ name: "package_tiers", arguments: { query: 'id<=UB f:commander -is:gamechanger -t:land otag:card-advantage', points: [{ label: "Enchantment", query: "t:enchantment" }, { label: "Legendary", query: "t:legendary" }], show: 5 } }));
+check("package_tiers groups a package query by synergy score, top tier first, then package-only cards", /3 points \(2 of 2 synergy points\): \d+/.test(tiersOut) && /\[Enchantment, Legendary\]|\[Legendary, Enchantment\]/.test(tiersOut) && tiersOut.indexOf("3 points") < tiersOut.indexOf("2 points") && /1 point \(package only\)/.test(tiersOut), tiersOut.slice(0, 500));
 check("card_lookup shows loyalty and power/toughness for both faces", look.includes("Sorin, Ravenous Neonate (Legendary Planeswalker — Sorin) Loyalty 3") && look.includes("Sorin of House Markov (Legendary Creature — Human Noble) 1/4"), look.split("\n").slice(0, 3).join(" / "));
 const sheetOf = async (p, out) => { await client.callTool({ name: "deck_sheet", arguments: { path: p, out } }); return fs.readFile(out, "utf8"); };
 const house = await sheetOf(deckFile, path.join(tmp, "house.html"));
@@ -210,6 +225,40 @@ check("the default sheet is the house layout", house.includes('class="theme-hous
 check("the Gains life tag uses the server's pattern, not a bare 'gain'", house.includes('"label":"Gains life"') && house.includes("lifelink") && !house.includes('"pattern":"gain"'));
 const trek = await sheetOf(path.join(ROOT, "examples", "picard.deck.json"), path.join(tmp, "trek.html"));
 check("a Star Trek commander gets the Star Trek look", trek.includes('class="theme-trek"'));
+
+// --- Named profiles: the shipped rules-only default, and a saved one.
+const def = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "default" } }));
+check("player_profile reads the shipped default profile", def.includes("Profile: default") && def.includes("Default (rules only)") && def.includes("Aggravated Assault") && !/rock|tutor/i.test(def.split("Notes:")[0]), def);
+const defCtx = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 1, profile: "default" } }));
+check("get_build_context carries the named profile, not the personal one", defCtx.includes("Profile: default") && !defCtx.includes("Target win turn 7-8"));
+const defDeck = path.join(tmp, "default.deck.json");
+await client.callTool({ name: "deck_new", arguments: { path: defDeck, name: "Default", commander: ["Sorin of House Markov"], profile: "default" } });
+check("deck_new records the profile in the deck file", JSON.parse(await fs.readFile(defDeck, "utf8")).profile === "default");
+{
+  const bw = JSON.parse(await fs.readFile(defDeck, "utf8")).builtWith;
+  const pkg = JSON.parse(await fs.readFile(new URL("../package.json", import.meta.url), "utf8"));
+  check("deck_new stamps the rules version and content hash", bw?.version === pkg.version && /^[0-9a-f]{12}$/.test(bw?.content ?? ""));
+  check("deck_new stamps the rules features", bw?.features && bw.features.compoundQueries === false && bw.features.edhrecSafetyNet === true);
+}
+{
+  // Feature gates: compound queries are off by default, so their Field Manual section is not served.
+  const sd = textOf(await client.callTool({ name: "manual_page", arguments: { id: "drills/search-drill" } }));
+  check("feature gates hide text for features that are off, and drop the markers", !sd.includes("## Compact each package to one query") && sd.includes("## Read each package and judge on the job") && !sd.includes("<!-- feature:"), sd.slice(0, 300));
+  const bad = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "smoke-features", features: { noSuchFeature: true } } }));
+  check("player_profile rejects unknown features", bad.includes("Unknown features"), bad);
+  const ok = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "smoke-features", landsMin: 38, features: { compoundQueries: true } } }));
+  check("player_profile saves a land minimum and feature switches", ok.includes("Land minimum: 38") && ok.includes("compoundQueries on"), ok);
+  const ctx = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 3, profile: "smoke-features" } }));
+  check("get_build_context serves gated text for the profile's features", ctx.includes("compound query"), ctx.slice(0, 300));
+  await fs.rm(path.join(ROOT, "test", "fixtures", "profiles", "smoke-features.json"), { force: true });
+}
+const defCheck = textOf(await client.callTool({ name: "deck_check", arguments: { path: defDeck } }));
+check("deck_check reads the deck's own profile", defCheck.includes('Built under the "default" profile') && defCheck.includes("Aggravated Assault") && !defCheck.includes("Target win turn 7-8"), defCheck.split("PROFILE CHECKLIST")[1]);
+const solDir = path.join(ROOT, "test", "fixtures", "profiles");
+await client.callTool({ name: "player_profile", arguments: { profile: "smoke-sol", requirements: ["No mana rocks without a reason. Sol Ring is exempt in most cases"] } });
+const sol = await run({ ...sorin, profile: "smoke-sol", cards: [...sorin.cards, { name: "Sol Ring", slot: "Plan" }] });
+check("a rock the requirement exempts by name needs no note", sol.includes("rock Sol Ring: exempt by the requirement") && !sol.includes("rock Sol Ring: MISSED"), sol.split("PROFILE CHECKLIST")[1]);
+await fs.rm(solDir, { recursive: true, force: true });
 await client.close();
 
 // --- A profile whose structure the player set: any departure warns, reason or not.

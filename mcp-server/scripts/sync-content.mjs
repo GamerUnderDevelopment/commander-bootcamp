@@ -10,6 +10,7 @@
 // (personal deck state, game logs, raw sources), CLAUDE.md and DESIGN.md (maintainer documents).
 
 import { promises as fs } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -67,5 +68,11 @@ for (const [folder, category] of FOLDERS) {
   for (const name of names) await add(pages, `${folder}/${name}`, `${path.basename(folder)}/${name.replace(/\.md$/i, "")}`, category);
 }
 pages.sort((a, b) => a.id.localeCompare(b.id));
-await fs.writeFile(path.join(DATA_DIR, "index.json"), JSON.stringify({ generatedAt: new Date().toISOString(), pageCount: pages.length, pages }, null, 2) + "\n", "utf8");
-console.log(`Synced ${pages.length} pages into data/.`);
+// Version stamp: the package version plus a hash of every synced page, so a deck file can name the exact
+// rules it was built under even when someone forgot to bump the version.
+const hash = createHash("sha256");
+for (const p of pages) hash.update(p.id + "\n" + await fs.readFile(path.join(CONTENT_DIR, `${p.id}.md`), "utf8") + "\n");
+const { version } = JSON.parse(await fs.readFile(path.join(PACKAGE_ROOT, "package.json"), "utf8"));
+const contentHash = hash.digest("hex").slice(0, 12);
+await fs.writeFile(path.join(DATA_DIR, "index.json"), JSON.stringify({ generatedAt: new Date().toISOString(), version, contentHash, pageCount: pages.length, pages }, null, 2) + "\n", "utf8");
+console.log(`Synced ${pages.length} pages into data/ (version ${version}, content ${contentHash}).`);

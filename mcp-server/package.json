@@ -1,6 +1,6 @@
 {
   "name": "mtg-deck-mcp",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "MCP server for building Magic: The Gathering Commander decks: Scryfall lookups, deck checks, deck sheets, exports and playtest summaries.",
   "type": "module",
   "bin": {
@@ -12,7 +12,8 @@
     "data",
     "templates",
     "README.md",
-    "examples"
+    "examples",
+    "profiles"
   ],
   "scripts": {
     "sync-content": "node scripts/sync-content.mjs",

@@ -3,6 +3,7 @@
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { loadProfile, resolveFeatures } from "./profile.js";
 
 const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 
@@ -10,7 +11,7 @@ export type Category = "orders" | "index" | "drill" | "rule" | "role" | "engine"
 export const CATEGORIES = ["orders", "index", "drill", "rule", "role", "engine", "template", "intel"] as const;
 
 export interface PageMeta { id: string; title: string; category: Category; sourcePath: string; description: string; wordCount: number }
-interface Manifest { generatedAt: string; pageCount: number; pages: PageMeta[] }
+interface Manifest { generatedAt: string; version?: string; contentHash?: string; pageCount: number; pages: PageMeta[] }
 
 let manifest: Manifest | undefined;
 const texts = new Map<string, string>();
@@ -25,6 +26,12 @@ async function loadManifest(): Promise<Manifest> {
   return manifest;
 }
 
+/** The rules version this server serves: package version plus a hash of the synced content. */
+export async function buildStamp(): Promise<{ version: string; content: string }> {
+  const m = await loadManifest();
+  return { version: m.version ?? "unknown", content: m.contentHash ?? "unknown" };
+}
+
 export async function listPages(category?: Category): Promise<PageMeta[]> {
   const { pages } = await loadManifest();
   return category ? pages.filter(p => p.category === category) : pages;
@@ -36,12 +43,19 @@ export async function pageMeta(id: string): Promise<PageMeta | undefined> {
   return (await loadManifest()).pages.find(p => p.id.toLowerCase() === want.toLowerCase());
 }
 
-export async function pageText(id: string): Promise<string> {
+/** Drop text gated to features that are off (see FEATURES in profile.ts), and the markers themselves. */
+export function gateText(t: string, features: Record<string, boolean>): string {
+  return t.replace(/<!-- feature:(!?)([\w-]+) -->\n?([\s\S]*?)<!-- \/feature:\1\2 -->\n?/g,
+    (_m, neg: string, name: string, body: string) => ((features[name] ?? false) !== (neg === "!")) ? body : "");
+}
+
+/** Page text with feature gates applied: the given features, or the personal profile's. */
+export async function pageText(id: string, features?: Record<string, boolean>): Promise<string> {
   const meta = await pageMeta(id);
   if (!meta) throw new Error(`No page "${id}". Use manual_list to see the page ids.`);
   let t = texts.get(meta.id);
   if (t === undefined) { t = await readFile(join(DATA_DIR, "content", `${meta.id}.md`), "utf8"); texts.set(meta.id, t); }
-  return t;
+  return gateText(t, features ?? resolveFeatures(await loadProfile()));
 }
 
 export interface SearchHit { id: string; title: string; category: Category; score: number; snippet: string }
@@ -69,8 +83,8 @@ export async function searchPages(query: string, limit = 8): Promise<SearchHit[]
 export interface Drill { step: number; title: string; body: string; orders: string[]; read: string[] }
 
 /** The Drills, parsed from section 10 of the Standing Orders: "### Drill N. Title", then "Orders:" and "Read:" lines. */
-export async function drills(): Promise<Drill[]> {
-  const rules = await pageText("RULES");
+export async function drills(features?: Record<string, boolean>): Promise<Drill[]> {
+  const rules = await pageText("RULES", features);
   const out: Drill[] = [];
   for (const part of rules.split(/^### Drill /m).slice(1)) {
     const head = part.match(/^(\d+)\.\s+(.+)\n/);
@@ -83,8 +97,8 @@ export async function drills(): Promise<Drill[]> {
 }
 
 /** The text of one Standing Order: "4.3" is that numbered paragraph, "6" is the whole of section 6. */
-export async function orderText(ref: string): Promise<string | undefined> {
-  const rules = await pageText("RULES");
+export async function orderText(ref: string, features?: Record<string, boolean>): Promise<string | undefined> {
+  const rules = await pageText("RULES", features);
   const esc = ref.replace(/\./g, "\\.");
   if (ref.includes(".")) return rules.match(new RegExp(`^${esc} [\\s\\S]*?(?=\\n\\s*\\n|$(?![\\s\\S]))`, "m"))?.[0].trim();
   const m = rules.match(new RegExp(`^## ${esc}\\. (.+)\\n([\\s\\S]*?)(?=^## |^---\\s*$)`, "m"));

@@ -53,6 +53,10 @@ export async function buildSheet(deck: DeckFile): Promise<{ html: string; notFou
     export: archidektExport(deck),
     links: Object.fromEntries(categoryLinks(deck, true).map(l => [l.category, l.url])),
     synergyPoints: deck.synergyPoints, pool: (deck.pool ?? []).map(x => ({ ...x, url: scryfallUrl(x.query) })), games: deck.games,
+    template: deck.template,
+    // A package with several saved queries links to their union.
+    poolLinks: Object.fromEntries([...new Set((deck.pool ?? []).map(q => q.slot).filter((s): s is string => !!s))]
+      .map(s => [s, scryfallUrl((deck.pool ?? []).filter(q => q.slot === s).map(q => `(${q.query})`).join(" or "))])),
     fetched: new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }),
   };
   const [css, body] = await Promise.all([readFile(join(TPL_DIR, "head.css"), "utf8"), readFile(join(TPL_DIR, "body.html"), "utf8")]);
