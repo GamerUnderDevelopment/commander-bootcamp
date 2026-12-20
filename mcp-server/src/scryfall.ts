@@ -1,7 +1,9 @@
-// Minimal Scryfall client: polite headers, request spacing, 429 back-off, batched lookups, in-memory cache.
+// Minimal Scryfall client: polite headers, request spacing, 429 back-off, batched lookups, disk cache (cache.ts).
 // Scryfall API rules (https://scryfall.com/docs/api/rate-limits, read 2026-12-06): send a User-Agent and an
 // Accept header; /cards/search, /cards/named, /cards/random and /cards/collection allow 2 requests per second;
 // a 429 limits access for 30 seconds, and continued overload can get the application banned.
+
+import { getCard, putCard, getSearch, putSearch, flush } from "./cache.js";
 
 const API = "https://api.scryfall.com";
 export const UA = "commander-bootcamp/0.1 (+https://github.com/GamerUnderDevelopment/commander-bootcamp)";
@@ -31,7 +33,6 @@ export interface Card {
 }
 
 let last = 0;
-const cache = new Map<string, Card>();
 const key = (n: string) => n.toLowerCase().trim();
 
 const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
@@ -95,7 +96,7 @@ export function normalize(c: any): Card {
 export async function lookup(names: string[]): Promise<{ cards: Map<string, Card>; notFound: string[] }> {
   const cards = new Map<string, Card>();
   const todo = [...new Set(names.map(n => n.trim()).filter(Boolean))].filter(n => {
-    const hit = cache.get(key(n));
+    const hit = getCard(n);
     if (hit) cards.set(key(n), hit);
     return !hit;
   });
@@ -108,9 +109,8 @@ export async function lookup(names: string[]): Promise<{ cards: Map<string, Card
     });
     for (const raw of body.data ?? []) {
       const card = normalize(raw);
-      cache.set(key(card.name), card);
+      putCard(card);
       const front = card.name.split(" // ")[0];
-      cache.set(key(front), card);
       cards.set(key(card.name), card);
       cards.set(key(front), card);
     }
@@ -122,10 +122,11 @@ export async function lookup(names: string[]): Promise<{ cards: Map<string, Card
     const body = await call(`/cards/named?fuzzy=${encodeURIComponent(n)}`);
     if (body?.object === "card") {
       const card = normalize(body);
-      cache.set(key(n), card);
+      putCard(card, n);
       cards.set(key(n), card);
     } else stillMissing.push(n);
   }
+  flush();
   return { cards, notFound: stillMissing };
 }
 
@@ -135,6 +136,8 @@ export function get(cards: Map<string, Card>, name: string): Card | undefined {
 
 /** Scryfall full-text search. Returns up to `limit` cards in EDHREC order by default. */
 export async function search(q: string, limit = 25, order = "edhrec"): Promise<{ total: number; cards: Card[] }> {
+  const hit = getSearch(q, order, limit);
+  if (hit) return hit;
   const body = await call(`/cards/search?order=${encodeURIComponent(order)}&q=${encodeURIComponent(q)}`);
   if (body?.object === "error") return { total: 0, cards: [] };
   const out: Card[] = (body.data ?? []).map(normalize);
@@ -144,7 +147,10 @@ export async function search(q: string, limit = 25, order = "edhrec"): Promise<{
     out.push(...(page.data ?? []).map(normalize));
     next = page.has_more ? page.next_page : null;
   }
-  return { total: body.total_cards ?? out.length, cards: out.slice(0, limit) };
+  const total = body.total_cards ?? out.length;
+  putSearch(q, order, total, out);
+  flush();
+  return { total, cards: out.slice(0, limit) };
 }
 
 /** Power/toughness, loyalty and defense as text. Empty when the card or face has none. */

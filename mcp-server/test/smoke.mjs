@@ -5,6 +5,7 @@ import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import { promises as fs } from "node:fs";
 import path from "node:path";
+import os from "node:os";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -32,10 +33,12 @@ async function walk(dir) {
   return out;
 }
 
+// A throwaway Scryfall cache, so the test runs live and never touches the real one.
+const CACHE_DIR = path.join(os.tmpdir(), `mtg-deck-smoke-cache-${process.pid}`);
 const client = new Client({ name: "smoke-test", version: "0.0.0" });
 await client.connect(new StdioClientTransport({ command: process.execPath, args: [path.join(ROOT, "dist", "index.js")], stderr: "pipe",
   // A fixture profile, so the test neither reads nor depends on the player's real one.
-  env: { ...process.env, MTG_DECK_PROFILE: path.join(ROOT, "test", "fixtures", "profile.json") } }));
+  env: { ...process.env, MTG_DECK_CACHE_DIR: CACHE_DIR, MTG_DECK_PROFILE: path.join(ROOT, "test", "fixtures", "profile.json") } }));
 
 // --- The bundle: nothing outside the allowlist, nothing unlisted on disk.
 const manifest = JSON.parse(await fs.readFile(path.join(ROOT, "data", "index.json"), "utf8"));
@@ -261,16 +264,28 @@ check("a rock the requirement exempts by name needs no note", sol.includes("rock
 await fs.rm(solDir, { recursive: true, force: true });
 await client.close();
 
+// --- The disk cache: the first server saved what it fetched; a second server process reads it back.
+const cacheCards = JSON.parse(await fs.readFile(path.join(CACHE_DIR, "cards.json"), "utf8").catch(() => "{}"));
+const cachedSol = cacheCards.cards?.["sol ring"];
+check("lookups are saved to the disk cache with their full text", Object.keys(cacheCards.cards ?? {}).length > 10 && /Add \{C\}\{C\}/.test(cachedSol?.card?.oracle ?? ""), `${Object.keys(cacheCards.cards ?? {}).length} cards`);
+const searchCache = JSON.parse(await fs.readFile(path.join(CACHE_DIR, "searches.json"), "utf8").catch(() => "{}"));
+check("searches are saved as card names only", Object.keys(searchCache).length > 0 && Object.values(searchCache).every(e => Array.isArray(e.names) && typeof e.names[0] !== "object"), `${Object.keys(searchCache).length} searches`);
+cacheCards.cards["smoke cache card"] = { at: Date.now(), card: { ...cachedSol.card, name: "Smoke Cache Card", oracle: "Planted in the cache by the smoke test." } };
+await fs.writeFile(path.join(CACHE_DIR, "cards.json"), JSON.stringify(cacheCards));
+
 // --- A profile whose structure the player set: any departure warns, reason or not.
 const client2 = new Client({ name: "smoke-test-structure", version: "0.0.0" });
 await client2.connect(new StdioClientTransport({ command: process.execPath, args: [path.join(ROOT, "dist", "index.js")], stderr: "pipe",
-  env: { ...process.env, MTG_DECK_PROFILE: path.join(ROOT, "test", "fixtures", "profile-structure.json") } }));
+  env: { ...process.env, MTG_DECK_CACHE_DIR: CACHE_DIR, MTG_DECK_PROFILE: path.join(ROOT, "test", "fixtures", "profile-structure.json") } }));
 await fs.writeFile(deckFile, JSON.stringify(movedDeck));
 const setCheck = textOf(await client2.callTool({ name: "deck_check", arguments: { path: deckFile } }));
 check("a structure the player set still warns on a departure, even with a reason", /Structure differs from the structure the player saved[^\n]*Lands 38 -> 37[^\n]*Reason on record/.test(warningsOf(setCheck)), warningsOf(setCheck));
 const setProf = textOf(await client2.callTool({ name: "player_profile", arguments: {} }));
 check("player_profile prints a structure the player set", setProf.includes("Structure (set by the player): Lands 38"), setProf);
+const planted = textOf(await client2.callTool({ name: "card_lookup", arguments: { names: ["Smoke Cache Card"] } }));
+check("a new server process answers lookups from the disk cache", planted.includes("Planted in the cache by the smoke test."), planted.slice(0, 200));
 await client2.close();
 await fs.rm(tmp, { recursive: true, force: true });
+await fs.rm(CACHE_DIR, { recursive: true, force: true });
 console.log(`\n${failures === 0 ? "All checks passed." : `${failures} check(s) FAILED.`}`);
 process.exit(failures === 0 ? 0 : 1);
