@@ -47,6 +47,7 @@ ability. Two hits make two Borgs; next turn four attack.
 
 ## See also
 
+- [trigger-multiplier.md](trigger-multiplier.md): the commander multiplies triggers the class already has
 - [../drills/event-chain.md](../drills/event-chain.md)
 - [../rules/combat-damage-triggers.md](../rules/combat-damage-triggers.md)
 - [../rules/replacement-ordering.md](../rules/replacement-ordering.md)

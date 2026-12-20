@@ -70,7 +70,10 @@ pages that ship with the MCP.
 
 Any change to `RULES.md`, the Drills, or the MCP's prompts should be followed
 by a run on `eval/prompts/` and a score against `eval/README.md`'s rubric.
-Record scores in `eval/baseline/scores.md` or a sibling file. The player keeps
+Record scores in `eval/baseline/scores.md` or a sibling file. Compare rules versions
+the way `eval/README.md` "Comparing rules versions" says: held-out
+commanders, two builds per version. Bump the mtg-deck version for any change
+that alters how decks are built and snapshot it in `eval/rules-snapshots/`. The player keeps
 the original claude.ai reference session open for side-by-side comparison;
 when scores and the player's judgment disagree, fix the rubric.
 

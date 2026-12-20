@@ -26,11 +26,21 @@ the player's "buy once, cry once" stance and the other build was told only
    2026-12-06: Phyrexian Tower (`{T}, Sacrifice a creature: Add {B}{B}`) and
    High Market are sacrifice outlets; Boseiju, Who Endures is removal;
    Takenuma, Abandoned Mire is recursion; Karn's Bastion proliferates.
+   Prefer lands that also meet one of the deck's synergy points
+   ([search drill](search-drill.md#read-each-package-and-judge-on-the-job)):
+   such a land is a synergy card that costs no spell slot.
+   Example (2026-12-19): the player's Nashi deck runs 12 legendary lands
+   Nashi can take; a rebuild that scored no lands hit with Nashi less often
+   (75% against 88% for a 2-damage take).
 4. **Flag lands that can hurt you.** Say how to use them safely on the
    Briefing. Example: Bojuka Bog exiles *target player's* graveyard; in a
    graveyard deck, target an opponent.
-5. **Land count from the curve and ramp,** not from habit. Note the reason
-   when it differs from the template.
+5. **Land count from the curve and ramp,** not from habit, and never below
+   the profile's land minimum (`player_profile` landsMin; the personal
+   profile sets 38). A no-rocks profile shrinks the ramp, so the count
+   rises. Note the reason when it differs from the template. *Why: the
+   player almost never runs fewer than 38, especially without rocks; Nashi
+   build B ran 36 and stalled on lands in both logged games (2026-12-19).*
 
 ## Profiles
 

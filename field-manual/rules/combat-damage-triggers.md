@@ -25,8 +25,11 @@ Created from the Locutus audit (2026-12-06), which caught two of these wrong.
 ## Instances
 
 - 2026-12-06 Locutus audit: claims 3 and 5 were wrong on the first sheet.
+- 2026-12-18 Splinter goldfish review: rule 3 miscounted again, as once per step, for Prosperous Thief. The player caught it: 3 Thieves under a trigger doubler hitting 3 opponents make 18 Treasures, not 6.
 
 ## See also
 
+- [attack-trigger-conditions.md](attack-trigger-conditions.md): an attack trigger checks its condition once; until-end-of-turn grants count in later combats
+- [trigger-doublers.md](trigger-doublers.md): a class trigger doubler doubles per-player hit triggers again
 - [../drills/event-chain.md](../drills/event-chain.md)
 - [../engines/exponential-spread.md](../engines/exponential-spread.md)

@@ -112,6 +112,20 @@ two-card infinite combos, no chained extra turns, no mass land destruction;
 tutors are allowed. Check suspicious pairs for loops explicitly. Name any
 tutors to the player so they can tell the table.
 
+A loop that needs three or more cards and a board (Aggravated Assault with
+J. Jonah Jameson and five menace attackers, each combat's Treasures paying
+for the next) is not a two-card combo and does not break Bracket 2. Name it
+to the player and the table. Whether to play it is a profile preference, not
+a bracket rule: the personal profile avoids them, the default profile allows
+them. Keep the two apart in every report: a bracket finding is a rule, a
+profile finding is a preference. *Why: the player ruled Aggravated Assault
+"not a rules violation" though they dislike it at Bracket 2 (2026-12-14).*
+
+Mana rocks and tutors are never bracket findings at Bracket 2; they are
+profile preferences. Read them from the profile the deck is built under
+(`deck_new` and `get_build_context` take `profile`: omit it for the
+player's own, `default` for the rules-only profile).
+
 ## 7. Playtests and games
 
 7.1 **Use the player's stated results** (kill turn, what happened). Never
@@ -126,7 +140,8 @@ would have done better.
 
 ## 8. Output
 
-8.1 Every deck ships with: synergy points, saved queries per package, win
+8.1 Every deck ships with: synergy points, <!-- feature:compoundQueries -->one saved query per package (on
+the 8x8, one compound query that returns every card filed there)<!-- /feature:compoundQueries --><!-- feature:!compoundQueries -->saved queries per package<!-- /feature:!compoundQueries -->, win
 plan with target turn against the bracket floor, template and mana profile with reasons,
 considered-and-cut per package, Field Orders, and an export.
 
@@ -236,6 +251,15 @@ surveil or search" and "Ways to give a permanent to an opponent". Never file
 both halves under one label; the smaller package limits how often the route
 comes together.
 
+When two packages rely on each other, **favor the half that still works
+without the other.** Give it the larger share, and keep the dependent half
+small, as cards that also do something alone where possible. For River Song,
+a scry or surveil permanent is still useful on her own side; a gift effect
+with nothing to give is a dead card. *Why: a blind judge preferred a River
+Song build with 9 give-aways to 5; the player ruled the smaller gift
+package right, because dead gifts cost more than the extra routes win
+(2026-12-18).*
+
 If fewer than five mandatory single cards exist in your colors and no
 two-package route exists, the role can't carry the plan: make it a side
 payoff and pick the engine elsewhere (Drill 5), or name the repeatable source
@@ -253,6 +277,159 @@ List exchanges as conditional enablers with what they need
 
 Size the main engine's pool while you are here: count the cards that feed it
 directly. Drill 5 needs the number.
+
+Start each package from a **flagbearer**: a card that does exactly the
+package's job. List its otags with `card_tags`, probe them, take the narrowest that keeps it, and narrow
+that tag by the deck's shape (creature type, trigger, permanent types) with
+the halves grouped in parentheses. Every package query carries at least one
+otag; `o:` phrases are fallbacks, not the whole query. *Why: the Splinter
+8x8's first package queries were nearly all `o:` text; the player's tag
+version of Evasion found team-evasion enchantments the text missed
+(2026-12-18).*
+
+Check each tag's coverage by its wording: list the oracle phrasings the tagged
+cards in the deck's colors use (`eval/tools/otag-harvest.py` lists them), run
+those phrasings as `o:` minus the tag, and read what comes back. *Why: for
+Dina, `otag:repeatable-lifegain`'s phrasings found Death Frenzy (a -2/-2 wipe
+that gains 1 life per death), which no Dina build had found; the payoff tag
+`lifegain-matters` turned out near-complete (2026-12-19).*
+
+<!-- feature:compoundQueries -->
+On the 8x8, finish by **compacting each package to one compound query**: OR
+together the sub-queries that feed it, each narrowed to that package's job,
+and save it with `deck_plan` (`pool`, slot = the package). One sub-query may
+appear in several packages with a different narrowing filter each time
+("Ninjas with hit or enter triggers" narrowed by "draw a card" in Card
+Advantage, by "create a Treasure" in Mana Advantage). Every card filed in a
+package must come back from that package's query; a card returned by other
+packages' queries lists them in `also`, and the sheet shows it under every
+one. Read the whole result of each compound query: it surfaces cards the
+separate searches missed. `deck_check` warns when a package has more than
+one query or a card is missing from its own package's query. *Why: the
+Splinter 8x8 kept 15 loose queries, none tied to a package, and the sheet
+showed no package filters; the compacted Card Advantage query found three
+Ninjas none of the separate searches returned (2026-12-18).*
+<!-- /feature:compoundQueries -->
+
+A package is defined by what its cards make opponents do. Pillowfort means
+**deterrents**: cards that tax an attack ("can't attack you unless ...
+pays"), cap it ("no more than one creature can attack"), stop a creature
+("can't attack you"), or cost the attacker its next turn (a stun counter).
+**Punishers**, which only drain the attacker ("whenever a creature attacks
+you, its controller loses 1 life"), deter no one; count them as drain, not
+pillowfort. `otag:pillowfort` and `otag:tax-attack` both hold punishers, so
+exclude them by text: `-(o:"attacks you" o:"loses" -o:"unless")`. A tax paid
+in **life** is not a deterrent either: at 40 life nobody stops attacking over
+it (exclude `-o:/pays? \d+ life for each/`). Destroying or bouncing whatever
+damages you is (No Mercy: add `(o:"deals damage to you" o:"destroy it")`).
+*Why: the rules-12-18 Nashi build filled a 9-card Pillowfort with Hissing
+Miasma, Blood Reckoning, Revenge of Ravens and Marchesa's Decree; Dimir has
+about six true deterrents (2026-12-18, player ruling). The 0.2.0 build ran
+Sivitri, Dragon Master, whose +1 taxes 2 life per attacker (2026-12-19,
+player ruling).* Rank attack caps ("no more than two creatures can attack")
+below taxes and stops: a cap deters only a go-wide board. *Why: Crawlspace was
+a dead card in the player's Nashi game against non-go-wide decks
+(2026-12-19).*
+
+Fill every package by **reading the pool and judging each card on its job**.
+Name the deck's **synergy points** first: the traits that make the commander
+better (for Nashi, cards that give evasion, not every flier, since only Nashi
+has to connect; cards that pay off when cards *leave* the graveyard, since she
+moves them out herself). Synergy points tell you what to look for; they don't
+rank cards.
+
+Read each package's search in Scryfall's default order (EDHREC popularity),
+which puts proven cards first and buries the weakest.<!-- feature:mvSecondPass --> Then read it again
+sorted by mana value, cheapest first: popularity order buries cheap gems and
+overrates popular win-more cards. Hold each mana value to a rising bar:
+- 2 mana or less: effective cards; engines preferred.
+- 3 mana: highly efficient, or an engine.
+- 4 or more: drives the win or a big swing directly. Expensive cards that
+  earn a slot usually sit where two of the deck's synergies meet (Feast of
+  Sanity, where discard meets drain).<!-- /feature:mvSecondPass -->
+
+Judge every candidate on its package's job, in this order:
+- **The job test comes first:** a card that doesn't do its package's job by
+  the target turn is out, however many synergies it touches (an advantage
+  package needs more than one-for-one: Candlekeep Sage touched three of
+  Nashi's synergies but costs a card and 3 mana to draw only when the
+  commander enters or leaves).
+- Repeatable over one-shot, unconditional over conditional, cheaper over
+  dearer.
+- **Match an enabler's limit to its payoffs:** when the payoffs trigger on
+  every event (each discard, each token), prefer enablers with no per-turn
+  cap ("{1}, pay 1 life: draw, then discard") over tap or once-a-turn ones,
+  and among capped enablers the free ones. A card that gets value from every
+  event whatever its source (Currency Converter exiles each discarded card)
+  counts as a payoff, not a capped enabler.
+- Synergy breaks ties between cards that do the job about equally well.
+- **Speed** breaks what's left: instant speed over sorcery speed over delayed
+  (a Saga chapter, a transform it must make first), unless speed is itself
+  one of the commander's synergies.
+
+Record a reason (`considered`) for each card cut that does the job, and for
+each pick kept over a more popular card for the same job. `package_tiers` can
+show which cards meet several synergies; use it to find candidates, never to
+rank them. *Why: scored tiers ranked by synergy count and lost to judgment.
+In the Dina held-out test (2026-12-19) the 0.1.1 builds, which read
+popularity-ordered searches and judged, averaged 39.5 against 36 for 0.2.2's
+scored tiers; 85-96% of the cards that differed were in both builds' pools,
+so the gap was in picking. A script ranking purely by synergy count did worst
+(15 cards shared with the judge's winner, against 34-38). Candlekeep Sage,
+legendary tap looters over uncapped outlets (player rulings), and Tamiyo Meets
+the Story Circle and Jace, Vryn's Prodigy as first cuts for speed all came
+from 0.2.x builds (2026-12-19).*
+
+**Commander loop check.** From the commander's own text, name its output and
+its input (Dina: each opponent loses life; you gain life). Search for cards
+that trigger on the output and produce the input: they close a loop with the
+commander. Bring every such card to the player at any cost, whatever the
+synergy count: at Bracket 2 a two-card loop with the commander is excluded
+and named; at Bracket 3 and up it can be the deck's best card. *Why: Exquisite
+Blood touches one Dina synergy and costs 5, so a cost bar alone would cut it;
+it is the strongest Dina card at Bracket 3 (2026-12-19).*
+<!-- feature:edhrecSafetyNet -->
+**EDHREC safety net.** After the packages are filled, run `edhrec_check`. It
+lists cards with high synergy for this commander that the deck leaves out.
+Review each one: a listed card enters only if it comes back from its
+package's query, passes the job test and beats a pick on the job. Never take
+the list wholesale and never take lands from it: EDHREC's average decks are a
+pile of popular cards without a plan. *Why: for Dina it listed Exquisite
+Blood and Bloodthirsty Conqueror (the Bracket 2 loops), Revenge of Ravens,
+Aetherflux Reservoir and Well of Lost Dreams, which no build had found; the
+player ruled it a yardstick, not a source (2026-12-19).*
+<!-- /feature:edhrecSafetyNet -->
+
+The lands are a package too: prefer lands that also meet one of the
+commander's synergies (a legendary land for Nashi, who can take it), since
+each is a synergy card that costs no spell slot. Never go below the profile's
+land minimum. *Why: the player's Nashi deck
+runs 12 legendary lands, a large share of why its Nashi hits take something
+88% of the time against round 3's 75%; round 3 scored no lands
+(2026-12-19).*
+
+Size Mana Advantage from the curve and the target win turn, never from what
+the profile allows. When the profile rules out mana rocks, fill the package
+from the other sources of mana beyond one land a turn: Treasure makers,
+mana creatures, cost reducers, rituals, land ramp, lands that tap for more
+than one, and untap effects. In Dimir about 645 such cards are legal outside
+rocks (`id<=UB f:commander -is:gamechanger (otag:ramp or
+otag:adds-multiple-mana or otag:land-ramp or otag:repeatable-treasures or
+otag:cost-reducer or otag:refund) -(t:artifact -t:creature o:"{T}: add")`,
+2026-12-19), and 172 are legendary or enchantments. *Why: Nashi round 3 sized
+Mana Advantage at 3 under a no-rocks profile and clogged at 4 mana; the blind
+judge counted 3 extra mana sources against the player's 8. The player
+ruled: "mana advantage shouldn't be cut down just because rocks aren't
+available" (2026-12-19).*
+
+Count a cost reducer by the share of the deck's spells it discounts: a
+reducer keyed to one color or one card type matches a mana rock only when
+about two-thirds of the deck's spells qualify, and never pays for activated
+abilities. In two or more colors, prefer one keyed to what the deck is built
+around (Cloud Key naming enchantment for an enchantment-heavy Nashi) over one
+color. *Why: Sapphire and Jet Medallion each discounted 43-44% of a Dimir
+build's spells; Cloud Key on enchantment covered 54% of that build and 66% of
+the player's deck (player ruling, 2026-12-19).*
 
 Orders: 4.1, 4.2, 4.3, 4.4, 4.9
 Read: drills/search-drill, drills/event-chain, roles/tag-registry
@@ -304,7 +481,26 @@ value sources (Drill 2) and the size of the main engine's pool (Drill 3):
   games", never "6 because that is what fit". `deck_check` prints each
   package's chance by turn 7 and warns when a size has no reason. A package
   may be small when few good cards exist; say so. Fold finishers into
-  packages. *Why: a Tetzin build gave "sized to the cards that exist" for
+  packages. Pick the packages from the commander's value sources (Drill 2);
+  where those don't cover a need, take it from the player's direction (a
+  finisher, an evasion shell) and say so. Add the general packages the deck
+  needs from Card Advantage, Mana Advantage, Board Advantage, Interaction
+  and Protection. The three advantage packages count only **advantage beyond
+  one-for-one**, each in its own unit:
+  - Card Advantage, in extra cards: draw, Clues, cast from exile, return to
+    hand. Not selection (scry, surveil, loot) and not tutors.
+  - Mana Advantage, in mana beyond one land a turn: mana creatures, Sol
+    Ring, Treasures, cost reducers, alternate costs such as ninjutsu. Not
+    fixing.
+  - Board Advantage, in extra bodies: tokens, copies, return to the
+    battlefield. Not 2-for-1 removal; Treasures and Clues count above.
+  Size them by expected units by a turn ("about 4 extra cards by turn 7"),
+  counting repeatable, unconditional cards at full value and discounting
+  conditional ones. A card a 1-for-1 replaces (a mana rock that nets zero
+  the turn it lands) is not advantage. *Why: the Splinter 8x8's first audit
+  found Cloud of Faeries counted as ramp while it netted zero mana; the
+  player set these definitions (2026-12-18).* *Why: a Tetzin build gave
+  "sized to the cards that exist" for
   packages of 5 to 7 when its own queries returned 60 anthems and 30 phasing
   cards; the auditor struck it (2026-12-08).*
 - If the player saved a structure, it wins (Standing Orders 2). If not, use
@@ -435,9 +631,17 @@ deck's own wipes (Drill 4). The auditor's brief also says:
   exchanges as conditional, no card counted twice.
 - Check each package's size against its recorded reason.
 - List any card that works against the commander's text.
+- Report bracket findings (Standing Orders 6) and profile findings
+  separately: a tutor or a rock is never a bracket finding.
 Strike what doesn't hold; correct what is
 overstated. `deck_check` reports a missing audit, or one not run by a fresh
 agent, as an error.
+
+The builder checks each struck or corrected claim with `card_lookup` and
+`card_rulings` before applying it. An auditor can be wrong: keep a claim
+the tools confirm, and record why in `claimsAudit`. *Why: an aikido River
+Song audit struck a true turn-2 line (Search for Azcanta costs {1}{U}) and the
+builder copied the error into the Field Orders (2026-12-13).*
 
 If the audit strikes or corrects a claim that was a card's reason for being
 in the deck, re-pick that slot: search again, then keep the card with a new
