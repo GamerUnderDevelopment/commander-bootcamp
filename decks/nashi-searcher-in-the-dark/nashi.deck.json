@@ -1,0 +1,1278 @@
+{
+  "name": "Nashi, Searcher in the Dark: Dimir Enchantress",
+  "commander": [
+    "Nashi, Searcher in the Dark"
+  ],
+  "builtWith": {
+    "version": "0.1.x",
+    "content": "unrecorded",
+    "date": "December 15, 2026",
+    "note": "stamped after the build; card-finding rules of v0.1.0 plus the 12-14 changes, then hand-edited"
+  },
+  "bracket": 2,
+  "description": "Auras and legends in blue-black: Nashi connects, mills that many cards, and puts every enchantment and legendary among them into hand.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 8,
+    "Card advantage": 7,
+    "Interaction": 14,
+    "Plan": 33
+  },
+  "winPlan": {
+    "pieces": [
+      "Genji Glove",
+      "Super State",
+      "Excalibur, Sword of Eden",
+      "Eldrazi Conscription",
+      "Blackblade Reforged",
+      "Helm of the Gods",
+      "Polluted Cistern // Dim Oubliette"
+    ],
+    "primary": "An evasive Nashi at 11 or more power deals a player 21 commander damage in two hits, or in one attack with double strike. Genji Glove at 11 power can kill two players in one turn: double strike in each of two combats, unless Teferi's Veil is out. Super State hits every other opponent's life total for the same damage each time. That isn't commander damage, so it finishes only players whose life is already that low. Polluted Cistern, Sanctum of Stone Fangs, Grim Guardian and Balemurk Leech bring those totals down.",
+    "turn": 9,
+    "backup": "Drain without Nashi: Sanctum of Stone Fangs takes 1 life per Shrine (five in the deck) from each opponent every turn. Northern Air Temple does it once on entering, then 1 per later Shrine. Grim Guardian and Balemurk Leech each take 1 from every opponent per enchantment that enters.",
+    "afterWipe": "Four Shrines (Stone Fangs, Northern Air Temple, The Spirit Oasis, Honden of Seeing Winds) and Polluted Cistern are not creatures, so they survive The Meathook Massacre, Phyrexian Scriptures and One Ring to Rule Them All. Stone Fangs keeps draining each turn. Go-Shintai is a creature: Scriptures destroys it and Meathook kills it at X 2 or more, but One Ring spares it as a legend. The wipes also kill your own small creatures. Equipment stays, so a recast Nashi re-equips Helm of the Gods for {1}.",
+    "alternates": [
+      "Wrecking Ball Arm alone: base 7/7 is 21 commander damage in three hits",
+      "Thassa, God of the Sea as a second 5/5 indestructible attacker once blue devotion reaches five"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Genji Glove",
+      "slot": "Plan",
+      "note": "Win piece. Double strike gives two Nashi triggers per combat, and the first attack each turn adds a second combat. Not an enchantment or legendary, so Nashi can't find it. Teferi's Veil phases Nashi out at the end of the first combat, so the second combat is lost while both are out."
+    },
+    {
+      "name": "Super State",
+      "slot": "Plan",
+      "note": "Win piece. Base 9/9, flying, first strike, trample, haste, and Nashi can find it. Each combat hit on an opponent deals the same damage to each other opponent. That spread damage lowers life totals; it is not commander damage."
+    },
+    {
+      "name": "Excalibur, Sword of Eden",
+      "slot": "Plan",
+      "note": "Win piece. +10/+0 and vigilance, equip legendary {2}. Costs 12 less the total mana value of your historic permanents (legendaries, artifacts, Sagas)."
+    },
+    {
+      "name": "Eldrazi Conscription",
+      "slot": "Plan",
+      "note": "Win piece. +10/+10 and trample. Annihilator 2 is harsh at a Bracket 2 table: tell the pod."
+    },
+    {
+      "name": "Blackblade Reforged",
+      "slot": "Plan",
+      "note": "Power: +1/+1 for each land you control, equip legendary {3}."
+    },
+    {
+      "name": "Helm of the Gods",
+      "slot": "Plan",
+      "note": "Power: +1/+1 for each enchantment you control, equip {1}. An artifact that is not legendary, so Nashi can't find it."
+    },
+    {
+      "name": "Wrecking Ball Arm",
+      "slot": "Plan",
+      "note": "Power: base 7/7, equip legendary {3}. Only stops blockers with power 2 or less, so it is not counted as an evasion enabler."
+    },
+    {
+      "name": "Haunted One",
+      "slot": "Plan",
+      "note": "Power: +2/+0 each time Nashi taps to attack, plus undying that turn. Undying fails if he has a +1/+1 counter (from his own trigger, Security Bypass or Phyrexian Scriptures), or if you move him to the command zone when he dies. He returns without his Auras. Vigilance stops the trigger."
+    },
+    {
+      "name": "Auramancer's Guise",
+      "slot": "Plan",
+      "note": "Power: +2/+2 for each Aura on Nashi, counting itself."
+    },
+    {
+      "name": "Aqueous Form",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked, and scry 1 on each attack sets up the mill."
+    },
+    {
+      "name": "Aether Tunnel",
+      "slot": "Plan",
+      "note": "Evasion: +1/+0 and can't be blocked."
+    },
+    {
+      "name": "Cloak of Mists",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked."
+    },
+    {
+      "name": "Security Bypass",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked while attacking alone, so leave other creatures home. Connives on each hit: the draw is forced, and a discarded nonland gives a +1/+1 counter, which turns off Haunted One's undying."
+    },
+    {
+      "name": "Arcane Flight",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying for {U}."
+    },
+    {
+      "name": "Wingspan Stride",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying. {2}{U} returns it to hand, so it can be recast for another constellation or eerie trigger."
+    },
+    {
+      "name": "Smoke Shroud",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying. Nashi is a Ninja, so it may return from the graveyard attached to him when he enters."
+    },
+    {
+      "name": "Spectral Flight",
+      "slot": "Plan",
+      "note": "Evasion: +2/+2 and flying."
+    },
+    {
+      "name": "One With the Wind",
+      "slot": "Plan",
+      "note": "Evasion: +2/+2 and flying."
+    },
+    {
+      "name": "Cartouche of Knowledge",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying, draws a card on entering."
+    },
+    {
+      "name": "Demonic Embrace",
+      "slot": "Plan",
+      "note": "Evasion: +3/+1 and flying. Castable from the graveyard for its cost plus 3 life and a discard, so it is fine to leave milled."
+    },
+    {
+      "name": "K-9, Mark I",
+      "slot": "Plan",
+      "note": "Evasion every turn: {1}{U}, tap. Ward {1} for Nashi only while K-9 is untapped."
+    },
+    {
+      "name": "Thassa, God of the Sea",
+      "slot": "Plan",
+      "note": "Evasion every turn from turn 4: {1}{U}. Indestructible. Always an enchantment, and a 5/5 creature only while blue devotion is five or more. Nashi and his blue Auras count toward that, so phasing him out can switch her off."
+    },
+    {
+      "name": "Grim Guardian",
+      "slot": "Plan",
+      "note": "Enchantress payoff: each opponent loses 1 life per enchantment that enters, itself included."
+    },
+    {
+      "name": "Balemurk Leech",
+      "slot": "Plan",
+      "note": "Enchantress payoff: each opponent loses 1 life per enchantment that enters. Neither legendary nor an enchantment, so Nashi can't find it."
+    },
+    {
+      "name": "Doomwake Giant",
+      "slot": "Plan",
+      "note": "Enchantress payoff: each enchantment shrinks opposing creatures by -1/-1 this turn, which clears chump blockers. It does not drain."
+    },
+    {
+      "name": "Polluted Cistern // Dim Oubliette",
+      "slot": "Plan",
+      "note": "Mill payoff: each Nashi hit drains every opponent 1 life per card type milled, including cards you then take. Dim Oubliette later reanimates a creature."
+    },
+    {
+      "name": "Sanctum of Stone Fangs",
+      "slot": "Plan",
+      "note": "Shrine: drains 1 per Shrine from each opponent every turn, no creature needed. The drain that scales."
+    },
+    {
+      "name": "Northern Air Temple",
+      "slot": "Plan",
+      "note": "Shrine: drains 1 per Shrine once, on entering. After that it drains 1 each time another Shrine enters."
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Plan",
+      "note": "Protection: Nashi phases out with his Auras and Equipment at end of combat and returns before your next untap, so opponents' turns can't touch him. He can't block. See Genji Glove for the conflict."
+    },
+    {
+      "name": "Vanishing",
+      "slot": "Plan",
+      "note": "Protection: {U}{U} phases Nashi out, which answers destroy, exile, -X/-X, sacrifice and damage wipes."
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Plan",
+      "note": "Protection: flash, indestructible. Stops destroy and lethal damage only."
+    },
+    {
+      "name": "Kozilek, Butcher of Truth",
+      "slot": "Plan",
+      "note": "Library reset, not a threat. Nashi's mill is mandatory. When Kozilek is put into your graveyard from anywhere, the graveyard shuffles into your library, even if you take him into hand. Leave him there so he goes back too and can do it again. If drawn, discard him at hand size."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Plain rock, exempt by the player's ruling of 2026-12-14. It also pays the generic equip costs (Blackblade Reforged, Wrecking Ball Arm, Genji Glove)."
+    },
+    {
+      "name": "H.E.R.B.I.E., Lovable Robot",
+      "slot": "Mana advantage",
+      "note": "Mana creature, legendary. Surveils 1 at the start of your combat if you already cast a noncreature spell that turn, so cast one first."
+    },
+    {
+      "name": "Creeping Peeper",
+      "slot": "Mana advantage",
+      "note": "{U} for enchantment spells and unlocking doors. Enchantments are about two-thirds of the nonland cards. It can't help cast Nashi or Equipment."
+    },
+    {
+      "name": "Sword of the Animist",
+      "slot": "Mana advantage",
+      "note": "+1/+1 and a basic on every attack, even if blocked. The shuffle is harmless: Nashi doesn't care about library order, apart from a scry with Aqueous Form or Thassa."
+    },
+    {
+      "name": "Bitterthorn, Nissa's Animus",
+      "slot": "Mana advantage",
+      "note": "Second Sword of the Animist, with a Germ to carry it."
+    },
+    {
+      "name": "The Irencrag",
+      "slot": "Mana advantage",
+      "note": "Rock that feeds the win: when a legendary creature enters under your control it can become an Equipment giving +3/+3, equip {3}, and stops making mana. Cast it before Nashi when you can. If he is already out, it stays a plain rock until he is recast or K-9, H.E.R.B.I.E., Basim, Go-Shintai or Kozilek enters, or Thassa enters as a creature. Nashi can find it."
+    },
+    {
+      "name": "Teval's Judgment",
+      "slot": "Mana advantage",
+      "note": "Triggers when the cards you pick leave the graveyard: a Treasure, a card or a 2/2 each Nashi hit that finds something."
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana advantage",
+      "note": "Treasure, card and body each turn for life. Skip modes when your life is low."
+    },
+    {
+      "name": "Entity Tracker",
+      "slot": "Card advantage",
+      "note": "The closest thing to an enchantress in blue-black: draws whenever an enchantment enters. Neither legendary nor an enchantment, so Nashi can't find it."
+    },
+    {
+      "name": "Basim Ibn Ishaq",
+      "slot": "Card advantage",
+      "note": "Draws on the first historic spell each turn (legendaries, artifacts, Sagas)."
+    },
+    {
+      "name": "The Spirit Oasis",
+      "slot": "Card advantage",
+      "note": "Shrine: draws per Shrine on entering and for each later Shrine."
+    },
+    {
+      "name": "Honden of Seeing Winds",
+      "slot": "Card advantage",
+      "note": "Shrine: draws per Shrine each upkeep."
+    },
+    {
+      "name": "Combat Research",
+      "slot": "Card advantage",
+      "note": "Draws on a hit; +1/+1 and ward {1} because Nashi is legendary. The draw is forced, so watch a small library."
+    },
+    {
+      "name": "Phyrexian Arena",
+      "slot": "Card advantage",
+      "note": "Draws with or without Nashi."
+    },
+    {
+      "name": "Witness Protection",
+      "slot": "Interaction",
+      "note": "Shuts a creature off for {U}. Enchant an opponent's creature."
+    },
+    {
+      "name": "Imprisoned in the Moon",
+      "slot": "Interaction",
+      "note": "Answers a creature, land or planeswalker. A commander stays on the battlefield as a land."
+    },
+    {
+      "name": "Eaten by Piranhas",
+      "slot": "Interaction",
+      "note": "Flash: turns a creature into a vanilla 1/1."
+    },
+    {
+      "name": "Nowhere to Run",
+      "slot": "Interaction",
+      "note": "Flash -3/-3, and opposing hexproof and ward stop working against your targeting."
+    },
+    {
+      "name": "Oubliette",
+      "slot": "Interaction",
+      "note": "Phases a creature out until Oubliette leaves, so a commander gets stuck."
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Interaction",
+      "note": "Wipe by -X/-X. It hits your creatures too, and Nashi dies unless his toughness is above X or he is phased out."
+    },
+    {
+      "name": "Phyrexian Scriptures",
+      "slot": "Interaction",
+      "note": "Wipe that can spare Nashi: chapter I gives him a +1/+1 counter and makes him an artifact, and chapter II next turn destroys every nonartifact creature, yours included. Opposing artifact creatures live. Chapter I targets, so cast it before combat if Teferi's Veil is out."
+    },
+    {
+      "name": "One Ring to Rule Them All",
+      "slot": "Interaction",
+      "note": "Wipe that spares Nashi: chapter II destroys all nonlegendary creatures, yours included, and opposing legends live. Chapter I makes your Ring-bearer legendary and unblockable by creatures with greater power, then every player mills cards equal to its power."
+    },
+    {
+      "name": "Soul Enervation",
+      "slot": "Interaction",
+      "note": "Flash -4/-4. Also drains 1 when creature cards you pick leave the graveyard."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction",
+      "note": "Hold for a wipe. Counters any wipe cast as a spell, but not an ability."
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction",
+      "note": "Enchantment, instant or sorcery only. Gives a 2/2 flier. Menace means it needs a second creature to help it block a flying Nashi."
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction",
+      "note": "Noncreature spells only, and gives two Treasures."
+    },
+    {
+      "name": "Go-Shintai of Hidden Cruelty",
+      "slot": "Interaction",
+      "note": "Shrine: pay {1} at your end step to destroy a creature with toughness up to your Shrine count."
+    },
+    {
+      "name": "In Bolas's Clutches",
+      "slot": "Interaction",
+      "note": "Takes any permanent: the one on-board answer to an artifact or enchantment besides Otawara's channel."
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Morphic Pool",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gloomlake Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clearwater Pathway // Murkwater Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shipwreck Marsh",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Mana Confluence",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands",
+      "note": "Finds Underground Sea, Watery Grave or a basic. The shuffle undoes a scry but nothing Nashi needs."
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "note": "{3}, tap, exile: hexproof and indestructible for Nashi this turn. Stops destroy and targeted effects, not exile wipes, -X/-X or sacrifice."
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "note": "Legendary: Nashi finds it. Channel bounces a problem, or Nashi in response to a wipe."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Legendary: Nashi finds it. Channel mills three and returns a creature."
+    },
+    {
+      "name": "Shizo, Death's Storehouse",
+      "slot": "Lands",
+      "note": "Legendary. {B}, tap: fear for Nashi. Only artifact or black creatures can block him, and menace still needs two of them."
+    },
+    {
+      "name": "Minamo, School at Water's Edge",
+      "slot": "Lands",
+      "note": "Legendary. Untaps Nashi after combat so he can block."
+    },
+    {
+      "name": "Oboro, Palace in the Clouds",
+      "slot": "Lands",
+      "note": "Legendary, untapped blue source. Not an Island."
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Lands",
+      "note": "Legendary. Turns on Drowned Catacomb and Gloomlake Verge, and fixes black for every land."
+    },
+    {
+      "name": "Urborg",
+      "slot": "Lands",
+      "note": "Legendary, untapped black source. Not a Swamp, so it doesn't turn on Drowned Catacomb or Gloomlake Verge."
+    },
+    {
+      "name": "Tolaria",
+      "slot": "Lands",
+      "note": "Legendary, untapped blue source. Not an Island, so it doesn't turn on Drowned Catacomb or Gloomlake Verge."
+    },
+    {
+      "name": "Rivendell",
+      "slot": "Lands",
+      "note": "Legendary. Enters untapped with Nashi out; scry 2 late."
+    },
+    {
+      "name": "Barad-dûr",
+      "slot": "Lands",
+      "note": "Legendary. Enters untapped with Nashi out."
+    },
+    {
+      "name": "Minas Morgul, Dark Fortress",
+      "slot": "Lands",
+      "note": "Always enters tapped; its job is lasting evasion: {3}{B}, tap puts a shadow counter on Nashi, kept while he stays on the battlefield. Five mana sources in all, so turn 5 on lands alone. Only creatures with shadow can block him."
+    },
+    {
+      "name": "The Black Gate",
+      "slot": "Lands",
+      "note": "Legendary. {1}{B}, tap: Nashi can't be blocked by creatures controlled by a player with the most life. Helps only against that player."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 8
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Sleeper's Robe",
+      "slot": "Card advantage",
+      "note": "May draw a card on a hit on an opponent. Also evasion: fear, so only artifact or black creatures can block Nashi, and menace still needs two of them."
+    },
+    {
+      "name": "Rune of Flight",
+      "slot": "Plan",
+      "note": "Evasion: flying, and draws a card on entering. Put it on an Equipment instead and the equipped creature has flying, so it stays when Nashi leaves."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Curious Obsession",
+      "note": "Cut: After the audit: two more turn-3 evasion Auras"
+    },
+    {
+      "name": "Krydle of Baldur's Gate",
+      "note": "Cut: After the audit: two more turn-3 evasion Auras"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 15, 2026",
+      "title": "After the audit: two more turn-3 evasion Auras",
+      "why": "The audit struck the 84% turn-3 chance: Krydle, Thassa and Minas Morgul can't help a turn-2 Nashi until turn 4 or later, which left 13 cards (77%). Sleeper's Robe does Curious Obsession's job (may draw on a hit) and adds fear, with no sacrifice clause; it costs one more mana and gives no +1/+1. Rune of Flight replaces Krydle: it works on turn 3, draws a card, is an enchantment for the payoffs, and can go on an Equipment so it stays when Nashi leaves. Krydle gave repeatable evasion for {2} a turn, which is the loss. Now 15 cards, 82%. The simulated win turn didn't move.",
+      "in": [
+        "Sleeper's Robe",
+        "Rune of Flight"
+      ],
+      "out": [
+        "Curious Obsession",
+        "Krydle of Baldur's Gate"
+      ]
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool: one value source (Nashi's trigger) and 2443 nonland enchantments and legends in its pool. Numbers moved for a 2-mana commander whose evasion Auras cost 1-3: lands 38 to 37 and mana 10 to 8. Card advantage 10 to 7, because Nashi's own hits are the main card advantage (about 2 cards from a 3-power hit). Interaction 15 to 14. The 7 freed slots take the plan from 26 to 33, spent on evasion and power, which decide whether a hit lands and how many cards it finds. This entry corrects the arithmetic in the earlier one. Also corrected: 30 of the 33 plan cards are enchantments or legendary, not 29."
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Lands",
+      "why": "Consistency profile: untapped duals first, then 12 legendary lands because each one is a card Nashi can take, then 12 basics for Sword of the Animist and Bitterthorn. Blue is the heavier color.",
+      "in": [
+        "Underground Sea",
+        "Watery Grave",
+        "Morphic Pool",
+        "Drowned Catacomb",
+        "Underground River",
+        "Darkslick Shores",
+        "Gloomlake Verge",
+        "Clearwater Pathway // Murkwater Pathway",
+        "Shipwreck Marsh",
+        "Command Tower",
+        "Mana Confluence",
+        "Polluted Delta",
+        "Plaza of Heroes",
+        "Otawara, Soaring City",
+        "Takenuma, Abandoned Mire",
+        "Shizo, Death's Storehouse",
+        "Minamo, School at Water's Edge",
+        "Oboro, Palace in the Clouds",
+        "Urborg, Tomb of Yawgmoth",
+        "Urborg",
+        "Tolaria",
+        "Rivendell",
+        "Barad-dûr",
+        "Minas Morgul, Dark Fortress",
+        "The Black Gate",
+        "Island",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Mana, card advantage and interaction",
+      "why": "Ramp that also pumps Nashi, pays off his trigger or is a body; draw that works when Nashi is off the table; removal printed on enchantments so Nashi's hits find it.",
+      "in": [
+        "Sol Ring",
+        "H.E.R.B.I.E., Lovable Robot",
+        "Creeping Peeper",
+        "Sword of the Animist",
+        "Bitterthorn, Nissa's Animus",
+        "The Irencrag",
+        "Teval's Judgment",
+        "Black Market Connections",
+        "Entity Tracker",
+        "Basim Ibn Ishaq",
+        "The Spirit Oasis",
+        "Honden of Seeing Winds",
+        "Combat Research",
+        "Curious Obsession",
+        "Phyrexian Arena",
+        "Witness Protection",
+        "Imprisoned in the Moon",
+        "Eaten by Piranhas",
+        "Nowhere to Run",
+        "Oubliette",
+        "The Meathook Massacre",
+        "Phyrexian Scriptures",
+        "One Ring to Rule Them All",
+        "Soul Enervation",
+        "Counterspell",
+        "Swan Song",
+        "An Offer You Can't Refuse",
+        "Go-Shintai of Hidden Cruelty",
+        "In Bolas's Clutches"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Plan pool: win pieces, evasion, power, payoffs, protection",
+      "why": "Win pieces first, then evasion so the hit lands, power so it finds more, enchantress and graveyard payoffs, and protection by wipe type. 29 of the 33 are enchantments or legendary.",
+      "in": [
+        "Genji Glove",
+        "Super State",
+        "Excalibur, Sword of Eden",
+        "Eldrazi Conscription",
+        "Blackblade Reforged",
+        "Helm of the Gods",
+        "Wrecking Ball Arm",
+        "Haunted One",
+        "Auramancer's Guise",
+        "Aqueous Form",
+        "Aether Tunnel",
+        "Cloak of Mists",
+        "Security Bypass",
+        "Arcane Flight",
+        "Wingspan Stride",
+        "Smoke Shroud",
+        "Spectral Flight",
+        "One With the Wind",
+        "Cartouche of Knowledge",
+        "Demonic Embrace",
+        "K-9, Mark I",
+        "Krydle of Baldur's Gate",
+        "Thassa, God of the Sea",
+        "Grim Guardian",
+        "Balemurk Leech",
+        "Doomwake Giant",
+        "Polluted Cistern // Dim Oubliette",
+        "Sanctum of Stone Fangs",
+        "Northern Air Temple",
+        "Teferi's Veil",
+        "Vanishing",
+        "Mithril Coat",
+        "Kozilek, Butcher of Truth"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool: one value source (Nashi's trigger) and 2443 nonland enchantments and legends in the pool. Numbers moved for a 2-mana commander: lands 38 to 37 and mana 10 to 8, because Nashi costs 2, the evasion Auras cost 1-3, and 12 legendary lands are cards Nashi can find. Card advantage 10 to 7, because the commander's own hits are the main card advantage (about 2 cards on the first hit). Interaction 15 to 14. The 12 freed slots go to the plan, minus nothing: 26 becomes 33 (evasion and power, which decide whether a hit lands and how many cards it finds)."
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Nashi pays for damage, not for casting enchantments. Power is card draw: at power 5 the trigger looks at five cards.",
+    "Every enchantment and every legendary card in the 99 is a hit, including legendary lands, legendary Equipment and Shrines, so utility slots are filled with hits first.",
+    "The trigger mills before it picks. Cards pass through the graveyard, so 'put into your graveyard from your library' and 'cards leave your graveyard' permanents both trigger on one hit.",
+    "The cards he finds are then cast, and that is where the enchantress part lives: constellation, eerie and Shrine payoffs trigger on the enchantments entering.",
+    "The +1/+1 counter only comes when you put no card into your hand. In a deck this dense that is a consolation, not a plan."
+  ],
+  "valueSources": [
+    {
+      "source": "Nashi's combat damage trigger: mill that many, take every enchantment and legendary card among them",
+      "needs": "A library dense with enchantments and legendary cards (lands included), and evasion and power so the hit lands and is big",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land",
+      "shared": 100
+    }
+  ],
+  "engine": {
+    "name": "Damage to cards: one evasive attacker whose power is a filtered draw, with linear growth. No engine page fits: exponential spread needs a class of permanents that carry the trigger, and only Nashi carries this one.",
+    "roles": [
+      {
+        "role": "Evasion ready on turn 3",
+        "cards": [
+          "Aqueous Form",
+          "Aether Tunnel",
+          "Cloak of Mists",
+          "Security Bypass",
+          "Arcane Flight",
+          "Wingspan Stride",
+          "Smoke Shroud",
+          "Spectral Flight",
+          "One With the Wind",
+          "Cartouche of Knowledge",
+          "Demonic Embrace",
+          "Rune of Flight",
+          "Sleeper's Robe",
+          "K-9, Mark I",
+          "Shizo, Death's Storehouse"
+        ]
+      },
+      {
+        "role": "Evasion from turn 4 or later",
+        "cards": [
+          "Thassa, God of the Sea",
+          "Minas Morgul, Dark Fortress"
+        ]
+      },
+      {
+        "role": "Power (the hit is bigger)",
+        "cards": [
+          "Helm of the Gods",
+          "Blackblade Reforged",
+          "Wrecking Ball Arm",
+          "Excalibur, Sword of Eden",
+          "Super State",
+          "Eldrazi Conscription",
+          "Haunted One",
+          "Auramancer's Guise",
+          "Genji Glove"
+        ]
+      },
+      {
+        "role": "Reliability (pays even if blocked)",
+        "cards": [
+          "Sword of the Animist",
+          "Bitterthorn, Nissa's Animus"
+        ]
+      },
+      {
+        "role": "Enchantress payoffs (what the cards found do when cast)",
+        "cards": [
+          "Entity Tracker",
+          "Grim Guardian",
+          "Balemurk Leech",
+          "Doomwake Giant",
+          "The Spirit Oasis",
+          "Northern Air Temple"
+        ]
+      },
+      {
+        "role": "Mill and graveyard payoffs (the hit itself pays)",
+        "cards": [
+          "Polluted Cistern // Dim Oubliette",
+          "Teval's Judgment",
+          "Soul Enervation",
+          "Kozilek, Butcher of Truth"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Teferi's Veil",
+          "Vanishing",
+          "Mithril Coat",
+          "Counterspell",
+          "Otawara, Soaring City"
+        ]
+      }
+    ]
+  },
+  "template": "default",
+  "pool": [
+    {
+      "label": "Commander trigger: every card a hit can put in hand",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: menace",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) (keyword:menace or o:menace)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: mill, and graveyard payoffs for it",
+      "query": "id<=UB f:commander -is:gamechanger (keyword:mill or o:\"leave your graveyard\" or o:\"put into your graveyard from your library\" or o:\"put into your graveyard from anywhere\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander trigger: combat damage to a player",
+      "query": "id<=UB f:commander -is:gamechanger (o:\"deals combat damage to a player\" or o:\"deal combat damage to a player\") (t:enchantment or t:legendary)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Evasion Auras (exemplar Aether Tunnel, otag:gives-evasion probed)",
+      "query": "id<=UB f:commander -is:gamechanger t:aura (otag:gives-evasion or o:\"can't be blocked\" or o:flying)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Evasion on legends and other enchantments",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) o:\"can't be blocked\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Power: legendary Equipment",
+      "query": "id<=UB f:commander -is:gamechanger t:legendary t:equipment",
+      "slot": "Plan"
+    },
+    {
+      "label": "Power: Auras",
+      "query": "id<=UB f:commander -is:gamechanger t:aura o:\"enchanted creature gets +\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Backgrounds (they work from the 99 on a commander you own)",
+      "query": "id<=UB f:commander -is:gamechanger t:background",
+      "slot": "Plan"
+    },
+    {
+      "label": "Double strike and extra combats",
+      "query": "id<=UB f:commander -is:gamechanger (o:\"double strike\" or o:\"additional combat phase\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enchantress payoffs (exemplar Entity Tracker, otag:synergy-enchantment probed)",
+      "query": "id<=UB f:commander -is:gamechanger (otag:synergy-enchantment or o:constellation or o:eerie)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Shrines",
+      "query": "id<=UB f:commander -is:gamechanger t:shrine",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enchantment token makers",
+      "query": "id<=UB f:commander -is:gamechanger (o:\"role token\" or o:\"enchantment creature token\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Library resets",
+      "query": "id<=UB f:commander -is:gamechanger o:shuffle o:\"graveyard into\" o:library",
+      "slot": "Plan"
+    },
+    {
+      "label": "Protection on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land (o:hexproof or o:indestructible or o:\"phases out\" or o:\"umbra armor\" or o:ward)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Mana on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) mv<=4 otag:ramp -t:land",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Card advantage enchantments",
+      "query": "id<=UB f:commander -is:gamechanger t:enchantment mv<=5 otag:card-advantage",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Removal on enchantments",
+      "query": "id<=UB f:commander -is:gamechanger t:enchantment -t:creature otag:removal",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Sweepers on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) otag:sweeper",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Cheap counterspells",
+      "query": "id<=UB f:commander -is:gamechanger otag:counterspell mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Legendary lands",
+      "query": "id<=UB f:commander t:land t:legendary -is:gamechanger",
+      "slot": "Lands"
+    },
+    {
+      "label": "Blue-black duals",
+      "query": "id=UB f:commander t:land",
+      "slot": "Lands"
+    }
+  ],
+  "signature": {
+    "ability": "Nashi's combat damage trigger: mill cards equal to the damage, and put every enchantment and legendary card among them into hand",
+    "firedBy": "A turn-2 Nashi dealing combat damage to a player on turn 3. The count is the chance of holding evasion, not of having the mana for it",
+    "enablers": [
+      "Aqueous Form",
+      "Aether Tunnel",
+      "Cloak of Mists",
+      "Security Bypass",
+      "Arcane Flight",
+      "Wingspan Stride",
+      "Smoke Shroud",
+      "Spectral Flight",
+      "One With the Wind",
+      "Cartouche of Knowledge",
+      "Demonic Embrace",
+      "Rune of Flight",
+      "Sleeper's Robe",
+      "K-9, Mark I",
+      "Shizo, Death's Storehouse"
+    ],
+    "conditional": [
+      {
+        "card": "Thassa, God of the Sea",
+        "needs": "Turn 4: three mana to cast, then {1}{U} to make Nashi unblockable"
+      },
+      {
+        "card": "Minas Morgul, Dark Fortress",
+        "needs": "Five mana sources, so turn 5 on lands alone"
+      },
+      {
+        "card": "The Black Gate",
+        "needs": "The player you attack must have the most life or be tied for it"
+      },
+      {
+        "card": "Wrecking Ball Arm",
+        "needs": "Five mana to cast and equip, and their creatures must have power 2 or less"
+      },
+      {
+        "card": "One Ring to Rule Them All",
+        "needs": "Turn 4, with Nashi as Ring-bearer: only creatures with greater power are stopped from blocking"
+      }
+    ],
+    "byTurn": 3,
+    "repeatable": "Every Aura stays on Nashi, so one evasion Aura fires it each turn. K-9, Thassa and Shizo do it each turn for two mana."
+  },
+  "considered": [
+    {
+      "name": "Phyresis",
+      "slot": "Plan",
+      "why": "Speed option, left out for table feel at Bracket 2: 10 poison instead of 21 commander damage. With Super State it can kill the whole table from one hit, because the spread damage has infect too: base 9, so any +1 power makes 10. Tell the table if you add it."
+    },
+    {
+      "name": "Cultist of the Absolute",
+      "slot": "Plan",
+      "why": "+3/+3 and flying for {B}, but it makes you sacrifice a creature every upkeep, and Nashi is often the only one."
+    },
+    {
+      "name": "Sword Coast Sailor",
+      "slot": "Plan",
+      "why": "Unblockable only against a player no opponent has more life than."
+    },
+    {
+      "name": "Criminal Past",
+      "slot": "Plan",
+      "why": "Nashi already has menace, and the deck has few creature cards for it to count."
+    },
+    {
+      "name": "Feywild Visitor",
+      "slot": "Plan",
+      "why": "Makes a 1/1 flier per hit, which adds little to a deck with one attacker."
+    },
+    {
+      "name": "Thran Vigil",
+      "slot": "Plan",
+      "why": "Only triggers when an artifact or creature card leaves the graveyard, so many hits give nothing."
+    },
+    {
+      "name": "Wound Reflection",
+      "slot": "Plan",
+      "why": "Six mana and no change in the simulated win turn."
+    },
+    {
+      "name": "Syr Konrad, the Grim",
+      "slot": "Plan",
+      "why": "Legendary and pays for milled creatures, but costs five and the deck has few creature cards. Small gain in the simulation."
+    },
+    {
+      "name": "Demon of Fate's Design",
+      "slot": "Plan",
+      "why": "Casts Super State for life, but costs six first."
+    },
+    {
+      "name": "Bloodletter of Aclazotz",
+      "slot": "Plan",
+      "why": "Doubles life loss, not commander damage, and Nashi can't find it."
+    },
+    {
+      "name": "Tetsuko Umezawa, Fugitive",
+      "slot": "Plan",
+      "why": "Needs power or toughness 1 or less, and Nashi is a 2/2."
+    },
+    {
+      "name": "Protective Bubble",
+      "slot": "Plan",
+      "why": "Shroud would stop every later Aura and equip on Nashi."
+    },
+    {
+      "name": "Fireshrieker",
+      "slot": "Plan",
+      "why": "Double strike without the second combat, and Nashi can't find it. Genji Glove does both."
+    },
+    {
+      "name": "The Soul Stone",
+      "slot": "Mana advantage",
+      "why": "Nashi can find it, but early it is a plain rock, which the profile avoids. Half of the two-ramp speed swap."
+    },
+    {
+      "name": "Page, Loose Leaf",
+      "slot": "Mana advantage",
+      "why": "A legendary mana creature with no other use in a singleton deck. Other half of the two-ramp speed swap."
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana advantage",
+      "why": "A plain rock that Nashi can't find: a miss against the profile."
+    },
+    {
+      "name": "As Foretold",
+      "slot": "Mana advantage",
+      "why": "One free spell a turn, but its size starts at 0 and grows by 1 each upkeep."
+    },
+    {
+      "name": "Nykthos, Shrine to Nyx",
+      "slot": "Lands",
+      "why": "Legendary, but colorless early in a deck that needs {U} and {B} on turn 2."
+    },
+    {
+      "name": "Fang, Fearless l'Cie",
+      "slot": "Card advantage",
+      "why": "Draws once on a hit that finds something. Phyrexian Arena draws without Nashi, which is when the draw is needed."
+    },
+    {
+      "name": "Bident of Thassa",
+      "slot": "Card advantage",
+      "why": "Four mana for one card per hit when a single creature attacks."
+    },
+    {
+      "name": "Jin-Gitaxias // The Great Synthesis",
+      "slot": "Card advantage",
+      "why": "Draws only on noncreature spells with mana value 3 or more, and many of the Auras cost less."
+    },
+    {
+      "name": "Sigil of Sleep",
+      "slot": "Interaction",
+      "why": "Good tempo, but it needs Nashi to connect first; the removal slots must work when he can't."
+    },
+    {
+      "name": "Reality Acid",
+      "slot": "Interaction",
+      "why": "Answers any permanent but takes three upkeeps. In Bolas's Clutches takes it at once."
+    },
+    {
+      "name": "Kasmina's Transmutation",
+      "slot": "Interaction",
+      "why": "The same answer as Eaten by Piranhas, without flash."
+    },
+    {
+      "name": "Krydle of Baldur's Gate",
+      "slot": "Plan",
+      "why": "Was in the list. With Nashi on turn 2 he can't help until turn 4, and then costs {2} each turn. Cut for Rune of Flight."
+    },
+    {
+      "name": "Curious Obsession",
+      "slot": "Card advantage",
+      "why": "Was in the list. +1/+1 and the same draw for {U}, but no evasion. Cut for Sleeper's Robe."
+    },
+    {
+      "name": "Stratus Walk",
+      "slot": "Plan",
+      "why": "Flying and a card like Rune of Flight, but Nashi could then block only fliers, and it can't go on Equipment."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening and sequencing",
+      "items": [
+        "**Keep** hands that make both {U} and {B} by turn 2, ideally with an evasion Aura. Turn 2 Nashi, turn 3 Aura and attack.",
+        "K-9 needs turn 1 to help on turn 3, because his ability taps him.",
+        "Evasion first, then power. A 2-power hit that lands beats a 7-power hit that gets blocked.",
+        "Cast Auras before combat for the power. Keep Shrines and sorcery-speed removal for after combat when you can, once Nashi has shown you what else you have.",
+        "Put Grim Guardian, Balemurk Leech or Entity Tracker down before a run of enchantments, not after.",
+        "Nashi can't take Genji Glove, Helm of the Gods, Entity Tracker or Balemurk Leech. Cast them when you draw them."
+      ]
+    },
+    {
+      "title": "Taking cards from a hit",
+      "items": [
+        "The trigger mills first, then you pick. Polluted Cistern counts every card type milled, including cards you then take.",
+        "Taking at least one card makes cards leave your graveyard, so Teval's Judgment triggers.",
+        "Smoke Shroud and Demonic Embrace are fine to leave in the graveyard. Smoke Shroud may return when Nashi enters, and Demonic Embrace can be cast from there for its cost, 3 life and a discard."
+      ]
+    },
+    {
+      "title": "Don't deck yourself",
+      "items": [
+        "The mill is forced. Count your library before a big hit: you lose if you must draw from an empty one.",
+        "**Forced draws on the same hit:** Combat Research and Security Bypass. Put them on the stack after Nashi's trigger so they resolve first, before the mill. With double strike, the second hit can still force a draw from a library the first hit emptied.",
+        "Other forced draws: your draw step, Phyrexian Arena, Honden of Seeing Winds, Entity Tracker, Basim, The Spirit Oasis, Cartouche of Knowledge and Rune of Flight. Sleeper's Robe says may.",
+        "**Kozilek** is the only reset. Once he is put into your graveyard from anywhere, the graveyard shuffles into your library, even if Nashi takes him into hand. Leave him, so he goes back too and can do it again. If you draw him, discard him at hand size.",
+        "The shuffle also takes Smoke Shroud, Demonic Embrace and any creature you wanted to return."
+      ]
+    },
+    {
+      "title": "Conflicts inside the deck",
+      "items": [
+        "**Teferi's Veil** phases Nashi out at the end of the first combat. Genji Glove's second combat then happens without him, and you can't put Auras on him or target him with Scriptures after combat.",
+        "**Security Bypass** works only if Nashi attacks alone.",
+        "Excalibur and Auramancer's Guise give vigilance. Nashi doesn't tap to attack, so **Haunted One** doesn't trigger.",
+        "Super State and Wrecking Ball Arm both set base power. The later one to take effect wins; pumps add to either.",
+        "**Phyrexian Scriptures** destroys your Entity Tracker, Leech, Grim Guardian, Doomwake Giant, Creeping Peeper, Basim, Go-Shintai and Germ, and Nashi too unless chapter I chose him. K-9 and H.E.R.B.I.E. survive as artifacts.",
+        "**One Ring to Rule Them All** destroys your nonlegendary creatures: Tracker, Leech, Guardian, Doomwake, Peeper and the Germ. Making one of them Ring-bearer saves it, because the Ring-bearer is legendary.",
+        "One Ring chapter I also mills you, and those cards don't come to your hand. It does trigger Polluted Cistern."
+      ]
+    },
+    {
+      "title": "Protection: what each card does not stop",
+      "items": [
+        "**Teferi's Veil:** covers opponents' turns against destroy, exile, -X/-X, sacrifice and damage. It does nothing on a turn cycle Nashi didn't attack, or before your combat ends.",
+        "**Vanishing:** covers all five wipe types, but only with {U}{U} open. Auras and Equipment phase out with him.",
+        "**Counterspell:** stops any wipe that is a spell, not an ability. Swan Song misses creature and artifact spells; An Offer You Can't Refuse misses creature spells.",
+        "**Mithril Coat and Plaza of Heroes:** stop destroy and damage. They do not stop exile wipes, -X/-X or sacrifice.",
+        "**Otawara:** bounces Nashi in response to any wipe and dodges commander tax, but his Auras go to the graveyard.",
+        "**Haunted One:** undying works only on a turn Nashi tapped, with no +1/+1 counter on him, and only if you leave him in the graveyard when he dies."
+      ]
+    },
+    {
+      "title": "Closing the game",
+      "items": [
+        "Nashi kills one player at a time with 21 commander damage. Start with the player most likely to wipe the board.",
+        "**Genji Glove** at 11 power can kill two players in one turn.",
+        "**Super State** lowers the other opponents' life totals; it is not commander damage. It finishes a second player only if their life is already at or below the hit.",
+        "Target win is turn 9 with nobody interfering (untested), a turn past the saved 7-8. Expect about turn 10 against removal."
+      ]
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Nashi can find it",
+      "pattern": "Legendary|Enchantment",
+      "field": "t",
+      "help": "Legendary and enchantment cards: the ones Nashi's hit may put into your hand."
+    },
+    {
+      "label": "Evasion",
+      "pattern": "can't be blocked|has flying|gains fear|shadow counter",
+      "field": "o",
+      "help": "Makes Nashi hard to block."
+    },
+    {
+      "label": "Pays for enchantments entering",
+      "pattern": "another enchantment you control enters|an enchantment you control enters|another Shrine you control enters",
+      "field": "o",
+      "help": "Constellation, eerie and Shrine payoffs."
+    },
+    {
+      "label": "Pays for the mill or the pick",
+      "pattern": "into your graveyard from your library|leave your graveyard",
+      "field": "o",
+      "help": "Triggers as cards pass through your graveyard on a hit."
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-15",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "S1. Signature: 84% by turn 3 from 16 enablers, target met",
+      "S2. All the Shrines are noncreature and survive the deck's three wipes",
+      "S3. Urborg is a Swamp and Tolaria is an Island",
+      "S4. Haunted One pays even if Nashi is blocked"
+    ],
+    "corrected": [
+      "C1. Super State turns the last two kills into one turn",
+      "C2. Swan Song's Bird can block a flying Nashi",
+      "C3. Creeping Peeper: enchantments are most of the deck",
+      "C4. Phyrexian Scriptures and One Ring are one-sided",
+      "C5. List of your own creatures those wipes kill",
+      "C6. Scriptures chapter I with Teferi's Veil",
+      "C7. One Ring: pick a small Ring-bearer",
+      "C8. Kozilek resets only if left in the graveyard",
+      "C9. Library warning without the forced draws",
+      "C10. Keep hands including blue",
+      "C11. Counterspell answers every wipe type",
+      "C12. Constellation creatures drain",
+      "C13. Northern Air Temple scales with Shrines",
+      "C14. All Equipment is a hit",
+      "C15. Thassa is an enchantment until devotion reaches five",
+      "C16. Minas Morgul's evasion is permanent, turn 5 or later",
+      "C17. H.E.R.B.I.E. surveils on any turn you cast a noncreature spell",
+      "C18. Haunted One's undying, missing condition"
+    ],
+    "repicked": [
+      {
+        "claim": "S1. Signature: 84% by turn 3 from 16 enablers, target met",
+        "card": "Krydle of Baldur's Gate, Curious Obsession",
+        "decision": "swapped",
+        "reason": "Confirmed from costs: 13 cards and 77% on turn 3. Rune of Flight replaces Krydle and Sleeper's Robe replaces Curious Obsession: 15 cards, 82%. Thassa and Minas Morgul stay as late evasion, listed as conditional."
+      },
+      {
+        "claim": "S2. All the Shrines are noncreature and survive the deck's three wipes",
+        "card": "Go-Shintai of Hidden Cruelty",
+        "decision": "kept",
+        "reason": "Kept as repeatable removal and a Shrine Nashi can find. The after-wipe plan now names the four noncreature Shrines."
+      },
+      {
+        "claim": "S3. Urborg is a Swamp and Tolaria is an Island",
+        "card": "Urborg, Tolaria, Oboro",
+        "decision": "kept",
+        "reason": "Confirmed: all three are plain Legendary Land. Kept as untapped colored sources that Nashi can find."
+      },
+      {
+        "claim": "S4. Haunted One pays even if Nashi is blocked",
+        "card": "Haunted One",
+        "decision": "kept",
+        "reason": "Moved to power only. +2/+0 on each attack, Nashi can find it, and it stays when he dies. Swapping it for a third new Aura did not improve the simulated win turn."
+      },
+      {
+        "claim": "C1. Super State turns the last two kills into one turn",
+        "card": "Super State",
+        "decision": "kept",
+        "reason": "Kept for base 9/9, flying, and damage to every opponent's life total. The kill claim now says their life must already be that low."
+      },
+      {
+        "claim": "C2. Swan Song's Bird can block a flying Nashi",
+        "card": "Swan Song",
+        "decision": "kept",
+        "reason": "One-mana answer to most wipes. Note now says menace needs a second blocker."
+      },
+      {
+        "claim": "C3. Creeping Peeper: enchantments are most of the deck",
+        "card": "Creeping Peeper",
+        "decision": "kept",
+        "reason": "42 of the 62 nonland cards are enchantments after the swaps. Note now says two-thirds of the nonland cards."
+      },
+      {
+        "claim": "C4. Phyrexian Scriptures and One Ring are one-sided",
+        "card": "Phyrexian Scriptures, One Ring to Rule Them All",
+        "decision": "kept",
+        "reason": "Kept because both can spare Nashi and Nashi can find both. 'One-sided' removed."
+      },
+      {
+        "claim": "C5. List of your own creatures those wipes kill",
+        "decision": "no card",
+        "reason": "Full lists are in the Field Orders."
+      },
+      {
+        "claim": "C6. Scriptures chapter I with Teferi's Veil",
+        "decision": "no card",
+        "reason": "Added: cast Scriptures before combat if the Veil is out."
+      },
+      {
+        "claim": "C7. One Ring: pick a small Ring-bearer",
+        "decision": "no card",
+        "reason": "Replaced with what the Ring-bearer gains, and that a nonlegendary Ring-bearer survives chapter II."
+      },
+      {
+        "claim": "C8. Kozilek resets only if left in the graveyard",
+        "card": "Kozilek, Butcher of Truth",
+        "decision": "kept",
+        "reason": "His text triggers on being put into a graveyard from anywhere, so the shuffle happens either way. Leave him so he goes back too. Without a reset, 12% of simulated games decked."
+      },
+      {
+        "claim": "C9. Library warning without the forced draws",
+        "card": "Combat Research, Security Bypass",
+        "decision": "kept",
+        "reason": "Both kept, with the forced draw in their notes and the stack order in the Field Orders. I added forced draws the audit didn't list: Entity Tracker, Basim, The Spirit Oasis, Cartouche of Knowledge and Rune of Flight."
+      },
+      {
+        "claim": "C10. Keep hands including blue",
+        "decision": "no card",
+        "reason": "Now says both colors by turn 2."
+      },
+      {
+        "claim": "C11. Counterspell answers every wipe type",
+        "card": "Counterspell",
+        "decision": "kept",
+        "reason": "Still the broadest counter here. Note now says spells only, not abilities."
+      },
+      {
+        "claim": "C12. Constellation creatures drain",
+        "decision": "no card",
+        "reason": "The win plan now names Grim Guardian and Balemurk Leech. Doomwake Giant's note says it doesn't drain."
+      },
+      {
+        "claim": "C13. Northern Air Temple scales with Shrines",
+        "card": "Northern Air Temple",
+        "decision": "kept",
+        "reason": "One-mana Shrine Nashi can find. Note now says it drains per Shrine once, then 1 per later Shrine."
+      },
+      {
+        "claim": "C14. All Equipment is a hit",
+        "decision": "no card",
+        "reason": "Now says legendary Equipment."
+      },
+      {
+        "claim": "C15. Thassa is an enchantment until devotion reaches five",
+        "card": "Thassa, God of the Sea",
+        "decision": "kept",
+        "reason": "Kept for repeatable evasion from turn 4. Note now says she is always an enchantment and that phasing Nashi out can switch off her body."
+      },
+      {
+        "claim": "C16. Minas Morgul's evasion is permanent, turn 5 or later",
+        "card": "Minas Morgul, Dark Fortress",
+        "decision": "kept",
+        "reason": "Kept as a land Nashi can find. Note now says turn 5 on lands alone, and only while Nashi stays on the battlefield."
+      },
+      {
+        "claim": "C17. H.E.R.B.I.E. surveils on any turn you cast a noncreature spell",
+        "card": "H.E.R.B.I.E., Lovable Robot",
+        "decision": "kept",
+        "reason": "Mana creature first. Note now says the spell must come before combat."
+      },
+      {
+        "claim": "C18. Haunted One's undying, missing condition",
+        "card": "Haunted One",
+        "decision": "kept",
+        "reason": "Note now says to leave Nashi in the graveyard. His own trigger's counter also turns undying off."
+      }
+    ],
+    "notes": "The builder checked all 22 findings against card text and rulings, and none was rejected. One side remark was not applied as written: 'nothing returns Genji or Helm' once milled. Kozilek's shuffle puts them back into the library. The two swaps were made after the audit, and the auditor has not seen them. Bracket 2 met: no Game Changers, and no two-card infinite combo found. If Phyresis is ever added, Super State with it can kill the whole table from one hit.",
+    "profile": [
+      "Mana rocks: met, narrowly. Sol Ring is exempt by the player's ruling. The Irencrag becomes +3/+3 Equipment when a legendary creature enters after it, so it is a plain rock while it waits.",
+      "Win turn 7-8: missed. Turn 9 with nobody interfering (simulated, untested); 33% by turn 8. No change tested moved the median.",
+      "Tutors: met. None; land searches only.",
+      "Land destruction loop: met. None.",
+      "Multi-card board loops: met. None found.",
+      "Mana profile, consistency: met. One land always enters tapped (Minas Morgul), for evasion.",
+      "Export format: met. Archidekt text saved as nashi.archidekt.txt."
+    ]
+  }
+}

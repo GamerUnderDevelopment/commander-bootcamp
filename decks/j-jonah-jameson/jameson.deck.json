@@ -1,0 +1,1133 @@
+{
+  "name": "J. Jonah Jameson: Menace Treasure",
+  "commander": [
+    "J. Jonah Jameson"
+  ],
+  "bracket": 2,
+  "structure": {
+    "Lands": 36,
+    "Mana advantage": 9,
+    "Card advantage": 10,
+    "Interaction": 12,
+    "Plan": 32
+  },
+  "winPlan": {
+    "pieces": [
+      "J. Jonah Jameson",
+      "Goblin War Drums",
+      "Reckless Fireweaver",
+      "Ingenious Artillerist",
+      "Karlach, Fury of Avernus",
+      "Relentless Assault",
+      "Xorn"
+    ],
+    "primary": "Wide menace alpha: Goblin War Drums (or Gorilla War Cry / Demoralize cast in the beginning-of-combat step) gives the whole team menace before attackers are declared, so every attacker makes a Treasure. An extra combat that untaps the team (Karlach, Relentless Assault, Own the Day, World at War, Great Train Heist, Raphael) declares attackers again for a second round of Treasures and damage; Pyreheart Wolf's end-of-turn menace covers the team in those extra combats. Reckless Fireweaver and Ingenious Artillerist turn every Treasure into 1 damage to each opponent; Xorn or Academy Manufactor multiplies it.",
+    "turn": 9,
+    "backup": "Treasure burn that does not need combat damage: the Treasure trigger fires on attack even through blockers; Reckless Fireweaver, Ingenious Artillerist and Hedron Detonator ping per artifact; Smaug hits for the Treasure count; Broadside Bombardiers boasts a Treasure for 2; Fiery Confluence's 2-to-each-opponent mode x3 finishes.",
+    "afterWipe": "Not a fast kill: a grind. Treasures are artifacts and survive creature wipes, so banked Treasures plus a held hand recast JJJ and menace bodies the next turn (Pyreheart Wolf returns with undying). Noncreature damage: Alchemist's Talent level 3 (11 mana in all, then each Treasure-paid spell deals its mana value to each opponent) and Fiery Confluence (6 to each opponent once). Against 40 life each this takes several turns.",
+    "alternates": [
+      "Rejected: Aggravated Assault loop (each combat's Treasures pay {3}{R}{R} for the next once 5+ menace creatures attack; open-ended, reads as a de facto infinite at Bracket 2). Also the smallest change that would pull the win toward turn 8: player's call.",
+      "Rejected: Alchemist's Talent treasure-storm as primary (level 3 is 11 mana across three activations; turn 9+ at best)"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Goblin War Drums",
+      "slot": "Plan",
+      "note": "Win piece: static team menace, so every attacker makes a Treasure."
+    },
+    {
+      "name": "Reckless Fireweaver",
+      "slot": "Plan",
+      "note": "Converter: each Treasure entering = 1 damage to each opponent."
+    },
+    {
+      "name": "Ingenious Artillerist",
+      "slot": "Plan",
+      "note": "Converter: separate JJJ triggers make separate Treasures, each 1 damage to each opponent."
+    },
+    {
+      "name": "Karlach, Fury of Avernus",
+      "slot": "Plan",
+      "note": "Extra combat: attackers are declared again, so every menace attacker makes a second Treasure. No extra main phase between the combats (ruling)."
+    },
+    {
+      "name": "Great Train Heist",
+      "slot": "Plan",
+      "note": "Instant extra combat ({R}+{2}{R}) cast during combat; third mode makes tapped Treasures on hits."
+    },
+    {
+      "name": "Smaug the Magnificent",
+      "slot": "Plan",
+      "note": "Converter: attack trigger deals damage equal to Treasures you control. Flying haste."
+    },
+    {
+      "name": "Burnout Bashtronaut",
+      "slot": "Plan",
+      "note": "1-drop menace body."
+    },
+    {
+      "name": "Frantic Scapegoat",
+      "slot": "Plan",
+      "note": "1-drop that suspects itself (menace, haste); can pass suspect to a bigger creature that enters."
+    },
+    {
+      "name": "Deranged Whelp",
+      "slot": "Plan",
+      "note": "2-drop menace body."
+    },
+    {
+      "name": "Kari Zev, Skyship Raider",
+      "slot": "Plan",
+      "note": "2-drop menace first strike. Ragavan enters attacking: never declared, so no Treasure for it (ruling)."
+    },
+    {
+      "name": "Mayhem Patrol",
+      "slot": "Plan",
+      "note": "2-drop menace; blitz for a hasty Treasure plus a card."
+    },
+    {
+      "name": "Broadside Bombardiers",
+      "slot": "Plan",
+      "note": "Menace haste; boast: sacrifice a Treasure for 2 damage to any target (2 + Treasure's mana value 0)."
+    },
+    {
+      "name": "Vincent, Vengeful Atoner",
+      "slot": "Plan",
+      "note": "Menace; grows on every hit, splashes damage to each other opponent at power 7+."
+    },
+    {
+      "name": "Star Athlete",
+      "slot": "Plan",
+      "note": "Menace. Optional for the opponent: they may sacrifice the targeted permanent instead of taking 5; either outcome helps."
+    },
+    {
+      "name": "Redcap Gutter-Dweller",
+      "slot": "Plan",
+      "note": "Menace plus two Rat tokens (can't block; no menace)."
+    },
+    {
+      "name": "Person of Interest",
+      "slot": "Plan",
+      "note": "Suspects itself (menace) and makes a 2/2 body."
+    },
+    {
+      "name": "Edgewall Pack",
+      "slot": "Plan",
+      "note": "Menace 3/3 plus a Rat."
+    },
+    {
+      "name": "Ghost-Spider, Gwen Stacy",
+      "slot": "Plan",
+      "note": "Menace; attack trigger deals X (attacking creatures) to defending player even if blocked."
+    },
+    {
+      "name": "Raphael, Tag Team Tough",
+      "slot": "Plan",
+      "note": "Menace; first hit each turn untaps attackers and adds a combat."
+    },
+    {
+      "name": "Ogre Chitterlord",
+      "slot": "Plan",
+      "note": "Menace 6/5; two Rats on enter and on attack."
+    },
+    {
+      "name": "Ferocification",
+      "slot": "Plan",
+      "note": "Beginning of combat: menace and haste to one creature, before attackers are declared."
+    },
+    {
+      "name": "Gorilla War Cry",
+      "slot": "Plan",
+      "note": "Cast in the beginning-of-combat step (before attackers): whole team has menace when declared. Cast after attackers and it gives evasion only, no Treasures."
+    },
+    {
+      "name": "Demoralize",
+      "slot": "Plan",
+      "note": "Instant: cast in beginning of combat for team menace. Also gives opponents' creatures menace."
+    },
+    {
+      "name": "Daredevil's Billy Club",
+      "slot": "Plan",
+      "note": "Equipment menace; 2 damage when it enters."
+    },
+    {
+      "name": "Headsplitter",
+      "slot": "Plan",
+      "note": "Makes a 1/1 menace Assassin and equips it."
+    },
+    {
+      "name": "Origin of the Hidden Ones",
+      "slot": "Plan",
+      "note": "Chapter I: 4 damage (removal). II: two menace Assassins. III: attacking Assassins make more (entering attacking: no Treasure)."
+    },
+    {
+      "name": "Goldhound",
+      "slot": "Mana advantage",
+      "note": "Not a rock: 1-drop menace first-strike body that makes a Treasure every attack; sacrifices itself for mana in a pinch."
+    },
+    {
+      "name": "Generous Plunderer",
+      "slot": "Mana advantage",
+      "note": "Menace 2-drop; optional upkeep Treasure (gives the target opponent a tapped one, which its attack then punishes)."
+    },
+    {
+      "name": "Qo'noS Quartermaster",
+      "slot": "Mana advantage",
+      "note": "Menace 2-drop: attacking adds a mana that lasts the turn on top of JJJ's Treasure."
+    },
+    {
+      "name": "Captain Lannery Storm",
+      "slot": "Mana advantage",
+      "note": "Reliability: makes a Treasure on attack without menace; haste."
+    },
+    {
+      "name": "Xorn",
+      "slot": "Mana advantage",
+      "note": "Multiplier: each Treasure creation makes one extra. With Academy Manufactor, apply Xorn first (you choose the order) for 2 Clue, 2 Food, 2 Treasure."
+    },
+    {
+      "name": "Beamtown Beatstick",
+      "slot": "Mana advantage",
+      "note": "Not a rock: 1-mana Equipment that gives menace (fires JJJ) and makes a Treasure on each hit."
+    },
+    {
+      "name": "Goldspan Dragon",
+      "slot": "Mana advantage",
+      "note": "Flying haste; Treasure on attack; all Treasures tap for two."
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "slot": "Card advantage",
+      "note": "Menace; Treasure on hits; sacrifice a Treasure: impulse draw. Turns the Treasure stream into cards."
+    },
+    {
+      "name": "Lightning, Security Sergeant",
+      "slot": "Card advantage",
+      "note": "Menace; each hit exiles a card playable while you control Lightning."
+    },
+    {
+      "name": "Heroes for Hire",
+      "slot": "Card advantage",
+      "note": "Three Treasures; sacrifice a Treasure: impulse draw."
+    },
+    {
+      "name": "Academy Manufactor",
+      "slot": "Card advantage",
+      "note": "Every Treasure also brings a Clue (draw for {2}) and a Food; triples artifact pings from Fireweaver/Artillerist."
+    },
+    {
+      "name": "Light Up the Stage",
+      "slot": "Card advantage",
+      "note": "Spectacle {R} after any attack connects."
+    },
+    {
+      "name": "Inspired Tinkering",
+      "slot": "Card advantage",
+      "note": "Three impulse cards plus three Treasures."
+    },
+    {
+      "name": "Tectonic Giant",
+      "slot": "Card advantage",
+      "note": "Attack trigger (fires through blockers): 3 damage to each opponent or impulse draw."
+    },
+    {
+      "name": "Outpost Siege",
+      "slot": "Card advantage",
+      "note": "Choose Khans: an extra card each upkeep."
+    },
+    {
+      "name": "Hedron Detonator",
+      "slot": "Card advantage",
+      "note": "Each artifact (Treasure) entering pings a target opponent for 1; tap and sacrifice two artifacts: impulse draw."
+    },
+    {
+      "name": "Sticky Fingers",
+      "slot": "Card advantage",
+      "note": "1-mana Aura: menace (fires JJJ), Treasure on hit, draws a card when the creature dies."
+    },
+    {
+      "name": "Lightning Bolt",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction",
+      "note": "3 to a creature or destroy an artifact."
+    },
+    {
+      "name": "Fire Prophecy",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Untimely Malfunction",
+      "slot": "Interaction",
+      "note": "Artifact removal, redirect a single-target spell (e.g. removal on JJJ), or two creatures can't block."
+    },
+    {
+      "name": "Mizzium Mortars",
+      "slot": "Interaction",
+      "note": "Overload {3}{R}{R}{R} is a one-sided 4-damage wipe, payable with Treasures."
+    },
+    {
+      "name": "Vandalblast",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Hell to Pay",
+      "slot": "Interaction",
+      "note": "X removal; excess damage becomes tapped Treasures."
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Interaction",
+      "note": "Flash phasing: saves itself plus one creature (JJJ) from any wipe type. Does not save the rest of the board."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Interaction",
+      "note": "Hexproof (not shroud, so your own Auras, Equipment and Daily Bugle Building can still target JJJ) and haste. Does not stop wipes."
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 32
+    },
+    {
+      "name": "Daily Bugle Building",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Smear Campaign ({1},T, sorcery speed): JJJ (legendary) gains menace for the turn, so he makes a Treasure when he attacks without spending his ETB on himself. Filters {1} into any color."
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Protection: {4} puts it from hand onto the battlefield at instant speed and phases out one creature (JJJ) in response to any wipe or removal. Hold it in hand for that; play it as a land only when flooded."
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "slot": "Lands",
+      "note": "Untapped red source; channel makes two hasty 1/1s (attack in a Goblin War Drums turn for two Treasures); cheaper per legendary creature."
+    },
+    {
+      "name": "Fountainport",
+      "slot": "Lands",
+      "also": [
+        "Card advantage"
+      ],
+      "note": "Treasure sink: {2},T, sacrifice a token (a Treasure, Clue or Food): draw a card."
+    },
+    {
+      "name": "Own the Day",
+      "slot": "Plan",
+      "note": "Extra combat that untaps every creature that attacked; costs {1}{R}{R} after attacking all three opponents. Creatures cast in its extra main phase are summoning-sick: only hasty ones join the extra combat."
+    },
+    {
+      "name": "Pyreheart Wolf",
+      "slot": "Plan",
+      "note": "Its menace comes on attack, so no Treasures in the first combat; it lasts until end of turn, so the whole team has menace when attackers are declared in every extra combat. Undying."
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "note": "Answers any permanent with no target restriction; with Wild Magic Surge, one of the deck's two answers to enchantments."
+    },
+    {
+      "name": "Galvanizing Tenor",
+      "slot": "Plan",
+      "note": "4-mana 4/3 menace body. Goad forces the goaded creatures to attack another player on their controller's turn; it does not stop them blocking in the combat Tenor attacks in. X = opponents you attacked this turn."
+    },
+    {
+      "name": "Fiery Confluence",
+      "slot": "Interaction",
+      "note": "Mode 1 (1 damage to each creature) kills your own X/1s, including the win piece Ingenious Artillerist, plus Goldhound, Bashtronaut, Scapegoat, Whelp, the Assassin, Rat and Spirit tokens. Use mode 2 (three times 2 to each opponent = 6 each) and mode 3 (artifact)."
+    },
+    {
+      "name": "Wild Magic Surge",
+      "slot": "Interaction",
+      "note": "Destroys any permanent an opponent controls, enchantments included. Its controller then reveals until a permanent card that shares a card type and must put it onto the battlefield: random, and it can be better than what you destroyed."
+    },
+    {
+      "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+      "slot": "Mana advantage",
+      "note": "Goblin token makes a Treasure on attack; chapter II loots. Reflection copies nonlegendary creatures only; copying a keyword-menace creature before combat gives a hasty copy that makes a Treasure, but a copy of a suspected creature is not suspected (ruling) and has no menace."
+    },
+    {
+      "name": "Convenient Target",
+      "slot": "Plan",
+      "note": "1-mana suspect Aura (menace, +1/+1). From the graveyard it returns to hand for {2}{R}."
+    },
+    {
+      "name": "Alchemist's Talent",
+      "slot": "Mana advantage",
+      "note": "Enters with two tapped Treasures. Level 2 ({1}{R}) makes each Treasure tap for two mana of one color (the same ability as Goldspan Dragon's; they don't stack). Level 3 ({4}{R}, only from level 2: 11 mana in all) deals each Treasure-paid spell's mana value to each opponent. A late grind, not a quick kill."
+    },
+    {
+      "name": "Relentless Assault",
+      "slot": "Plan",
+      "note": "Extra combat; untaps every creature that attacked. Creatures cast in its extra main phase are summoning-sick and can't attack without haste (Bombardiers, Smaug, Goldspan, Lannery Storm, Scapegoat, blitzed Patrol or Athlete, Sokenzan Spirits). Equips and Auras on untapped attackers do count."
+    },
+    {
+      "name": "World at War",
+      "slot": "Plan",
+      "note": "Extra combat after the second main phase; untaps creatures that attacked. Rebound casts it again next turn. New non-hasty creatures can't join."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Seize the Day",
+      "note": "Cut: Audit re-picks: Own the Day, Pyreheart Wolf"
+    },
+    {
+      "name": "Frillscare Mentor",
+      "note": "Cut: Audit re-picks: Own the Day, Pyreheart Wolf"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 13, 2026",
+      "title": "Audit note corrections (re-add)",
+      "why": "Adding the cards back with notes fixed to match the audit corrections I verified (card text and rulings).",
+      "in": [
+        "Chaos Warp",
+        "Galvanizing Tenor",
+        "Fiery Confluence",
+        "Wild Magic Surge",
+        "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+        "Convenient Target",
+        "Alchemist's Talent",
+        "Relentless Assault",
+        "World at War"
+      ],
+      "out": [
+        "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit note corrections (remove)",
+      "why": "Taking out the cards whose notes the audit corrected, so they can be added back with fixed notes; I verified each correction against card text and rulings.",
+      "in": [],
+      "out": [
+        "Chaos Warp",
+        "Galvanizing Tenor",
+        "Fiery Confluence",
+        "Wild Magic Surge",
+        "Convenient Target",
+        "Alchemist's Talent",
+        "Relentless Assault",
+        "World at War"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Audit re-picks: Own the Day, Pyreheart Wolf",
+      "why": "Audit (verified): Seize the Day untaps only one target creature, so it is a one-creature extra combat; Own the Day untaps every creature that attacked and costs {1}{R}{R} after attacking all three opponents. Pyreheart Wolf's menace lasts until end of turn, so it misses the first combat's Treasures but gives the whole team menace for every extra combat; it replaces Frillscare Mentor, whose menace counter needs a non-Human target (JJJ and 10 other creatures are Human).",
+      "in": [
+        "Own the Day",
+        "Pyreheart Wolf"
+      ],
+      "out": [
+        "Seize the Day",
+        "Frillscare Mentor"
+      ]
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Lands (consistency profile)",
+      "why": "Mono-red with many {R}{R} costs: 32 Mountains plus four untapped utility lands, each with a named job. No land enters tapped.",
+      "in": [
+        "Mountain",
+        "Daily Bugle Building",
+        "Talon Gates of Madara",
+        "Sokenzan, Crucible of Defiance",
+        "Fountainport"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Mana, card advantage, interaction, protection",
+      "why": "Drill 6 order: mana (bodies and Treasure makers only, per the profile's no-plain-rock rule), card advantage (impulse draw fed by Treasures), interaction, protection chosen by wipe type.",
+      "in": [
+        "Goldhound",
+        "Generous Plunderer",
+        "Qo'noS Quartermaster",
+        "Captain Lannery Storm",
+        "Xorn",
+        "Beamtown Beatstick",
+        "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+        "Alchemist's Talent",
+        "Goldspan Dragon",
+        "Professional Face-Breaker",
+        "Lightning, Security Sergeant",
+        "Heroes for Hire",
+        "Academy Manufactor",
+        "Light Up the Stage",
+        "Inspired Tinkering",
+        "Tectonic Giant",
+        "Outpost Siege",
+        "Hedron Detonator",
+        "Sticky Fingers",
+        "Lightning Bolt",
+        "Abrade",
+        "Fire Prophecy",
+        "Chaos Warp",
+        "Wild Magic Surge",
+        "Untimely Malfunction",
+        "Mizzium Mortars",
+        "Fiery Confluence",
+        "Vandalblast",
+        "Hell to Pay",
+        "U.S.S. Defiant, Mirror Migrant",
+        "Swiftfoot Boots"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Win pieces and engine roles",
+      "why": "Drill 6 order: win pieces first, then each engine role (menace bodies, pre-combat menace grants, Treasure converters, extra combats).",
+      "in": [
+        "Goblin War Drums",
+        "Reckless Fireweaver",
+        "Ingenious Artillerist",
+        "Karlach, Fury of Avernus",
+        "Relentless Assault",
+        "Seize the Day",
+        "World at War",
+        "Great Train Heist",
+        "Smaug the Magnificent",
+        "Burnout Bashtronaut",
+        "Frantic Scapegoat",
+        "Deranged Whelp",
+        "Kari Zev, Skyship Raider",
+        "Mayhem Patrol",
+        "Broadside Bombardiers",
+        "Vincent, Vengeful Atoner",
+        "Star Athlete",
+        "Redcap Gutter-Dweller",
+        "Person of Interest",
+        "Galvanizing Tenor",
+        "Edgewall Pack",
+        "Ghost-Spider, Gwen Stacy",
+        "Raphael, Tag Team Tough",
+        "Ogre Chitterlord",
+        "Convenient Target",
+        "Ferocification",
+        "Gorilla War Cry",
+        "Demoralize",
+        "Daredevil's Billy Club",
+        "Frillscare Mentor",
+        "Headsplitter",
+        "Origin of the Hidden Ones"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Template changed",
+      "why": "Default template kept with one plan pool although deck_check counts two separate value sources: the second 'source' (Treasure payoffs, 5% overlap) is not a commander ability but the after-step of the same Treasure trigger, so it is labelled as converters/amplifiers inside the pool; the main engine's direct feeders (109 menace creatures plus 58 tagged menace grants in red, non-GC) fill the 26-card pool many times over, which is the Sorin case, not River Song (compare the Tetzin instance, where an 8x8 on a pool that fills was struck). Numbers moved for the curve: 36 lands (not 38) because the commander costs 3, the nonland curve averages under 3, and JJJ himself is a mana engine (one Treasure per menace attacker from turn 3-4); 9 mana advantage (not 10) because every mana piece is a body or a Treasure maker rather than a rock (profile rule) and the commander adds more; 12 interaction (not 15) because mono-red removal is mostly creature burn and the deck wins by racing, so 3 slots move to the plan; Plan 32 (not 26) to hold menace bodies, pre-combat menace grants, Treasure converters and extra combats together. Sign-off item: 8x8 alternative recorded in notes.md."
+    },
+    {
+      "date": "December 13, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "JJJ can suspect himself with his own ETB: he then has menace and can't block, and every attack he makes is a Treasure.",
+    "The Treasure trigger checks menace when attackers are declared. In the first combat, 'whenever you attack' and 'whenever this creature attacks' menace grants (Pyreheart Wolf, Battlesong Berserker, Frontier Warmonger) come too late. Their menace lasts until end of turn, so in every extra combat that turn the creatures already have it and JJJ fires for each. Static grants and beginning-of-combat grants (Ferocification, Gorilla War Cry or Demoralize cast in the beginning-of-combat step) work in every combat. Compare the Raid Bombardment ruling: the condition is checked when the ability triggers.",
+    "Tokens created tapped and attacking (mobilize, Kari Zev's Ragavan, Origin chapter III) were never declared as attackers, so they make no Treasure (Shock Brigade and Kari Zev rulings).",
+    "Each Treasure is an artifact entering: Reckless Fireweaver deals 1 damage to each opponent per artifact; Ingenious Artillerist deals that much per batch (each JJJ trigger is its own batch).",
+    "Treasures pay for equips, Auras and hasty creatures before an extra combat; non-hasty creatures cast in an extra main phase can't join that combat.",
+    "Menace is evasion that loses to double blocks: the same keyword that makes the Treasure usually makes the hit, so combat-damage Treasure makers (Professional Face-Breaker, Beamtown Beatstick, Sticky Fingers) stack on it."
+  ],
+  "valueSources": [
+    {
+      "source": "Treasure trigger: whenever a creature you control with menace attacks, create a Treasure",
+      "needs": "Creatures that have menace when attackers are declared: menace creatures, static menace grants (Goblin War Drums, equipment, auras, suspect), beginning-of-combat grants",
+      "query": "id<=R f:commander -is:gamechanger (keyword:menace or otag:gives-menace)",
+      "shared": 100
+    },
+    {
+      "source": "ETB: suspect up to one target creature",
+      "needs": "Other suspect effects, or ways to make JJJ re-enter (blink). Red blink is thin: otag:blink/flicker returns 15, mostly unplayable (Conjurer's Closet, Voyager Staff)",
+      "query": "id<=R f:commander -is:gamechanger (keyword:suspect or o:suspect)",
+      "shared": 62
+    },
+    {
+      "source": "Treasure output (the after-step of the same Treasure trigger)",
+      "needs": "Treasure payoffs: multipliers (Xorn, Academy Manufactor), Treasure-to-damage (Reckless Fireweaver, Ingenious Artillerist, Smaug), Treasure-to-cards (Professional Face-Breaker, Heroes for Hire)",
+      "query": "id<=R f:commander -is:gamechanger otag:synergy-treasure",
+      "shared": 5
+    }
+  ],
+  "signature": {
+    "ability": "Whenever a creature you control with menace attacks, create a Treasure token.",
+    "firedBy": "Declaring an attacker that already has menace (its own keyword, a static grant, an Aura/Equipment, being suspected, or a beginning-of-combat grant) while JJJ is on the battlefield. Attack-trigger grants (Pyreheart Wolf) miss the first combat but fire JJJ in every extra combat that turn. JJJ alone fires it from turn 4 by suspecting himself.",
+    "enablers": [
+      "J. Jonah Jameson",
+      "Goldhound",
+      "Generous Plunderer",
+      "Qo'noS Quartermaster",
+      "Beamtown Beatstick",
+      "Professional Face-Breaker",
+      "Lightning, Security Sergeant",
+      "Sticky Fingers",
+      "Burnout Bashtronaut",
+      "Frantic Scapegoat",
+      "Deranged Whelp",
+      "Kari Zev, Skyship Raider",
+      "Mayhem Patrol",
+      "Broadside Bombardiers",
+      "Vincent, Vengeful Atoner",
+      "Star Athlete",
+      "Redcap Gutter-Dweller",
+      "Person of Interest",
+      "Galvanizing Tenor",
+      "Edgewall Pack",
+      "Ghost-Spider, Gwen Stacy",
+      "Raphael, Tag Team Tough",
+      "Ogre Chitterlord",
+      "Goblin War Drums",
+      "Convenient Target",
+      "Ferocification",
+      "Gorilla War Cry",
+      "Demoralize",
+      "Daredevil's Billy Club",
+      "Daily Bugle Building"
+    ],
+    "conditional": [
+      {
+        "card": "Headsplitter",
+        "needs": "Delayed, not opponent-dependent: its Assassin token is summoning-sick the turn it's made"
+      },
+      {
+        "card": "Origin of the Hidden Ones",
+        "needs": "Delayed: menace Assassins arrive at chapter II, a turn after casting"
+      },
+      {
+        "card": "Pyreheart Wolf",
+        "needs": "Only in an extra combat: its menace comes from its own attack trigger, too late for the first combat"
+      }
+    ],
+    "byTurn": 3,
+    "repeatable": "Goblin War Drums (static team menace); Daily Bugle Building (menace on JJJ each turn); every menace creature is itself repeatable"
+  },
+  "engine": {
+    "name": "Menace attackers into Treasure (per-attacker mana engine; no engine page fits)",
+    "roles": [
+      {
+        "role": "Cheap menace bodies (carriers)",
+        "cards": [
+          "Goldhound",
+          "Burnout Bashtronaut",
+          "Frantic Scapegoat",
+          "Deranged Whelp",
+          "Kari Zev, Skyship Raider",
+          "Mayhem Patrol",
+          "Generous Plunderer",
+          "Qo'noS Quartermaster",
+          "Professional Face-Breaker",
+          "Broadside Bombardiers",
+          "Vincent, Vengeful Atoner",
+          "Star Athlete",
+          "Lightning, Security Sergeant",
+          "Headsplitter"
+        ]
+      },
+      {
+        "role": "Menace grants that apply before attackers are declared",
+        "cards": [
+          "Goblin War Drums",
+          "Convenient Target",
+          "Beamtown Beatstick",
+          "Sticky Fingers",
+          "Ferocification",
+          "Gorilla War Cry",
+          "Demoralize",
+          "Daredevil's Billy Club",
+          "Daily Bugle Building",
+          "Pyreheart Wolf"
+        ]
+      },
+      {
+        "role": "Reliability: value when hits fail or menace is missing",
+        "cards": [
+          "Captain Lannery Storm",
+          "Goldspan Dragon",
+          "Fable of the Mirror-Breaker",
+          "Tectonic Giant",
+          "Ghost-Spider, Gwen Stacy"
+        ]
+      },
+      {
+        "role": "Treasure multipliers",
+        "cards": [
+          "Xorn",
+          "Academy Manufactor"
+        ]
+      },
+      {
+        "role": "Treasure mana doublers",
+        "cards": [
+          "Goldspan Dragon",
+          "Alchemist's Talent"
+        ]
+      },
+      {
+        "role": "Treasure converters (damage / cards)",
+        "cards": [
+          "Reckless Fireweaver",
+          "Ingenious Artillerist",
+          "Hedron Detonator",
+          "Smaug the Magnificent",
+          "Broadside Bombardiers",
+          "Heroes for Hire",
+          "Professional Face-Breaker",
+          "Fountainport"
+        ]
+      },
+      {
+        "role": "Extra combats that untap the team",
+        "cards": [
+          "Karlach, Fury of Avernus",
+          "Relentless Assault",
+          "Own the Day",
+          "World at War",
+          "Great Train Heist",
+          "Raphael, Tag Team Tough"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "U.S.S. Defiant, Mirror Migrant",
+          "Talon Gates of Madara",
+          "Swiftfoot Boots"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: suspect (8 results, 2026-12-13)",
+      "query": "id<=R f:commander -is:gamechanger (keyword:suspect or o:suspect)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander output: Treasure payoffs, otag:synergy-treasure probed on Captain Lannery Storm (20 results)",
+      "query": "id<=R f:commander -is:gamechanger otag:synergy-treasure",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander output: other Treasure makers, mv<=3 (109 results)",
+      "query": "id<=R f:commander -is:gamechanger o:\"create\" o:\"treasure token\" mv<=3 -t:land",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Main engine: menace creatures mv<=4 (78) and mv>=5 (31)",
+      "query": "id<=R f:commander -is:gamechanger t:creature keyword:menace",
+      "slot": "Plan"
+    },
+    {
+      "label": "Menace grants, otag:gives-menace probed on Goblin War Drums (58), with o: fallback (64)",
+      "query": "id<=R f:commander -is:gamechanger (otag:gives-menace or o:\"have menace\" or o:\"gains menace\" or o:\"gain menace\" or o:\"has menace\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Token makers whose tokens have menace (7)",
+      "query": "id<=R f:commander -is:gamechanger o:create o:\"with menace\" -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Chain step 'you attack' / attack-trigger reliability (otag:attack-trigger probed on Bio-Asset Allocator) (54)",
+      "query": "id<=R f:commander -is:gamechanger (o:\"whenever you attack\" or (otag:attack-trigger o:treasure)) mv<=5",
+      "slot": "Plan"
+    },
+    {
+      "label": "Chain step 'after': artifact-enters payoffs (7)",
+      "query": "id<=R f:commander -is:gamechanger (o:\"whenever an artifact you control enters\" or o:\"whenever one or more artifacts you control enter\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Extra combats, otag:extra-combat probed on Relentless Assault (30)",
+      "query": "id<=R f:commander -is:gamechanger (otag:extra-combat or o:\"additional combat phase\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "ETB re-use: blink/flicker in red (15, mostly unplayable)",
+      "query": "id<=R f:commander -is:gamechanger (otag:blink or otag:flicker)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Card advantage: otag:impulse-draw probed on Light Up the Stage (185)",
+      "query": "id<=R f:commander -is:gamechanger otag:impulse-draw",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Removal, cheap instants/sorceries (396)",
+      "query": "id<=R f:commander -is:gamechanger otag:removal (t:instant or t:sorcery) mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Noncreature permanent removal (114)",
+      "query": "id<=R f:commander -is:gamechanger (o:\"destroy target artifact\" or o:\"destroy target enchantment\" or o:\"destroy target nonland permanent\" or o:\"exile target nonland permanent\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection: phasing / team indestructible / hexproof (22)",
+      "query": "id<=R f:commander -is:gamechanger (otag:phasing or (o:\"creatures you control\" (o:indestructible or o:hexproof or o:\"protection from\")))",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Untapped utility lands (139)",
+      "query": "id<=R f:commander -is:gamechanger t:land -t:basic -o:\"enters tapped\"",
+      "slot": "Lands"
+    }
+  ],
+  "template": "default",
+  "considered": [
+    {
+      "name": "Aggravated Assault",
+      "slot": "Plan",
+      "why": "Once 5+ menace creatures attack, each combat's Treasures pay {3}{R}{R} for the next: an open-ended combat loop that plays like an infinite at Bracket 2. Left out; sign-off item (also the gap-closer for turn 8)."
+    },
+    {
+      "name": "Seize the Day",
+      "slot": "Plan",
+      "why": "Cut after the audit: 'Untap target creature' untaps only one creature, so its extra combat is a one-creature Treasure round. Own the Day untaps the whole team."
+    },
+    {
+      "name": "Overpowering Attack",
+      "slot": "Plan",
+      "why": "Team untap plus extra combat; freerunning {2}{R} needs combat damage from an Assassin or the commander. Own the Day's condition (attack all three opponents) is easier with a wide menace team. Candidate if the player wants more extra combats."
+    },
+    {
+      "name": "Frillscare Mentor",
+      "slot": "Plan",
+      "why": "Cut after the audit: its menace counter needs a non-Human creature you control, and JJJ, Mentor and 10 other deck creatures are Human. Pyreheart Wolf took the slot."
+    },
+    {
+      "name": "Battlesong Berserker",
+      "slot": "Plan",
+      "why": "Its 'whenever you attack' menace misses the first combat (it lasts until end of turn, so it does cover extra combats) but covers only one creature; Pyreheart Wolf covers the team."
+    },
+    {
+      "name": "Echoing Assault",
+      "slot": "Plan",
+      "why": "Copy tokens enter tapped and attacking (never declared: no Treasure); token-menace clause covers few of the deck's tokens."
+    },
+    {
+      "name": "Combat Celebrant",
+      "slot": "Plan",
+      "why": "Extra combat, but a 4/1 without menace and exert locks it down. Candidate if the player wants more extra combats."
+    },
+    {
+      "name": "Rubblebelt Braggart",
+      "slot": "Plan",
+      "why": "Suspects itself on attack, too late for its first attack's Treasure; 5 mana."
+    },
+    {
+      "name": "Hire a Crew",
+      "slot": "Plan",
+      "why": "Token arrives with summoning sickness if cast at beginning of combat; weaker than Headsplitter."
+    },
+    {
+      "name": "Imposing Visage",
+      "slot": "Plan",
+      "why": "Plain menace Aura; Sticky Fingers and Convenient Target do the same for {R} and add value."
+    },
+    {
+      "name": "Gnoll War Band",
+      "slot": "Plan",
+      "why": "Myriad copies enter attacking (no Treasures); 6 mana."
+    },
+    {
+      "name": "Goblin Rabblemaster",
+      "slot": "Plan",
+      "why": "Its Goblin tokens have no menace and are forced to attack."
+    },
+    {
+      "name": "Stirring Bard",
+      "slot": "Plan",
+      "why": "0/4 defender; Ferocification gives one creature menace without a body that can't attack."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Interaction",
+      "why": "Shroud would stop the deck's own Auras, Equipment and Daily Bugle Building from targeting JJJ (Standing Orders 4.8). Swiftfoot Boots instead."
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "why": "Colorless and {4} per use; menace already handles evasion."
+    },
+    {
+      "name": "Treasure Map",
+      "slot": "Card advantage",
+      "why": "Slow ({1} per activation, three turns) for three Treasures; Fountainport turns tokens into cards without a spell slot."
+    },
+    {
+      "name": "Bonehoard Dracosaur",
+      "slot": "Card advantage",
+      "why": "Strong, but a 5-mana flier with no menace; the 5-drop slots go to Goldspan, Karlach and Ghost-Spider."
+    },
+    {
+      "name": "Laelia, the Blade Reforged",
+      "slot": "Card advantage",
+      "why": "No menace; impulse on attack covered by Tectonic Giant and Lightning."
+    },
+    {
+      "name": "Valakut Exploration",
+      "slot": "Card advantage",
+      "why": "Landfall-paced; 36 lands and few extra land drops."
+    },
+    {
+      "name": "Chaos Channeler",
+      "slot": "Card advantage",
+      "why": "No menace; Tectonic Giant does more for the same cost."
+    },
+    {
+      "name": "Rose, Cutthroat Raider",
+      "slot": "Card advantage",
+      "why": "Junk is sorcery-speed; no menace, 4 mana."
+    },
+    {
+      "name": "Reckless Impulse",
+      "slot": "Card advantage",
+      "why": "Light Up the Stage does the same for {R} after any hit."
+    },
+    {
+      "name": "Wrenn's Resolve",
+      "slot": "Card advantage",
+      "why": "Same as Reckless Impulse; slot went to Inspired Tinkering's Treasures."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "why": "Plain rock: profile rule (ramp must draw, trigger the commander or feed the win)."
+    },
+    {
+      "name": "Arcane Signet",
+      "slot": "Mana advantage",
+      "why": "Plain rock: profile rule."
+    },
+    {
+      "name": "Diamond Pick-Axe",
+      "slot": "Mana advantage",
+      "why": "Treasure on attack without menace, but Beamtown Beatstick also gives menace (fires JJJ too) for the same {R} and equip {2}."
+    },
+    {
+      "name": "Pain Distributor",
+      "slot": "Mana advantage",
+      "why": "Gives every player a Treasure each turn: symmetrical ramp for the table."
+    },
+    {
+      "name": "Magda, the Hoardmaster",
+      "slot": "Mana advantage",
+      "why": "Crime trigger is once a turn and tapped; no menace."
+    },
+    {
+      "name": "Gilded Ghoda",
+      "slot": "Mana advantage",
+      "why": "Needs saddling (tapping another creature that could attack and make a Treasure itself)."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turns 1-2: a menace 1- or 2-drop (Goldhound, Bashtronaut, Scapegoat, Whelp, Kari Zev, Quartermaster, Plunderer). Turn 3: **JJJ precombat**, then attack with the menace creature already out: Treasure on turn 3.",
+        "JJJ's ETB: suspect **himself** if no better target (he then attacks for a Treasure every turn, but can't block). Suspect a non-menace creature (Xorn, Captain Lannery Storm, Goldspan, Karlach) to add one more Treasure-maker. Suspected creatures can't block.",
+        "**Menace must be there when attackers are declared.** Cast Gorilla War Cry and Demoralize in the beginning-of-combat step. Ferocification triggers at beginning of combat. Daily Bugle Building is sorcery speed: main phase 1.",
+        "**Pyreheart Wolf**: attack with it in the first combat (no Treasures from its grant then); its team menace lasts until end of turn, so every extra combat that turn is a full-team Treasure round.",
+        "Creatures that enter already attacking (Kari Zev's Ragavan, Origin chapter III tokens) make no JJJ Treasure.",
+        "Extra combats: Karlach and Great Train Heist give no main phase between combats, so cast creatures before the first combat. In the extra main phase from Relentless Assault, Own the Day or World at War, spend Treasures on **equips, Auras and hasty creatures** (Bombardiers, Smaug, Goldspan, Lannery Storm, Scapegoat, blitz Patrol or Athlete, Sokenzan Spirits); other new creatures can't attack that turn.",
+        "Own the Day costs {1}{R}{R} only if you attacked all three opponents this turn: split the first attack.",
+        "Xorn plus Academy Manufactor: apply Xorn first (you choose the order) for 2 Clue, 2 Food, 2 Treasure per trigger. Fireweaver pings once per artifact; Artillerist deals 'that much' per batch."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "**Talon Gates of Madara in hand**, not as a land drop unless needed: {4} at any time phases out JJJ.",
+        "U.S.S. Defiant (flash): hold for a wipe or removal on JJJ.",
+        "Don't dump every creature into a known wipe deck: Treasures survive creature wipes; a held hand plus banked Treasures rebuilds.",
+        "Hold Fiery Confluence as a finisher (three times 2 damage to each opponent)."
+      ]
+    },
+    {
+      "title": "Wipe matrix: what the protection does and does not stop",
+      "items": [
+        "**U.S.S. Defiant**: phasing; saves itself plus one creature from destroy, exile, -X/-X, sacrifice and damage wipes. Does **not** save the rest of the board.",
+        "**Talon Gates of Madara**: phasing for one creature; same coverage, one creature only. Costs {4} from hand.",
+        "**Swiftfoot Boots**: hexproof only; stops targeted removal on JJJ, stops **no** wipe.",
+        "Untimely Malfunction can redirect a single-target removal spell; nothing against wipes.",
+        "Nothing saves the whole board from any wipe type. The answer is resilience: Treasures survive creature wipes, Pyreheart Wolf has undying, Heroes for Hire / Outpost Siege / Fountainport refill. Recovery after a wipe is a grind over several turns, not a kill."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Menace loses to two blockers: Untimely Malfunction (two can't block) or removal on key blockers before the alpha.",
+        "Demoralize and Gorilla War Cry give **all** creatures menace until end of turn, opponents' included: cast on your own turn.",
+        "**Fiery Confluence mode 1 kills Ingenious Artillerist** (3/1) and your other X/1s (Goldhound, Bashtronaut, Scapegoat, Whelp, Assassin, Rat and Spirit tokens). Use the each-opponent and artifact modes.",
+        "Galvanizing Tenor's goad does not stop blocking this turn; it forces those creatures to attack someone else on their turn.",
+        "Generous Plunderer's upkeep Treasure is optional and gives the target opponent a tapped Treasure; target the opponent you'll attack with it.",
+        "Star Athlete: the opponent chooses to sacrifice the target or take 5; its menace is not optional.",
+        "Wild Magic Surge: the victim reveals until a permanent sharing a card type and must put it onto the battlefield; random, and possibly better. Use it on a must-answer card.",
+        "Reflection of Kiki-Jiki: copy only nonlegendary keyword-menace creatures; a copy of a suspected creature has no menace."
+      ]
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Menace",
+      "pattern": "menace",
+      "field": "o",
+      "help": "Has or grants menace"
+    },
+    {
+      "label": "Treasure",
+      "pattern": "Treasure",
+      "field": "o",
+      "help": "Makes or uses Treasure"
+    },
+    {
+      "label": "Suspect",
+      "pattern": "suspect",
+      "field": "o"
+    },
+    {
+      "label": "Extra combat",
+      "pattern": "additional combat phase",
+      "field": "o"
+    },
+    {
+      "label": "Artifact enters",
+      "pattern": "artifacts? you control enters?",
+      "field": "o"
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-13",
+    "by": "Fresh agent that had not seen the build (audit.md, 2026-12-13); builder verified every item with card_lookup / card_rulings before applying",
+    "struck": [
+      "Chaos Warp note: 'including enchantments red can't otherwise touch' (Wild Magic Surge also destroys any permanent an opponent controls)"
+    ],
+    "corrected": [
+      "Attack-trigger menace grants (Pyreheart Wolf, Battlesong Berserker, Frontier Warmonger) are too late only in the first combat; their until-end-of-turn menace fires JJJ in every extra combat",
+      "Relentless Assault / World at War: creatures cast in the extra main phase can't attack without haste",
+      "Seize the Day untaps only one target creature",
+      "Alchemist's Talent: level 3 needs level 2 first (11 mana total); its Treasures enter tapped",
+      "Alchemist's Talent is a mana doubler, not a Treasure multiplier; it doesn't stack with Goldspan Dragon",
+      "Galvanizing Tenor's goad does not stop blocking",
+      "Fiery Confluence mode 1 kills Ingenious Artillerist and other X/1s",
+      "Wild Magic Surge replacement shares a card type, is random and mandatory",
+      "Reflection of Kiki-Jiki copies only nonlegendary creatures; copies of suspected creatures have no menace",
+      "Convenient Target returns from the graveyard only",
+      "Win turn 8 was optimistic; typical table kill is turn 9-10",
+      "After-wipe path is a grind, not a kill path",
+      "Frillscare Mentor is conditional (non-Human target); Headsplitter and Origin are delayed"
+    ],
+    "repicked": [
+      {
+        "claim": "Chaos Warp note: 'including enchantments red can't otherwise touch'",
+        "card": "Chaos Warp",
+        "decision": "kept",
+        "reason": "Second any-permanent answer with no target restriction; note rewritten."
+      },
+      {
+        "claim": "Attack-trigger menace grants are too late only in the first combat",
+        "card": "Pyreheart Wolf",
+        "decision": "swapped",
+        "reason": "Pyreheart Wolf added (replacing Frillscare Mentor): team menace for every extra combat, undying. Synergy points, signature and considered entries rewritten."
+      },
+      {
+        "claim": "Relentless Assault / World at War: creatures cast in the extra main phase can't attack without haste",
+        "card": "Relentless Assault",
+        "decision": "kept",
+        "reason": "Still a team untap plus extra combat; notes and Field Orders now say to spend Treasures on equips, Auras and hasty creatures."
+      },
+      {
+        "claim": "Seize the Day untaps only one target creature",
+        "card": "Seize the Day",
+        "decision": "swapped",
+        "reason": "Swapped for Own the Day (untaps every creature that attacked; {1}{R}{R} after attacking all three opponents). Overpowering Attack considered; its freerunning needs Assassin or commander combat damage."
+      },
+      {
+        "claim": "Alchemist's Talent: level 3 needs level 2 first (11 mana total); its Treasures enter tapped",
+        "card": "Alchemist's Talent",
+        "decision": "kept",
+        "reason": "Kept in mana advantage for two Treasures plus a mana doubler; note and alternate rewritten with the 11-mana level 3."
+      },
+      {
+        "claim": "Alchemist's Talent is a mana doubler, not a Treasure multiplier; it doesn't stack with Goldspan Dragon",
+        "card": "Alchemist's Talent",
+        "decision": "kept",
+        "reason": "Moved to a new 'Treasure mana doublers' role with Goldspan Dragon; non-stacking noted."
+      },
+      {
+        "claim": "Galvanizing Tenor's goad does not stop blocking",
+        "card": "Galvanizing Tenor",
+        "decision": "kept",
+        "reason": "Kept as a 4-mana 4/3 menace body; note rewritten."
+      },
+      {
+        "claim": "Fiery Confluence mode 1 kills Ingenious Artillerist and other X/1s",
+        "card": "Fiery Confluence",
+        "decision": "kept",
+        "reason": "Kept for the 6-to-each-opponent finisher and artifact mode; note and Field Orders name Artillerist as a casualty of mode 1."
+      },
+      {
+        "claim": "Wild Magic Surge replacement shares a card type, is random and mandatory",
+        "card": "Wild Magic Surge",
+        "decision": "kept",
+        "reason": "Kept as any-permanent removal; note rewritten."
+      },
+      {
+        "claim": "Reflection of Kiki-Jiki copies only nonlegendary creatures; copies of suspected creatures have no menace",
+        "card": "Fable of the Mirror-Breaker",
+        "decision": "kept",
+        "reason": "Kept for the Treasure-making Goblin and loot; caveats added to note and Field Orders."
+      },
+      {
+        "claim": "Convenient Target returns from the graveyard only",
+        "card": "Convenient Target",
+        "decision": "kept",
+        "reason": "Note corrected."
+      },
+      {
+        "claim": "Win turn 8 was optimistic; typical table kill is turn 9-10",
+        "decision": "no card",
+        "reason": "Win turn restated as 9 (untested); smallest gap-closing changes left for the player in notes.md."
+      },
+      {
+        "claim": "After-wipe path is a grind, not a kill path",
+        "decision": "no card",
+        "reason": "winAfterWipe rewritten as a grind; Pyreheart Wolf undying added to recovery."
+      },
+      {
+        "claim": "Frillscare Mentor is conditional (non-Human target); Headsplitter and Origin are delayed",
+        "card": "Frillscare Mentor",
+        "decision": "swapped",
+        "reason": "Frillscare Mentor cut for Pyreheart Wolf; Headsplitter and Origin moved to signature.conditional (delayed). Outright enabler count now 30."
+      }
+    ],
+    "notes": "No audit correction rejected: all 14 items checked against card text and rulings held up.",
+    "profile": [
+      "No plain mana rocks: met (Goldhound is an artifact creature; no noncreature artifact taps for mana)",
+      "Target win turn 7-8: missed, turn 9 (untested); smallest changes to close it listed in notes.md for the player",
+      "Tutors avoided: met (none)",
+      "Bracket 2 land destruction: met (none)",
+      "Mana profile consistency: met (36 untapped lands, 33 red sources)",
+      "Export format archidekt: met (jameson.archidekt.txt written from deck_export)"
+    ]
+  }
+}

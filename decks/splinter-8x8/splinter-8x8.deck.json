@@ -1,0 +1,1496 @@
+{
+  "name": "Splinter 8x8: Best Ninjas, Foot Finish",
+  "commander": [
+    "Splinter, Radical Rat"
+  ],
+  "bracket": 2,
+  "description": "Separate rebuild of the Splinter deck on the 8x8: only Ninjas whose triggers are worth doubling, a tempo and evasion shell with haste equipment, and a finisher package of Endless Foot Assault plus Mirror Entity, with death drain and Akroma's Will as backups.",
+  "structure": {
+    "Lands": 37,
+    "Card Advantage": 9,
+    "Mana Advantage": 5,
+    "Board Advantage": 5,
+    "Interaction": 16,
+    "Ninja/Token Generation": 6,
+    "Ninja Amplifiers": 7,
+    "Protection": 6,
+    "Evasion": 8
+  },
+  "winPlan": {
+    "primary": "Foot alpha: Endless Foot Assault (cast with squad) sends a 1/1 Ninja at each opponent on every attack; Mirror Entity then makes the team base X/X and every creature on the battlefield a Ninja. Nine tokens plus three attackers at X=4 is 48 damage, 16 per opponent: about 40% of the table, so it usually takes two Foot attacks, Yuriko drains, or Anointed Procession (which also doubles squad copies).",
+    "turn": 11,
+    "backup": "Death drain (Cruel Celebrant, Zulaport Cutthroat, Bastion of Remembrance): after combat, Mirror Entity for X=0 kills your whole board at once and each drainer triggers for every creature, so each opponent loses up to 3 per creature (count Splinter's doubling as unconfirmed); Phyrexian Altar sacrifices one at a time. With a Kaito, Bane of Nightmares +1 emblem out, X=0 leaves everything a 1/1 and nothing dies: use the Altar. Or an Akroma's Will turn (double strike, each Ninja hit triggers four times); or Yuriko drains.",
+    "pieces": [
+      "Endless Foot Assault",
+      "Mirror Entity",
+      "Akroma's Will",
+      "Cruel Celebrant"
+    ],
+    "afterWipe": "Endless Foot Assault, Anointed Procession and Bastion of Remembrance are enchantments: after a creature wipe, any attack (even a single recast opener) brings back one Ninja per opponent per Foot copy, and the drain still works with Phyrexian Altar."
+  },
+  "cards": [
+    {
+      "name": "Ingenious Infiltrator",
+      "slot": "Card Advantage",
+      "note": "Draws on every Ninja hit; doubled, 2 cards per Ninja (including Foot tokens)."
+    },
+    {
+      "name": "Yuriko, the Tiger's Shadow",
+      "slot": "Card Advantage",
+      "note": "Each Ninja hit reveals two cards and drains every opponent by their mana values."
+    },
+    {
+      "name": "Prosperous Thief",
+      "slot": "Mana Advantage",
+      "note": "Treasure per player hit, doubled: 2 per opponent per combat."
+    },
+    {
+      "name": "Fallen Shinobi",
+      "slot": "Card Advantage",
+      "note": "Doubled: play four of that opponent's cards free."
+    },
+    {
+      "name": "Satoru Umezawa",
+      "slot": "Card Advantage",
+      "note": "Gives creature cards in hand ninjutsu {2}{U}{B}; look-at-three on the first ninjutsu each turn (triggers only once each turn: count one look)."
+    },
+    {
+      "name": "Satoru, the Infiltrator",
+      "slot": "Card Advantage",
+      "note": "Draws when a nontoken creature enters with no mana spent to cast it: ninjutsu entries draw, doubled; casting Satoru or sneaking does not."
+    },
+    {
+      "name": "Moonblade Shinobi",
+      "slot": "Board Advantage",
+      "note": "Two flying Illusions per hit."
+    },
+    {
+      "name": "Mist-Syndicate Naga",
+      "slot": "Ninja/Token Generation",
+      "note": "Two copies of itself per hit.",
+      "also": [
+        "Board Advantage"
+      ]
+    },
+    {
+      "name": "Higure, the Still Wind",
+      "slot": "Ninja/Token Generation",
+      "note": "Tutor, thematic: on hit, finds Ninja cards only (Yuriko, Infiltrator). Doubled, two searches. {2}: Ninja unblockable."
+    },
+    {
+      "name": "Karai, Future of the Foot",
+      "slot": "Board Advantage",
+      "note": "Doubled recursion: two creature cards back per hit (to battlefield if sneaked).",
+      "also": [
+        "Card Advantage"
+      ]
+    },
+    {
+      "name": "Thousand-Faced Shadow",
+      "slot": "Board Advantage",
+      "note": "Ninjutsu in and copy the best attacker (doubled: two copies).",
+      "also": [
+        "Evasion"
+      ]
+    },
+    {
+      "name": "Throat Slitter",
+      "slot": "Interaction",
+      "note": "Doubled: destroys two nonblack creatures of the player hit."
+    },
+    {
+      "name": "Mistblade Shinobi",
+      "slot": "Interaction",
+      "note": "Doubled: bounces two creatures of the player hit; ninjutsu {U}."
+    },
+    {
+      "name": "Dokuchi Silencer",
+      "slot": "Interaction",
+      "note": "Discard a creature card from hand to destroy a creature or planeswalker of the player hit; doubled, but each instance needs its own creature card."
+    },
+    {
+      "name": "Moonsnare Specialist",
+      "slot": "Interaction",
+      "note": "Doubled enter: bounces two creatures."
+    },
+    {
+      "name": "Turncoat Kunoichi",
+      "slot": "Interaction",
+      "note": "Doubled enter: exiles two creatures; permanently if sneaked."
+    },
+    {
+      "name": "Elektra, Daughter of the Hand",
+      "slot": "Interaction",
+      "note": "Doubled enter: destroys two creatures with power 3 or less."
+    },
+    {
+      "name": "Kaito, Bane of Nightmares",
+      "slot": "Card Advantage",
+      "note": "Ninjutsu planeswalker; -2 stuns a threat, 0 draws per opponent who lost life.",
+      "also": [
+        "Interaction"
+      ]
+    },
+    {
+      "name": "Endless Foot Assault",
+      "slot": "Ninja/Token Generation",
+      "note": "Not doubled by Splinter (enchantment trigger). Squad: each copy makes a 1/1 Ninja attacking each opponent every attack. Survives creature wipes.",
+      "also": [
+        "Board Advantage"
+      ]
+    },
+    {
+      "name": "Mirror Entity",
+      "slot": "Ninja Amplifiers",
+      "note": "{X}: creatures on the battlefield when it resolves become X/X and all creature types, so Splinter doubles their triggers. X=0 kills your creatures: use it only as the drain finish after combat.",
+      "also": [
+        "Ninja/Token Generation"
+      ]
+    },
+    {
+      "name": "Akroma's Will",
+      "slot": "Ninja Amplifiers",
+      "note": "Splinter is the commander, so both modes: double strike (each Ninja hit triggers four times) plus indestructible and protection from each color."
+    },
+    {
+      "name": "Thorin's Last Stand",
+      "slot": "Interaction",
+      "also": [
+        "Ninja Amplifiers"
+      ],
+      "note": "+2/+1 team pump at instant speed, or destroy an artifact or enchantment."
+    },
+    {
+      "name": "Cruel Celebrant",
+      "slot": "Ninja Amplifiers",
+      "note": "Each death drains every opponent 1; a Ninja when Mirror Entity is active, then doubled."
+    },
+    {
+      "name": "Zulaport Cutthroat",
+      "slot": "Ninja Amplifiers",
+      "note": "Second drainer; a Rogue, so it also triggers Prosperous Thief."
+    },
+    {
+      "name": "Bastion of Remembrance",
+      "slot": "Ninja Amplifiers",
+      "note": "Drain on an enchantment: survives creature wipes, like Foot Assault."
+    },
+    {
+      "name": "Phyrexian Altar",
+      "slot": "Ninja Amplifiers",
+      "also": [
+        "Mana Advantage"
+      ],
+      "note": "Sac outlet for the drain; its mana pays Mirror Entity's X. Ramp that feeds the win (profile)."
+    },
+    {
+      "name": "Mirror Room // Fractured Realm",
+      "slot": "Board Advantage",
+      "note": "Mirror Room copies a Ninja; Fractured Realm doubles every trigger you control, including Foot Assault and the drainers.",
+      "also": [
+        "Ninja Amplifiers"
+      ]
+    },
+    {
+      "name": "Changeling Outcast",
+      "slot": "Ninja/Token Generation",
+      "note": "Unblockable 1-drop; a changeling, so it is a Ninja for Splinter and a Rogue for Thief.",
+      "also": [
+        "Evasion"
+      ]
+    },
+    {
+      "name": "Slither Blade",
+      "slot": "Evasion",
+      "note": "Unblockable 1-drop that starts ninjutsu."
+    },
+    {
+      "name": "Faerie Seer",
+      "slot": "Evasion",
+      "note": "Flying 1-drop, scry 2."
+    },
+    {
+      "name": "Spectral Sailor",
+      "slot": "Evasion",
+      "note": "Flash flyer; late-game card draw."
+    },
+    {
+      "name": "Mothdust Changeling",
+      "slot": "Ninja/Token Generation",
+      "note": "Changeling (Ninja, Rogue, Dragon); gains flying by tapping another creature."
+    },
+    {
+      "name": "Faerie Mastermind",
+      "slot": "Evasion",
+      "note": "Flash flying Rogue that draws off opponents' second draws.",
+      "also": [
+        "Card Advantage"
+      ]
+    },
+    {
+      "name": "Inkrise Infiltrator",
+      "slot": "Evasion",
+      "note": "Flying Ninja 2-drop."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana Advantage",
+      "note": "Exempt rock (profile): one more mana than it costs on turn 1."
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana Advantage",
+      "also": [
+        "Evasion"
+      ],
+      "note": "Flying mana dork that also starts ninjutsu: assists the plan."
+    },
+    {
+      "name": "Orochi Soul-Reaver",
+      "slot": "Mana Advantage",
+      "note": "Ninja: per player hit, a Treasure and a manifest, doubled.",
+      "also": [
+        "Board Advantage"
+      ]
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Protection",
+      "note": "Declared attackers phase out at end of combat, dodging wipes until your turn. Foot tokens enter attacking, so they don't phase."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Get Lost",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Disallow",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Three Steps Ahead",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Protection",
+      "note": "Convoke phasing: answers every wipe type."
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Protection",
+      "note": "Free with Splinter out: team indestructible."
+    },
+    {
+      "name": "Grand Abolisher",
+      "slot": "Protection",
+      "note": "Opponents can't cast spells or activate artifact, creature or enchantment abilities on your turn (land, planeswalker and triggered abilities still work)."
+    },
+    {
+      "name": "Kaito, Cunning Infiltrator",
+      "slot": "Ninja/Token Generation",
+      "note": "-2 makes a 2/1 Ninja token; +1 unblockable and loot (selection, not card advantage); grows on every hit.",
+      "also": [
+        "Board Advantage"
+      ]
+    },
+    {
+      "name": "April O'Neil, Live on the Scene",
+      "slot": "Card Advantage",
+      "note": "Clue for each Ninja that enters, including every Foot token."
+    },
+    {
+      "name": "Oroku Saki, Shredder Rising",
+      "slot": "Card Advantage",
+      "note": "Sneak {1}{B}; doubled: draw 2 per hit."
+    },
+    {
+      "name": "Moon-Circuit Hacker",
+      "slot": "Card Advantage",
+      "note": "Ninjutsu {U}. Draws on each hit (doubled); discards unless it entered this turn, so it's 2 extra cards only on its ninjutsu turn, a loot after."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tundra",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scrubland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands"
+    },
+    {
+      "name": "Misty Rainforest",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Adarkar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Caves of Koilos",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Seachrome Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Concealed Courtyard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Turtle Lair",
+      "slot": "Lands",
+      "note": "Any color for casting Ninja spells and sneak (not ninjutsu, an activated ability); {3},{T}: Ninja unblockable.",
+      "also": [
+        "Evasion"
+      ]
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ]
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Recursion channel, 1 less with Splinter.",
+      "also": [
+        "Card Advantage"
+      ]
+    },
+    {
+      "name": "Eiganjo, Seat of the Empire",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ]
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "note": "Unblockable on demand for the first ninjutsu.",
+      "also": [
+        "Evasion"
+      ]
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 3
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Anointed Procession",
+      "slot": "Board Advantage",
+      "note": "Replacement: doubles Foot's squad copies and every Foot token (Foot plus two squad payments = 5 Foot permanents, 30 tokens per attack with 3 opponents), plus Treasures, Clues and Illusions."
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana Advantage",
+      "also": [
+        "Ninja/Token Generation",
+        "Board Advantage"
+      ],
+      "note": "Each first main phase: Treasure, a card, and/or a 3/2 changeling (a Ninja for Splinter), paying life. Ramp that draws and adds bodies (profile)."
+    },
+    {
+      "name": "Midnight Pathlighter",
+      "slot": "Evasion",
+      "note": "Your creatures can't be blocked except by legendary creatures, including every Foot token; doesn't care about size, so it works with Kaito's emblem and Mirror Entity."
+    },
+    {
+      "name": "Keeper of Keys",
+      "slot": "Evasion",
+      "note": "Makes you the monarch (a card each end step). At your upkeep, if you're the monarch, your creatures can't be blocked that turn, including ones that enter later. Does nothing the turn you cast it; an opponent who deals combat damage to you takes the monarch."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection",
+      "note": "Equip {0}: haste so a recast creature attacks and sets up ninjutsu; shroud on Splinter (his value needs no target). Shroud also blocks your own targeting: Splinter's {1}{U}, Higure, Rogue's Passage, Turtle Lair and Clever Concealment can't target the equipped creature. Not a wipe answer."
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection",
+      "note": "Haste and hexproof: opponents can't target it, but Splinter's {1}{U} still can. Equip {1}."
+    },
+    {
+      "name": "Triton Shorestalker",
+      "slot": "Evasion",
+      "note": "Unblockable 1-drop; a Rogue, so it triggers Prosperous Thief."
+    },
+    {
+      "name": "Wispdrinker Vampire",
+      "slot": "Ninja Amplifiers",
+      "note": "Flying Rogue: each creature with power 2 or less that enters drains every opponent 1, so every Foot token (and Procession's extras) is a drain."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Norn's Annex",
+      "note": "Cut: Anointed Procession for Norn's Annex"
+    },
+    {
+      "name": "Hoard Robber",
+      "note": "Cut: Black Market Connections for Hoard Robber"
+    },
+    {
+      "name": "Ghostly Prison",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    },
+    {
+      "name": "Propaganda",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    },
+    {
+      "name": "Sphere of Safety",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    },
+    {
+      "name": "Windborn Muse",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    },
+    {
+      "name": "Great Teacher's Decree",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    },
+    {
+      "name": "Cloud of Faeries",
+      "note": "Cut: Pillowfort out, evasion and haste in"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Player's package model (2026-12-18): eight packages, Card Advantage, Mana Advantage, Board Advantage, Interaction, Ninja/Token Generation, Ninja Amplifiers, Protection, Evasion, each defined by one compound Scryfall query; a card's 'also' categories are the other package queries that return it. The three general packages are measured in advantage beyond one-for-one: extra cards, extra mana beyond a land a turn, extra bodies. Sizes: 10/5/5/16/5/7/6/8, with 37 lands. Interaction is 16 because the removal Ninjas also carry the engine. No card changes."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Player dropped pillowfort for evasion/enablers (2026-12-18): Pillowfort package removed, new 4-card Evasion and haste package (Midnight Pathlighter, Keeper of Keys, Lightning Greaves, Swiftfoot Boots); Teferi's Veil moved to Protection (now 4). Triton Shorestalker replaced Cloud of Faeries in Evasive openers; Wispdrinker Vampire replaced Great Teacher's Decree in Finisher."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Pillowfort out, evasion and haste in",
+      "why": "Player dropped pillowfort for evasion/enablers (2026-12-18). Greaves chosen by the player: shroud protects Splinter, whose value needs no target, and equip {0} lets a recast creature attack the turn after a sweeper. Boots for attackers Splinter's {1}{U} must target. Tetsuko left out: Kaito's +1 emblem and Mirror Entity switch it off.",
+      "in": [
+        "Midnight Pathlighter",
+        "Keeper of Keys",
+        "Lightning Greaves",
+        "Swiftfoot Boots",
+        "Triton Shorestalker",
+        "Wispdrinker Vampire"
+      ],
+      "out": [
+        "Ghostly Prison",
+        "Propaganda",
+        "Sphere of Safety",
+        "Windborn Muse",
+        "Great Teacher's Decree",
+        "Cloud of Faeries"
+      ]
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Correction after the audit: Mana is only 4 listed because Prosperous Thief and Phyrexian Altar also ramp (about 6 in all); Cloud of Faeries nets zero and Orochi was double-counted. Hoard Robber swapped for Black Market Connections (repeatable Treasure, draw and changeling bodies). Other reasons unchanged: player chose the 8x8 and flexible sizes; 37 lands for a low curve; Finisher 11 / Pillowfort 5 because the drain half doesn't need combat."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Black Market Connections for Hoard Robber",
+      "why": "Audit swap 3: repeatable Treasure, draw and changeling bodies (each a Ninja) every turn; passes the profile's ramp rule because it also draws and makes bodies.",
+      "in": [
+        "Black Market Connections"
+      ],
+      "out": [
+        "Hoard Robber"
+      ]
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Template changed",
+      "why": "Player chose the 8x8 (2026-12-18) and said package sizes may shift. Splinter's value is spread over separate groups (trigger Ninjas, a token finisher, pillowfort, evasion), so one plan pool doesn't fit (templates/index). 37 lands, not 38: low curve (most spells 1-3 mana, ninjutsu cheap), as in the first Splinter build. Finisher grew to 11 and pillowfort shrank to 5 because the sac-drain half of the finisher doesn't need combat. Mana is only 4 because Prosperous Thief, Phyrexian Altar, Cloud of Faeries and Orochi's Treasures also ramp (listed with 'also')."
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Anointed Procession for Norn's Annex",
+      "why": "A token doubler multiplies the finisher (Foot tokens, Moonblade Illusions, Naga copies) and the Thief/Orochi Treasures and April Clues; Norn's Annex was the fifth tax effect.",
+      "in": [
+        "Anointed Procession"
+      ],
+      "out": [
+        "Norn's Annex"
+      ]
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Initial 8x8 list",
+      "why": "Player-directed rebuild: best trigger Ninjas only, tempo/pillowfort/evasion shell, Foot Assault + Mirror Entity finisher with pump and sac-drain backups.",
+      "in": [
+        "Ingenious Infiltrator",
+        "Yuriko, the Tiger's Shadow",
+        "Prosperous Thief",
+        "Fallen Shinobi",
+        "Satoru Umezawa",
+        "Satoru, the Infiltrator",
+        "Moonblade Shinobi",
+        "Mist-Syndicate Naga",
+        "Higure, the Still Wind",
+        "Karai, Future of the Foot",
+        "Thousand-Faced Shadow",
+        "Throat Slitter",
+        "Mistblade Shinobi",
+        "Dokuchi Silencer",
+        "Moonsnare Specialist",
+        "Turncoat Kunoichi",
+        "Elektra, Daughter of the Hand",
+        "Kaito, Bane of Nightmares",
+        "Endless Foot Assault",
+        "Mirror Entity",
+        "Akroma's Will",
+        "Great Teacher's Decree",
+        "Thorin's Last Stand",
+        "Cruel Celebrant",
+        "Zulaport Cutthroat",
+        "Bastion of Remembrance",
+        "Phyrexian Altar",
+        "Mirror Room // Fractured Realm",
+        "Changeling Outcast",
+        "Slither Blade",
+        "Faerie Seer",
+        "Spectral Sailor",
+        "Mothdust Changeling",
+        "Faerie Mastermind",
+        "Inkrise Infiltrator",
+        "Cloud of Faeries",
+        "Sol Ring",
+        "Ornithopter of Paradise",
+        "Orochi Soul-Reaver",
+        "Hoard Robber",
+        "Ghostly Prison",
+        "Propaganda",
+        "Sphere of Safety",
+        "Windborn Muse",
+        "Norn's Annex",
+        "Teferi's Veil",
+        "Swords to Plowshares",
+        "Infernal Grasp",
+        "Get Lost",
+        "Anguished Unmaking",
+        "Feed the Swarm",
+        "Counterspell",
+        "Arcane Denial",
+        "Disallow",
+        "Three Steps Ahead",
+        "Clever Concealment",
+        "Flawless Maneuver",
+        "Grand Abolisher",
+        "Kaito, Cunning Infiltrator",
+        "April O'Neil, Live on the Scene",
+        "Oroku Saki, Shredder Rising",
+        "Moon-Circuit Hacker",
+        "Command Tower",
+        "Underground Sea",
+        "Tundra",
+        "Scrubland",
+        "Watery Grave",
+        "Hallowed Fountain",
+        "Godless Shrine",
+        "Polluted Delta",
+        "Flooded Strand",
+        "Marsh Flats",
+        "Scalding Tarn",
+        "Misty Rainforest",
+        "Drowned Catacomb",
+        "Glacial Fortress",
+        "Isolated Chapel",
+        "Underground River",
+        "Adarkar Wastes",
+        "Caves of Koilos",
+        "Darkslick Shores",
+        "Seachrome Coast",
+        "Concealed Courtyard",
+        "Turtle Lair",
+        "Otawara, Soaring City",
+        "Takenuma, Abandoned Mire",
+        "Eiganjo, Seat of the Empire",
+        "Rogue's Passage",
+        "Island",
+        "Swamp",
+        "Plains"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 18, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Foot alpha: Endless Foot Assault (cast with squad) sends a 1/1 Ninja at each opponent on every attack; Mirror Entity then makes the whole team base X/X and every creature a Ninja, so Splinter doubles every hit trigger. Nine tokens plus three attackers at X=4 is 48 damage, 16 per opponent."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Package queries rebuilt from flagbearer otags",
+      "why": "Player's method: pick a flagbearer card per package, take its probed otags, narrow by the deck's shape. Every card returns from its own package's query. Spectral Sailor and Black Market Connections lose the Card Advantage tag (no query returns them)."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Package queries from card_tags",
+      "why": "Mana, Interaction and Amplifiers rebuilt from tags card_tags listed on the flagbearers (repeatable-treasures, combat-ramp, removal-nonland, removal-enchantment, disenchant-naturalize, removal-planeswalker, man-o-war, blood-artist-ability, gives-changeling, power-boost-to-all). Player: keep removal that answers enchantments and artifacts, not only creatures. Mana 171, Interaction 1,576, Amplifiers 392."
+    }
+  ],
+  "synergyPoints": [
+    "Every Ninja hit is two triggers: pick Ninjas by trigger, not tribe (engines/trigger-multiplier).",
+    "Endless Foot Assault tokens are Ninjas: each token hit feeds Infiltrator and Yuriko, doubled; Thief gets one trigger per opponent hit.",
+    "Mirror Entity makes every creature on the battlefield when it resolves a Ninja for the turn, so the drainers' triggers double too.",
+    "Prosperous Thief and Orochi Soul-Reaver trigger once per player hit: spread attackers (rules/combat-damage-triggers).",
+    "Anointed Procession doubles Foot tokens, Treasures, Clues and Illusions.",
+    "Foot Assault and Bastion survive creature wipes; Lightning Greaves' equip {0} gives a recast creature haste to restart ninjutsu.",
+    "Wispdrinker Vampire drains every opponent for each Foot token that enters (power 2 or less)."
+  ],
+  "template": "8x8",
+  "valueSources": [
+    {
+      "source": "Ninja triggered abilities trigger an additional time",
+      "needs": "Ninja creatures with strong triggered abilities (hit or enter triggers)",
+      "query": "t:ninja id<=wub f:commander (o:\"deals combat damage to a player\" or o:\"enters\")"
+    },
+    {
+      "source": "{1}{U}: Target Ninja can't be blocked this turn",
+      "needs": "Ninjas worth connecting with; overlaps fully with the first source",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "If a triggered ability of a Ninja creature you control triggers, that ability triggers an additional time.",
+    "firedBy": "A Ninja's triggered ability triggering: enter triggers on ninjutsu/sneak, and combat-damage triggers on unblocked hits.",
+    "enablers": [
+      "Moonsnare Specialist"
+    ],
+    "conditional": [
+      {
+        "card": "Turncoat Kunoichi",
+        "needs": "an opponent's creature to target"
+      },
+      {
+        "card": "Elektra, Daughter of the Hand",
+        "needs": "an opponent's creature with power 3 or less"
+      },
+      {
+        "card": "Satoru Umezawa",
+        "needs": "a ninjutsu activation"
+      },
+      {
+        "card": "Satoru, the Infiltrator",
+        "needs": "a creature entering with no mana spent to cast it (ninjutsu)"
+      },
+      {
+        "card": "Ingenious Infiltrator",
+        "needs": "an unblocked Ninja hit"
+      },
+      {
+        "card": "Yuriko, the Tiger's Shadow",
+        "needs": "an unblocked Ninja hit"
+      },
+      {
+        "card": "Prosperous Thief",
+        "needs": "an unblocked Ninja or Rogue hit"
+      },
+      {
+        "card": "Fallen Shinobi",
+        "needs": "an unblocked hit"
+      },
+      {
+        "card": "Moonblade Shinobi",
+        "needs": "an unblocked hit"
+      },
+      {
+        "card": "Mist-Syndicate Naga",
+        "needs": "an unblocked hit"
+      },
+      {
+        "card": "Throat Slitter",
+        "needs": "a hit and a nonblack creature on that player's board"
+      },
+      {
+        "card": "Mistblade Shinobi",
+        "needs": "a hit and a creature on that player's board"
+      },
+      {
+        "card": "Endless Foot Assault",
+        "needs": "Mirror Entity active or the tokens' hits triggering Infiltrator/Yuriko (the enchantment's own trigger isn't doubled)"
+      }
+    ],
+    "byTurn": 4,
+    "repeatable": "Endless Foot Assault makes attacking Ninja tokens every attack; Ingenious Infiltrator and Yuriko stay on the battlefield and trigger on every Ninja hit."
+  },
+  "packageWhy": {
+    "Card Advantage": "9 (plus Karai, Takenuma, Black Market Connections, Spectral Sailor and Faerie Mastermind as also). Unit: extra cards. Infiltrator draws 2 per Ninja hit and Yuriko puts 2 cards in hand per Ninja hit (repeatable, needs hits); Oroku draws 2 on its own hit; Moon-Circuit Hacker draws 2 only on the turn it ninjutsus in, then loots; April makes a Clue per Ninja entering, Foot tokens included; Fallen Shinobi plays 4 of an opponent's cards. Loots and tutors (Kaito, Cunning Infiltrator's +1, Higure) don't count. One by turn 4 in 67% of games, by turn 7 in 76%. Thin before the first ninjutsu, strong after.",
+    "Mana Advantage": "5. Unit: mana beyond one land a turn. Sol Ring is net +1 on turn 1 and +2 each turn after; Ornithopter has summoning sickness, so +1 from turn 3 if cast on turn 2; Black Market Connections +1 each turn; Prosperous Thief and Orochi make 2 Treasures per opponent hit (late, conditional). One by turn 4 in 45%, so most early mana advantage comes from ninjutsu and sneak savings (Infiltrator: {U}{B} instead of 4 mana). Treasures mainly feed Mirror Entity's X.",
+    "Board Advantage": "5 (plus Foot Assault, Naga, Kaito, Cunning Infiltrator, Orochi and Black Market Connections as also). Unit: bodies beyond one per card. Anointed Procession doubles every token; Moonblade makes 2 Illusions per hit; Karai returns 2 creature cards per hit (to the battlefield on a sneak turn); Thousand-Faced Shadow copies the best attacker; Mirror Room copies any creature you control. After a wipe, Foot Assault rebuilds (doubled by Procession), and Greaves lets a recast creature attack at once. One by turn 7 in 54%.",
+    "Interaction": "16: 6 removal Ninjas (Moonsnare, Kunoichi, Elektra on entering; Throat Slitter, Mistblade, Dokuchi on hits, each doubled) and 10 spells. One by turn 4 in 87%. Larger than an 8 because the removal Ninjas also carry the engine.",
+    "Ninja/Token Generation": "6 (plus Black Market Connections and Mirror Entity as also). Unit: Ninja bodies, the ones Splinter doubles. Foot Assault makes 1 Ninja per opponent per copy each attack (doubled by Procession); Naga copies itself twice per hit; Kaito, Cunning Infiltrator's -2 makes a 2/1 Ninja; the changelings are Ninjas; Higure finds a Ninja card twice per hit (a tutor: Ninja density, not bodies). One by turn 4 in 52%, by turn 7 in 61%.",
+    "Ninja Amplifiers": "7. Unit: what each Ninja body is worth. Mirror Entity (X/X Ninjas), Akroma's Will (four triggers per hit), Cruel Celebrant, Zulaport, Bastion and Wispdrinker (drain per death or per token entering), Phyrexian Altar. One by turn 7 in 67%.",
+    "Protection": "6: Clever Concealment (every wipe type), Flawless Maneuver (destroy, free with Splinter), Grand Abolisher (on your turn, opponents can't cast spells or activate artifact, creature or enchantment abilities; lands, loyalty abilities and triggers still work), Teferi's Veil (attackers dodge wipes), Lightning Greaves (shroud on Splinter, equip {0} haste after a wipe), Swiftfoot Boots. One by turn 7 in 61%, about 80% with the 4 counterspells.",
+    "Evasion": "8 plus Rogue's Passage, Turtle Lair and Splinter's {1}{U}: cheap evasive openers start ninjutsu, Midnight Pathlighter and Keeper of Keys make the team unblockable. One by turn 4 in 62%. The evasive-only sim (median 12) shows this package sets the clock against blockers."
+  },
+  "pool": [
+    {
+      "label": "Card Advantage (package query; flagbearer Ingenious Infiltrator)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (otag:card-advantage or otag:draw) (t:ninja or t:rogue or o:ninja or o:ninjutsu or o:\"combat damage to a player\")",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Mana Advantage (package query; flagbearer Prosperous Thief)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (((otag:repeatable-treasures or otag:combat-ramp) (t:ninja or t:rogue or otag:saboteur or t:enchantment)) or (otag:ramp ((t:creature mv<=2) or mv<=1 or o:\"sacrifice a creature\")))",
+      "slot": "Mana Advantage"
+    },
+    {
+      "label": "Board Advantage (package query; flagbearer Moonblade Shinobi)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (otag:repeatable-token-generator or otag:token-doubler or o:\"token that's a copy\" or o:\"graveyard to your hand\") (t:ninja or o:ninja or t:enchantment or o:\"combat damage to a player\")",
+      "slot": "Board Advantage"
+    },
+    {
+      "label": "Interaction (package query; flagbearer Throat Slitter, Anguished Unmaking, Get Lost, Thorin's Last Stand)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (((otag:removal-nonland or otag:removal-enchantment or otag:disenchant-naturalize or otag:removal-planeswalker or otag:counterspell) (mv<=3 or (t:instant mv<=4))) or (otag:removal-creature mv<=2) or ((otag:repeatable-removal or otag:man-o-war or otag:removal) (t:ninja or o:sneak)) or (t:planeswalker o:ninja o:\"stun counter\"))",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Ninja/Token Generation (package query; flagbearer Endless Foot Assault)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land ((otag:repeatable-token-generator o:ninja) or o:\"Ninja creature token\" or (t:ninja o:\"token that's a copy of this\") or o:changeling or o:\"search your library for a Ninja\")",
+      "slot": "Ninja/Token Generation"
+    },
+    {
+      "label": "Ninja Amplifiers (package query; flagbearer Zulaport Cutthroat, Mirror Entity)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (otag:blood-artist-ability or (otag:sacrifice-outlet (t:artifact or t:enchantment)) or otag:gives-changeling or (otag:power-boost-to-all (t:instant or t:sorcery or o:\"{X}\")) or (o:\"creatures you control gain\" o:\"double strike\") or o:\"triggers an additional time\" or (o:enters o:\"each opponent loses\" t:creature mv<=4))",
+      "slot": "Ninja Amplifiers"
+    },
+    {
+      "label": "Protection (package query; flagbearer Flawless Maneuver)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land (otag:phasing or otag:gives-indestructible or otag:gives-hexproof or o:shroud or o:\"your opponents can't cast spells\") (t:instant or t:enchantment or t:equipment or (t:creature mv<=2))",
+      "slot": "Protection"
+    },
+    {
+      "label": "Evasion (package query; flagbearer Midnight Pathlighter)",
+      "query": "id<=wub f:commander -is:gamechanger -t:land ((t:creature mv<=2 (keyword:flying or keyword:shadow or o:\"can't be blocked\")) or o:\"creatures you control can't be blocked\" or ((otag:gives-evasion or otag:gives-unblockable) (o:ninja or t:ninja or t:enchantment or t:equipment)))",
+      "slot": "Evasion"
+    }
+  ],
+  "engine": {
+    "name": "Class trigger multiplier (Ninjas)",
+    "page": "engines/trigger-multiplier",
+    "roles": [
+      {
+        "role": "Trigger Ninjas that count the class",
+        "cards": [
+          "Ingenious Infiltrator",
+          "Yuriko, the Tiger's Shadow",
+          "Prosperous Thief",
+          "Orochi Soul-Reaver"
+        ]
+      },
+      {
+        "role": "Trigger Ninjas with their own payoff",
+        "cards": [
+          "Fallen Shinobi",
+          "Moonblade Shinobi",
+          "Mist-Syndicate Naga",
+          "Higure, the Still Wind",
+          "Karai, Future of the Foot",
+          "Oroku Saki, Shredder Rising",
+          "Moon-Circuit Hacker",
+          "Satoru, the Infiltrator",
+          "Satoru Umezawa"
+        ]
+      },
+      {
+        "role": "Removal Ninjas (doubled)",
+        "cards": [
+          "Throat Slitter",
+          "Mistblade Shinobi",
+          "Dokuchi Silencer",
+          "Moonsnare Specialist",
+          "Turncoat Kunoichi",
+          "Elektra, Daughter of the Hand"
+        ]
+      },
+      {
+        "role": "Class token maker (wipe-proof)",
+        "cards": [
+          "Endless Foot Assault",
+          "Kaito, Cunning Infiltrator",
+          "Black Market Connections"
+        ]
+      },
+      {
+        "role": "Grants the class",
+        "cards": [
+          "Mirror Entity"
+        ]
+      },
+      {
+        "role": "Off-combat drain",
+        "cards": [
+          "Cruel Celebrant",
+          "Zulaport Cutthroat",
+          "Bastion of Remembrance",
+          "Phyrexian Altar",
+          "Wispdrinker Vampire"
+        ]
+      },
+      {
+        "role": "Evasion to start ninjutsu",
+        "cards": [
+          "Slither Blade",
+          "Faerie Seer",
+          "Spectral Sailor",
+          "Faerie Mastermind",
+          "Inkrise Infiltrator",
+          "Ornithopter of Paradise",
+          "Rogue's Passage",
+          "Turtle Lair",
+          "Triton Shorestalker",
+          "Midnight Pathlighter",
+          "Keeper of Keys"
+        ]
+      },
+      {
+        "role": "Token doubler",
+        "cards": [
+          "Anointed Procession"
+        ]
+      },
+      {
+        "role": "Class members by changeling",
+        "cards": [
+          "Changeling Outcast",
+          "Mothdust Changeling"
+        ]
+      },
+      {
+        "role": "Haste to restart ninjutsu",
+        "cards": [
+          "Lightning Greaves",
+          "Swiftfoot Boots"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Ninja of the Deep Hours",
+      "slot": "Card Advantage",
+      "why": "Draws only on its own hit; Ingenious Infiltrator draws on every Ninja hit (player's example)."
+    },
+    {
+      "name": "Silver-Fur Master",
+      "slot": "Card Advantage",
+      "why": "Lord and cost reducer: static abilities, nothing for Splinter to double."
+    },
+    {
+      "name": "Splinter, Hamato Yoshi",
+      "slot": "Card Advantage",
+      "why": "Lord: static, nothing to double."
+    },
+    {
+      "name": "Krang & Shredder",
+      "slot": "Card Advantage",
+      "why": "Six mana; the curve is built to ninjutsu cheaply."
+    },
+    {
+      "name": "Ninja of the Hand",
+      "slot": "Interaction",
+      "why": "Deathtouch body; its discard is a once-only activated power-up, not a trigger."
+    },
+    {
+      "name": "Undead Hand Ninja",
+      "slot": "Interaction",
+      "why": "Its drain needs creature cards leaving the graveyard, which the deck rarely does."
+    },
+    {
+      "name": "Dark Leo & Shredder",
+      "slot": "Ninja/Token Generation",
+      "why": "Halving finisher; the player passed on halving finishers."
+    },
+    {
+      "name": "Shredder, Shadow Master",
+      "slot": "Ninja Amplifiers",
+      "why": "Halving finisher; most table heat."
+    },
+    {
+      "name": "Make a Stand",
+      "slot": "Ninja Amplifiers",
+      "why": "+1/+0 and indestructible; Akroma's Will and Flawless Maneuver cover it better."
+    },
+    {
+      "name": "Inspired Charge",
+      "slot": "Ninja Amplifiers",
+      "why": "Plain +2/+1; Decree rebounds and Thorin's is modal."
+    },
+    {
+      "name": "Blood Artist",
+      "slot": "Ninja Amplifiers",
+      "why": "Drains one target player; Celebrant and Zulaport hit each opponent."
+    },
+    {
+      "name": "Ashnod's Altar",
+      "slot": "Ninja Amplifiers",
+      "why": "Colorless only; Phyrexian Altar's colored mana casts spells and pays Entity."
+    },
+    {
+      "name": "Volatile Claws",
+      "slot": "Ninja Amplifiers",
+      "why": "Red: outside the color identity."
+    },
+    {
+      "name": "Pitiless Plunderer",
+      "slot": "Mana Advantage",
+      "why": "Four mana for Treasure on death; slower than the hit-Treasure Rogues and Ninjas."
+    },
+    {
+      "name": "Norn's Annex",
+      "slot": "Protection",
+      "why": "Cut for Anointed Procession; fifth tax effect."
+    },
+    {
+      "name": "Rime Chill",
+      "slot": "Interaction",
+      "why": "Stuns two creatures; usually costs 4 here with vivid, but Kaito, Bane of Nightmares' -2 does the job on a body."
+    },
+    {
+      "name": "Dead Drop",
+      "slot": "Interaction",
+      "why": "Delve edict needs a full graveyard the deck doesn't build."
+    },
+    {
+      "name": "Teferi's Protection",
+      "slot": "Protection",
+      "why": "Game Changer."
+    },
+    {
+      "name": "Kaito Shizuki",
+      "slot": "Card Advantage",
+      "why": "Its -7 emblem is a generic tutor (profile)."
+    },
+    {
+      "name": "Tetsuko Umezawa, Fugitive",
+      "slot": "Evasion",
+      "why": "Kaito, Bane of Nightmares' +1 emblem and Mirror Entity raise toughness and switch it off; Pathlighter and Keeper don't care about size."
+    },
+    {
+      "name": "Ghostly Prison",
+      "slot": "Evasion",
+      "why": "Player dropped pillowfort for evasion (2026-12-18)."
+    },
+    {
+      "name": "Propaganda",
+      "slot": "Evasion",
+      "why": "Player dropped pillowfort for evasion."
+    },
+    {
+      "name": "Sphere of Safety",
+      "slot": "Evasion",
+      "why": "Player dropped pillowfort for evasion."
+    },
+    {
+      "name": "Windborn Muse",
+      "slot": "Evasion",
+      "why": "Player dropped pillowfort for evasion."
+    },
+    {
+      "name": "Tormented Soul",
+      "slot": "Evasion",
+      "why": "Unblockable 1-drop but not a Rogue; Triton Shorestalker also triggers Thief."
+    },
+    {
+      "name": "Mist-Cloaked Herald",
+      "slot": "Evasion",
+      "why": "Same as Triton Shorestalker without the Rogue type."
+    },
+    {
+      "name": "Great Teacher's Decree",
+      "slot": "Ninja Amplifiers",
+      "why": "Weakest pump per the audit; slot went to Wispdrinker Vampire."
+    },
+    {
+      "name": "Cloud of Faeries",
+      "slot": "Evasion",
+      "why": "Nets zero mana (audit); slot went to Triton Shorestalker."
+    },
+    {
+      "name": "Ninja's Blades",
+      "slot": "Ninja/Token Generation",
+      "why": "Found by the compound Card Advantage query. Job select makes a 1/1 Hero token and attaches, so it brings its own Ninja body (2/2 equipped), which triggers April and Wispdrinker; the loot-and-drain on hits is doubled, but the loot is selection. Not yet in; offered to the player."
+    },
+    {
+      "name": "Invasion of Kamigawa // Rooftop Saboteurs",
+      "slot": "Card Advantage",
+      "why": "Found by the compound query: stun on entry, then a flying Ninja that draws on hits once the battle is defeated. Slow to flip; offered to the player."
+    },
+    {
+      "name": "Donatello, Turtle Techie",
+      "slot": "Card Advantage",
+      "why": "Found by the compound query. A Mutant Ninja Turtle, so Splinter doubles its enter draw: 2 cards with an artifact out, plus April's Clue. Still a hard-cast 4-mana one-shot with no ninjutsu or sneak; cut."
+    },
+    {
+      "name": "Mockingbird",
+      "slot": "Board Advantage",
+      "why": "From the splinter-ninjas Naga build, not carried over: a single creature entering as a copy is one body per card."
+    },
+    {
+      "name": "Phantasmal Image",
+      "slot": "Board Advantage",
+      "why": "One body per card, and the copy dies to any targeting, including Splinter's own {1}{U}; not carried over from the Naga build."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening",
+      "items": [
+        "Keep hands with 2-5 lands and an evasive 1-2 drop or Sol Ring.",
+        "Turns 1-2: Changeling Outcast, Slither Blade, Faerie Seer or Ornithopter to start ninjutsu. Turn 3: Splinter."
+      ]
+    },
+    {
+      "title": "Ninjutsu",
+      "items": [
+        "**Every Ninja trigger happens twice** while Splinter is out: choose targets for each instance separately (two removal targets).",
+        "Ninjutsu in Ingenious Infiltrator, Yuriko or Prosperous Thief first. Returning Splinter to hand is fine: recasting from hand has no tax, but triggers aren't doubled until he's back.",
+        "Prosperous Thief and Orochi trigger **once per player hit**: send attackers at different players.",
+        "Higure finds Ninja cards only: get Yuriko or Infiltrator."
+      ]
+    },
+    {
+      "title": "The Foot alpha",
+      "items": [
+        "Cast Endless Foot Assault with as many squad payments as you can. **Splinter does not double its trigger** (it's an enchantment); each copy makes one Ninja per opponent each attack, and Anointed Procession doubles them.",
+        "Put Cruel Celebrant and Zulaport out **before** activating Mirror Entity: the activation changes only creatures already on the battlefield.",
+        "Activate Mirror Entity after the Foot tokens enter attacking and blockers are declared, before damage. **X=0 kills your board**: use it only as the drain finish after combat, with Celebrant, Zulaport or Bastion out (each drainer triggers for every creature that dies with it). **Not with a Kaito +1 emblem out**: the +1/+1 keeps everything alive; use Phyrexian Altar.",
+        "Before the alpha, land Grand Abolisher: opponents can't cast spells or use artifact, creature or enchantment abilities on your turn (lands, planeswalkers and triggers still work).",
+        "After combat, sacrifice tokens to Phyrexian Altar for drain; with Entity active the drainers are Ninjas, so each death drains twice while Splinter stays on the battlefield."
+      ]
+    },
+    {
+      "title": "Akroma's Will",
+      "items": [
+        "Both modes only while you control a commander: cast it with Splinter on the battlefield.",
+        "Double strike: each Ninja hit triggers in both damage steps, doubled: four times."
+      ]
+    },
+    {
+      "title": "Protection and haste",
+      "items": [
+        "Teferi's Veil phases out declared attackers at end of combat; **Foot tokens enter attacking, so they don't phase out**.",
+        "Clever Concealment answers destroy, exile, -X/-X and sacrifice wipes. Flawless Maneuver is free with Splinter out but stops only destroy.",
+        "**Lightning Greaves on Splinter**: shroud protects him and his value needs no target. Equip {0} at sorcery speed: after a sweeper, cast a creature, equip, attack, then ninjutsu.",
+        "Shroud blocks your own targeting too: don't leave Greaves on a creature that needs Splinter's {1}{U}, Higure, Rogue's Passage, Turtle Lair or Clever Concealment. **Swiftfoot Boots** (hexproof) goes on those.",
+        "Ninjutsu can return a shrouded or hexproof attacker: returning it is a cost, not a target. The equipment stays on the battlefield.",
+        "Keeper of Keys checks at your upkeep: if you're the monarch then, your creatures can't be blocked that turn (even ones that enter later). It does nothing the turn you cast it."
+      ]
+    },
+    {
+      "title": "Mana notes",
+      "items": [
+        "Turtle Lair's colored mana casts Ninja spells and pays sneak, **not ninjutsu**.",
+        "Dokuchi Silencer needs a creature card in hand for each doubled instance."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-18",
+    "by": "Fresh agent that had not seen the build (three general-purpose subagents: audit.md for the initial build, audit-2.md for the evasion swap, audit-3.md for the eight-package restructure)",
+    "struck": [
+      "Dokuchi Silencer note: \"Discard a creature (e.g. a Foot-made extra)\"",
+      "Satoru, the Infiltrator listed as an enabler that works alone",
+      "Card advantage packageWhy: \"4 non-Ninja draw engines\"",
+      "Higure counted as Card Advantage (a tutor; definition excludes tutors)",
+      "Procession and Greaves rebuild after a wipe (neither makes bodies)"
+    ],
+    "corrected": [
+      "\"Never activate for X=0\" (X=0 after combat is the drain finish)",
+      "\"48 damage, 16 per opponent\" presented as the kill",
+      "Anointed Procession note understated (it doubles squad copies too)",
+      "Mirror Entity synergy: only creatures on the battlefield when it resolves",
+      "Foot tokens feed Thief per token (it's once per player hit)",
+      "Signature: \"5 cards work alone\" (1 outright, 4 conditional)",
+      "Grand Abolisher: \"Opponents can't respond on your turn\"",
+      "Satoru Umezawa: \"doubled look-at-three\" (triggers only once each turn)",
+      "Evasive openers packageWhy: 60% (50%)",
+      "Mana packageWhy: about 8 (about 6)",
+      "Removal Ninjas packageWhy: doubled enter triggers on all seven",
+      "Protection packageWhy: one wipe answer by the alpha turn (about half)",
+      "Pillowfort packageWhy: one tax effect by turn 6 in about half (44%)",
+      "Engine roles mislabeled Procession and the changelings",
+      "Turtle Lair note (its colored mana can't pay ninjutsu)",
+      "Rime Chill \"costs up to 7\" (usually 4)",
+      "Keeper of Keys: \"you're unblockable only while you're the monarch\" (checks at upkeep; your creatures)",
+      "Protection packageWhy counted Lightning Greaves as a wipe answer",
+      "Evasion and haste packageWhy: 46% (26% for the two that beat blockers)",
+      "Engine role listed haste equipment as evasion",
+      "Greaves note omitted Turtle Lair",
+      "Mirror Entity X=0 drain fails with a Kaito +1 emblem",
+      "Description and notes still said pillowfort",
+      "Attack-taxes pool query pointed at the removed Pillowfort slot",
+      "Archidekt export listed the cut pillowfort cards",
+      "Moon-Circuit Hacker draws 2 only on its ninjutsu turn",
+      "Kaito, Cunning Infiltrator's +1 is a loot: moved to Ninja/Token Generation; Card Advantage 9 (67%/76%)",
+      "Sol Ring net +1 on turn 1",
+      "Ornithopter mana from turn 3",
+      "Thousand-Faced Shadow copies an attacker only",
+      "Grand Abolisher wording in Protection",
+      "Donatello's draw is doubled",
+      "Mockingbird came from the splinter-ninjas build",
+      "Ninja's Blades: loot is selection; brings its own Ninja body"
+    ],
+    "repicked": [
+      {
+        "claim": "Dokuchi Silencer note: \"Discard a creature (e.g. a Foot-made extra)\"",
+        "card": "Dokuchi Silencer",
+        "decision": "kept",
+        "reason": "Still a cheap doubled removal Ninja; note now says it needs creature cards from hand."
+      },
+      {
+        "claim": "Satoru, the Infiltrator listed as an enabler that works alone",
+        "card": "Satoru, the Infiltrator",
+        "decision": "kept",
+        "reason": "Ninjutsu entries aren't cast, so it draws twice on each; moved to conditional enablers."
+      },
+      {
+        "claim": "Card advantage packageWhy: \"4 non-Ninja draw engines\"",
+        "decision": "no card",
+        "reason": "Wording fixed; Oroku and Moon-Circuit stay as doubled hit draws."
+      },
+      {
+        "claim": "\"Never activate for X=0\" (X=0 after combat is the drain finish)",
+        "card": "Mirror Entity",
+        "decision": "kept",
+        "reason": "X=0 becomes a mass sacrifice for the drain backup; Field Orders updated."
+      },
+      {
+        "claim": "\"48 damage, 16 per opponent\" presented as the kill",
+        "card": "Endless Foot Assault",
+        "decision": "kept",
+        "reason": "Win plan now says it's about 40% of the table and usually needs a second Foot attack, Yuriko or Procession."
+      },
+      {
+        "claim": "Anointed Procession note understated (it doubles squad copies too)",
+        "card": "Anointed Procession",
+        "decision": "kept",
+        "reason": "Stronger than written: 30 tokens per attack with two squad payments."
+      },
+      {
+        "claim": "Mirror Entity synergy: only creatures on the battlefield when it resolves",
+        "card": "Mirror Entity",
+        "decision": "kept",
+        "reason": "Wording fixed; Field Orders already put drainers out first."
+      },
+      {
+        "claim": "Foot tokens feed Thief per token (it's once per player hit)",
+        "card": "Prosperous Thief",
+        "decision": "kept",
+        "reason": "Still 2 Treasures per opponent hit under Splinter."
+      },
+      {
+        "claim": "Signature: \"5 cards work alone\" (1 outright, 4 conditional)",
+        "decision": "no card",
+        "reason": "Signature list fixed; cards stay for their doubled value."
+      },
+      {
+        "claim": "Grand Abolisher: \"Opponents can't respond on your turn\"",
+        "card": "Grand Abolisher",
+        "decision": "kept",
+        "reason": "Still stops spells and most activated answers on the alpha turn; note narrowed."
+      },
+      {
+        "claim": "Satoru Umezawa: \"doubled look-at-three\" (triggers only once each turn)",
+        "card": "Satoru Umezawa",
+        "decision": "kept",
+        "reason": "Kept for giving every creature card in hand ninjutsu; count one look per turn."
+      },
+      {
+        "claim": "Evasive openers packageWhy: 60% (50%)",
+        "card": "Spectral Sailor",
+        "decision": "kept",
+        "reason": "Number corrected; the player moved toward tempo, not a faster opener count."
+      },
+      {
+        "claim": "Mana packageWhy: about 8 (about 6)",
+        "card": "Cloud of Faeries",
+        "decision": "kept",
+        "reason": "Kept as a free flyer that starts ninjutsu, no longer counted as ramp."
+      },
+      {
+        "claim": "Removal Ninjas packageWhy: doubled enter triggers on all seven",
+        "decision": "no card",
+        "reason": "Wording fixed: three enter, three hit triggers, Kaito stuns."
+      },
+      {
+        "claim": "Protection packageWhy: one wipe answer by the alpha turn (about half)",
+        "decision": "no card",
+        "reason": "Wording fixed; counterspells bring it to about three quarters."
+      },
+      {
+        "claim": "Pillowfort packageWhy: one tax effect by turn 6 in about half (44%)",
+        "decision": "no card",
+        "reason": "Number corrected."
+      },
+      {
+        "claim": "Engine roles mislabeled Procession and the changelings",
+        "decision": "no card",
+        "reason": "Roles relabeled."
+      },
+      {
+        "claim": "Turtle Lair note (its colored mana can't pay ninjutsu)",
+        "card": "Turtle Lair",
+        "decision": "kept",
+        "reason": "Still fixes Ninja casts and sneak and grants unblockable; note fixed."
+      },
+      {
+        "claim": "Rime Chill \"costs up to 7\" (usually 4)",
+        "decision": "no card",
+        "reason": "Cut reason stands on Kaito's -2."
+      },
+      {
+        "claim": "Mana packageWhy: about 8 (about 6)",
+        "card": "Hoard Robber",
+        "decision": "swapped",
+        "reason": "Audit swap: Black Market Connections gives repeatable Treasure, draw and changeling bodies."
+      },
+      {
+        "claim": "Keeper of Keys: \"you're unblockable only while you're the monarch\" (checks at upkeep; your creatures)",
+        "decision": "kept",
+        "reason": "Team unblockable every turn you start as monarch; note fixed.",
+        "card": "Keeper of Keys"
+      },
+      {
+        "claim": "Protection packageWhy counted Lightning Greaves as a wipe answer",
+        "decision": "kept",
+        "reason": "Kept for haste and protecting Splinter from targeted removal; no longer counted as a wipe answer.",
+        "card": "Lightning Greaves"
+      },
+      {
+        "claim": "Evasion and haste packageWhy: 46% (26% for the two that beat blockers)",
+        "decision": "no card",
+        "reason": "Number corrected."
+      },
+      {
+        "claim": "Engine role listed haste equipment as evasion",
+        "decision": "no card",
+        "reason": "Roles split: haste equipment is its own role."
+      },
+      {
+        "claim": "Greaves note omitted Turtle Lair",
+        "decision": "kept",
+        "reason": "Note fixed.",
+        "card": "Lightning Greaves"
+      },
+      {
+        "claim": "Mirror Entity X=0 drain fails with a Kaito +1 emblem",
+        "decision": "kept",
+        "reason": "Field Orders: use Phyrexian Altar when a Kaito emblem is out.",
+        "card": "Mirror Entity"
+      },
+      {
+        "claim": "Description and notes still said pillowfort",
+        "decision": "no card",
+        "reason": "Text updated."
+      },
+      {
+        "claim": "Attack-taxes pool query pointed at the removed Pillowfort slot",
+        "decision": "no card",
+        "reason": "Query removed."
+      },
+      {
+        "claim": "Archidekt export listed the cut pillowfort cards",
+        "decision": "no card",
+        "reason": "Export re-run."
+      },
+      {
+        "card": "Higure, the Still Wind",
+        "claim": "Higure counted as Card Advantage (a tutor; definition excludes tutors)",
+        "decision": "kept",
+        "reason": "Stays in Ninja/Token Generation as Ninja density; Card Advantage tag removed."
+      },
+      {
+        "claim": "Procession and Greaves rebuild after a wipe (neither makes bodies)",
+        "decision": "no card",
+        "reason": "Board Advantage reason rewritten."
+      },
+      {
+        "card": "Kaito, Cunning Infiltrator",
+        "claim": "Kaito, Cunning Infiltrator's +1 is a loot: moved to Ninja/Token Generation; Card Advantage 9 (67%/76%)",
+        "decision": "kept",
+        "reason": "Moved to Ninja/Token Generation for its -2 Ninja token."
+      },
+      {
+        "card": "Moon-Circuit Hacker",
+        "claim": "Moon-Circuit Hacker draws 2 only on its ninjutsu turn",
+        "decision": "kept",
+        "reason": "Cheap ninjutsu that turns on the engine; note corrected."
+      },
+      {
+        "claim": "Sol Ring net +1 on turn 1",
+        "decision": "kept",
+        "reason": "Exempt rock; reason text corrected.",
+        "card": "Sol Ring"
+      },
+      {
+        "claim": "Ornithopter mana from turn 3",
+        "decision": "kept",
+        "reason": "Still a flying opener that starts ninjutsu; reason corrected.",
+        "card": "Ornithopter of Paradise"
+      },
+      {
+        "claim": "Thousand-Faced Shadow copies an attacker only",
+        "decision": "kept",
+        "reason": "Copies the best attacker on a ninjutsu turn; reason corrected.",
+        "card": "Thousand-Faced Shadow"
+      },
+      {
+        "claim": "Donatello's draw is doubled",
+        "decision": "no card",
+        "reason": "Considered entry; cut stands as a hard-cast one-shot."
+      },
+      {
+        "claim": "Mockingbird came from the splinter-ninjas build",
+        "decision": "no card",
+        "reason": "Considered entry reworded."
+      },
+      {
+        "claim": "Ninja's Blades: loot is selection; brings its own Ninja body",
+        "decision": "no card",
+        "reason": "Considered entry moved to Ninja/Token Generation; offered to the player."
+      }
+    ],
+    "notes": "Declined audit swaps: Coat of Arms for Great Teacher's Decree (5-mana symmetric pump, +2 points by turn 8 in the sim) and Arcane Adaptation or Maskwood Nexus naming Ninja (they turn Higure into a tutor for any creature card, against the profile's tutor rule). Both offered to the player. Second audit offered Guardian of Faith for Teferi's Veil and Levitation for Swiftfoot Boots; both held for the player. Audit 3: 2 struck, 9 corrected, 7 misplaced, all applied (tags fixed for Higure, Fallen Shinobi, Bastion, Takenuma, Mirror Room; missing tags added). Land 'also' tags are set by hand: every package query excludes lands. Broad queries (Mana 528, Interaction 2,060+, Amplifiers 531, Evasion 502) flagged for tightening. Suggestions offered to the player, not applied.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is exempt; Phyrexian Altar feeds the drain; Black Market Connections also draws and makes bodies.",
+      "Target win turn 7-8: MISSED. Recorded turn 11; after the evasion swap the audit sim gives median 9-10 with no blockers (32-34% by turn 8) and 12 evasive-only (8-9% by turn 8). The player moved pillowfort into evasion; next lever is more cheap evasive bodies or ramp.",
+      "Tutors: met. Higure only, thematic (Ninja cards). Tell the table.",
+      "Bracket 2 land destruction: met, none.",
+      "Multi-card board loops: met, none; no two-card infinites found.",
+      "Mana profile consistency: met (untapped duals, fetches, shocks; channel lands).",
+      "Export format: archidekt, run after the audit."
+    ]
+  },
+  "synergies": [
+    {
+      "label": "Ninja for Splinter",
+      "pattern": "\\bNinja\\b|[Cc]hangeling|all creature types",
+      "field": "to",
+      "help": "Ninjas, changelings and Mirror Entity: creatures whose triggers Splinter doubles."
+    },
+    {
+      "label": "Hit trigger",
+      "pattern": "deals? combat damage to a player",
+      "field": "o",
+      "help": "Pays off when a creature connects; doubled on Ninjas."
+    },
+    {
+      "label": "Makes tokens",
+      "pattern": "create[s]? (a|an|one|two|that many|[0-9X]+)? ?[^.]*tokens?",
+      "field": "o",
+      "help": "Foot tokens, Treasures, Clues, Illusions, copies: all doubled by Anointed Procession."
+    },
+    {
+      "label": "Gets through",
+      "pattern": "can't be blocked|\\bFlying\\b|\\bhaste\\b|Ninjutsu|Sneak",
+      "field": "o",
+      "help": "Evasion, haste and ninjutsu/sneak entries."
+    },
+    {
+      "label": "Drains opponents",
+      "pattern": "[Ee]ach opponent loses",
+      "field": "o",
+      "help": "Life loss for the whole table off combat."
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "name": "Splinter, Radical Rat: Ninja Tribal",
+  "commander": [
+    "Splinter, Radical Rat"
+  ],
+  "bracket": 2,
+  "description": "Esper Ninjas. Splinter makes every Ninja creature's triggered ability trigger twice and makes a Ninja unblockable for {1}{U}. Cheap evasive creatures connect, ninjutsu and sneak swap Ninjas in, and their enter and hit triggers pay off twice.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 6,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 31
+  },
+  "winPlan": {
+    "pieces": [
+      "Mist-Syndicate Naga",
+      "Tetsuko Umezawa, Fugitive",
+      "Yuriko, the Tiger's Shadow"
+    ],
+    "primary": "Naga spread: Mist-Syndicate Naga connects; under Splinter its hit trigger fires twice, making two token copies, each carrying the same trigger. Tetsuko Umezawa (power or toughness 1 or less can't be blocked) makes every 3/1 Naga unblockable, so the count roughly triples each turn (1, 3, 9, 27) until combat damage kills the table. Clone effects (Thousand-Faced Shadow, Sakashima's Student, Phantasmal Image, Spark Double, Mockingbird, Glasspool Mimic, Mirror Room, Three Steps Ahead) are extra Nagas once one is out; token doublers (Anointed Procession, Mondrak, Exalted Sunborn) double each copy trigger.",
+    "turn": 11,
+    "backup": "Ninja value beatdown: Yuriko reveals and drains twice per Ninja hit, Ingenious Infiltrator draws two, and the linear token makers (Moonblade Shinobi, Dark Leo & Shredder, Endless Foot Assault, Kaito, Cunning Infiltrator's -2) keep bodies coming. When Dark Leo itself connects with five or more Ninjas out, that player loses half their life twice.",
+    "afterWipe": "The deck runs no wipe of its own. After an opponent's wipe: Ninjas held in hand come back at instant speed off any unblocked attacker; Kaito, Cunning Infiltrator's -2 makes a 2/1 Ninja token; Endless Foot Assault (an enchantment) makes attacking Ninja tokens once you have one creature to attack with; Karai returns creatures from your graveyard; Teferi's Veil keeps attackers phased out through opponents' turns."
+  },
+  "cards": [
+    {
+      "name": "Mist-Syndicate Naga",
+      "slot": "Plan",
+      "note": "The carrier. Each hit makes two token copies under Splinter, and every copy has the same trigger. 3/1: unblockable with Tetsuko."
+    },
+    {
+      "name": "Thousand-Faced Shadow",
+      "slot": "Plan",
+      "note": "Ninjutsu from hand: its enter trigger fires twice, so two token copies of attacking creatures (target a Naga twice) enter tapped and attacking. The copies arrive after blockers, so they're unblocked. Cast for {U} it's a 1-mana flier to ninjutsu off."
+    },
+    {
+      "name": "Spark Double",
+      "slot": "Plan",
+      "note": "Copy of a creature you control, not legendary, plus a +1/+1 counter. A Naga copy becomes 4/2, so Tetsuko no longer makes it unblockable; better on Ingenious Infiltrator or Yuriko (not legendary, so no legend-rule clash)."
+    },
+    {
+      "name": "Glasspool Mimic // Glasspool Shore",
+      "slot": "Plan",
+      "note": "Copy of a creature you control, or play it as a tapped Island-producing land (Glasspool Shore) when you need a land drop."
+    },
+    {
+      "name": "Mirror Room // Fractured Realm",
+      "slot": "Plan",
+      "note": "Mirror Room (3): token copy of a Naga. Later unlock Fractured Realm (7): every trigger of your permanents triggers an extra time, so Ninja triggers fire three times with Splinter."
+    },
+    {
+      "name": "Anointed Procession",
+      "slot": "Plan",
+      "note": "Token doubler: each Naga hit makes four copies with Splinter."
+    },
+    {
+      "name": "Mondrak, Glory Dominus",
+      "slot": "Plan",
+      "note": "Token doubler on a 4/4 body."
+    },
+    {
+      "name": "Exalted Sunborn",
+      "slot": "Plan",
+      "note": "Token doubler. Warp for {1}{W} on the turn a Naga or Moonblade will connect, or hard-cast as a 4/5 lifelink flier."
+    },
+    {
+      "name": "Midnight Pathlighter",
+      "slot": "Plan",
+      "note": "Your creatures can't be blocked except by legendary creatures. Ventures on each player hit."
+    },
+    {
+      "name": "Changeling Outcast",
+      "slot": "Plan",
+      "note": "1-mana unblockable; changeling, so it's a Ninja (Turtle Lair, Higure and Splinter's {1}{U} work on it)."
+    },
+    {
+      "name": "Slither Blade",
+      "slot": "Plan",
+      "note": "1-mana unblockable body to ninjutsu off."
+    },
+    {
+      "name": "Faerie Seer",
+      "slot": "Plan",
+      "note": "1-mana flier; enter scry 2 (not a Ninja, so once)."
+    },
+    {
+      "name": "April O'Neil, Kunoichi Trainee",
+      "slot": "Plan",
+      "note": "Ninja: enter scry 2 triggers twice. Can't be blocked by power 3 or more."
+    },
+    {
+      "name": "Inkrise Infiltrator",
+      "slot": "Plan",
+      "note": "2-mana flying Ninja to ninjutsu off."
+    },
+    {
+      "name": "Yuriko, the Tiger's Shadow",
+      "slot": "Plan",
+      "note": "Every Ninja hit: reveal-and-draw twice, each opponent loses the mana value of each card. Legendary: don't copy it with Sakashima's Student or Phantasmal Image."
+    },
+    {
+      "name": "Moonblade Shinobi",
+      "slot": "Plan",
+      "note": "Hit: two 1/1 flying Illusions (four with a doubler). Fresh bodies to ninjutsu off next turn, unblockable with Tetsuko."
+    },
+    {
+      "name": "Endless Foot Assault",
+      "slot": "Plan",
+      "note": "Whenever you attack, a 1/1 Ninja token attacks each opponent (doubled by Anointed Procession or Mondrak). Unblockable with Tetsuko; ninjutsu off them."
+    },
+    {
+      "name": "Higure, the Still Wind",
+      "slot": "Plan",
+      "note": "Tutor, thematic: each hit searches for a Ninja twice (finds Mist-Syndicate Naga and Yuriko). Also {2}: a Ninja can't be blocked."
+    },
+    {
+      "name": "Mistblade Shinobi",
+      "slot": "Plan",
+      "note": "Ninjutsu {U}. Hit: bounce two of that player's creatures."
+    },
+    {
+      "name": "Karai, Future of the Foot",
+      "slot": "Plan",
+      "note": "Hit: return two creature cards from your graveyard to hand, or to the battlefield if sneak was paid. Rebuilds after a wipe."
+    },
+    {
+      "name": "Throat Slitter",
+      "slot": "Plan",
+      "note": "Hit: destroy two nonblack creatures that player controls."
+    },
+    {
+      "name": "Mothdust Changeling",
+      "slot": "Plan",
+      "note": "1-mana changeling (a Ninja); flies by tapping another creature."
+    },
+    {
+      "name": "Ingenious Infiltrator",
+      "slot": "Card advantage",
+      "note": "Every Ninja hit draws two cards under Splinter. Ninjutsu {U}{B}."
+    },
+    {
+      "name": "Ninja of the Deep Hours",
+      "slot": "Card advantage",
+      "note": "Ninjutsu {1}{U}. Hit: draw two."
+    },
+    {
+      "name": "Moon-Circuit Hacker",
+      "slot": "Card advantage",
+      "note": "Ninjutsu {U}. Hit: draw twice; no discard on the turn it entered."
+    },
+    {
+      "name": "Satoru, the Infiltrator",
+      "slot": "Card advantage",
+      "note": "Draws two whenever nontoken creatures enter without being cast or with no mana spent: ninjutsu, Karai's sneak return, Shark Shredder steals. Sneak is casting with mana, so sneak cards don't draw. Menace 2-drop."
+    },
+    {
+      "name": "Satoru Umezawa",
+      "slot": "Card advantage",
+      "note": "Ninjutsu activation: look at three, keep one (once each turn). Every creature card in hand gains ninjutsu {2}{U}{B}, so Mondrak or Exalted Sunborn can come in attacking."
+    },
+    {
+      "name": "Fallen Shinobi",
+      "slot": "Card advantage",
+      "note": "Hit: that player exiles the top two cards twice; play all four free this turn."
+    },
+    {
+      "name": "Oroku Saki, Shredder Rising",
+      "slot": "Card advantage",
+      "note": "Sneak {1}{B}. Hit: draw two, lose 2 life."
+    },
+    {
+      "name": "Kaito, Bane of Nightmares",
+      "slot": "Card advantage",
+      "note": "Ninjutsu {1}{U}{B}. 0: surveil 2, then draw a card per opponent who lost life this turn. Its +1 emblem pumps Ninjas, which switches Tetsuko off for Nagas: avoid it once the Naga plan is live."
+    },
+    {
+      "name": "Kaito, Cunning Infiltrator",
+      "slot": "Card advantage",
+      "note": "+1: a creature can't be blocked, then loot. Gains loyalty whenever a creature hits a player. -2: 2/1 Ninja token."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Exempt rock: two mana on turn 1 puts a Ninja and Splinter out a turn early."
+    },
+    {
+      "name": "Ornithopter of Paradise",
+      "slot": "Mana advantage",
+      "note": "Mana creature that flies: fixes all three colors and is a turn-2 evasive body to ninjutsu off."
+    },
+    {
+      "name": "Prosperous Thief",
+      "slot": "Mana advantage",
+      "note": "Ninjutsu {1}{U}. Each player your Ninjas hit gives two Treasures."
+    },
+    {
+      "name": "Orochi Soul-Reaver",
+      "slot": "Mana advantage",
+      "note": "Ninjutsu {3}{B}. Each player your creatures hit: two Treasures and two manifested 2/2s from their library."
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction",
+      "note": "Creature removal."
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction",
+      "note": "Instant creature removal."
+    },
+    {
+      "name": "Go for the Throat",
+      "slot": "Interaction",
+      "note": "Instant creature removal, not artifacts."
+    },
+    {
+      "name": "Anguished Unmaking",
+      "slot": "Interaction",
+      "note": "Exiles any nonland permanent."
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction",
+      "note": "Creature or enchantment removal (sorcery). You lose life equal to its mana value."
+    },
+    {
+      "name": "Get Lost",
+      "slot": "Interaction",
+      "note": "Instant: creature, enchantment or planeswalker."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction",
+      "note": "Stops a wipe of any type."
+    },
+    {
+      "name": "Disallow",
+      "slot": "Interaction",
+      "note": "Counters a spell, or an activated or triggered ability."
+    },
+    {
+      "name": "Three Steps Ahead",
+      "slot": "Interaction",
+      "note": "Spree: counter a spell ({1}{U}), copy a creature you control ({3}), or draw two and discard one ({2}); any combination. Late, counter a wipe and copy a Naga at once."
+    },
+    {
+      "name": "Elektra, Daughter of the Hand",
+      "slot": "Interaction",
+      "note": "Sneak {1}{B}{B}. Enter: destroy two opponents' creatures with power 3 or less."
+    },
+    {
+      "name": "Turncoat Kunoichi",
+      "slot": "Interaction",
+      "note": "Enter trigger twice: exile two opponents' creatures. Sneak ({2}{W}{B}) makes the exile permanent."
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "note": "Phase out any number of your nonland permanents: survives destroy, exile, -X/-X and sacrifice wipes. Convoke: tap your creatures to pay."
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Interaction",
+      "note": "Every creature that attacks phases out at end of combat until your untap step: it's safe through every opponent's turn, from sorcery-speed wipes and removal. They can't block."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tundra",
+      "slot": "Lands"
+    },
+    {
+      "name": "Scrubland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "slot": "Lands"
+    },
+    {
+      "name": "Godless Shrine",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Glacial Fortress",
+      "slot": "Lands"
+    },
+    {
+      "name": "Isolated Chapel",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Adarkar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Caves of Koilos",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Seachrome Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Concealed Courtyard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Turtle Lair",
+      "slot": "Lands",
+      "note": "Any color for Ninja spells; {3}, {T}: a Ninja can't be blocked. Also: evasion."
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "note": "Channel: bounce a blocker or save your own creature. Also: interaction."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Channel: mill three and return a creature to hand. Also: recursion."
+    },
+    {
+      "name": "Eiganjo, Seat of the Empire",
+      "slot": "Lands",
+      "note": "Channel: 4 damage to an attacking or blocking creature. Also: interaction."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 5
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 4
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 3
+    },
+    {
+      "name": "April O'Neil, Live on the Scene",
+      "slot": "Card advantage",
+      "note": "A Clue whenever a Mutant, Ninja or Turtle you control enters: every ninjutsu, every Naga copy, every Ninja token. Not a Ninja herself, so Splinter doesn't double it. 2-drop 2/1, unblockable with Tetsuko."
+    },
+    {
+      "name": "Spectral Sailor",
+      "slot": "Plan",
+      "note": "1-mana flash flier to ninjutsu off; {3}{U}: draw a card late. 1/1, so unblockable with Tetsuko."
+    },
+    {
+      "name": "Faerie Mastermind",
+      "slot": "Plan",
+      "note": "2-mana flash flier to ninjutsu off; draws when an opponent draws their second card each turn. Toughness 1: unblockable with Tetsuko."
+    },
+    {
+      "name": "Hoard Robber",
+      "slot": "Mana advantage",
+      "note": "1/3 Rogue: power 1, so Tetsuko makes it unblockable. Each hit makes a Treasure, and as a Rogue it also fires Prosperous Thief."
+    },
+    {
+      "name": "Mockingbird",
+      "slot": "Plan",
+      "note": "X=2 (3 mana total, all of it counts): a flying copy of a Naga. A flying 3/1 still gets Tetsuko's unblockability."
+    },
+    {
+      "name": "Foot Elite",
+      "slot": "Plan",
+      "note": "Attack trigger twice: two other creatures get +1/+0 and indestructible. Fires even when blocked. The +1/+0 is safe on Nagas and other X/1s; on 1/X creatures such as Yuriko or Dark Leo it switches Tetsuko off."
+    },
+    {
+      "name": "Tetsuko Umezawa, Fugitive",
+      "slot": "Plan",
+      "note": "Creatures with power or toughness 1 or less can't be blocked: Nagas (3/1), Changeling Outcast, Moonblade's Illusions, Endless Foot Assault tokens and about a third of the Ninja enablers (the X/1 and 1/X ones). Anything that raises a Naga's toughness switches it off."
+    },
+    {
+      "name": "Moonsnare Specialist",
+      "slot": "Interaction",
+      "note": "Ninjutsu {2}{U}: its enter trigger fires twice, bouncing two creatures (an opponent's best, or your own to save them). By ninjutsu it arrives after blocks, so it can't free a blocked attacker; hard-cast it before combat to clear blockers."
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction",
+      "note": "Stops a wipe of any type; its caster may draw up to two next upkeep and you draw one."
+    },
+    {
+      "name": "Sakashima's Student",
+      "slot": "Plan",
+      "note": "Ninjutsu for {1}{U} as a copy of a Naga that stays on the battlefield, attacking. It can't copy the attacker it returns: return a different unblocked attacker."
+    },
+    {
+      "name": "Dokuchi Silencer",
+      "slot": "Plan",
+      "note": "Hit, twice: discard a creature card to destroy a creature or planeswalker that player controls (two discards for two kills)."
+    },
+    {
+      "name": "Dark Leo & Shredder",
+      "slot": "Plan",
+      "note": "Sneak {W}{B}. Attacking Ninjas have deathtouch. When Dark Leo itself connects: a 1/1 Ninja token twice, and with five or more Ninjas that player loses half their life twice. That halving is the kind of finisher you passed on in the plan choice: your call whether it stays."
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Lands",
+      "note": "Finds an Island: Underground Sea, Tundra, Watery Grave, Hallowed Fountain or a basic."
+    },
+    {
+      "name": "Misty Rainforest",
+      "slot": "Lands",
+      "note": "Finds an Island: Underground Sea, Tundra, Watery Grave, Hallowed Fountain or a basic."
+    },
+    {
+      "name": "Phantasmal Image",
+      "slot": "Plan",
+      "note": "2-mana copy of a Naga or Ingenious Infiltrator. Dies when targeted by anything, including Splinter's own {1}{U}, Higure's {2} and Turtle Lair, and every token an Image-Naga makes has the same weakness: give that line evasion with Tetsuko, not targeted abilities."
+    },
+    {
+      "name": "Cloud of Faeries",
+      "slot": "Mana advantage",
+      "note": "Free flier: untaps the two lands it cost, then a body to ninjutsu off. No net mana; it's tempo."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Kaito Shizuki",
+      "note": "Cut: Kaito Shizuki out, April O'Neil, Live on the Scene in"
+    },
+    {
+      "name": "Walker of Secret Ways",
+      "note": "Cut: Audit: weakest three replaced"
+    },
+    {
+      "name": "Shark Shredder, Killer Clone",
+      "note": "Cut: Audit: weakest three replaced"
+    },
+    {
+      "name": "Three Tree Mascot",
+      "note": "Cut: Audit: weakest three replaced"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 17, 2026",
+      "title": "Audit: card notes corrected",
+      "why": "Fresh audit 2026-12-17, findings S1, S2, C1, C2, C3, C5, C6, C7, C8, C9, C10: rewritten notes, same cards.",
+      "in": [
+        "Mockingbird",
+        "Foot Elite",
+        "Tetsuko Umezawa, Fugitive",
+        "Moonsnare Specialist",
+        "Arcane Denial",
+        "Sakashima's Student",
+        "Dokuchi Silencer",
+        "Dark Leo & Shredder",
+        "Scalding Tarn",
+        "Misty Rainforest",
+        "Phantasmal Image",
+        "Cloud of Faeries"
+      ],
+      "out": [
+        "Mockingbird",
+        "Foot Elite",
+        "Tetsuko Umezawa, Fugitive",
+        "Moonsnare Specialist",
+        "Arcane Denial",
+        "Sakashima's Student",
+        "Dokuchi Silencer",
+        "Dark Leo & Shredder",
+        "Scalding Tarn",
+        "Misty Rainforest",
+        "Phantasmal Image",
+        "Cloud of Faeries"
+      ]
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Audit: weakest three replaced",
+      "why": "Fresh audit 2026-12-17: Walker of Secret Ways (a hand-look trigger on a 1/2), Shark Shredder (4-mana 4/4 with no evasion, needs a creature in their graveyard) and Three Tree Mascot (adds no net mana) do least for the plan. Each replacement is a cheap evasive body; Hoard Robber makes real mana.",
+      "in": [
+        "Spectral Sailor",
+        "Faerie Mastermind",
+        "Hoard Robber"
+      ],
+      "out": [
+        "Walker of Secret Ways",
+        "Shark Shredder, Killer Clone",
+        "Three Tree Mascot"
+      ]
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Kaito Shizuki out, April O'Neil, Live on the Scene in",
+      "why": "Kaito Shizuki's -7 emblem is a generic tutor, which the profile avoids. April makes a Clue whenever a Ninja enters, including every Naga copy and Ninja token.",
+      "in": [
+        "April O'Neil, Live on the Scene"
+      ],
+      "out": [
+        "Kaito Shizuki"
+      ]
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Kaito Shizuki note: name its tutor",
+      "why": "deck_check: Kaito Shizuki's -7 emblem is a tutor and its note must say which kind.",
+      "in": [
+        "Kaito Shizuki"
+      ],
+      "out": [
+        "Kaito Shizuki"
+      ]
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Initial build: lands",
+      "why": "Consistency profile: original duals, shocks, fetches, check, fast and pain lands; Turtle Lair and the channel lands double as roles.",
+      "in": [
+        "Command Tower",
+        "Underground Sea",
+        "Tundra",
+        "Scrubland",
+        "Watery Grave",
+        "Hallowed Fountain",
+        "Godless Shrine",
+        "Polluted Delta",
+        "Flooded Strand",
+        "Marsh Flats",
+        "Scalding Tarn",
+        "Misty Rainforest",
+        "Drowned Catacomb",
+        "Glacial Fortress",
+        "Isolated Chapel",
+        "Underground River",
+        "Adarkar Wastes",
+        "Caves of Koilos",
+        "Darkslick Shores",
+        "Seachrome Coast",
+        "Concealed Courtyard",
+        "Turtle Lair",
+        "Otawara, Soaring City",
+        "Takenuma, Abandoned Mire",
+        "Eiganjo, Seat of the Empire",
+        "Island",
+        "Swamp",
+        "Plains"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Initial build: card advantage, mana, interaction",
+      "why": "Drill 6 picks for the support slots.",
+      "in": [
+        "Ingenious Infiltrator",
+        "Ninja of the Deep Hours",
+        "Moon-Circuit Hacker",
+        "Satoru, the Infiltrator",
+        "Satoru Umezawa",
+        "Fallen Shinobi",
+        "Oroku Saki, Shredder Rising",
+        "Kaito Shizuki",
+        "Kaito, Bane of Nightmares",
+        "Kaito, Cunning Infiltrator",
+        "Sol Ring",
+        "Ornithopter of Paradise",
+        "Three Tree Mascot",
+        "Prosperous Thief",
+        "Orochi Soul-Reaver",
+        "Cloud of Faeries",
+        "Swords to Plowshares",
+        "Infernal Grasp",
+        "Go for the Throat",
+        "Anguished Unmaking",
+        "Feed the Swarm",
+        "Get Lost",
+        "Counterspell",
+        "Arcane Denial",
+        "Disallow",
+        "Three Steps Ahead",
+        "Moonsnare Specialist",
+        "Elektra, Daughter of the Hand",
+        "Turncoat Kunoichi",
+        "Clever Concealment",
+        "Teferi's Veil"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Initial build: plan pool",
+      "why": "Drill 6 picks for the Naga spread plan.",
+      "in": [
+        "Mist-Syndicate Naga",
+        "Thousand-Faced Shadow",
+        "Sakashima's Student",
+        "Phantasmal Image",
+        "Spark Double",
+        "Mockingbird",
+        "Glasspool Mimic // Glasspool Shore",
+        "Mirror Room // Fractured Realm",
+        "Anointed Procession",
+        "Mondrak, Glory Dominus",
+        "Exalted Sunborn",
+        "Tetsuko Umezawa, Fugitive",
+        "Midnight Pathlighter",
+        "Changeling Outcast",
+        "Slither Blade",
+        "Faerie Seer",
+        "April O'Neil, Kunoichi Trainee",
+        "Inkrise Infiltrator",
+        "Yuriko, the Tiger's Shadow",
+        "Moonblade Shinobi",
+        "Dark Leo & Shredder",
+        "Endless Foot Assault",
+        "Higure, the Still Wind",
+        "Mistblade Shinobi",
+        "Karai, Future of the Foot",
+        "Foot Elite",
+        "Throat Slitter",
+        "Mothdust Changeling",
+        "Walker of Secret Ways",
+        "Dokuchi Silencer",
+        "Shark Shredder, Killer Clone"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool: Splinter has one value source (Ninja creature triggers) and the Ninja pool (83 cards) fills it. Lands 38 to 37 and mana advantage 10 to 6: a 3-mana commander and a curve of mostly 1-4 drops, ninjutsu and sneak costs are cheap, and the profile rules out plain rocks, so few good ramp creatures exist in Esper. Interaction 15 stays at the template number because the spread board is the table's biggest wipe target. Plan 26 to 31 takes the freed slots for evasion enablers and Naga copies."
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Every triggered ability on a Ninja creature triggers twice: enter triggers (Moonsnare Specialist bounces two, Elektra kills two), combat-damage triggers (Yuriko drains twice, Ingenious Infiltrator draws two) and attack triggers (Foot Elite).",
+    "Ninjutsu and sneak put Ninjas in from hand after blockers, so their enter triggers fire mid-combat and their hit triggers fire the same turn, with no summoning sickness.",
+    "Splinter's {1}{U} makes the best Ninja unblockable each turn; cheap fliers and unblockable 1-drops are the bodies ninjutsu returns.",
+    "Changelings are Ninjas: Changeling Outcast is a 1-mana unblockable Ninja, and every changeling counts for Yuriko, Ingenious Infiltrator and Dark Leo's five-Ninja check.",
+    "Splinter itself has no triggers; it is a 3-mana 2/4 that does nothing alone, so the deck must have Ninjas to double."
+  ],
+  "valueSources": [
+    {
+      "source": "Splinter's static: Ninja creatures' triggered abilities trigger an additional time",
+      "needs": "Ninja creatures (and changelings) with enter, attack or combat-damage triggers",
+      "query": "id<=WUB f:commander t:ninja -is:gamechanger"
+    },
+    {
+      "source": "{1}{U}: target Ninja can't be blocked",
+      "needs": "Ninjas worth connecting; no cards of its own beyond the Ninja pool",
+      "query": "id<=WUB f:commander t:ninja -is:gamechanger",
+      "shared": 100
+    }
+  ],
+  "pool": [
+    {
+      "label": "Commander trigger doubling: Ninja creatures (83)",
+      "query": "id<=WUB f:commander t:ninja -is:gamechanger",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander activated ability: changelings count as Ninjas (33)",
+      "query": "id<=WUB f:commander -is:gamechanger (keyword:changeling or o:\"is every creature type\") t:creature",
+      "slot": "Plan"
+    },
+    {
+      "label": "Cards that name Ninjas, incl. Ninja token makers (19)",
+      "query": "id<=WUB f:commander -is:gamechanger o:ninja -t:ninja",
+      "slot": "Plan"
+    },
+    {
+      "label": "Copies or doubles triggers",
+      "query": "id<=WUB f:commander -is:gamechanger (o:\"triggers an additional time\" or o:\"copy target triggered ability\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Event chain, blockers step: cheap evasive non-Ninja attackers to ninjutsu off (559)",
+      "query": "id<=WUB f:commander -is:gamechanger t:creature mv<=2 -t:ninja (o:\"can't be blocked\" or keyword:flying or keyword:shadow or keyword:skulk or keyword:menace)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Team evasion (46)",
+      "query": "id<=WUB f:commander -is:gamechanger (o:\"creatures you control can't be blocked\" or o:\"creatures you control have flying\" or o:\"creatures you control gain flying\" or o:\"can't be blocked this turn\" o:\"creatures you control\" or o:\"creatures you control with power or toughness\" or o:\"ninjas you control\" o:\"menace\") -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Carriers: hit makes a copy of itself (7; only Mist-Syndicate Naga is a Ninja)",
+      "query": "id<=WUB f:commander -is:gamechanger (o:\"deals combat damage to a player, create a token that's a copy\" or o:\"deal combat damage to a player, create a token that's a copy\" or o:\"create a token that's a copy of it\" o:\"combat damage\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Multipliers and copies: token doublers (otag:token-doubler, probed in registry) and clones (69)",
+      "query": "id<=WUB f:commander -is:gamechanger (otag:token-doubler or o:\"create a token that's a copy of\" o:\"creature you control\" or o:\"enter as a copy of a creature you control\" or o:\"enter as a copy of any creature\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Protection: phasing (otag:phasing, registry exemplar Clever Concealment) (10)",
+      "query": "id<=WUB f:commander -is:gamechanger (otag:phasing or o:\"phase out\") (t:instant or t:enchantment or t:creature) o:\"you control\"",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Ninja card advantage (otag:card-advantage, probed on Ninja of the Deep Hours 2026-12-17) (24)",
+      "query": "id<=WUB f:commander -is:gamechanger otag:card-advantage (t:ninja or o:ninja)",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Mana creatures, Treasure and ninjutsu discounts (94)",
+      "query": "id<=WUB f:commander -is:gamechanger t:creature mv<=3 (o:\"{T}: Add\" or o:\"create a treasure\" or o:\"ninjutsu abilities you activate cost\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Cheap removal (otag:removal, registry exemplar Swords to Plowshares, probed 2026-12-17) (809)",
+      "query": "id<=WUB f:commander -is:gamechanger otag:removal (t:instant or t:sorcery) mv<=3 -o:\"each creature\"",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Counterspells (otag:counterspell, probed on Counterspell 2026-12-17) (256)",
+      "query": "id<=WUB f:commander -is:gamechanger otag:counterspell t:instant mv<=3",
+      "slot": "Interaction"
+    }
+  ],
+  "template": "default",
+  "signature": {
+    "ability": "Splinter's static: a Ninja creature's triggered ability triggers an additional time",
+    "firedBy": "Any trigger on a Ninja creature you control: an enter trigger (ninjutsu or sneak in mid-combat), an attack trigger, or a combat-damage trigger. Changelings are Ninjas.",
+    "enablers": [
+      "Mist-Syndicate Naga",
+      "Thousand-Faced Shadow",
+      "April O'Neil, Kunoichi Trainee",
+      "Moonsnare Specialist",
+      "Elektra, Daughter of the Hand",
+      "Turncoat Kunoichi",
+      "Foot Elite",
+      "Satoru, the Infiltrator",
+      "Yuriko, the Tiger's Shadow",
+      "Ingenious Infiltrator",
+      "Ninja of the Deep Hours",
+      "Moon-Circuit Hacker",
+      "Prosperous Thief",
+      "Moonblade Shinobi",
+      "Dark Leo & Shredder",
+      "Higure, the Still Wind",
+      "Mistblade Shinobi",
+      "Karai, Future of the Foot",
+      "Throat Slitter",
+      "Dokuchi Silencer",
+      "Fallen Shinobi",
+      "Oroku Saki, Shredder Rising",
+      "Orochi Soul-Reaver",
+      "Satoru Umezawa"
+    ],
+    "byTurn": 4,
+    "repeatable": "Splinter's own {1}{U} makes one Ninja unblockable every turn, so a hit trigger is available each turn once any Ninja with one is out."
+  },
+  "engine": {
+    "name": "Exponential spread through Mist-Syndicate Naga, plus doubled Ninja triggers",
+    "page": "engines/exponential-spread",
+    "roles": [
+      {
+        "role": "Cheap carriers: the Ninja whose hit makes more of itself",
+        "cards": [
+          "Mist-Syndicate Naga"
+        ]
+      },
+      {
+        "role": "Extra carriers: copy a Naga already out",
+        "cards": [
+          "Thousand-Faced Shadow",
+          "Sakashima's Student",
+          "Phantasmal Image",
+          "Spark Double",
+          "Mockingbird",
+          "Glasspool Mimic",
+          "Mirror Room // Fractured Realm",
+          "Three Steps Ahead"
+        ]
+      },
+      {
+        "role": "Finding the carrier (thematic Ninja tutor and digging)",
+        "cards": [
+          "Higure, the Still Wind",
+          "Satoru Umezawa",
+          "April O'Neil, Kunoichi Trainee",
+          "Faerie Seer"
+        ]
+      },
+      {
+        "role": "Evasion for the class",
+        "cards": [
+          "Tetsuko Umezawa, Fugitive",
+          "Midnight Pathlighter",
+          "Turtle Lair",
+          "Higure, the Still Wind",
+          "Kaito, Cunning Infiltrator"
+        ]
+      },
+      {
+        "role": "Multipliers: token doublers",
+        "cards": [
+          "Anointed Procession",
+          "Mondrak, Glory Dominus",
+          "Exalted Sunborn"
+        ]
+      },
+      {
+        "role": "Cheap evasive bodies to ninjutsu off",
+        "cards": [
+          "Changeling Outcast",
+          "Slither Blade",
+          "Faerie Seer",
+          "Mothdust Changeling",
+          "Inkrise Infiltrator",
+          "Spectral Sailor",
+          "Faerie Mastermind",
+          "Hoard Robber",
+          "Ornithopter of Paradise",
+          "Cloud of Faeries",
+          "April O'Neil, Kunoichi Trainee"
+        ]
+      },
+      {
+        "role": "Stacked payoffs on the same trigger (Ninja hits, doubled)",
+        "cards": [
+          "Yuriko, the Tiger's Shadow",
+          "Ingenious Infiltrator",
+          "Prosperous Thief",
+          "Moonblade Shinobi",
+          "Dark Leo & Shredder",
+          "Ninja of the Deep Hours",
+          "Fallen Shinobi",
+          "April O'Neil, Live on the Scene"
+        ]
+      },
+      {
+        "role": "Reliability: attack triggers and tokens that don't need a hit",
+        "cards": [
+          "Endless Foot Assault",
+          "Foot Elite",
+          "Kaito, Cunning Infiltrator"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Teferi's Veil",
+          "Clever Concealment",
+          "Counterspell",
+          "Arcane Denial",
+          "Disallow",
+          "Three Steps Ahead"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Shredder, Shadow Master",
+      "slot": "Plan",
+      "why": "Half-life finisher whose copies hit every opponent; the plan choice excluded the halving finishers. Dark Leo & Shredder, which halves only on its own hit, stays pending the player's call."
+    },
+    {
+      "name": "Silver-Fur Master",
+      "slot": "Mana advantage",
+      "why": "Ninjutsu discount, but +1/+1 to other Ninjas makes a Naga 4/2, so Tetsuko stops making it unblockable."
+    },
+    {
+      "name": "Splinter, Hamato Yoshi",
+      "slot": "Plan",
+      "why": "Same anthem problem: +1/+1 to other Ninjas switches Tetsuko off for Nagas."
+    },
+    {
+      "name": "Impostor Syndrome",
+      "slot": "Plan",
+      "why": "Six mana, copies only nontoken creatures, and it isn't a Ninja, so Splinter doesn't double it."
+    },
+    {
+      "name": "Ojer Taq, Deepest Foundation",
+      "slot": "Plan",
+      "why": "Triples creature tokens, but six mana; three cheaper doublers are enough."
+    },
+    {
+      "name": "Cackling Counterpart",
+      "slot": "Plan",
+      "why": "Copies a Naga at instant speed, but needs one already out; eight copy effects already do that."
+    },
+    {
+      "name": "Quasiduplicate",
+      "slot": "Plan",
+      "why": "Same: a copy effect with nothing to copy until a Naga lands."
+    },
+    {
+      "name": "Mirror Image",
+      "slot": "Plan",
+      "why": "Three-mana copy; Phantasmal Image does it for two."
+    },
+    {
+      "name": "Omni-Changeling",
+      "slot": "Plan",
+      "why": "Five-mana copy; convoke helps but the copy slots are full."
+    },
+    {
+      "name": "Fated Infatuation",
+      "slot": "Plan",
+      "why": "{U}{U}{U} in a three-color deck."
+    },
+    {
+      "name": "Keeper of Keys",
+      "slot": "Plan",
+      "why": "Team unblockable only while you're the monarch, on a 5-drop; Tetsuko and Midnight Pathlighter are cheaper."
+    },
+    {
+      "name": "Levitation",
+      "slot": "Plan",
+      "why": "Team flying for four, but it adds nothing else. The audit's sim: in for Walker it moved the evasive-only median from 13 to 12, not enough for turn 8."
+    },
+    {
+      "name": "Hushbringer",
+      "slot": "Plan",
+      "why": "Stops creatures entering from causing triggers: it shuts off the deck's own enter triggers."
+    },
+    {
+      "name": "Kaito Shizuki",
+      "slot": "Card advantage",
+      "why": "Its -7 emblem is a generic tutor, which the profile avoids. Swapped for April O'Neil, Live on the Scene."
+    },
+    {
+      "name": "Nashi, Moon Sage's Scion",
+      "slot": "Card advantage",
+      "why": "Pays life per card played from the exile; Ingenious Infiltrator and Yuriko draw for free."
+    },
+    {
+      "name": "Krang & Shredder",
+      "slot": "Card advantage",
+      "why": "Six mana."
+    },
+    {
+      "name": "Ninja's Blades",
+      "slot": "Card advantage",
+      "why": "Equip {2} each time; Ninjas already have hit triggers of their own."
+    },
+    {
+      "name": "Okiba-Gang Shinobi",
+      "slot": "Plan",
+      "why": "Discard four is strong, but five mana and the plan is the board, not their hands."
+    },
+    {
+      "name": "Silver Myr",
+      "slot": "Mana advantage",
+      "why": "Plain mana with no evasion; Ornithopter of Paradise flies and fixes."
+    },
+    {
+      "name": "Mana Leak",
+      "slot": "Interaction",
+      "why": "Weak late, when wipes come."
+    },
+    {
+      "name": "Universal Automaton",
+      "slot": "Plan",
+      "why": "1-mana changeling with no evasion; Changeling Outcast and Mothdust Changeling get through."
+    },
+    {
+      "name": "Walker of Secret Ways",
+      "slot": "Plan",
+      "why": "Cut after the audit: its hit trigger only looks at a hand, and the reuse trick costs {1}{U} plus another ninjutsu."
+    },
+    {
+      "name": "Shark Shredder, Killer Clone",
+      "slot": "Plan",
+      "why": "Cut after the audit: a 4-mana 4/4 with no evasion; its trigger needs a creature in their graveyard."
+    },
+    {
+      "name": "Three Tree Mascot",
+      "slot": "Mana advantage",
+      "why": "Cut after the audit: {1} for one mana adds no net mana. Hoard Robber makes Treasure instead."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening and curve",
+      "items": [
+        "Keep hands with two or more lands and a 1-2 mana evasive body (Changeling Outcast, Slither Blade, Faerie Seer, Spectral Sailor, Mothdust Changeling, Faerie Mastermind, Inkrise Infiltrator, Ornithopter of Paradise, Cloud of Faeries).",
+        "Turn 1-2: an evasive body. Turn 2-3: attack with it and ninjutsu a cheap Ninja in (Moon-Circuit Hacker {U}, Mistblade Shinobi {U}, Ninja of the Deep Hours {1}{U}, Prosperous Thief {1}{U}). Turn 3-4: Splinter.",
+        "Ninjutsu returns the unblocked attacker to your hand: recast it next turn and do it again. Ninjutsu happens after blockers are declared, so the Ninja enters unblocked."
+      ]
+    },
+    {
+      "title": "Splinter's doubling",
+      "items": [
+        "Every triggered ability on a Ninja creature you control triggers twice: enter, attack and combat-damage triggers. Targets are chosen separately for each instance (Moonsnare Specialist can bounce two different creatures).",
+        "Splinter's {1}{U} makes one Ninja unblockable; activate it once per Ninja you need through. Changelings are Ninjas, so it works on Changeling Outcast and the token copies of a Naga.",
+        "April O'Neil, Live on the Scene, Endless Foot Assault and Teferi's Veil are not Ninjas: their triggers happen once. The token doublers are replacement effects and apply to every token you create.",
+        "Satoru, the Infiltrator draws only when the entering creatures weren't cast or had no mana spent: ninjutsu counts, sneak does not (sneak is casting with mana)."
+      ]
+    },
+    {
+      "title": "The Naga engine",
+      "items": [
+        "**Mist-Syndicate Naga** is the only Ninja that copies itself. Each hit makes two token copies (four with Anointed Procession, Mondrak or Exalted Sunborn). Copies arrive after damage, so they attack next turn.",
+        "With **Tetsuko Umezawa** out, every 3/1 Naga can't be blocked. Anything that raises a Naga's toughness (Spark Double's counter, Kaito, Bane of Nightmares's +1/+1 emblem) switches that off. Foot Elite's +1/+0 does not: a 4/1 Naga is still unblockable.",
+        "Once a Naga is out, every clone is another Naga: Thousand-Faced Shadow by ninjutsu makes two attacking token copies of it at once; Sakashima's Student ninjutsus in as a copy of a Naga that stays on the battlefield (it can't copy the attacker it returns); Mockingbird needs X=2.",
+        "Without a Naga, copy Ingenious Infiltrator (each Ninja hit draws two more) or Moonblade Shinobi; never copy a legendary creature with Phantasmal Image or Sakashima's Student (the legend rule kills one). Spark Double's copy isn't legendary.",
+        "Higure, the Still Wind's hit searches twice: take Mist-Syndicate Naga first, then Thousand-Faced Shadow or Yuriko. It finds Ninja cards only: Tetsuko isn't one."
+      ]
+    },
+    {
+      "title": "Finishing",
+      "items": [
+        "Yuriko: every Ninja hit reveals two cards; each opponent loses their total mana value. Lands reveal 0.",
+        "Dark Leo & Shredder: when Dark Leo itself connects with five or more Ninjas out (tokens and changelings count), that player loses half their life twice.",
+        "Exalted Sunborn: warp it for {1}{W} on the turn a Naga will connect; it's exiled at end step and can be cast again later."
+      ]
+    },
+    {
+      "title": "Protection: what each card stops",
+      "items": [
+        "**Teferi's Veil**: creatures that attacked phase out at end of combat and stay out through every opponent's turn. Stops sorcery-speed wipes and removal; does not protect creatures that didn't attack (including Naga copies made that combat), and attackers can't block.",
+        "**Clever Concealment**: phases out any of your nonland permanents in response: beats destroy, exile, -X/-X and sacrifice wipes. Convoke: tap creatures to pay.",
+        "**Counterspell, Arcane Denial, Disallow, Three Steps Ahead**: counter the wipe itself. Disallow also counters an ability.",
+        "Phantasmal Image dies the moment anything targets it, including Splinter's own {1}{U}, Higure's {2} and Turtle Lair. Every token an Image-Naga makes has the same weakness: give that line evasion with Tetsuko."
+      ]
+    },
+    {
+      "title": "Hold or play around",
+      "items": [
+        "Hold one counterspell or Clever Concealment once the board has three or more Nagas: it is the biggest wipe target at the table.",
+        "Your tokens die to wipes for good; keep a Ninja or two in hand to ninjutsu back in after one.",
+        "Moonsnare Specialist by ninjutsu can't free a blocked attacker (blocks are locked); hard-cast it before combat to clear blockers.",
+        "Turtle Lair's colored mana pays for Ninja spells (sneak too) but not for ninjutsu, which is an ability."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-17",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "S1. Mockingbird needs X=3 to copy a Naga",
+      "S2. Foot Elite's +1/+0 switches Tetsuko off on a Naga",
+      "S3. Faerie Seer is a signature enabler"
+    ],
+    "corrected": [
+      "C1. Tetsuko covers most enablers",
+      "C2. Phantasmal Image dies only to Foot Elite or Kaito targeting",
+      "C3. Moonsnare Specialist by ninjutsu bounces blockers to free attackers",
+      "C4. Endless Foot Assault makes tokens after a wipe with no creature",
+      "C5. Arcane Denial: the caster draws two",
+      "C6. Sakashima's Student ninjutsus in as a Naga copy",
+      "C7. Dokuchi Silencer: one discard, two kills",
+      "C8. Three Tree Mascot and Cloud of Faeries add mana",
+      "C9. Dark Leo halves on any Ninja hit, and no halving finishers in the plan",
+      "C10. Scalding Tarn and Misty Rainforest find the shocks",
+      "C11. Token doublers have triggers Splinter doesn't double",
+      "C12. Changeling enter triggers double",
+      "C13. Seven clone effects; Walker of Secret Ways as an enabler"
+    ],
+    "repicked": [
+      {
+        "claim": "S1. Mockingbird needs X=3 to copy a Naga",
+        "card": "Mockingbird",
+        "decision": "kept",
+        "reason": "X=2 (3 mana total) copies a Naga; the card is better than stated."
+      },
+      {
+        "claim": "S2. Foot Elite's +1/+0 switches Tetsuko off on a Naga",
+        "card": "Foot Elite",
+        "decision": "kept",
+        "reason": "Safe on Nagas and X/1s; note now warns only for 1/X creatures."
+      },
+      {
+        "claim": "S3. Faerie Seer is a signature enabler",
+        "card": "Faerie Seer",
+        "decision": "kept",
+        "reason": "Removed from enablers; stays as a 1-mana flier to ninjutsu off and digging."
+      },
+      {
+        "claim": "C1. Tetsuko covers most enablers",
+        "card": "Tetsuko Umezawa, Fugitive",
+        "decision": "kept",
+        "reason": "Still covers every Naga and the evasive bodies; note says about a third of the Ninja enablers."
+      },
+      {
+        "claim": "C2. Phantasmal Image dies only to Foot Elite or Kaito targeting",
+        "card": "Phantasmal Image",
+        "decision": "kept",
+        "reason": "Note and Field Orders now name Splinter's {1}{U}, Higure and Turtle Lair and that its Naga tokens inherit the weakness; use Tetsuko for that line."
+      },
+      {
+        "claim": "C3. Moonsnare Specialist by ninjutsu bounces blockers to free attackers",
+        "card": "Moonsnare Specialist",
+        "decision": "kept",
+        "reason": "Two bounces still strong; hard-cast before combat to clear blockers."
+      },
+      {
+        "claim": "C4. Endless Foot Assault makes tokens after a wipe with no creature",
+        "card": "Endless Foot Assault",
+        "decision": "kept",
+        "reason": "Needs one attacker; afterWipe rewritten."
+      },
+      {
+        "claim": "C5. Arcane Denial: the caster draws two",
+        "card": "Arcane Denial",
+        "decision": "kept",
+        "reason": "Wording fixed; still a 2-mana answer to any wipe."
+      },
+      {
+        "claim": "C6. Sakashima's Student ninjutsus in as a Naga copy",
+        "card": "Sakashima's Student",
+        "decision": "kept",
+        "reason": "Copies a Naga that stays out; return a different attacker."
+      },
+      {
+        "claim": "C7. Dokuchi Silencer: one discard, two kills",
+        "card": "Dokuchi Silencer",
+        "decision": "kept",
+        "reason": "Two discards for two kills; note fixed."
+      },
+      {
+        "claim": "C8. Three Tree Mascot and Cloud of Faeries add mana",
+        "card": "Three Tree Mascot",
+        "decision": "swapped",
+        "reason": "Mascot out for Hoard Robber (real Treasure, unblockable with Tetsuko). Cloud of Faeries kept as a free flier, note says no net mana."
+      },
+      {
+        "claim": "C9. Dark Leo halves on any Ninja hit, and no halving finishers in the plan",
+        "card": "Dark Leo & Shredder",
+        "decision": "kept",
+        "reason": "Halving only on its own hit; kept pending the player's call, and the Shredder considered reason now says so."
+      },
+      {
+        "claim": "C10. Scalding Tarn and Misty Rainforest find the shocks",
+        "card": "Scalding Tarn",
+        "decision": "kept",
+        "reason": "Notes list the four Island duals; Godless Shrine is not among them."
+      },
+      {
+        "claim": "C11. Token doublers have triggers Splinter doesn't double",
+        "decision": "no card",
+        "reason": "Field Orders line rewritten: they are replacement effects."
+      },
+      {
+        "claim": "C12. Changeling enter triggers double",
+        "decision": "no card",
+        "reason": "Synergy point rewritten: changelings count as Ninjas for Yuriko, Infiltrator and Dark Leo."
+      },
+      {
+        "claim": "C13. Seven clone effects; Walker of Secret Ways as an enabler",
+        "card": "Walker of Secret Ways",
+        "decision": "swapped",
+        "reason": "Considered reason says eight copy effects. Walker cut for Spectral Sailor (audit's weakest three); Shark Shredder also cut for Faerie Mastermind."
+      }
+    ],
+    "notes": "Auditor's full report: audit.md. Every finding was checked against card text and rulings (Mockingbird and Sakashima's Student rulings re-read by the builder); none rejected.",
+    "profile": [
+      "Mana rocks: met. Sol Ring only (exempt); Ornithopter of Paradise and Hoard Robber are creatures that get through and fix or make Treasure.",
+      "Win turn 7-8: missed. Builder's sim median 12, auditor's median 10 with no blockers and 13 when only evasive creatures connect (32% and 5% by turn 8). Naga by turn 5 in 14-19% of games. No 1-4 card swap tested closes it; recorded turn 11 (untested).",
+      "Tutors: met. Higure, the Still Wind only (thematic, Ninja cards); Kaito Shizuki's generic -7 was cut.",
+      "Land destruction: met. None.",
+      "Multi-card board loops: met. The Naga growth is exponential but not a loop.",
+      "Mana profile, consistency: met. Original duals, shocks, fetches, checklands, fastlands, painlands; no land that always enters tapped.",
+      "Export format: met. Archidekt text saved as splinter.archidekt.txt."
+    ]
+  },
+  "games": [
+    {
+      "date": "2026-12-18",
+      "result": "Goldfish: stopped turn 11, no win (opponent wipes simulated)",
+      "notes": "Naga never drawn; backup Ninja beats only. Simulated removal/wipes: Boros Charm (T4), Reforge the Soul (T5), Bedevil (T7), Crux of Fate (T8), Battle of Bywater (T10). Prosperous Thief triggers once per player hit per damage step ('one or more' counts per player; Thopter Spy Network ruling), doubled by Splinter: 3 Thieves hitting 3 opponents = 18 Treasures. T7: 2 Thieves, 2 players hit = 8 (correct as logged). T8: 2 Thieves at combat (Mimic copy came after), at most 3 players = 12 max; about 50 were logged. Treasures were also never sacrificed. With 12 on T8, T9's line (Splinter at 7, Takenuma, Moonblade ninjutsu, Mothdust = 14 mana) is still affordable. Finding: Prosperous Thief plus copy effects (Mockingbird, Glasspool Mimic) is a Treasure engine that scales with opponents hit: 2 per Thief per player under Splinter, so spread attacks. Good plays: T6 ninjutsu returning Splinter, then recast from hand at no tax; Mothdust survived Crux as a changeling Dragon; Takenuma channel cost 1 less with Splinter out. Small misses: no land T2 with Caves and Eiganjo in hand; Mockingbird needed only 3 mana to copy a MV3 Thief.",
+      "signatureTurns": [
+        7,
+        8,
+        10
+      ]
+    }
+  ]
+}

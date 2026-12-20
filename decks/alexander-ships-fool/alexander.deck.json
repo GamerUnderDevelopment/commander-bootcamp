@@ -1421,5 +1421,12 @@
       "Mana profile consistency: met. Untapped or conditionally untapped duals, no fetches.",
       "Export format archidekt: met. deck_export run in archidekt format and saved to alexander.archidekt.txt."
     ]
-  }
+  },
+  "games": [
+    {
+      "date": "2026-12-15",
+      "result": "Won (turn not stated)",
+      "notes": "Date is when the player reported it; the game date wasn't given. Reported by the player: won with Alexander's burn plus Razorkin Needlehead, activating Alexander three times a turn, and on each opponent's turn too, with Twinflame Tyrant out. The player remembered Tyrant as adding 1 damage; it doubles. First win in months. Not recorded: the win turn, which cards gave the extra activations, whether payloads were stacked, and how much the table attacked."
+    }
+  ]
 }

@@ -1,0 +1,1429 @@
+{
+  "name": "Nashi, Searcher in the Dark: Discard Engine",
+  "commander": [
+    "Nashi, Searcher in the Dark"
+  ],
+  "builtWith": {
+    "version": "0.1.x",
+    "content": "unrecorded",
+    "date": "December 15, 2026",
+    "note": "stamped after the build; card-finding rules of v0.1.0 plus the 12-14 changes, then hand-edited"
+  },
+  "bracket": 2,
+  "description": "Nashi stays small and refills your hand every turn. Spare cards are discarded for fliers, Zombies and drain, behind a light pillowfort.",
+  "structure": {
+    "Lands": 37,
+    "Mana advantage": 8,
+    "Card advantage": 6,
+    "Interaction": 16,
+    "Plan": 32
+  },
+  "winPlan": {
+    "primary": "Nashi and the draw step keep the hand full, and every spare card is discarded to drain the table. With Faith of the Devoted out, each discard can cost each opponent 2 life for {1}. Monument to Endurance adds 3 life once per turn, on any player's turn. Grim Guardian and Balemurk Leech add 1 per enchantment you play, and Sanctum of Stone Fangs adds 1 a turn. Bloodletter of Aclazotz or Wound Reflection doubles a drain turn.",
+    "turn": 10,
+    "backup": "A token army: Drakes, Zombies and Birds attack, in the air once Wonder is in the graveyard and you control an Island. The Scarab God drains 1 per Zombie at your upkeep.",
+    "pieces": [
+      "Monument to Endurance",
+      "Faith of the Devoted",
+      "Bloodletter of Aclazotz",
+      "Wound Reflection",
+      "The Scarab God",
+      "Gray Merchant of Asphodel"
+    ],
+    "afterWipe": "If a payoff and an outlet are already out, drain continues after The Meathook Massacre. Faith of the Devoted, Monument to Endurance and Sanctum of Stone Fangs keep draining, and Wound Reflection doubles them. Unfulfilled Desires, Scuttletide, Zombie Infestation, Compulsion and Geier Reach Sanitarium keep discarding. Drake Haven and Zombie Infestation rebuild a board. An enchantment wipe ends nearly all of this: hold a counterspell for it.",
+    "alternates": [
+      "Gray Merchant returned with Animate Dead, Necromancy or The Scarab God for a second drain",
+      "21 commander damage is not a plan here: an unpumped Nashi would need eleven hits"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Aqueous Form",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked. Scry 1 on each attack sets up the mill."
+    },
+    {
+      "name": "Cloak of Mists",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked."
+    },
+    {
+      "name": "Aether Tunnel",
+      "slot": "Plan",
+      "note": "Evasion: +1/+0 and can't be blocked."
+    },
+    {
+      "name": "Arcane Flight",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying for {U}."
+    },
+    {
+      "name": "Wingspan Stride",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying. {2}{U} returns it to hand, so it can be recast to trigger Grim Guardian and Balemurk Leech again, or discarded."
+    },
+    {
+      "name": "Smoke Shroud",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying. Good discard: Nashi is a Ninja, so when Nashi enters it may return from the graveyard attached."
+    },
+    {
+      "name": "Dragon Wings",
+      "slot": "Plan",
+      "note": "Evasion: flying. Or cycle it for {1}{U}: cycling is a discard, so it triggers every discard payoff and draws a card. Its graveyard clause needs a creature with mana value 6 or greater, and this deck has none of its own."
+    },
+    {
+      "name": "Security Bypass",
+      "slot": "Plan",
+      "note": "Evasion: can't be blocked while attacking alone, so it works against a token attack. Each hit connives: draw, then discard, which triggers the payoffs. A nonland discard also puts a +1/+1 counter on Nashi."
+    },
+    {
+      "name": "Cartouche of Knowledge",
+      "slot": "Plan",
+      "note": "Evasion: +1/+1 and flying, and draws a card on entering."
+    },
+    {
+      "name": "Rune of Flight",
+      "slot": "Plan",
+      "note": "Evasion: flying, and draws a card on entering."
+    },
+    {
+      "name": "Cover of Darkness",
+      "slot": "Plan",
+      "note": "Evasion for a whole type. Name Zombie for the token army. Name Wizard to cover Nashi, Rona, Vohar, Ertai and The Raven Man. Opponents' creatures of that type get fear too. Not an Aura, so it stays when Nashi dies."
+    },
+    {
+      "name": "Wonder",
+      "slot": "Plan",
+      "note": "Team flying from the graveyard while you control an Island. Nashi's mill or any discard puts it there, so don't cast it. Graveyard hate turns it off."
+    },
+    {
+      "name": "Zombie Infestation",
+      "slot": "Plan",
+      "note": "Outlet: discard two cards, no mana, at instant speed. Faith, Drake Haven and Monument trigger for each card; Tinybones and Dying to Serve trigger once for the pair. Makes Zombies for The Scarab God."
+    },
+    {
+      "name": "Scuttletide",
+      "slot": "Plan",
+      "note": "Outlet: {1} and a card for a 0/3 blocker, as often as you can pay. Crabs get +1/+1 with four card types in your graveyard."
+    },
+    {
+      "name": "Vohar, Vodalian Desecrator",
+      "slot": "Plan",
+      "note": "Outlet every turn: tap to draw, then discard. Legendary, so Nashi finds it."
+    },
+    {
+      "name": "Faith of the Devoted",
+      "slot": "Plan",
+      "note": "Win piece. You may pay {1} once per discard: each opponent loses 2 and you gain 2."
+    },
+    {
+      "name": "Monument to Endurance",
+      "slot": "Plan",
+      "note": "Win piece. Each discard picks a mode not yet chosen this turn: each opponent loses 3, draw a card, or a Treasure. So it drains once per turn, on every player's turn. Nashi can't find it."
+    },
+    {
+      "name": "Drake Haven",
+      "slot": "Plan",
+      "note": "Pay {1} per discard for a 2/2 flier. The fliers attack and block, and stay when Nashi dies."
+    },
+    {
+      "name": "Dying to Serve",
+      "slot": "Plan",
+      "note": "A tapped 2/2 Zombie the first time you discard each turn, opponents' turns included."
+    },
+    {
+      "name": "The Raven Man",
+      "slot": "Plan",
+      "note": "A 1/1 flier at each end step if any player discarded that turn. Discarding to hand size happens after that, too late for it. The Birds can't block. The tap ability makes each opponent discard one card: use it lightly."
+    },
+    {
+      "name": "Tinybones, Pocket Nuisance",
+      "slot": "Plan",
+      "note": "1 damage to each opponent whenever a player discards one or more cards, once per player. Geier Reach Sanitarium makes every player discard, so that is 4 damage to each opponent at a full table. Entering makes each opponent discard, which is 3 damage to each opponent at a full table if all three have a card."
+    },
+    {
+      "name": "Polluted Cistern // Dim Oubliette",
+      "slot": "Plan",
+      "note": "Each Nashi hit drains every opponent 1 per card type milled, including cards you then take. Discards don't count, only cards from your library. Dim Oubliette later mills three, then returns a creature from your graveyard straight to the battlefield, so Gray Merchant drains at once."
+    },
+    {
+      "name": "Grim Guardian",
+      "slot": "Plan",
+      "note": "Enchantress payoff: each opponent loses 1 per enchantment you play, itself included. 1/4 blocker and a Zombie."
+    },
+    {
+      "name": "Balemurk Leech",
+      "slot": "Plan",
+      "note": "Enchantress payoff: each opponent loses 1 per enchantment you play. Nashi can't find it."
+    },
+    {
+      "name": "Bloodletter of Aclazotz",
+      "slot": "Plan",
+      "note": "Win piece. Doubles all life opponents lose during your turn, combat damage included. Not on their turns. Nashi can't find it."
+    },
+    {
+      "name": "Wound Reflection",
+      "slot": "Plan",
+      "note": "Win piece. At every end step, each opponent loses again what they lost that turn. Enchantment, so Nashi finds it."
+    },
+    {
+      "name": "The Scarab God",
+      "slot": "Plan",
+      "note": "Win piece. At your upkeep, drains each opponent 1 per Zombie you control. {2}{U}{B} turns a creature card from any graveyard into a 4/4 Zombie copy. Goes back to hand when it dies."
+    },
+    {
+      "name": "Gray Merchant of Asphodel",
+      "slot": "Plan",
+      "note": "Win piece. Drains for your black devotion. About half of your enchantments have {B} in their mana cost; the evasion Auras don't, except Sleeper's Robe. Fine to mill or discard: Animate Dead, Necromancy or The Scarab God bring it back for a drain equal to your devotion at that moment."
+    },
+    {
+      "name": "Animate Dead",
+      "slot": "Plan",
+      "note": "Returns the best creature from any graveyard, usually Gray Merchant. The creature goes when this does."
+    },
+    {
+      "name": "Necromancy",
+      "slot": "Plan",
+      "note": "Second Animate Dead, findable and castable at instant speed. Cast it on your own main phase if you want to keep the creature."
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Plain rock, exempt by the player's ruling of 2026-12-14. Pays for {1} discard triggers."
+    },
+    {
+      "name": "Search for Azcanta // Azcanta, the Sunken Ruin",
+      "slot": "Mana advantage",
+      "note": "Surveils each upkeep, then flips into a land once seven cards are in your graveyard. This deck fills that fast. The land also digs for a noncreature, nonland card."
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana advantage",
+      "note": "Treasure, card and body each turn for life. You must choose at least one mode, so it costs at least 1 life a turn."
+    },
+    {
+      "name": "Teval's Judgment",
+      "slot": "Mana advantage",
+      "note": "Triggers when cards leave your graveyard: when you take cards from a Nashi hit, when Moonstone exiles a discard, or when you return a creature. One trigger per group of cards, each mode once a turn."
+    },
+    {
+      "name": "H.E.R.B.I.E., Lovable Robot",
+      "slot": "Mana advantage",
+      "note": "Mana creature, legendary. Surveils 1 at your combat if you already cast a noncreature spell that turn."
+    },
+    {
+      "name": "Sword of the Animist",
+      "slot": "Mana advantage",
+      "note": "A basic on every attack, even if blocked, and +1/+1. Put it on a Drake or Zombie if your hand is already full."
+    },
+    {
+      "name": "Bitterthorn, Nissa's Animus",
+      "slot": "Mana advantage",
+      "note": "Second Sword of the Animist, with a Germ to carry it."
+    },
+    {
+      "name": "Unfulfilled Desires",
+      "slot": "Card advantage",
+      "note": "The engine piece: {1} and 1 life to draw, then discard, at instant speed. Use it on each opponent's turn with Monument or Dying to Serve out."
+    },
+    {
+      "name": "Compulsion",
+      "slot": "Card advantage",
+      "note": "Outlet: {1}{U} turns a spare card into a new one at instant speed. Sacrifice it for a last card."
+    },
+    {
+      "name": "Sleeper's Robe",
+      "slot": "Card advantage",
+      "note": "Evasion (fear) and an optional card on each hit on an opponent."
+    },
+    {
+      "name": "Rousing Read",
+      "slot": "Card advantage",
+      "note": "Evasion: +1/+1 and flying. Draws two, then discards one."
+    },
+    {
+      "name": "Moonstone, Harsh Mistress",
+      "slot": "Card advantage",
+      "note": "Discarded cards can be exiled and played until the end of your next turn, lands included, so a discard is delayed instead of lost. 2/4 flying blocker. Don't exile Wonder or Gray Merchant."
+    },
+    {
+      "name": "Overlord of the Floodpits",
+      "slot": "Card advantage",
+      "note": "Impending for {1}{U}{U}: draws two and discards one on entering. Cast that way on turn 3, it is a creature from turn 6's end and first attacks on turn 7, with the same draw on each attack."
+    },
+    {
+      "name": "Propaganda",
+      "slot": "Interaction",
+      "note": "Pillowfort: {2} per creature attacking you. Doesn't protect planeswalkers, and doesn't stop a player with one huge attacker and spare mana."
+    },
+    {
+      "name": "Collective Restraint",
+      "slot": "Interaction",
+      "note": "Second Propaganda: {X} per attacker, X being your basic land types. That is {2} with an Island and a Swamp, and {0} with neither. It adds to Propaganda."
+    },
+    {
+      "name": "No Mercy",
+      "slot": "Interaction",
+      "note": "Pillowfort for big attackers: a creature that damages you is destroyed. You take the hit first. Doesn't stop indestructible creatures."
+    },
+    {
+      "name": "Archfiend of Ifnir",
+      "slot": "Interaction",
+      "note": "Each other discard puts a -1/-1 counter on every creature your opponents control. The one-sided wipe. Can be cycled for {2}, which is a discard."
+    },
+    {
+      "name": "The Meathook Massacre",
+      "slot": "Interaction",
+      "note": "Wipe by -X/-X. It hits your creatures too, then drains 1 per creature of yours that dies."
+    },
+    {
+      "name": "Witness Protection",
+      "slot": "Interaction",
+      "note": "Shuts a creature off for {U}."
+    },
+    {
+      "name": "Imprisoned in the Moon",
+      "slot": "Interaction",
+      "note": "Answers a creature, land or planeswalker. A commander stays on the battlefield as a land."
+    },
+    {
+      "name": "Eaten by Piranhas",
+      "slot": "Interaction",
+      "note": "Flash: turns a creature into a vanilla 1/1. It also makes it black, so it can block through fear."
+    },
+    {
+      "name": "Nowhere to Run",
+      "slot": "Interaction",
+      "note": "Flash -3/-3. Opposing hexproof and ward stop working against your targeting."
+    },
+    {
+      "name": "Oubliette",
+      "slot": "Interaction",
+      "note": "Phases a creature out until Oubliette leaves, so a commander gets stuck. It must target a creature, even if the only one is yours."
+    },
+    {
+      "name": "In Bolas's Clutches",
+      "slot": "Interaction",
+      "note": "Takes any permanent: the one lasting answer to an artifact or enchantment."
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction",
+      "note": "Enchantment, instant or sorcery only. Gives a 2/2 flier."
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction",
+      "note": "Noncreature spells only. Gives two Treasures."
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Morphic Pool",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gloomlake Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Clearwater Pathway // Murkwater Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Shipwreck Marsh",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Mana Confluence",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands"
+    },
+    {
+      "name": "Minamo, School at Water's Edge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Oboro, Palace in the Clouds",
+      "slot": "Lands"
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Lands"
+    },
+    {
+      "name": "Urborg",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tolaria",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "note": "Legendary. Channel bounces a problem, and it is a discard, so it triggers the payoffs."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Legendary. Channel mills three and returns a creature to your hand. It is a discard, so it triggers the payoffs."
+    },
+    {
+      "name": "Shizo, Death's Storehouse",
+      "slot": "Lands",
+      "note": "Legendary. {B}, tap: fear for Nashi or another legend."
+    },
+    {
+      "name": "Rivendell",
+      "slot": "Lands",
+      "note": "Legendary. Enters untapped if you control a legendary creature."
+    },
+    {
+      "name": "Barad-dûr",
+      "slot": "Lands",
+      "note": "Legendary. Enters untapped if you control a legendary creature."
+    },
+    {
+      "name": "Minas Morgul, Dark Fortress",
+      "slot": "Lands",
+      "note": "Enters tapped; its job is evasion that lasts: {3}{B}, tap puts a shadow counter on a creature."
+    },
+    {
+      "name": "Geier Reach Sanitarium",
+      "slot": "Lands",
+      "note": "Legendary outlet: {2}, tap, each player draws, then discards. Works at instant speed on any turn. Everyone gets the loot."
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 6
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 7
+    },
+    {
+      "name": "Sanctum of Stone Fangs",
+      "slot": "Plan",
+      "note": "Drains each opponent 1 at your first main phase every turn and gains you 1. It is the only Shrine here, so X stays 1."
+    },
+    {
+      "name": "Rona, Herald of Invasion // Rona, Tolarian Obliterator",
+      "slot": "Plan",
+      "note": "Outlet every turn: tap to draw, then discard. Untaps whenever you cast a legendary spell: 14 others in the deck, plus Nashi. Only Ertai has flash, so on opponents' turns Rona gives one discard, or two if you cast Ertai. Rona has no haste. Transforming her gives up the outlet."
+    },
+    {
+      "name": "Page, Loose Leaf",
+      "slot": "Mana advantage",
+      "note": "Legendary mana creature: {C} pays for equips and {1} discard triggers. Grandeur needs a second copy, so ignore it. It can't tap the turn it is cast, and it dies to creature wipes. Its mana can't pay for an Aura that costs only {U}."
+    },
+    {
+      "name": "Teferi's Veil",
+      "slot": "Interaction",
+      "note": "Protects Nashi on opponents' turns at no mana, but only after Nashi attacks. No cover on the turn Nashi is cast, or before combat ends. Attached Auras and Equipment phase out too, so an enchantment wipe on an opponent's turn misses them. Every other attacker leaves too, until your next untap: keep Bloodletter, Archfiend, Moonstone, Tinybones and The Raven Man home if you need them after combat."
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction",
+      "note": "Counters any spell, creature spells included. Hold it for a wipe, above all one that hits enchantments. You draw 1 at the next turn's upkeep, and the spell's controller may draw up to 2. It doesn't stop abilities, or a spell that can't be countered."
+    },
+    {
+      "name": "Ertai Resurrected",
+      "slot": "Interaction",
+      "note": "Flash. When it enters, counter a spell, an activated ability or a triggered ability, or destroy another creature or planeswalker; that player draws a card. Hold it for an enchantment wipe, including Nevinyrral's Disk, Oblivion Stone or Bane of Progress's trigger. Nashi can take it. From the graveyard, The Scarab God's ability or a flashed-in Necromancy brings it back at instant speed for another use."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Bone Miser",
+      "note": "Cut: After the audit: three swaps"
+    },
+    {
+      "name": "Creeping Peeper",
+      "note": "Cut: After the audit: three swaps"
+    },
+    {
+      "name": "Lazotep Chancellor",
+      "note": "Cut: After the audit: three swaps"
+    },
+    {
+      "name": "Counterspell",
+      "note": "Cut: Phasing protection for Nashi"
+    },
+    {
+      "name": "Revenge of Ravens",
+      "note": "Cut: Phasing protection for Nashi"
+    },
+    {
+      "name": "Vanishing",
+      "note": "Cut: Arcane Denial for Vanishing"
+    },
+    {
+      "name": "Feast of Sanity",
+      "note": "Cut: Ertai Resurrected for Feast of Sanity"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 17, 2026",
+      "title": "Ertai Resurrected for Feast of Sanity",
+      "why": "The player's call. Enchantment wipes are the worst case, and Ertai Resurrected answers all of them: a wipe spell, Nevinyrral's Disk or Oblivion Stone when it is activated, or Bane of Progress's trigger. Nashi can take it, so Nashi's hits stay at 64 of 99. Feast of Sanity was one of the second audit's weakest three, and the player passed on casting it in the goldfish. The costs: four mana held up, the opponent draws a card, and one fewer discard payoff.",
+      "in": [
+        "Ertai Resurrected"
+      ],
+      "out": [
+        "Feast of Sanity"
+      ]
+    },
+    {
+      "date": "December 16, 2026",
+      "title": "Arcane Denial for Vanishing",
+      "why": "The player's call. Arcane Denial covers Nashi against removal spells and creature wipes like Vanishing does, and also stops enchantment wipes, the worst case for this deck. The costs: one use, it can't stop abilities, Nashi can't find it, and the opponent may draw two cards.",
+      "in": [
+        "Arcane Denial"
+      ],
+      "out": [
+        "Vanishing"
+      ]
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Phasing protection for Nashi",
+      "why": "The player's call: nothing else in blue-black turns hits into legends and enchantments like Nashi, so Nashi is worth protecting. Vanishing for Counterspell: same {U}{U} held up, but reusable and Nashi can find it. Teferi's Veil for Revenge of Ravens: Nashi is gone on opponents' turns at no mana, while Revenge of Ravens punished attackers without stopping them.",
+      "in": [
+        "Vanishing",
+        "Teferi's Veil"
+      ],
+      "out": [
+        "Counterspell",
+        "Revenge of Ravens"
+      ]
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "After the audit: three swaps",
+      "why": "Bone Miser out: with Unfulfilled Desires and Tinybones or Feast of Sanity it chains through most of the library in one turn, a three-card near-kill the player's profile avoids at Bracket 2, and the simulated win turn is the same without it. Sanctum of Stone Fangs drains every turn and Nashi finds it. Creeping Peeper out: its mana can't pay for outlets or payoffs. Page, Loose Leaf can, and Nashi finds it. Lazotep Chancellor out: {1} per discard for one ground body. Rona is a repeatable outlet that untaps on every legendary spell.",
+      "in": [
+        "Sanctum of Stone Fangs",
+        "Rona, Herald of Invasion // Rona, Tolarian Obliterator",
+        "Page, Loose Leaf"
+      ],
+      "out": [
+        "Bone Miser",
+        "Creeping Peeper",
+        "Lazotep Chancellor"
+      ]
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool: Nashi has one paying ability. Lands 38 to 37 and mana 10 to 8 for a 2-mana commander with 1-3 mana Auras. Card advantage 10 to 6 because Nashi is the card advantage, and the goldfish showed that too many cards was the problem. The freed slots go to the plan. Interaction is 16, one over the template for a fourth counterspell, and includes the pillowfort cards."
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Lands",
+      "why": "Consistency profile: untapped duals, then legendary lands Nashi can take, then 13 basics for Sword of the Animist and Bitterthorn, with black a little heavier.",
+      "in": [
+        "Underground Sea",
+        "Watery Grave",
+        "Morphic Pool",
+        "Drowned Catacomb",
+        "Underground River",
+        "Darkslick Shores",
+        "Gloomlake Verge",
+        "Clearwater Pathway // Murkwater Pathway",
+        "Shipwreck Marsh",
+        "Command Tower",
+        "Mana Confluence",
+        "Polluted Delta",
+        "Minamo, School at Water's Edge",
+        "Oboro, Palace in the Clouds",
+        "Urborg, Tomb of Yawgmoth",
+        "Urborg",
+        "Tolaria",
+        "Otawara, Soaring City",
+        "Takenuma, Abandoned Mire",
+        "Shizo, Death's Storehouse",
+        "Rivendell",
+        "Barad-dûr",
+        "Minas Morgul, Dark Fortress",
+        "Geier Reach Sanitarium",
+        "Island",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Mana, card advantage, interaction and pillowfort",
+      "why": "Card advantage here loots instead of piling up cards. Four pillowfort enchantments that Nashi can find, two for wide attacks, one for tokens and one for big creatures.",
+      "in": [
+        "Sol Ring",
+        "Search for Azcanta // Azcanta, the Sunken Ruin",
+        "Black Market Connections",
+        "Teval's Judgment",
+        "Creeping Peeper",
+        "H.E.R.B.I.E., Lovable Robot",
+        "Sword of the Animist",
+        "Bitterthorn, Nissa's Animus",
+        "Unfulfilled Desires",
+        "Compulsion",
+        "Sleeper's Robe",
+        "Rousing Read",
+        "Moonstone, Harsh Mistress",
+        "Overlord of the Floodpits",
+        "Propaganda",
+        "Collective Restraint",
+        "Revenge of Ravens",
+        "No Mercy",
+        "Archfiend of Ifnir",
+        "The Meathook Massacre",
+        "Witness Protection",
+        "Imprisoned in the Moon",
+        "Eaten by Piranhas",
+        "Nowhere to Run",
+        "Oubliette",
+        "In Bolas's Clutches",
+        "Counterspell",
+        "Swan Song",
+        "An Offer You Can't Refuse"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Plan: evasion, outlets, payoffs",
+      "why": "After a goldfish of the Voltron list, the player found that pumping Nashi overfilled the hand. Evasion that adds little or no power first, then discard outlets, then payoffs that turn discards and enchantments into life loss and bodies.",
+      "in": [
+        "Aqueous Form",
+        "Cloak of Mists",
+        "Aether Tunnel",
+        "Arcane Flight",
+        "Wingspan Stride",
+        "Smoke Shroud",
+        "Dragon Wings",
+        "Security Bypass",
+        "Cartouche of Knowledge",
+        "Rune of Flight",
+        "Cover of Darkness",
+        "Wonder",
+        "Zombie Infestation",
+        "Scuttletide",
+        "Vohar, Vodalian Desecrator",
+        "Faith of the Devoted",
+        "Monument to Endurance",
+        "Drake Haven",
+        "Feast of Sanity",
+        "Dying to Serve",
+        "Bone Miser",
+        "The Raven Man",
+        "Tinybones, Pocket Nuisance",
+        "Lazotep Chancellor",
+        "Polluted Cistern // Dim Oubliette",
+        "Grim Guardian",
+        "Balemurk Leech",
+        "Bloodletter of Aclazotz",
+        "Wound Reflection",
+        "The Scarab God",
+        "Gray Merchant of Asphodel",
+        "Animate Dead",
+        "Necromancy"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 15, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Nashi and the draw step keep the hand full, and every spare card is discarded to drain the table. With Faith of the Devoted out, each discard can cost each opponent 2 life for {1}. Monument to Endurance adds 3 life once per turn. Grim Guardian and Balemurk Leech add 1 per enchantment you play. Bloodletter of Aclazotz or Wound Reflection doubles a drain turn."
+    }
+  ],
+  "synergyPoints": [
+    "A 2-power hit finds about 1.3 cards, and the draw step adds one. That is enough: power on Nashi is no longer the plan.",
+    "Every permanent outlet, and most payoffs, is an enchantment or a legend, so Nashi finds the engine. Monument to Endurance, Bloodletter of Aclazotz and Gray Merchant are the win pieces Nashi can't find.",
+    "With a payoff out, most discards pay: a flier, a Zombie, a drain, or a card you can still play with Moonstone. Faith and Drake Haven need {1} each time, and Monument and Dying to Serve run out within a turn.",
+    "The mill and the discards stock the graveyard for Wonder, Animate Dead, Necromancy, The Scarab God and Search for Azcanta.",
+    "Playing the enchantments drains too, through Grim Guardian and Balemurk Leech, so the enchantress idea stays.",
+    "Pillowfort is made of enchantments here, so defense doesn't dilute Nashi's hits."
+  ],
+  "template": "default",
+  "valueSources": [
+    {
+      "source": "Nashi's combat damage trigger: mill that many, take every enchantment and legendary card among them",
+      "needs": "A library dense with enchantments and legends, and one evasion source",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "Nashi's combat damage trigger: mill cards equal to the damage, and put every enchantment and legendary card among them into hand",
+    "firedBy": "A turn-2 Nashi dealing combat damage to a player on turn 3. The count is the chance of holding evasion, not of having the mana for it",
+    "enablers": [
+      "Aqueous Form",
+      "Cloak of Mists",
+      "Aether Tunnel",
+      "Arcane Flight",
+      "Wingspan Stride",
+      "Smoke Shroud",
+      "Dragon Wings",
+      "Security Bypass",
+      "Cartouche of Knowledge",
+      "Rune of Flight",
+      "Cover of Darkness",
+      "Sleeper's Robe",
+      "Rousing Read",
+      "Shizo, Death's Storehouse"
+    ],
+    "conditional": [
+      {
+        "card": "Wonder",
+        "needs": "In your graveyard, with an Island"
+      },
+      {
+        "card": "Minas Morgul, Dark Fortress",
+        "needs": "Five mana sources, so turn 5 on lands alone"
+      }
+    ],
+    "byTurn": 3,
+    "repeatable": "Every Aura stays on Nashi, so one of them fires it each turn."
+  },
+  "pool": [
+    {
+      "label": "Commander trigger: every nonland card a hit can take",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: menace",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land (keyword:menace or o:menace)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Payoffs: whenever you discard",
+      "query": "id<=UB f:commander -is:gamechanger (o:\"whenever you discard\" or o:\"whenever you cycle or discard\" or o:\"whenever a player discards\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Outlets: discard as a cost, on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) -t:land (o:\"whenever you discard\" or o:\"discard a card:\" or o:\"discard one or more\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Looting legends",
+      "query": "id<=UB f:commander -is:gamechanger t:creature (t:legendary or t:enchantment) (o:\"whenever you discard\" or o:\"discard a card\" or o:\"discard two\" or o:\"discards a card\") mv<=5",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Enchantments that loot, mill (keyword:mill) or reanimate",
+      "query": "id<=UB f:commander -is:gamechanger t:enchantment (keyword:mill or o:\"discard two cards\" or o:\"cycle or discard\" or o:\"then discard\" or o:\"from your graveyard to the battlefield\" or o:\"from a graveyard onto the battlefield\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Table drain on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) o:\"each opponent loses\" -t:land mv<=6",
+      "slot": "Plan"
+    },
+    {
+      "label": "Evasion Auras",
+      "query": "id<=UB f:commander -is:gamechanger t:aura (otag:gives-evasion or o:\"can't be blocked\" or o:flying)",
+      "slot": "Plan"
+    },
+    {
+      "label": "Pillowfort (exemplar Propaganda, otag:pillowfort probed)",
+      "query": "id<=UB f:commander -is:gamechanger otag:pillowfort",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Attack deterrents on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) (o:\"can't attack you\" or o:\"attacks you\" or o:\"attack you\" or o:\"deals damage to you\")",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Removal on enchantments",
+      "query": "id<=UB f:commander -is:gamechanger t:enchantment -t:creature otag:removal",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Cheap counterspells",
+      "query": "id<=UB f:commander -is:gamechanger otag:counterspell mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Mana on enchantments and legends",
+      "query": "id<=UB f:commander -is:gamechanger (t:enchantment or t:legendary) mv<=4 otag:ramp -t:land",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Legendary lands",
+      "query": "id<=UB f:commander -is:gamechanger t:land t:legendary",
+      "slot": "Lands"
+    },
+    {
+      "label": "Blue-black duals",
+      "query": "id=UB f:commander t:land",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Nashi can find it",
+      "pattern": "Legendary|Enchantment",
+      "field": "t",
+      "help": "Legendary and enchantment cards: the ones Nashi's hit may put into your hand."
+    },
+    {
+      "label": "Lets you discard",
+      "pattern": "[Dd]iscard (a|two|one) cards?( from your hand)?:|then discard|connives|Cycling|Channel",
+      "field": "o",
+      "help": "Outlets: ways to discard your own cards."
+    },
+    {
+      "label": "Pays for a discard",
+      "pattern": "[Ww]henever you (cycle or )?discard|whenever a player discards|a player discarded a card",
+      "field": "o",
+      "help": "Triggers when you discard."
+    },
+    {
+      "label": "Keeps attackers away",
+      "pattern": "can't attack you|creature attacks you|creature deals damage to you",
+      "field": "o",
+      "help": "Pillowfort: taxes or punishes attacks on you."
+    },
+    {
+      "label": "Drains opponents",
+      "pattern": "[Ee]ach opponent loses|damage to each opponent",
+      "field": "o",
+      "help": "Takes life from the whole table."
+    }
+  ],
+  "engine": {
+    "name": "Refill and burn: a small evasive Nashi refills the hand each turn, and outlets turn the extras into drain and bodies. Linear growth. No engine page fits, because no permanent it creates carries the trigger.",
+    "roles": [
+      {
+        "role": "Evasion ready on turn 3",
+        "cards": [
+          "Aqueous Form",
+          "Cloak of Mists",
+          "Aether Tunnel",
+          "Arcane Flight",
+          "Wingspan Stride",
+          "Smoke Shroud",
+          "Dragon Wings",
+          "Security Bypass",
+          "Cartouche of Knowledge",
+          "Rune of Flight",
+          "Cover of Darkness",
+          "Sleeper's Robe",
+          "Rousing Read",
+          "Shizo, Death's Storehouse"
+        ]
+      },
+      {
+        "role": "Discard outlets",
+        "cards": [
+          "Unfulfilled Desires",
+          "Zombie Infestation",
+          "Scuttletide",
+          "Compulsion",
+          "Vohar, Vodalian Desecrator",
+          "Security Bypass",
+          "Geier Reach Sanitarium",
+          "Rona, Herald of Invasion // Rona, Tolarian Obliterator"
+        ]
+      },
+      {
+        "role": "Discard payoffs",
+        "cards": [
+          "Faith of the Devoted",
+          "Monument to Endurance",
+          "Drake Haven",
+          "Dying to Serve",
+          "The Raven Man",
+          "Tinybones, Pocket Nuisance",
+          "Archfiend of Ifnir",
+          "Moonstone, Harsh Mistress"
+        ]
+      },
+      {
+        "role": "Enchantress payoffs",
+        "cards": [
+          "Grim Guardian",
+          "Balemurk Leech"
+        ]
+      },
+      {
+        "role": "Doublers and finishers",
+        "cards": [
+          "Bloodletter of Aclazotz",
+          "Wound Reflection",
+          "The Scarab God",
+          "Gray Merchant of Asphodel",
+          "Sanctum of Stone Fangs"
+        ]
+      },
+      {
+        "role": "Graveyard payoffs",
+        "cards": [
+          "Wonder",
+          "Animate Dead",
+          "Necromancy",
+          "Polluted Cistern // Dim Oubliette",
+          "Teval's Judgment",
+          "Search for Azcanta // Azcanta, the Sunken Ruin"
+        ]
+      },
+      {
+        "role": "Pillowfort",
+        "cards": [
+          "Propaganda",
+          "Collective Restraint",
+          "No Mercy"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Eldrazi Conscription",
+      "slot": "Plan",
+      "why": "Power on Nashi. More power means more cards than you can use, which is why the Voltron list discarded every turn."
+    },
+    {
+      "name": "Demonic Embrace",
+      "slot": "Plan",
+      "why": "A discard outlet from the graveyard, but +3 power refills the hand too fast. Grim Guardian beat it in the simulation."
+    },
+    {
+      "name": "Necrogen Mists",
+      "slot": "Plan",
+      "why": "Makes the whole table discard each turn. The player chose the self-discard version, to draw less hate."
+    },
+    {
+      "name": "Bottomless Pit",
+      "slot": "Plan",
+      "why": "As Necrogen Mists, and at random."
+    },
+    {
+      "name": "Waste Not",
+      "slot": "Plan",
+      "why": "Pays only for opponents' discards."
+    },
+    {
+      "name": "Oppression",
+      "slot": "Plan",
+      "why": "Punishes the table and you for every spell."
+    },
+    {
+      "name": "Court of Ambition",
+      "slot": "Plan",
+      "why": "Each opponent loses 3 life unless they discard, or 6 unless they discard two while you are the monarch. That pressures every hand, and being the monarch gives opponents a reason to attack you."
+    },
+    {
+      "name": "Archon of Cruelty",
+      "slot": "Plan",
+      "why": "A reanimated Archon early is a lot for Bracket 2. Gray Merchant does the job with the deck's own devotion."
+    },
+    {
+      "name": "Oskar, Rubbish Reclaimer",
+      "slot": "Card advantage",
+      "why": "Recasts nonland discards but costs five without a stocked graveyard. Moonstone also plays lands."
+    },
+    {
+      "name": "Cryptcaller Chariot",
+      "slot": "Plan",
+      "why": "A Zombie per discard, but four mana, and Nashi can't find it. Wound Reflection won slightly faster in the simulation."
+    },
+    {
+      "name": "Syr Konrad, the Grim",
+      "slot": "Plan",
+      "why": "Five mana. Pays for creature cards and dying creatures, but not for the enchantments and lands this deck mostly discards."
+    },
+    {
+      "name": "Entity Tracker",
+      "slot": "Card advantage",
+      "why": "The truest enchantress here, but the deck already draws more than it needs."
+    },
+    {
+      "name": "Bident of Thassa",
+      "slot": "Card advantage",
+      "why": "More cards for a deck that has enough. Cut for a fourteenth turn-3 evasion source."
+    },
+    {
+      "name": "Mind Over Matter",
+      "slot": "Plan",
+      "why": "Free untaps per discard invite combos. Wrong for Bracket 2."
+    },
+    {
+      "name": "Dissipation Field",
+      "slot": "Interaction",
+      "why": "Returns Underground River to your hand when it damages you, and returned creatures can be recast. No Mercy destroys them."
+    },
+    {
+      "name": "Koskun Falls",
+      "slot": "Interaction",
+      "why": "Needs a creature tapped every upkeep."
+    },
+    {
+      "name": "Marchesa's Decree",
+      "slot": "Interaction",
+      "why": "The monarch makes opponents want to attack you."
+    },
+    {
+      "name": "Crawlspace",
+      "slot": "Interaction",
+      "why": "Nashi can't find it, and it does nothing against two big attackers."
+    },
+    {
+      "name": "Reliquary Tower",
+      "slot": "Lands",
+      "why": "No maximum hand size removes the hand-size discard, which this deck profits from."
+    },
+    {
+      "name": "Whip of Erebos",
+      "slot": "Plan",
+      "why": "Legendary enchantment that returns creatures, but exiles them afterwards."
+    },
+    {
+      "name": "Bone Miser",
+      "slot": "Plan",
+      "why": "Was in the list. With Unfulfilled Desires and Tinybones or Feast of Sanity it runs through most of the library in one turn. Tell the table if you ever add it back."
+    },
+    {
+      "name": "Lazotep Chancellor",
+      "slot": "Plan",
+      "why": "Was in the list. Costs {1} per discard for one ground body, and Nashi can't find it."
+    },
+    {
+      "name": "Creeping Peeper",
+      "slot": "Mana advantage",
+      "why": "Was in the list. Its mana casts enchantments or unlocks Dim Oubliette, but can't pay for outlets or payoffs."
+    },
+    {
+      "name": "Urza, Powerstone Prodigy",
+      "slot": "Mana advantage",
+      "why": "Loots every turn, but makes mana only when an artifact is discarded, and the deck has few."
+    },
+    {
+      "name": "The Irencrag",
+      "slot": "Mana advantage",
+      "why": "Its Equipment half adds +3/+3, which is the power this version avoids. Without that it is a plain rock."
+    },
+    {
+      "name": "Forbid",
+      "slot": "Interaction",
+      "why": "Discarding two cards buys it back, and those discards trigger the payoffs. But it can't stop abilities, Nashi can't take it, and two cards is more than an average hit finds. First choice if a fifth counterspell is wanted."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening and the first turns",
+      "items": [
+        "**Keep** hands with both colors by turn 2 and either an evasion Aura or a discard outlet.",
+        "Turn 2 Nashi, turn 3 evasion and attack. Don't stack more pump: a 2-power hit plus your draw step is already a bit over two cards a turn.",
+        "Spare evasion Auras are discard fodder once Nashi has one. With Grim Guardian or Balemurk Leech out, cast them instead.",
+        "Play Grim Guardian or Balemurk Leech before a run of enchantments, not after."
+      ]
+    },
+    {
+      "title": "Running the discard engine",
+      "items": [
+        "You need an **outlet** and a **payoff**. Outlets: Unfulfilled Desires, Zombie Infestation, Scuttletide, Compulsion, Rona, Vohar, Security Bypass, Geier Reach Sanitarium. Cycling Dragon Wings or Archfiend of Ifnir and channeling Otawara or Takenuma also count as discards.",
+        "**Discard on opponents' turns too.** Monument to Endurance's three modes and Dying to Serve reset every turn, and The Raven Man checks every end step. Unfulfilled Desires, Zombie Infestation, Compulsion and Scuttletide all work at instant speed. Rona and Vohar can wait and tap on someone else's turn.",
+        "**Tap Rona before you cast a legendary spell**, or in response to the untap trigger, so the untap isn't wasted. Nashi counts, even when recast. Legendary lands don't. The turn Rona arrives, an untap does nothing.",
+        "Choose Monument's 3 life first if you will discard only once that turn.",
+        "Faith and Drake Haven each ask for their own {1} per discard. Keep mana up.",
+        "**Over seven cards at end of turn is fine.** Discarding to hand size triggers the payoffs, and you can tap untapped lands to pay for them. It is too late for The Raven Man and Wound Reflection: with either out, discard before the end step. Tinybones and Dying to Serve count the whole batch once.",
+        "Discard in this order: Wonder, extra lands, Gray Merchant if you can reanimate it, Smoke Shroud if Nashi is about to be recast, spare Auras."
+      ]
+    },
+    {
+      "title": "Taking cards from a hit",
+      "items": [
+        "Nashi's trigger puts cards into your hand; it doesn't draw them.",
+        "Nashi can't take Monument to Endurance, Bloodletter of Aclazotz, Balemurk Leech, Gray Merchant, Wonder, Archfiend of Ifnir, Sol Ring, the three instant counterspells or a nonlegendary land.",
+        "Taking a card also triggers Teval's Judgment. Polluted Cistern counts every card type milled, even cards you take.",
+        "Leave lands you don't need in the graveyard if you want Search for Azcanta to flip."
+      ]
+    },
+    {
+      "title": "Not becoming the target",
+      "items": [
+        "Play a pillowfort piece before the turn you get loud, not after. Propaganda on turn 3 or 4 sends attackers to someone else.",
+        "**Propaganda and Collective Restraint** tax wide attacks and add up. They don't stop one big creature whose controller can pay.",
+        "**No Mercy** answers the big one, after it hits you.",
+        "None of them stop spells, drains, or attacks on the other players.",
+        "Use The Raven Man's tap ability and Tinybones sparingly. Making everyone discard is how this deck gets noticed."
+      ]
+    },
+    {
+      "title": "What wrecks this deck, and the answer",
+      "items": [
+        "**Enchantment wipes** are the worst case. Hold Ertai Resurrected, Arcane Denial, Swan Song or An Offer You Can't Refuse for them; all four stop an enchantment-wipe sorcery. Bane of Progress: Arcane Denial or Ertai counters the creature spell, and Ertai can counter its enters trigger instead. Nevinyrral's Disk and Oblivion Stone: only Ertai stops them once they are activated; Arcane Denial or An Offer You Can't Refuse must hit them as they are cast.",
+        "**Creature wipes** (destroy, exile, -X/-X, sacrifice, damage): Nashi, the Auras on Nashi, Page, Rona and usually the tokens go (Hour of Reckoning spares tokens). So do Grim Guardian, an Overlord with no time counters, and Animate Dead or Necromancy with the creature it holds. Other enchantments stay. The outs are Teferi's Veil, a counterspell or Otawara. If Nashi dies anyway, see the recast rule below.",
+        "**Recasting Nashi** costs {2} more for each earlier cast from the command zone. From your hand it costs {U}{B}. Nashi can't attack that turn. With payoffs out and cards in hand, leave Nashi in the command zone and spend the mana on discards. With no payoffs or an empty hand, recast. If you do, discard Smoke Shroud first, and cast Nashi before Auras, Rivendell, Barad-dûr or a channel.",
+        "**Graveyard exile** takes Wonder and the reanimation targets.",
+        "**Teferi's Veil** covers opponents' turns after Nashi attacks, at no mana. With the Veil out and Nashi phased out, save your counterspells for enchantment wipes. On your own turn, and on the turn Nashi is cast, removal still works.",
+        "With the Veil out, cast Auras on Nashi and Gray Merchant **before** combat: afterwards Nashi can't be enchanted, and phased-out permanents don't count for Gray Merchant. The Meathook Massacre is better **after** combat, when it misses every creature that attacked, though it gets no drain from them. Keep Bloodletter home, or drain before combat ends: if it attacks, it phases out too.",
+        "Otawara can bounce Nashi in response to any wipe. Any Auras on Nashi then go to the graveyard.",
+        "**The Meathook Massacre** kills your own tokens too, and each one drains 1. Before casting it, turn spare cards into Crabs with Scuttletide ({1} each), and choose X just big enough to kill your creatures."
+      ]
+    },
+    {
+      "title": "Closing the game",
+      "items": [
+        "Best drain turn: Bloodletter or Wound Reflection out, then spare cards through Faith, plus one Monument drain. Bloodletter works only on your turn. Wound Reflection works every turn. With **both** out, a drain of 7 on your turn becomes 42.",
+        "Gray Merchant counts black mana symbols on all your permanents: cast it after your enchantments.",
+        "The Scarab God counts every Zombie: Infestation, Dying to Serve and Teval's Judgment tokens, Grim Guardian, Gray Merchant, the Shapeshifters from Black Market Connections and its own copies.",
+        "Stop using Unfulfilled Desires when your library is short: drawing from an empty library loses the game.",
+        "**Bloodletter in the graveyard is a loaded finisher.** Hold Necromancy or Animate Dead for the turn you have mana left to discard: return it first, on your own turn before combat, then discard through Faith and Monument. That can beat recasting Nashi.",
+        "Target win is turn 10: the simulated median. One goldfish killed on turn 10; a second ended on turn 10 with the kill unconfirmed."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-16",
+    "by": "Fresh agent that had not seen the build. Second audit, on the list before Ertai Resurrected replaced Feast of Sanity; the first ran 2026-12-15",
+    "struck": [
+      "S1. Gray Merchant: most of your enchantments count",
+      "S2. With Faith or Monument out, each discard costs each opponent 2 to 3 life",
+      "S3. The Scarab God drains every upkeep",
+      "S4. Syr Konrad pays for creature cards only",
+      "Second audit S1. Deck created entry: each discard costs 2 to 3 life",
+      "Second audit S2. A discard is never only a loss",
+      "Second audit S3. Feast of Sanity was drawn turn 5"
+    ],
+    "corrected": [
+      "C1. Zombie Infestation: each card triggers the payoffs separately",
+      "C2. Every spare card through Faith or Monument",
+      "C3. Hand-size discards are too late only for The Raven Man",
+      "C4. List of cards Nashi can't take",
+      "C5. Nearly every outlet and payoff is findable",
+      "C6. The Scarab God's Zombie list",
+      "C7. Creature wipes: the noncreature enchantments stay",
+      "C8. A discard is never only a loss",
+      "C9. Black Market Connections: skip modes",
+      "C10. Tinybones counts discards",
+      "C11. Teval's Judgment triggers",
+      "C12. Court of Ambition attacks every hand",
+      "C13. Wonder in the backup plan",
+      "C14. Overlord of the Floodpits timing",
+      "C15. Security Bypass against a token attack",
+      "C16. After-wipe plan",
+      "C17. Bone Miser refunds every discard",
+      "C18. Cover of Darkness types",
+      "Second audit C1. Teferi's Veil protects Nashi at no mana",
+      "Second audit C2. With the Veil out, save counterspells",
+      "Second audit C3. Veil casting order",
+      "Second audit C4. Rona untaps on any turn",
+      "Second audit C5. Tap Rona first",
+      "Second audit C6. Cast Nashi last when recasting",
+      "Second audit C7. Creature wipes: what goes",
+      "Second audit C8. Which counterspell stops which wipe",
+      "Second audit C9. Arcane Denial counters any spell",
+      "Second audit C10. After-wipe outlets",
+      "Second audit C11. 1.2 cards per hit",
+      "Second audit C12. Creeping Peeper only casts enchantments",
+      "Second audit C13. Search for Azcanta digs for a noncreature card",
+      "Second audit C14. Tinybones entering",
+      "Second audit C15. Page note",
+      "Second audit C16. Goldfish misplays and turn 9 estimate",
+      "Second audit C17. Court of Ambition"
+    ],
+    "repicked": [
+      {
+        "claim": "S1. Gray Merchant: most of your enchantments count",
+        "card": "Gray Merchant of Asphodel",
+        "decision": "kept",
+        "reason": "19 of 41 enchantments had a black symbol. Still a large drain and the best reanimation target."
+      },
+      {
+        "claim": "S2. With Faith or Monument out, each discard costs each opponent 2 to 3 life",
+        "card": "Monument to Endurance",
+        "decision": "kept",
+        "reason": "It drains once per turn, but on every player's turn, at no mana."
+      },
+      {
+        "claim": "S3. The Scarab God drains every upkeep",
+        "card": "The Scarab God",
+        "decision": "kept",
+        "reason": "Once a round is still a clock, and the copies reuse Gray Merchant."
+      },
+      {
+        "claim": "S4. Syr Konrad pays for creature cards only",
+        "decision": "no card",
+        "reason": "Not in the deck. Reason rewritten."
+      },
+      {
+        "claim": "C17. Bone Miser refunds every discard",
+        "card": "Bone Miser",
+        "decision": "swapped",
+        "reason": "Checked against its text and rulings: the land mana resolves after the activation but pays for the next one. With Unfulfilled Desires it chains, and Tinybones or Feast turns that into a near-kill. Replaced by Sanctum of Stone Fangs; simulated win turn unchanged."
+      },
+      {
+        "claim": "C1. Zombie Infestation: each card triggers the payoffs separately",
+        "card": "Zombie Infestation",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C2. Every spare card through Faith or Monument",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C3. Hand-size discards are too late only for The Raven Man",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C4. List of cards Nashi can't take",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C5. Nearly every outlet and payoff is findable",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C6. The Scarab God's Zombie list",
+        "card": "The Scarab God",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C7. Creature wipes: the noncreature enchantments stay",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C8. A discard is never only a loss",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C9. Black Market Connections: skip modes",
+        "card": "Black Market Connections",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C10. Tinybones counts discards",
+        "card": "Tinybones, Pocket Nuisance",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C11. Teval's Judgment triggers",
+        "card": "Teval's Judgment",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C12. Court of Ambition attacks every hand",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C13. Wonder in the backup plan",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C14. Overlord of the Floodpits timing",
+        "card": "Overlord of the Floodpits",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C15. Security Bypass against a token attack",
+        "card": "Security Bypass",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C16. After-wipe plan",
+        "decision": "no card",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "C18. Cover of Darkness types",
+        "card": "Cover of Darkness",
+        "decision": "kept",
+        "reason": "Confirmed from card text. The job is unchanged; the wording is fixed."
+      },
+      {
+        "claim": "Second audit S1. Deck created entry: each discard costs 2 to 3 life",
+        "card": "Monument to Endurance",
+        "decision": "kept",
+        "reason": "Fixed in the win plan after the first audit, now in history too."
+      },
+      {
+        "claim": "Second audit S2. A discard is never only a loss",
+        "decision": "no card",
+        "reason": "Synergy point rewritten."
+      },
+      {
+        "claim": "Second audit S3. Feast of Sanity was drawn turn 5",
+        "decision": "no card",
+        "reason": "Game entry fixed."
+      },
+      {
+        "claim": "Second audit C1. Teferi's Veil protects Nashi at no mana",
+        "card": "Teferi's Veil",
+        "decision": "kept",
+        "reason": "Still free cover on opponents' turns after an attack. The note now names the gaps."
+      },
+      {
+        "claim": "Second audit C2. With the Veil out, save counterspells",
+        "decision": "no card",
+        "reason": "Field order narrowed."
+      },
+      {
+        "claim": "Second audit C3. Veil casting order",
+        "decision": "no card",
+        "reason": "Bloodletter warning added."
+      },
+      {
+        "claim": "Second audit C4. Rona untaps on any turn",
+        "card": "Rona, Herald of Invasion",
+        "decision": "kept",
+        "reason": "No legendary spell here has flash, so the untaps come on your own turn. Still a free discard every turn that Nashi can find."
+      },
+      {
+        "claim": "Second audit C5. Tap Rona first",
+        "decision": "no card",
+        "reason": "Response timing added, confirmed by the ruling."
+      },
+      {
+        "claim": "Second audit C6. Cast Nashi last when recasting",
+        "decision": "no card",
+        "reason": "Order corrected."
+      },
+      {
+        "claim": "Second audit C7. Creature wipes: what goes",
+        "decision": "no card",
+        "reason": "List completed."
+      },
+      {
+        "claim": "Second audit C8. Which counterspell stops which wipe",
+        "decision": "no card",
+        "reason": "Creature and artifact wipes added."
+      },
+      {
+        "claim": "Second audit C9. Arcane Denial counters any spell",
+        "card": "Arcane Denial",
+        "decision": "kept",
+        "reason": "It was the only counterspell in the audited list that stops creature spells."
+      },
+      {
+        "claim": "Second audit C10. After-wipe outlets",
+        "decision": "no card",
+        "reason": "Outlets added."
+      },
+      {
+        "claim": "Second audit C11. 1.2 cards per hit",
+        "decision": "no card",
+        "reason": "Now 1.3."
+      },
+      {
+        "claim": "Second audit C12. Creeping Peeper only casts enchantments",
+        "decision": "no card",
+        "reason": "Not in the deck. Reason rewritten."
+      },
+      {
+        "claim": "Second audit C13. Search for Azcanta digs for a noncreature card",
+        "card": "Search for Azcanta // Azcanta, the Sunken Ruin",
+        "decision": "kept",
+        "reason": "Wording only."
+      },
+      {
+        "claim": "Second audit C14. Tinybones entering",
+        "card": "Tinybones, Pocket Nuisance",
+        "decision": "kept",
+        "reason": "Stronger than the note said."
+      },
+      {
+        "claim": "Second audit C15. Page note",
+        "card": "Page, Loose Leaf",
+        "decision": "kept",
+        "reason": "Weakest card in the list, kept for now. The auditor's wording was narrowed: colorless mana still pays the generic part of most Auras."
+      },
+      {
+        "claim": "Second audit C16. Goldfish misplays and turn 9 estimate",
+        "decision": "no card",
+        "reason": "Game entry fixed."
+      },
+      {
+        "claim": "Second audit C17. Court of Ambition",
+        "decision": "no card",
+        "reason": "Not in the deck. Reason rewritten."
+      }
+    ],
+    "notes": "Two audits: audit.md (2026-12-15, the list before the swaps) and audit-2.md (2026-12-16, the final list). The builder checked the findings against fetched card text and rulings; none was rejected, and one was narrowed (second audit, C15). Bracket 2 met: no Game Changers, extra turns or mass land destruction, and no two-card infinite combo found from card text. Not checked against Commander Spellbook. Tell the table about Bloodletter, Wound Reflection and Gray Merchant: those three alone cost each opponent 36.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is exempt; Page, Loose Leaf is a creature, but adds neither board nor cards.",
+      "Win turn 7-8: missed. Turn 10, in the simplified simulation and in the one goldfish, which could have won on turn 9. Extra ramp or less pillowfort did not move the median.",
+      "Tutors: met. None; land searches only.",
+      "Land destruction loop: met. None.",
+      "Multi-card board loops: met, no loop. Bloodletter, Wound Reflection and Gray Merchant are a burst of 36 each; the player has not ruled on it.",
+      "Mana profile, consistency: met. Only Minas Morgul always enters tapped, for lasting evasion.",
+      "Export format: met. Archidekt text saved as nashi-discard.archidekt.txt."
+    ]
+  },
+  "games": [
+    {
+      "date": "2026-12-17",
+      "result": "Goldfish: turn 10, kill not confirmed",
+      "notes": "Opponents simulated with Assassin's Trophy (hit Teferi's Veil, turn 3), Aetherize (turn 6: Nashi bounced, Aqueous Form and Sleeper's Robe lost), Deafening Silence (after turns 6 and 7), Mortify (hit Grim Guardian after turn 8) and Archfiend of Depravity (after turn 9). Nashi connected six times and took 8 of the 12 cards milled. Ended on The Meathook Massacre with six creatures dying for 6. Drain per opponent, rebuilt from the log with no life totals recorded: 2 by turn 4, 4 by turn 5, 9 by turn 7, 14 by turn 8, 31 by turn 9 (Gray Merchant twice for 8, with Otawara), 37 on turn 10. From 40 life each opponent also needs 3 combat damage: possible if Nashi's six hits were spread two to each. Deafening Silence allows one noncreature spell a turn, and turn 8 cast four. An Offer You Can't Refuse was in hand with blue open for the first Silence, but the log doesn't show it cast. If a Silence stayed, the total is about 30 and nobody is dead. Better turn 10: attack with Nashi first, then make two Crabs with Scuttletide and cast Massacre for X=4. That is at least 9 on turn 10 instead of 6, or 40 in total without counting combat damage, if Nashi connects. Rules notes: Dim Oubliette returns the creature to the battlefield, not to hand, so Gray Merchant should have entered on turn 7 and drained 6; Nashi's +1/+1 counter after the empty hit on turn 4 was missed, so turn 5 should have milled three. Scuttletide was out from turn 4 and never used. No discard payoff was seen: all the drain came from Polluted Cistern, Grim Guardian, Gray Merchant and Massacre. Ertai Resurrected and Arcane Denial were not seen. Teferi's Veil worked once: Nashi was phased out, so the turn 3 removal hit the Veil.",
+      "signatureTurns": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "result": "Goldfish: kill turn 10",
+      "notes": "Opponents simulated with Loran (hit Sol Ring, turn 3), Terminate (turn 6, answered by channeling Otawara) and Hour of Reckoning (turn 8). Nashi connected six times for 3 each and took 10 cards. Only one discard to hand size (Vohar, turn 5), and Faith was paid for it, so the Voltron list's problem is gone. Faith of the Devoted came down turn 4, Monument to Endurance turn 6, Scuttletide turn 7. Kill: Necromancy on Bloodletter of Aclazotz, which Rona discarded on turn 4. Two misplays with Page, Loose Leaf: tapped for mana the turn it was cast (turn 6), and kept through Hour of Reckoning (turn 8). Neither changes the turn 10 kill, which left seven lands unused. Faster lines, rebuilt from the log (no life totals, so this assumes 40 life and no life gain): Necromancy on Bloodletter on turn 9, with no Nashi recast and no Unfulfilled Desires, drains 22 each from at most 21 life, a turn 9 win. Animate Dead on Bloodletter on turn 8, instead of Grim Guardian and The Scarab God, drains 22 instead of 9 and leaves each opponent at 6 to 8. Smaller misses: Rona not tapped on turn 5, Nashi cast on turn 7 while Rona was untapped, and Necromancy cast after Nashi's attack on turn 10. Nashi took Feast of Sanity on turn 5. It was never cast and was discarded to Scuttletide on turn 9; the player judged it less damage for more table heat. Vanishing and Teferi's Veil were not seen. Played before Arcane Denial replaced Vanishing.",
+      "signatureTurns": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+      ]
+    }
+  ]
+}

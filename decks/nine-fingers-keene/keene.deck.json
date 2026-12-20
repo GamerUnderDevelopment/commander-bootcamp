@@ -1,0 +1,1210 @@
+{
+  "name": "Nine-Fingers Keene: Maze's End",
+  "commander": [
+    "Nine-Fingers Keene"
+  ],
+  "bracket": 2,
+  "description": "Every Gate in Sultai colors, plus the ramp that fetches them. Keene's hits put Gates onto the battlefield, and Maze's End wins with ten Gates of different names.",
+  "structure": {
+    "Lands": 40,
+    "Mana advantage": 9,
+    "Card advantage": 9,
+    "Interaction": 13,
+    "Plan": 28
+  },
+  "winPlan": {
+    "primary": "Maze's End: control nine Gates with different names, then activate Maze's End ({3}, tap, return it to hand) to fetch a tenth. The win check happens as the ability resolves. All 14 Gates legal in Sultai colors are in the deck, so four can be missing. Maze's End returns to hand each time; replay it with your land drop, and it enters tapped, so a second activation in a turn needs an extra land drop plus Spelunking, Amulet of Vigor, Voyaging Satyr or Deserted Temple. The win is checked as the ability resolves, so an opponent can stop it by removing a Gate in response.",
+    "turn": 10,
+    "backup": "Gate beatdown: Keene (4/4 menace) plus Basilisk Gate's +X/+X, Way of the Thief or Rogue's Passage for 21 commander damage, with Gatebreaker Ram and Sage of the Maze's X/X land as extra attackers. Nine Gates also turn every Keene hit into eight cards in hand.",
+    "pieces": [
+      "Maze's End",
+      "Nine-Fingers Keene",
+      "Basilisk Gate",
+      "Scapeshift",
+      "Omenpath Journey"
+    ],
+    "afterWipe": "Maze's End needs no creatures: the Gates are lands, so Toxic Deluge or any creature wipe leaves the win intact."
+  },
+  "cards": [
+    {
+      "name": "Baldur's Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters untapped. {2}, {T}: X mana of one color, X = your other Gates."
+    },
+    {
+      "name": "Basilisk Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters untapped. {2}, {T}: a creature gets +X/+X, X = your Gates, at sorcery speed. Backup win: on Keene for commander damage."
+    },
+    {
+      "name": "Black Dragon Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped; {B} or a chosen color."
+    },
+    {
+      "name": "Dimir Guildgate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped."
+    },
+    {
+      "name": "Gateway Plaza",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped, and you pay {1} or sacrifice it. Any color."
+    },
+    {
+      "name": "Golgari Guildgate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped."
+    },
+    {
+      "name": "Gond Gate",
+      "slot": "Lands",
+      "note": "Gate. Your other Gates enter untapped: fetch it first when you can."
+    },
+    {
+      "name": "Heap Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters untapped. {1}, {T}: any color."
+    },
+    {
+      "name": "Manor Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped; {G} or a chosen color."
+    },
+    {
+      "name": "Sea Gate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped; {U} or a chosen color."
+    },
+    {
+      "name": "Simic Guildgate",
+      "slot": "Lands",
+      "note": "Gate. Enters tapped."
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "note": "Gate. Enters untapped. From hand, {4} puts Talon Gates itself onto the battlefield at instant speed; its trigger then phases out Keene in response to removal."
+    },
+    {
+      "name": "The Black Gate",
+      "slot": "Lands",
+      "note": "Gate. Pay 3 life or it enters tapped. {1}{B}, {T}: Keene can't be blocked by the player with the most life."
+    },
+    {
+      "name": "Thran Portal",
+      "slot": "Lands",
+      "note": "Gate. Untapped as one of your first three lands. Its mana costs 1 life."
+    },
+    {
+      "name": "Maze's End",
+      "slot": "Lands",
+      "note": "Win piece. Enters tapped. {3}, {T}, return it to hand: fetch a Gate onto the battlefield, then you win with ten Gates of different names. Not a Gate itself. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground Sea",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bayou",
+      "slot": "Lands"
+    },
+    {
+      "name": "Tropical Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Watery Grave",
+      "slot": "Lands"
+    },
+    {
+      "name": "Overgrown Tomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Breeding Pool",
+      "slot": "Lands"
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Lands",
+      "note": "Its shuffle mixes back the cards Keene sent to the bottom, which slightly lowers the Gates in the next top nine: search before combat when you can. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Verdant Catacombs",
+      "slot": "Lands",
+      "note": "Its shuffle mixes back the cards Keene sent to the bottom, which slightly lowers the Gates in the next top nine: search before combat when you can. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Misty Rainforest",
+      "slot": "Lands",
+      "note": "Its shuffle mixes back the cards Keene sent to the bottom, which slightly lowers the Gates in the next top nine: search before combat when you can. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Darkslick Shores",
+      "slot": "Lands"
+    },
+    {
+      "name": "Woodland Cemetery",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hinterland Harbor",
+      "slot": "Lands"
+    },
+    {
+      "name": "Drowned Catacomb",
+      "slot": "Lands"
+    },
+    {
+      "name": "Llanowar Wastes",
+      "slot": "Lands"
+    },
+    {
+      "name": "Yavimaya Coast",
+      "slot": "Lands"
+    },
+    {
+      "name": "Underground River",
+      "slot": "Lands"
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "note": "Evasion: {4}, {T}: Keene can't be blocked."
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "note": "Also interaction: channel to bounce a permanent, or Keene in response to removal."
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "slot": "Lands",
+      "note": "Also interaction: channel to destroy an artifact, enchantment or nonbasic land."
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Also recursion: channel to return a creature, Keene included, from the graveyard to hand."
+    },
+    {
+      "name": "Plaza of Harmony",
+      "slot": "Lands",
+      "note": "Any color your Gates could make."
+    },
+    {
+      "name": "Forest",
+      "slot": "Lands"
+    },
+    {
+      "name": "Island",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Exempt from the mana rock rule. Casts Keene on turn 3 and pays for Maze's End."
+    },
+    {
+      "name": "Sage of the Maze",
+      "slot": "Mana advantage",
+      "note": "Mana creature: two mana of any colors, and tapping a Gate untaps it. Late: makes a land an X/X haste attacker, X = twice your Gates."
+    },
+    {
+      "name": "Gatecreeper Vine",
+      "slot": "Mana advantage",
+      "note": "Land fetch, not a tutor: a Gate to hand. 0/2 blocker. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "District Guide",
+      "slot": "Mana advantage",
+      "note": "Land fetch, not a tutor: a Gate to hand. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Elvish Reclaimer",
+      "slot": "Mana advantage",
+      "note": "Land fetch, not a tutor: {2}, {T}, sacrifice a land for any land onto the battlefield tapped. Turns a dual into a Gate, or fetches Maze's End, every turn. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Circuitous Route",
+      "slot": "Mana advantage",
+      "note": "Two Gates onto the battlefield tapped. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Explore the Underdark",
+      "slot": "Mana advantage",
+      "note": "Two Gates onto the battlefield tapped, and you take the initiative. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Navigation Orb",
+      "slot": "Mana advantage",
+      "note": "{2}, sacrifice for two Gates, one onto the battlefield tapped and one to hand. Land fetch, not a tutor, and not a mana rock (no mana ability). Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Sowing Mycospawn",
+      "slot": "Mana advantage",
+      "note": "On cast, any land onto the battlefield untapped. Don't kick it: exiling a land is land destruction. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Guild Summit",
+      "slot": "Card advantage",
+      "note": "Draw a card for each untapped Gate you tap as it enters, then one for every Gate that enters."
+    },
+    {
+      "name": "Tireless Tracker",
+      "slot": "Card advantage",
+      "note": "A Clue for every land, fetched Gates included."
+    },
+    {
+      "name": "Aesi, Tyrant of Gyre Strait",
+      "slot": "Card advantage",
+      "note": "An extra land drop, and a card for every land."
+    },
+    {
+      "name": "Tatyova, Benthic Druid",
+      "slot": "Card advantage",
+      "note": "A card and 1 life for every land."
+    },
+    {
+      "name": "Growth Spiral",
+      "slot": "Card advantage",
+      "note": "Draw, then a land from hand at instant speed. Maze's End can go in at the end of an opponent's turn."
+    },
+    {
+      "name": "Oracle of Mul Daya",
+      "slot": "Card advantage",
+      "note": "An extra land drop, and lands played from the top of the library."
+    },
+    {
+      "name": "Uro, Titan of Nature's Wrath",
+      "slot": "Card advantage",
+      "note": "Draw, 3 life and a land from hand each time it enters or attacks. Escape late."
+    },
+    {
+      "name": "Eureka Moment",
+      "slot": "Card advantage",
+      "note": "Draw two, then a land from hand, at instant speed."
+    },
+    {
+      "name": "Zimone, Quandrix Prodigy",
+      "slot": "Card advantage",
+      "note": "{1}, {T}: a land from hand, tapped. {4}, {T}: draw, or two with eight lands."
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Assassin's Trophy",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Beast Within",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Putrefy",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Go for the Throat",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Abrupt Decay",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Krosan Grip",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Toxic Deluge",
+      "slot": "Interaction",
+      "note": "Wipe that kills Keene too. Maze's End still wins after it."
+    },
+    {
+      "name": "Heroic Intervention",
+      "slot": "Interaction",
+      "note": "Hexproof and indestructible for your permanents: saves the Gates from a destroy-based land wipe and Keene from targeted or destroy removal, but not from sacrifice, mass exile or mass bounce."
+    },
+    {
+      "name": "Scapeshift",
+      "slot": "Plan",
+      "note": "Land fetch, not a tutor. Sacrifice non-Gate lands and fetch one land each: Gates up to nine, plus Maze's End if needed. From zero Gates it takes ten lands. It sacrifices on resolution, so a counter costs nothing. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Omenpath Journey",
+      "slot": "Plan",
+      "note": "Exile up to four Gates you don't have; one enters tapped, at random, at each of your end steps. Don't exile five: if the enchantment is removed, the exiled Gates are gone, and losing five leaves only nine names. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Spelunking",
+      "slot": "Plan",
+      "note": "Lands enter untapped: Maze's End can be activated the turn it is played."
+    },
+    {
+      "name": "Amulet of Vigor",
+      "slot": "Plan",
+      "note": "Tapped Gates and Maze's End enter tapped and untap at once. Not a mana rock."
+    },
+    {
+      "name": "Exploration",
+      "slot": "Plan",
+      "note": "An extra land drop each turn."
+    },
+    {
+      "name": "Azusa, Lost but Seeking",
+      "slot": "Plan",
+      "note": "Two extra land drops each turn."
+    },
+    {
+      "name": "Dryad of the Ilysian Grove",
+      "slot": "Plan",
+      "note": "An extra land drop, and lands are every basic type, which turns on Drowned Catacomb, Woodland Cemetery and Hinterland Harbor."
+    },
+    {
+      "name": "Burgeoning",
+      "slot": "Plan",
+      "note": "A land from hand onto the battlefield whenever an opponent plays one."
+    },
+    {
+      "name": "Reap and Sow",
+      "slot": "Plan",
+      "note": "Any land onto the battlefield untapped. Use only the search mode. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Hour of Promise",
+      "slot": "Plan",
+      "note": "Two lands onto the battlefield tapped. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Titania's Command",
+      "slot": "Plan",
+      "note": "Two lands onto the battlefield tapped, plus graveyard exile, Bears or counters. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Elemental Teachings",
+      "slot": "Plan",
+      "note": "Instant: four differently named lands; an opponent picks two for your graveyard and the rest enter tapped. Expect them to bin your best Gates; Gates lost here are back only with Ancient Greenwarden. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Expedition Map",
+      "slot": "Plan",
+      "note": "Finds Maze's End or Gond Gate. Land fetch, not a tutor, and not a mana rock (no mana ability). Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Sylvan Scrying",
+      "slot": "Plan",
+      "note": "Land fetch, not a tutor: finds Maze's End or Gond Gate. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Gatebreaker Ram",
+      "slot": "Plan",
+      "note": "+1/+1 per Gate, trample and vigilance with two Gates."
+    },
+    {
+      "name": "Way of the Thief",
+      "slot": "Plan",
+      "note": "On Keene: +2/+2 and unblockable while you control a Gate."
+    },
+    {
+      "name": "Ancient Greenwarden",
+      "slot": "Plan",
+      "note": "Land triggers happen twice (Guild Summit, Tracker, Tatyova, Aesi), and you can play lands from the graveyard."
+    },
+    {
+      "name": "Greenside Watcher",
+      "slot": "Plan",
+      "note": "Untaps a Gate: an extra mana, or a Gate that entered tapped."
+    },
+    {
+      "name": "Sakura-Tribe Scout",
+      "slot": "Plan",
+      "note": "{T}: a land from hand at instant speed, Maze's End included."
+    },
+    {
+      "name": "Tempt with Discovery",
+      "slot": "Plan",
+      "note": "One land onto the battlefield, more for each opponent who also searches. Assume they decline. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Ulvenwald Hydra",
+      "slot": "Plan",
+      "note": "A land onto the battlefield, and a big body for the backup plan. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Open the Gates",
+      "slot": "Plan",
+      "note": "Land fetch, not a tutor: a Gate to hand for {G}. Its shuffle costs Keene's next look about 1%; ignore it."
+    },
+    {
+      "name": "Courser of Kruphix",
+      "slot": "Plan",
+      "note": "Play lands from the top of the library."
+    },
+    {
+      "name": "Lotus Cobra",
+      "slot": "Plan",
+      "note": "A mana for every land: offsets Gates that enter tapped."
+    },
+    {
+      "name": "Avenger of Zendikar",
+      "slot": "Plan",
+      "note": "A Plant per land, and each land grows them: backup board."
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction",
+      "note": "{U}: counter a noncreature spell, such as a wipe or land destruction. Its controller gets two Treasures."
+    },
+    {
+      "name": "Voyaging Satyr",
+      "slot": "Plan",
+      "note": "{T}: untap a land. Untap a Maze's End you just replayed and activate it again, or untap a Gate for mana."
+    },
+    {
+      "name": "Wayward Swordtooth",
+      "slot": "Plan",
+      "note": "An extra land drop each turn. It can't attack or block until you control ten permanents."
+    },
+    {
+      "name": "Loot, Exuberant Explorer",
+      "slot": "Plan",
+      "note": "An extra land drop each turn. Late, {4}{G}{G} digs six cards for a creature."
+    },
+    {
+      "name": "Deserted Temple",
+      "slot": "Lands",
+      "note": "{1}, {T}: untap a land, such as a Maze's End you just replayed."
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Glaive of the Guildpact",
+      "note": "Cut: After the audit: four upgrades"
+    },
+    {
+      "name": "Gateway Sneak",
+      "note": "Cut: After the audit: four upgrades"
+    },
+    {
+      "name": "Gate Colossus",
+      "note": "Cut: After the audit: four upgrades"
+    },
+    {
+      "name": "Swamp",
+      "note": "Cut: After the audit: four upgrades"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 17, 2026",
+      "title": "After the audit: four upgrades",
+      "why": "The audit named Glaive of the Guildpact, Gateway Sneak and Gate Colossus the weakest three: none finds a Gate, and they only help the slow backup plan. Voyaging Satyr and Deserted Temple untap a replayed Maze's End, so it can be used twice in a turn. Wayward Swordtooth and Loot, Exuberant Explorer are extra land drops. Deserted Temple replaces the Swamp, black being the lightest color. In the auditor's model the four together add 1 to 3 points of turn 8 wins.",
+      "in": [
+        "Voyaging Satyr",
+        "Wayward Swordtooth",
+        "Loot, Exuberant Explorer",
+        "Deserted Temple"
+      ],
+      "out": [
+        "Glaive of the Guildpact",
+        "Gateway Sneak",
+        "Gate Colossus",
+        "Swamp"
+      ]
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Template changed",
+      "why": "Default template, one plan pool: Keene has one value source and the Gate pool fills it. Lands 38 to 40, because the 14 Gates and Maze's End are the win and count as lands, and the fetch spells need lands left in the library. Mana 10 to 9 and card advantage 10 to 9, because most plan cards also ramp or draw (extra land drops, Guild Summit, Oracle of Mul Daya). Interaction 15 to 13, freeing two slots for the plan pool: the win doesn't need the board, so fewer answers are needed. The player has not set a structure."
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Thirteenth interaction card",
+      "why": "Interaction was one short of 13. A one-mana counter for a noncreature wipe or a land wipe, the spells that hurt this deck most.",
+      "in": [
+        "An Offer You Can't Refuse"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "First list",
+      "why": "Built from the saved queries: all 14 Sultai Gates, Maze's End, ramp that puts Gates or lands onto the battlefield, extra land drops, landfall card draw and Sultai interaction.",
+      "in": [
+        "Baldur's Gate",
+        "Basilisk Gate",
+        "Black Dragon Gate",
+        "Dimir Guildgate",
+        "Gateway Plaza",
+        "Golgari Guildgate",
+        "Gond Gate",
+        "Heap Gate",
+        "Manor Gate",
+        "Sea Gate",
+        "Simic Guildgate",
+        "Talon Gates of Madara",
+        "The Black Gate",
+        "Thran Portal",
+        "Maze's End",
+        "Command Tower",
+        "Underground Sea",
+        "Bayou",
+        "Tropical Island",
+        "Watery Grave",
+        "Overgrown Tomb",
+        "Breeding Pool",
+        "Polluted Delta",
+        "Verdant Catacombs",
+        "Misty Rainforest",
+        "Darkslick Shores",
+        "Woodland Cemetery",
+        "Hinterland Harbor",
+        "Drowned Catacomb",
+        "Llanowar Wastes",
+        "Yavimaya Coast",
+        "Underground River",
+        "Rogue's Passage",
+        "Otawara, Soaring City",
+        "Boseiju, Who Endures",
+        "Takenuma, Abandoned Mire",
+        "Plaza of Harmony",
+        "Forest",
+        "Island",
+        "Swamp",
+        "Sol Ring",
+        "Sage of the Maze",
+        "Gatecreeper Vine",
+        "District Guide",
+        "Elvish Reclaimer",
+        "Circuitous Route",
+        "Explore the Underdark",
+        "Navigation Orb",
+        "Sowing Mycospawn",
+        "Guild Summit",
+        "Tireless Tracker",
+        "Aesi, Tyrant of Gyre Strait",
+        "Tatyova, Benthic Druid",
+        "Growth Spiral",
+        "Oracle of Mul Daya",
+        "Uro, Titan of Nature's Wrath",
+        "Eureka Moment",
+        "Zimone, Quandrix Prodigy",
+        "Counterspell",
+        "Arcane Denial",
+        "Assassin's Trophy",
+        "Beast Within",
+        "Putrefy",
+        "Infernal Grasp",
+        "Go for the Throat",
+        "Abrupt Decay",
+        "Krosan Grip",
+        "Feed the Swarm",
+        "Toxic Deluge",
+        "Heroic Intervention",
+        "Scapeshift",
+        "Omenpath Journey",
+        "Spelunking",
+        "Amulet of Vigor",
+        "Exploration",
+        "Azusa, Lost but Seeking",
+        "Dryad of the Ilysian Grove",
+        "Burgeoning",
+        "Reap and Sow",
+        "Hour of Promise",
+        "Titania's Command",
+        "Elemental Teachings",
+        "Expedition Map",
+        "Sylvan Scrying",
+        "Gatebreaker Ram",
+        "Way of the Thief",
+        "Glaive of the Guildpact",
+        "Gate Colossus",
+        "Ancient Greenwarden",
+        "Greenside Watcher",
+        "Gateway Sneak",
+        "Sakura-Tribe Scout",
+        "Tempt with Discovery",
+        "Ulvenwald Hydra",
+        "Open the Gates",
+        "Courser of Kruphix",
+        "Lotus Cobra",
+        "Avenger of Zendikar"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 17, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Maze's End: control nine Gates with different names, then activate Maze's End ({3}, tap, return it to hand) to fetch a tenth. The win check happens as the ability resolves. All 14 Gates legal in Sultai colors are in the deck, so four can be missing. Maze's End returns to hand each time; replay it with your land drop, and with extra land drops and Spelunking or Amulet of Vigor it can go twice in a turn."
+    }
+  ],
+  "synergyPoints": [
+    "Maze's End is the win: ten Gates with different names, checked as its ability resolves. All 14 Sultai Gates are in, so four can be missing.",
+    "Every Gate entering counts twice: toward Maze's End and for Guild Summit, Tireless Tracker, Tatyova and Aesi.",
+    "Maze's End returns to hand when used, so it spends a land drop each turn, and it enters tapped. Spelunking, Amulet of Vigor, Voyaging Satyr or Deserted Temple let a replayed Maze's End be used again the same turn.",
+    "Keene's hit puts a Gate from the top nine onto the battlefield when one is there: about 70% early, falling under 50% once most Gates are out. Once you control nine Gates, the rest go to hand.",
+    "Seven Gates always enter tapped, and The Black Gate and Thran Portal sometimes do. Gond Gate, Spelunking and Amulet of Vigor fix that; Greenside Watcher and Lotus Cobra give mana back."
+  ],
+  "template": "default",
+  "valueSources": [
+    {
+      "source": "Keene's combat damage trigger: a Gate from the top nine onto the battlefield, and the other eight into hand once you control nine Gates",
+      "needs": "Gates in the library, and enough Gates on the battlefield to reach nine",
+      "query": "t:gate f:commander id<=UBG",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "Keene's combat damage trigger: look at the top nine, put a Gate onto the battlefield, and with nine Gates put the rest into your hand",
+    "firedBy": "Keene dealing combat damage to a player, from turn 5 (cast on turn 4, no haste)",
+    "enablers": [
+      "Way of the Thief",
+      "Rogue's Passage"
+    ],
+    "conditional": [
+      {
+        "card": "The Black Gate",
+        "needs": "the player Keene attacks must have the most life, or be tied for it"
+      }
+    ],
+    "byTurn": 5,
+    "repeatable": "Keene has menace itself, and Rogue's Passage makes it unblockable every turn for {4}. The deck also wins through Maze's End without Keene connecting."
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: menace",
+      "query": "id<=UBG f:commander -is:gamechanger (keyword:\"menace\" or o:\"menace\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: ward",
+      "query": "id<=UBG f:commander -is:gamechanger (keyword:\"ward\" or o:\"ward\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander trigger: every Gate",
+      "query": "t:gate f:commander id<=UBG",
+      "slot": "Lands"
+    },
+    {
+      "label": "Cards that name Gates",
+      "query": "o:/\\bgates?\\b/ -t:gate f:commander id<=UBG",
+      "slot": "Plan"
+    },
+    {
+      "label": "Lands onto the battlefield or to hand",
+      "query": "id<=UBG f:commander -is:gamechanger -t:land (o:/search your library for (a|up to \\w+|any number of) land cards?/ or o:/search your library for .{0,40}land cards?.{0,60}onto the battlefield/) mv<=6",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Extra land drops",
+      "query": "id<=UBG f:commander -is:gamechanger (o:\"play an additional land\" or o:\"play two additional lands\" or o:\"put a land card from your hand onto the battlefield\" or o:\"play lands from your graveyard\" or o:\"play lands from the top\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Landfall card draw",
+      "query": "id<=UBG f:commander -is:gamechanger (o:\"whenever a land you control enters\" or o:\"whenever one or more lands you control enter\") (o:draw or o:investigate or o:\"create a\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Lands enter untapped",
+      "query": "id<=UBG f:commander -is:gamechanger (o:\"lands you control enter untapped\" or o:\"untap target land\" or (o:\"enters tapped\" o:\"untap it\"))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Cheap removal",
+      "query": "id<=UBG f:commander -is:gamechanger otag:removal (t:instant or t:sorcery) mv<=3 -o:\"each creature\"",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Counterspells",
+      "query": "id<=UBG f:commander -is:gamechanger t:instant o:\"counter target\" mv<=3",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Removal on a creature",
+      "query": "id<=UBG f:commander -is:gamechanger t:creature (o:\"destroy target\" or o:\"exile target\" or o:\"return target\") mv<=5",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Game Changers to avoid",
+      "query": "id<=UBG f:commander is:gamechanger",
+      "slot": "Plan"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Is a Gate",
+      "pattern": "Gate",
+      "field": "t",
+      "help": "Counts toward Maze's End and Keene's nine."
+    },
+    {
+      "label": "Finds a Gate or land",
+      "pattern": "Gate card|land cards?",
+      "field": "o",
+      "help": "Puts Gates or lands onto the battlefield or into hand."
+    },
+    {
+      "label": "Extra land",
+      "pattern": "additional land|land card from your hand onto the battlefield|play lands from",
+      "field": "o",
+      "help": "Lets you play more than one land a turn."
+    },
+    {
+      "label": "Pays off a land entering",
+      "pattern": "[Ww]henever a (land|Gate) you control enters|Landfall",
+      "field": "o",
+      "help": "Card draw or mana from each land or Gate."
+    }
+  ],
+  "engine": {
+    "name": "Gate count to Maze's End: linear, one or two Gates a turn from land drops, fetch spells, Omenpath Journey and Keene's hits. No engine page fits: what Keene finds doesn't carry the trigger, and growth is linear, not exponential.",
+    "roles": [
+      {
+        "role": "Gates (14 names, ten needed)",
+        "cards": [
+          "Baldur's Gate",
+          "Basilisk Gate",
+          "Black Dragon Gate",
+          "Dimir Guildgate",
+          "Gateway Plaza",
+          "Golgari Guildgate",
+          "Gond Gate",
+          "Heap Gate",
+          "Manor Gate",
+          "Sea Gate",
+          "Simic Guildgate",
+          "Talon Gates of Madara",
+          "The Black Gate",
+          "Thran Portal"
+        ]
+      },
+      {
+        "role": "Gates onto the battlefield",
+        "cards": [
+          "Circuitous Route",
+          "Explore the Underdark",
+          "Navigation Orb",
+          "Elvish Reclaimer",
+          "Sowing Mycospawn",
+          "Scapeshift",
+          "Omenpath Journey",
+          "Reap and Sow",
+          "Hour of Promise",
+          "Titania's Command",
+          "Elemental Teachings",
+          "Tempt with Discovery",
+          "Ulvenwald Hydra"
+        ]
+      },
+      {
+        "role": "Gates to hand (Map and Scrying also find Maze's End)",
+        "cards": [
+          "Gatecreeper Vine",
+          "District Guide",
+          "Open the Gates",
+          "Expedition Map",
+          "Sylvan Scrying"
+        ]
+      },
+      {
+        "role": "Extra land drops",
+        "cards": [
+          "Exploration",
+          "Azusa, Lost but Seeking",
+          "Dryad of the Ilysian Grove",
+          "Oracle of Mul Daya",
+          "Aesi, Tyrant of Gyre Strait",
+          "Burgeoning",
+          "Sakura-Tribe Scout",
+          "Zimone, Quandrix Prodigy",
+          "Growth Spiral",
+          "Eureka Moment",
+          "Uro, Titan of Nature's Wrath",
+          "Wayward Swordtooth",
+          "Loot, Exuberant Explorer"
+        ]
+      },
+      {
+        "role": "Gates untapped, Maze's End reused, or mana back",
+        "cards": [
+          "Spelunking",
+          "Amulet of Vigor",
+          "Gond Gate",
+          "Greenside Watcher",
+          "Voyaging Satyr",
+          "Deserted Temple"
+        ]
+      },
+      {
+        "role": "Land payoffs and card draw",
+        "cards": [
+          "Guild Summit",
+          "Tireless Tracker",
+          "Tatyova, Benthic Druid",
+          "Aesi, Tyrant of Gyre Strait",
+          "Ancient Greenwarden"
+        ]
+      },
+      {
+        "role": "Keene evasion and backup beatdown",
+        "cards": [
+          "Way of the Thief",
+          "Rogue's Passage",
+          "The Black Gate",
+          "Basilisk Gate",
+          "Gatebreaker Ram",
+          "Avenger of Zendikar",
+          "Sage of the Maze"
+        ]
+      },
+      {
+        "role": "Mana",
+        "cards": [
+          "Sol Ring",
+          "Sage of the Maze",
+          "Lotus Cobra"
+        ]
+      },
+      {
+        "role": "Lands from the top of the library (no extra drop)",
+        "cards": [
+          "Courser of Kruphix",
+          "Oracle of Mul Daya"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Primeval Titan",
+      "slot": "Plan",
+      "why": "Banned in Commander."
+    },
+    {
+      "name": "Crop Rotation",
+      "slot": "Plan",
+      "why": "Game Changer, so out at Bracket 2."
+    },
+    {
+      "name": "Field of the Dead",
+      "slot": "Lands",
+      "why": "Game Changer."
+    },
+    {
+      "name": "Arboreal Grazer",
+      "slot": "Plan",
+      "why": "One land, once, from a 0/3. Omenpath Journey took the slot after the simulation."
+    },
+    {
+      "name": "Opal Lake Gatekeepers",
+      "slot": "Card advantage",
+      "why": "Four mana for one card."
+    },
+    {
+      "name": "Saruli Gatekeepers",
+      "slot": "Plan",
+      "why": "Life gain only."
+    },
+    {
+      "name": "Ubul Sar Gatekeepers",
+      "slot": "Interaction",
+      "why": "-2/-2 once, on a 4-mana body; cheap removal does more."
+    },
+    {
+      "name": "Gatekeeper Gargoyle",
+      "slot": "Plan",
+      "why": "Six mana for a flier; Gate Colossus gets cheaper as Gates arrive."
+    },
+    {
+      "name": "Gateway Shade",
+      "slot": "Plan",
+      "why": "A 1/1 that pumps by tapping Gates: it costs Gate mana and finds no Gates."
+    },
+    {
+      "name": "Ogre Jailbreaker",
+      "slot": "Plan",
+      "why": "Vanilla 4/4 for 4."
+    },
+    {
+      "name": "Realms Uncharted",
+      "slot": "Plan",
+      "why": "Lands to hand only, and an opponent picks which two you lose."
+    },
+    {
+      "name": "Nissa's Triumph",
+      "slot": "Plan",
+      "why": "Forests only without a Nissa planeswalker."
+    },
+    {
+      "name": "Gaea's Balance",
+      "slot": "Plan",
+      "why": "Fetches basic land types only and costs five lands."
+    },
+    {
+      "name": "Slimefoot's Survey",
+      "slot": "Plan",
+      "why": "Lands with basic types only, which leaves out every Gate. Thran Portal gets its basic type only as it enters."
+    },
+    {
+      "name": "Crucible of Worlds",
+      "slot": "Plan",
+      "why": "Maze's End already returns to hand; Ancient Greenwarden covers graveyard lands."
+    },
+    {
+      "name": "Seer's Sundial",
+      "slot": "Card advantage",
+      "why": "{2} per card on top of a 4-mana artifact."
+    },
+    {
+      "name": "Horizon Explorer",
+      "slot": "Plan",
+      "why": "Second copy of Spelunking's effect, but its Lander tokens find basics only."
+    },
+    {
+      "name": "Warp Speed",
+      "slot": "Plan",
+      "why": "Same untapped lands as Spelunking, but its search finds basics only."
+    },
+    {
+      "name": "World Map",
+      "slot": "Mana advantage",
+      "why": "A basic for {1}, or any land for {3}: Expedition Map does the land job for less."
+    },
+    {
+      "name": "Glaive of the Guildpact",
+      "slot": "Plan",
+      "why": "Cut after the audit: 2 plus {3} to equip, finds no Gate, and Keene already has menace."
+    },
+    {
+      "name": "Gateway Sneak",
+      "slot": "Plan",
+      "why": "Cut after the audit: draws on a hit, adds nothing toward ten Gates."
+    },
+    {
+      "name": "Gate Colossus",
+      "slot": "Plan",
+      "why": "Cut after the audit: cheap only once the main plan is nearly done."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Opening and the first turns",
+      "items": [
+        "**Keep** hands with three lands and either a land fetch or an extra land drop. A Gate-heavy hand is fine: they are the win.",
+        "Play untapped lands on turns 1-3 and tapped Gates when you have nothing to cast. Thran Portal enters untapped as one of your first three lands.",
+        "Fetch **Gond Gate** first when a search lets you choose: every later Gate enters untapped.",
+        "Cast Keene on turn 4 if nothing better is ready. It is a bonus, not the win: don't spend removal protecting it over the Gates."
+      ]
+    },
+    {
+      "title": "Counting Gates",
+      "items": [
+        "Maze's End wins with **ten Gates with different names** as its ability resolves. Duplicates don't exist here; all 14 are singletons.",
+        "Maze's End is not a Gate. It fetches the tenth, so you need nine out before you activate it.",
+        "Activation costs {3} plus tapping Maze's End, and returning it to hand is part of the cost, so it uses your land drop each turn. Activate the Maze's End already on the battlefield, replay it with your land drop (it enters tapped), then use an extra land drop for another land.",
+        "With Spelunking out, Maze's End can enter untapped; with Amulet of Vigor it enters tapped and untaps at once; Voyaging Satyr or Deserted Temple can untap it. Any of these lets you activate it again the same turn."
+      ]
+    },
+    {
+      "title": "Keene",
+      "items": [
+        "Keene has menace and ward (pay 9 life). Rogue's Passage, The Black Gate and Way of the Thief get it through.",
+        "On a hit you may put **one** Gate from the top nine onto the battlefield, when one is there (about 70% early, under 50% late). Pick one you don't have yet.",
+        "With nine Gates out, a hit puts the other eight cards into your hand. Keene can also deal 21 commander damage with Basilisk Gate (+X/+X, X = your Gates).",
+        "Shuffles mix Keene's bottom cards back in; the effect is about 1%, so don't change your play for it."
+      ]
+    },
+    {
+      "title": "Scapeshift and Omenpath Journey",
+      "items": [
+        "**Scapeshift** fetches one land per land you sacrifice. You need (9 minus the Gates you control) Gates, plus Maze's End if it isn't already out or in hand, and a tenth Gate left in the library. From zero Gates, that is ten lands sacrificed. Lands it fetches enter tapped, so the win is next turn unless Spelunking or Amulet of Vigor is out. Lands are sacrificed only on resolution, so a counter costs you nothing.",
+        "**Omenpath Journey**: exile up to four Gates you don't have. One enters tapped, at random, at each of your end steps. Never exile five: if the enchantment is removed, the exiled Gates are lost for the game."
+      ]
+    },
+    {
+      "title": "What stops the deck",
+      "items": [
+        "**Land destruction or a land wipe** is the worst case. Hold An Offer You Can't Refuse, Counterspell or Arcane Denial; Heroic Intervention saves your lands from destroy effects, not from sacrifice or bounce.",
+        "**Search stealing** (Opposition Agent, a Game Changer) takes the Gates your fetches find. Hold the fetches and play Gates from hand until it is gone.",
+        "Returning Maze's End to hand is part of the cost, so Maze's End itself can't be answered in response. The win is checked as the ability resolves, though: an ability counter, or removing one of your Gates in response, stops it. Activate with ten names in reach when you can, or hold Heroic Intervention to cover a destroy effect.",
+        "Toxic Deluge kills Keene too. Maze's End doesn't care."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-17",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "S1. Maze's End can be stopped only by countering its ability",
+      "S2. Play Maze's End, activate it, then play another land",
+      "S3. Gateway Shade taps Gates you need for Maze's End",
+      "S4. Slimefoot's Survey finds Thran Portal",
+      "S5. Sage of the Maze and Lotus Cobra untap Gates",
+      "S6. Courser of Kruphix gives an extra land drop",
+      "S7. Scapeshift with nine non-Gate lands fetches nine Gates plus Maze's End"
+    ],
+    "corrected": [
+      "C1. Scapeshift note: nine lands set up next turn's win",
+      "C2. Omenpath Journey: exile five Gates",
+      "C3. Heroic Intervention saves the Gates from a land wipe",
+      "C4. Talon Gates puts Keene onto the battlefield for {4}",
+      "C5. Navigation Orb and Expedition Map allowed by the mana rock rule",
+      "C6. Search before combat to avoid the shuffle",
+      "C7. Most Gates enter tapped",
+      "C8. Glaive gives +1/+0 and vigilance",
+      "C9. Elemental Teachings note leaves out the opponent's pick",
+      "C10. Maze's End enters untapped with Amulet of Vigor",
+      "C11. The to-hand fetchers find Maze's End",
+      "C12. Keene's hit always puts a Gate onto the battlefield"
+    ],
+    "repicked": [
+      {
+        "claim": "S1. Maze's End can be stopped only by countering its ability",
+        "decision": "no card",
+        "reason": "Checked against the ruling: the win is checked on resolution, so removing a Gate in response stops it. Checklist rewritten."
+      },
+      {
+        "claim": "S2. Play Maze's End, activate it, then play another land",
+        "decision": "no card",
+        "reason": "Maze's End enters tapped. Checklist rewritten; Voyaging Satyr and Deserted Temple added so a replayed Maze's End can be used again."
+      },
+      {
+        "claim": "S3. Gateway Shade taps Gates you need for Maze's End",
+        "decision": "no card",
+        "reason": "Tapped Gates still count. Reason rewritten; it stays out because it finds no Gates."
+      },
+      {
+        "claim": "S4. Slimefoot's Survey finds Thran Portal",
+        "decision": "no card",
+        "reason": "Thran Portal has no basic type in the library. Reason rewritten; stays out."
+      },
+      {
+        "claim": "S5. Sage of the Maze and Lotus Cobra untap Gates",
+        "card": "Sage of the Maze",
+        "decision": "kept",
+        "reason": "Moved to a Mana role with Lotus Cobra: Sage untaps itself by tapping a Gate, Cobra adds mana per land."
+      },
+      {
+        "claim": "S6. Courser of Kruphix gives an extra land drop",
+        "card": "Courser of Kruphix",
+        "decision": "kept",
+        "reason": "Moved to a role for lands from the top of the library. It still turns land draws into spell draws."
+      },
+      {
+        "claim": "S7. Scapeshift with nine non-Gate lands fetches nine Gates plus Maze's End",
+        "decision": "no card",
+        "reason": "One land per land sacrificed: from zero Gates it takes ten. Checklist rewritten."
+      },
+      {
+        "claim": "C1. Scapeshift note: nine lands set up next turn's win",
+        "card": "Scapeshift",
+        "decision": "kept",
+        "reason": "Still the biggest single jump in Gates. Note rewritten with the real count."
+      },
+      {
+        "claim": "C2. Omenpath Journey: exile five Gates",
+        "card": "Omenpath Journey",
+        "decision": "kept",
+        "reason": "Exile at most four: if it is removed with five exiled, only nine names remain. The auditor's model found no speed lost."
+      },
+      {
+        "claim": "C3. Heroic Intervention saves the Gates from a land wipe",
+        "card": "Heroic Intervention",
+        "decision": "kept",
+        "reason": "Stops destroy effects and targeted removal, and covers a Gate removed in response to Maze's End. Note narrowed."
+      },
+      {
+        "claim": "C4. Talon Gates puts Keene onto the battlefield for {4}",
+        "card": "Talon Gates of Madara",
+        "decision": "kept",
+        "reason": "The {4} moves Talon Gates itself; its trigger then phases Keene out. Note rewritten."
+      },
+      {
+        "claim": "C5. Navigation Orb and Expedition Map allowed by the mana rock rule",
+        "card": "Navigation Orb",
+        "decision": "kept",
+        "reason": "Neither is a mana rock. Both are land fetches; notes rewritten."
+      },
+      {
+        "claim": "C6. Search before combat to avoid the shuffle",
+        "decision": "no card",
+        "reason": "About a 1% effect, and the timing doesn't avoid it. Notes now say to ignore it."
+      },
+      {
+        "claim": "C7. Most Gates enter tapped",
+        "decision": "no card",
+        "reason": "Seven always, two sometimes. Synergy point rewritten."
+      },
+      {
+        "claim": "C8. Glaive gives +1/+0 and vigilance",
+        "card": "Glaive of the Guildpact",
+        "decision": "swapped",
+        "reason": "Cut as one of the three weakest cards; Voyaging Satyr took a slot."
+      },
+      {
+        "claim": "C9. Elemental Teachings note leaves out the opponent's pick",
+        "card": "Elemental Teachings",
+        "decision": "kept",
+        "reason": "Two Gates onto the battlefield at instant speed is still worth losing two names of the four spare. Note now warns of it."
+      },
+      {
+        "claim": "C10. Maze's End enters untapped with Amulet of Vigor",
+        "decision": "no card",
+        "reason": "With Amulet it enters tapped and untaps. Checklist rewritten."
+      },
+      {
+        "claim": "C11. The to-hand fetchers find Maze's End",
+        "decision": "no card",
+        "reason": "Only Expedition Map and Sylvan Scrying find it. Role renamed."
+      },
+      {
+        "claim": "C12. Keene's hit always puts a Gate onto the battlefield",
+        "decision": "no card",
+        "reason": "Needs a Gate in the top nine: about 70% early, under 50% late. Synergy point and checklist rewritten."
+      }
+    ],
+    "notes": "Audit report: audit.md. Builder checked every finding against card text and rulings and rejected none. Four upgrades after it: Voyaging Satyr, Wayward Swordtooth, Loot, Exuberant Explorer and Deserted Temple for Glaive of the Guildpact, Gateway Sneak, Gate Colossus and a Swamp.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is exempt; Navigation Orb, Expedition Map and Amulet of Vigor are not mana rocks.",
+      "Win turn 7-8: missed. Median turn 9-10 in both the builder's and the auditor's simulations, 31-48% by turn 8 in the auditor's. No card swap closes it.",
+      "Tutors: met. None; every search finds lands.",
+      "Land destruction loop: met. None; don't kick Sowing Mycospawn.",
+      "Multi-card board loops: met. None.",
+      "Mana profile, consistency: met. Original duals, shocks, fetches; seven Gates always enter tapped, which is the win's cost.",
+      "Export format: met. Archidekt text saved as keene.archidekt.txt."
+    ]
+  },
+  "games": [
+    {
+      "date": "2026-12-17",
+      "result": "Goldfish: Maze's End win turn 7",
+      "notes": "Archidekt goldfish. T3 District Guide (Gond Gate). T4 Keene. T5 Keene hit (Basilisk Gate); Omenpath Journey exiled five including Maze's End; Heroic Intervention appears to have saved Omenpath from a simulated Insidious Fungus. T6 Keene hit (Thran Portal), Gatecreeper Vine (Baldur's Gate), Burgeoning; Omenpath's end-step random pick returned Maze's End (2 in 5 chance by then). T7 Scapeshift (sacrificed Plaza, Command Tower, Gond Gate for Heap Gate, Gateway Plaza, The Black Gate), Maze's End with exactly ten Gates; no Gate left in the library to fetch. Rules miss: T6 Drowned Catacomb was a second land on your own turn (Burgeoning works only on opponents' land plays, and was cast after); harmless, the legal line also wins T7. Better lines: Burgeoning castable T2 and held until T6; sacrifice Drowned Catacomb instead of Gond Gate to Scapeshift for an eleventh Gate as spare against removal in response; don't exile Maze's End with Omenpath Journey (the win then rode a random pick).",
+      "signatureTurns": [
+        5,
+        6
+      ]
+    }
+  ]
+}
