@@ -106,7 +106,7 @@ commander the rules had been tuned on made results hard to read.
 2. **Held-out commanders only.** Test on a commander that no page of RULES.md
    or the Field Manual names. A commander whose lessons were written into the
    rules is burned for comparisons: Nashi, Splinter, River Song, Tetzin,
-   Sorin, Grist, J. Jonah Jameson, Alexander, Locutus, Keene.
+   Sorin, Grist, J. Jonah Jameson, Alexander, Locutus, Keene, Dina, Krenko.
 3. **Two builds per version.** One build can't separate the rules from run
    noise; two Nashi builds under 0.2.0 shared about 3/4 of their nonland
    cards.

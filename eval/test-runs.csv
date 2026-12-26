@@ -1,0 +1,19 @@
+test,date,commander,build,rules_version,role,tokens_reported,tool_calls,minutes,judge_total,judge_rank,audit_struck,audit_corrected,note
+dina,2026-12-19,"Dina, Soul Steeper",dina-011a,0.1.1,build,248121,58,9.4,41,1,0,10,
+dina,2026-12-19,"Dina, Soul Steeper",dina-011b,0.1.1,build,225007,51,7.2,38,3,2,12,
+dina,2026-12-19,"Dina, Soul Steeper",dina-022a,0.2.2,build,255792,60,12.8,39,2,1,9,
+dina,2026-12-19,"Dina, Soul Steeper",dina-022b,0.2.2,build,310454,72,72.2,33,4,0,14,time includes a usage-limit pause
+dina,2026-12-19,"Dina, Soul Steeper",dina-011a,0.1.1,audit,127508,24,61.8,,,,,time includes a usage-limit pause
+dina,2026-12-19,"Dina, Soul Steeper",dina-011b,0.1.1,audit,123259,22,3.9,,,,,
+dina,2026-12-19,"Dina, Soul Steeper",dina-022a,0.2.2,audit,122127,23,62.1,,,,,time includes a usage-limit pause
+dina,2026-12-19,"Dina, Soul Steeper",dina-022b,0.2.2,audit,148992,42,6.4,,,,,
+dina,2026-12-19,"Dina, Soul Steeper",all four,,judge,97803,9,3.9,,,,,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-011a,0.1.1,build,249149,62,8.9,40,1,2,16,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-011b,0.1.1,build,237798,54,10.0,36,4,0,13,37 lands
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-030a,0.3.0,build,333293,63,14.9,36,2,2,25,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-030b,0.3.0,build,84567,72,15.6,36,3,2,18,token figure low for 72 calls: likely context compacted mid-run
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-011a,0.1.1,audit,131864,28,5.9,,,,,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-011b,0.1.1,audit,134629,31,6.3,,,,,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-030a,0.3.0,audit,159571,54,7.9,,,,,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",krenko-030b,0.3.0,audit,148041,31,6.5,,,,,
+krenko,2026-12-26,"Krenko, Tin Street Kingpin",all four,,judge,90022,15,3.8,,,,,

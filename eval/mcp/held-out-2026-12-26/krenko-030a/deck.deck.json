@@ -1,0 +1,1392 @@
+{
+  "name": "Krenko's Tin Street Rally",
+  "commander": [
+    "Krenko, Tin Street Kingpin"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 mono-red Goblin tokens: Krenko attacks every turn, grows, and the swarm wins wide. No infinite combos.",
+  "builtWith": {
+    "version": "0.3.0",
+    "content": "067c10039e9e",
+    "date": "December 26, 2026",
+    "features": {
+      "compoundQueries": false,
+      "edhrecSafetyNet": true,
+      "mvSecondPass": true
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Krenko Growth": 8,
+    "Safe Attacks": 7,
+    "Extra Combats": 4,
+    "Swarm Payoffs": 11,
+    "Board Advantage": 5,
+    "Card Advantage": 7,
+    "Mana Advantage": 7,
+    "Interaction": 8,
+    "Protection": 4
+  },
+  "winPlan": {
+    "primary": "Krenko attacks every turn from turn 3-4, growing by one counter plus his Equipment each swing (turn 4: 2+ Goblins, turn 5: 3+, turn 6: 4+, far more with Two-Handed Axe or Blackblade). By turn 7-8 the 10-20 token swarm plus an anthem, Shared Animosity or Burn Bright swings for lethal across the table",
+    "turn": 8,
+    "pieces": [
+      "Krenko, Tin Street Kingpin",
+      "Shared Animosity",
+      "Impact Tremors",
+      "Purphoros, God of the Forge",
+      "Burn Bright",
+      "Goblin Bombardment"
+    ],
+    "backup": "Noncombat damage from the token stream: Impact Tremors, Purphoros and General Kreat ping every opponent per creature entering, and Hellrider pings the attacked player per attacker; Goblin Bombardment and Delayed Blast Fireball finish",
+    "afterWipe": "The deck runs no wipe that kills its own creatures (Delayed Blast Fireball hits only opponents' creatures; Vandalblast only their artifacts). After an opponent's wipe: Impact Tremors, Purphoros and Goblin Bombardment are enchantments that survive creature wipes, and Krenko recast from the command zone rebuilds the stream",
+    "alternates": [
+      "Commander damage: Krenko with Blackblade Reforged or Two-Handed Axe and Brotherhood Regalia (unblockable) reaches 21 in three to four swings"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Two-Handed Axe // Sweeping Cleave",
+      "slot": "Krenko Growth",
+      "note": "Both triggers fire on attack: put Krenko's trigger on the stack first so the Axe resolves first. Doubled power, then the counter: power P makes 2P+1 Goblins instead of P+1 (ruling: X is power as the Axe trigger resolves)"
+    },
+    {
+      "name": "Blackblade Reforged",
+      "slot": "Krenko Growth",
+      "note": "Equip legendary {3}: +1/+1 per land, so +5 or more by turn 5"
+    },
+    {
+      "name": "Andúril, Flame of the West",
+      "slot": "Krenko Growth",
+      "note": "+3/+1; Krenko is legendary, so each attack also makes two 1/1 fliers tapped and attacking"
+    },
+    {
+      "name": "Hero's Heirloom",
+      "slot": "Krenko Growth",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "+2/+1, and trample and haste on legendary Krenko"
+    },
+    {
+      "name": "Lavaspur Boots",
+      "slot": "Krenko Growth",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "+1/+0, haste, ward {1} for equip {1}"
+    },
+    {
+      "name": "Hexplate Wallbreaker",
+      "slot": "Krenko Growth",
+      "also": [
+        "Extra Combats"
+      ],
+      "note": "+2/+2 on Krenko, and in the first combat it untaps attackers and adds a combat: Krenko's trigger fires twice every turn. Enters on a 2/2 Rebel; equip {3}{R} to move it"
+    },
+    {
+      "name": "Karlach, Fury of Avernus",
+      "slot": "Extra Combats",
+      "note": "Every turn: untap attackers and take a second combat, so Krenko's trigger fires twice. First strike for the attackers too"
+    },
+    {
+      "name": "Relentless Assault",
+      "slot": "Extra Combats",
+      "note": "Untaps Krenko for a second attack and a second trigger"
+    },
+    {
+      "name": "Seize the Day",
+      "slot": "Extra Combats",
+      "note": "Untap Krenko, extra combat; flashback {2}{R} does it again on a later turn"
+    },
+    {
+      "name": "Great Train Heist",
+      "slot": "Extra Combats",
+      "note": "Instant, cast during combat after Krenko's trigger: untap and add a combat ({2}{R} mode)"
+    },
+    {
+      "name": "Commander's Plate",
+      "slot": "Safe Attacks",
+      "also": [
+        "Krenko Growth"
+      ],
+      "note": "Equip commander {3}: +3/+3 and protection from white, blue, black and green: those creatures can't block him and those colors' targeted spells can't hit him. Red creatures, colorless creatures and colorless removal still can"
+    },
+    {
+      "name": "Brotherhood Regalia",
+      "slot": "Safe Attacks",
+      "note": "Equip legendary {1}: Krenko can't be blocked and has ward {2}"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Safe Attacks",
+      "note": "Hexproof and haste. Hexproof, not shroud, so your own Equipment and Auras (Bravado, Sticky Fingers) still target him"
+    },
+    {
+      "name": "Goblin War Drums",
+      "slot": "Safe Attacks",
+      "also": [
+        "Swarm Payoffs"
+      ],
+      "note": "Team menace: Krenko and the tokens each need two blockers"
+    },
+    {
+      "name": "Sticky Fingers",
+      "slot": "Safe Attacks",
+      "also": [
+        "Mana Advantage"
+      ],
+      "note": "{R} Aura: menace, a Treasure each time Krenko hits a player, and a card if he dies"
+    },
+    {
+      "name": "Rising of the Day",
+      "slot": "Safe Attacks",
+      "also": [
+        "Krenko Growth",
+        "Swarm Payoffs"
+      ],
+      "note": "Team haste (Krenko attacks the turn he lands; new tokens join extra combats) and +1/+0 on legendary Krenko: one more Goblin per attack"
+    },
+    {
+      "name": "Goblin Chieftain",
+      "slot": "Swarm Payoffs",
+      "also": [
+        "Krenko Growth",
+        "Safe Attacks"
+      ],
+      "note": "+1/+1 and haste to other Goblins, Krenko included"
+    },
+    {
+      "name": "Shared Animosity",
+      "slot": "Swarm Payoffs",
+      "note": "Each attacking Goblin gets +1/+0 per other attacking Goblin: ten attackers hit for 10 each"
+    },
+    {
+      "name": "Impact Tremors",
+      "slot": "Swarm Payoffs",
+      "note": "1 damage to each opponent per creature entering: Krenko's 5-token attack deals 5 to each (damage, no life gain)"
+    },
+    {
+      "name": "Purphoros, God of the Forge",
+      "slot": "Swarm Payoffs",
+      "note": "2 damage to each opponent per other creature entering; {2}{R} team +1/+0. Indestructible enchantment"
+    },
+    {
+      "name": "Hellrider",
+      "slot": "Swarm Payoffs",
+      "note": "1 damage per attacking creature to the player it attacks; it fires even if the attackers are blocked"
+    },
+    {
+      "name": "Hobgoblin Bandit Lord",
+      "slot": "Swarm Payoffs",
+      "also": [
+        "Krenko Growth"
+      ],
+      "note": "Other Goblins +1/+1 (Krenko too); {R},{T}: damage equal to Goblins that entered this turn, after Krenko's attack"
+    },
+    {
+      "name": "Roar of Resistance",
+      "slot": "Swarm Payoffs",
+      "note": "Tokens have haste (they join extra combats); pay {1}{R} when you attack for +2/+0 to your attackers. It also triggers on opponents' attacks: their creatures attacking another opponent would get the bonus too, so pay only on your turn"
+    },
+    {
+      "name": "Burn Bright",
+      "slot": "Swarm Payoffs",
+      "note": "Instant +2/+0 to the team: the finisher after blockers"
+    },
+    {
+      "name": "Goblin Bombardment",
+      "slot": "Swarm Payoffs",
+      "also": [
+        "Interaction",
+        "Protection"
+      ],
+      "note": "Free sacrifice outlet: each token is 1 damage to any target, also in response to a wipe or removal"
+    },
+    {
+      "name": "Krenko, Mob Boss",
+      "slot": "Board Advantage",
+      "note": "{T}: one Goblin token per Goblin you control. Not a loop by itself; no repeatable untapper (Thornbite Staff, Intruder Alarm) is in the deck. Seize the Day and Great Train Heist untap him once each (one more activation, not a loop)"
+    },
+    {
+      "name": "Siege-Gang Commander",
+      "slot": "Board Advantage",
+      "also": [
+        "Interaction"
+      ],
+      "note": "Three Goblins; {1}{R}, sacrifice a Goblin: 2 damage to any target"
+    },
+    {
+      "name": "Legion Warboss",
+      "slot": "Board Advantage",
+      "note": "A hasty Goblin every combat; that token must attack"
+    },
+    {
+      "name": "Siege-Gang Lieutenant",
+      "slot": "Board Advantage",
+      "note": "Two hasty Goblins at each of your combats while you control Krenko"
+    },
+    {
+      "name": "General Kreat, the Boltbringer",
+      "slot": "Board Advantage",
+      "also": [
+        "Swarm Payoffs"
+      ],
+      "note": "A Goblin tapped and attacking whenever Goblins attack, and 1 damage to each opponent per creature entering"
+    },
+    {
+      "name": "Skullclamp",
+      "slot": "Card Advantage",
+      "note": "Equip {1} (+1/-1) to a 1/1 Goblin token: it dies at once and you draw two. Only while no lord or Eldrazi Monument is out: with Chieftain, Bandit Lord, Rundvelt, Trashmaster or Monument a token has 2+ toughness and survives the Clamp. Never on Krenko"
+    },
+    {
+      "name": "Idol of Oblivion",
+      "slot": "Card Advantage",
+      "note": "{T}: draw a card on any turn you made a token: every Krenko attack. Not a mana rock"
+    },
+    {
+      "name": "Moria Marauder",
+      "slot": "Card Advantage",
+      "note": "Each Goblin that deals combat damage to a player exiles a card you may play this turn"
+    },
+    {
+      "name": "Rundvelt Hordemaster",
+      "slot": "Card Advantage",
+      "also": [
+        "Swarm Payoffs",
+        "Krenko Growth"
+      ],
+      "note": "Other Goblins +1/+1 (Krenko too); each Goblin death exiles the top card, castable if it is a Goblin creature"
+    },
+    {
+      "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+      "slot": "Card Advantage",
+      "also": [
+        "Board Advantage"
+      ],
+      "note": "Goblin token that makes Treasure, a loot of two, then Reflection copies nonlegendary token makers. Reflection with Combat Celebrant would loop extra combats, so Celebrant is out"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Card Advantage",
+      "also": [
+        "Mana Advantage"
+      ],
+      "note": "Instant: discard one, draw two, two Treasures"
+    },
+    {
+      "name": "Outpost Siege",
+      "slot": "Card Advantage",
+      "note": "Choose Khans: an extra card to play every upkeep"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana Advantage",
+      "note": "Mana rock, profile exemption: nets one extra mana from turn 1 and casts Krenko turn 2 (so he attacks turn 3 with no haste card) or pays his first equip cost on turn 3"
+    },
+    {
+      "name": "Goblin Warchief",
+      "slot": "Mana Advantage",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "Goblin spells cost {1} less (15 other Goblin cards, about a quarter of the nonland cards, plus Krenko recasts) and Goblins have haste: Krenko attacks the turn he lands"
+    },
+    {
+      "name": "Diamond Pick-Axe",
+      "slot": "Mana Advantage",
+      "also": [
+        "Krenko Growth"
+      ],
+      "note": "+1/+1 on Krenko and a Treasure every attack; indestructible"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "slot": "Mana Advantage",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "Treasure whenever creatures hit a player; sacrifice a Treasure to play the top card"
+    },
+    {
+      "name": "Goldvein Pick",
+      "slot": "Mana Advantage",
+      "also": [
+        "Krenko Growth"
+      ],
+      "note": "+1/+1 on Krenko, a Treasure when he connects; equip {1}"
+    },
+    {
+      "name": "Skirk Prospector",
+      "slot": "Mana Advantage",
+      "also": [
+        "Protection"
+      ],
+      "note": "Sacrifice a Goblin: add {R}. Turn 1 Prospector, turn 2 two lands plus sacrificing Prospector itself casts Krenko, who attacks turn 3. Turns spare tokens into mana, and tokens into mana in response to a wipe or exile effect"
+    },
+    {
+      "name": "Rose Room Treasurer",
+      "slot": "Mana Advantage",
+      "note": "Two Treasures per turn when tokens enter; each later creature entering that turn lets you pay {X} for X damage"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction",
+      "note": "Instant: answers any permanent type, including enchantments"
+    },
+    {
+      "name": "Abrade",
+      "slot": "Interaction",
+      "note": "3 damage to a creature or destroy an artifact"
+    },
+    {
+      "name": "Lightning Bolt",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Wild Magic Surge",
+      "slot": "Interaction",
+      "note": "Destroys any permanent an opponent controls; they get a permanent of the same type back from their library"
+    },
+    {
+      "name": "Goblin Cratermaker",
+      "slot": "Interaction",
+      "note": "Goblin: 2 damage to a creature or destroy a colorless nonland permanent"
+    },
+    {
+      "name": "Arms Dealer",
+      "slot": "Interaction",
+      "note": "{1}{R}, sacrifice a Goblin: 4 damage to a creature, repeatable with tokens"
+    },
+    {
+      "name": "Vandalblast",
+      "slot": "Interaction",
+      "note": "One artifact for {R}, or all opponents' artifacts overloaded; never yours"
+    },
+    {
+      "name": "Delayed Blast Fireball",
+      "slot": "Interaction",
+      "also": [
+        "Swarm Payoffs"
+      ],
+      "note": "One-sided: 2 (5 if foretold) to each opponent and each creature they control; your Goblins survive"
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Protection",
+      "note": "Flash: attaches to Krenko on entering; indestructible answers destroy and damage, not exile, -X/-X or sacrifice"
+    },
+    {
+      "name": "U.S.S. Defiant, Mirror Migrant",
+      "slot": "Protection",
+      "note": "Flash: phases out itself and Krenko, with his Equipment, until your next turn: answers every wipe type. Cast it on an opponent's turn"
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 27
+    },
+    {
+      "name": "Arena of Glory",
+      "slot": "Lands",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "Turn 3 haste: pay {R} from another land, exert Arena for {R}{R}, and Krenko attacks the turn he lands. Exerted, it skips your next untap"
+    },
+    {
+      "name": "Hall of the Bandit Lord",
+      "slot": "Lands",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "Enters tapped (job: haste). Pay 3 life for {C}: spent on Krenko or a recast, he has haste"
+    },
+    {
+      "name": "Rogue's Passage",
+      "slot": "Lands",
+      "also": [
+        "Safe Attacks"
+      ],
+      "note": "{4},{T}: Krenko can't be blocked"
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ],
+      "note": "Hold it in hand: {4} puts it onto the battlefield at instant speed and its enter trigger phases out Krenko (with his Equipment) in response to removal or a wipe. Reveal it until the ability resolves"
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ],
+      "note": "Taps for red while Krenko is out; {3},{T}, exile it: Krenko gains hexproof and indestructible until end of turn"
+    },
+    {
+      "name": "Castle Embereth",
+      "slot": "Lands",
+      "also": [
+        "Swarm Payoffs"
+      ],
+      "note": "{1}{R}{R},{T}: team +1/+0"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "slot": "Lands",
+      "also": [
+        "Board Advantage"
+      ],
+      "note": "Channel: two hasty 1/1 Spirits, {1} cheaper per legendary creature you control"
+    },
+    {
+      "name": "Den of the Bugbear",
+      "slot": "Lands",
+      "also": [
+        "Board Advantage"
+      ],
+      "note": "Enters tapped after your second land (job: manland). Becomes a Goblin that makes an attacking Goblin"
+    },
+    {
+      "name": "Dwarven Mine",
+      "slot": "Lands",
+      "note": "A Mountain; untapped with three other Mountains, and then makes a 1/1 Dwarf"
+    },
+    {
+      "name": "Fountainport",
+      "slot": "Lands",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "{2},{T}, sacrifice a token: draw a card"
+    },
+    {
+      "name": "War Room",
+      "slot": "Lands",
+      "also": [
+        "Card Advantage"
+      ],
+      "note": "{3},{T}, pay 1 life: draw a card"
+    },
+    {
+      "name": "Goblin Motivator",
+      "slot": "Safe Attacks",
+      "note": "{T}: target creature gains haste. Play it before Krenko so it is not summoning sick: Krenko attacks the turn he lands"
+    },
+    {
+      "name": "Stoneforge Masterwork",
+      "slot": "Krenko Growth",
+      "note": "+1/+1 on Krenko for each other Goblin you control: ten tokens make him 11+ power, so the next attack makes 11+ Goblins. Equip {2}"
+    },
+    {
+      "name": "Bravado",
+      "slot": "Krenko Growth",
+      "note": "Aura: +1/+1 for each other creature you control (any type). Goes to the graveyard if Krenko leaves"
+    },
+    {
+      "name": "Quest for the Goblin Lord",
+      "slot": "Swarm Payoffs",
+      "also": [
+        "Krenko Growth"
+      ],
+      "note": "A counter per Goblin entering (you may): at five, creatures you control get +2/+0, Krenko included. Play it before Krenko's first attack"
+    },
+    {
+      "name": "Goblin Trashmaster",
+      "slot": "Swarm Payoffs",
+      "also": [
+        "Krenko Growth",
+        "Interaction"
+      ],
+      "note": "Other Goblins you control +1/+1 (Krenko too); sacrifice a Goblin: destroy target artifact"
+    },
+    {
+      "name": "Goblin Chirurgeon",
+      "slot": "Protection",
+      "note": "Sacrifice a Goblin: regenerate Krenko. Stops destroy and lethal damage, in combat too; not exile, -X/-X, sacrifice, or wipes that say 'can't be regenerated' (Wrath of God, Damnation)"
+    },
+    {
+      "name": "Eldrazi Monument",
+      "slot": "Protection",
+      "also": [
+        "Swarm Payoffs",
+        "Safe Attacks",
+        "Krenko Growth"
+      ],
+      "note": "Team +1/+1, flying and indestructible: survives destroy and damage wipes, not exile, -X/-X or sacrifice. Mandatory: each upkeep you sacrifice a creature; always pick a token, never Krenko. It is sacrificed only if you control no creature"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Goblin Instigator",
+      "note": "Cut: Goblin Motivator over Goblin Instigator"
+    },
+    {
+      "name": "Sword of Hours",
+      "note": "Cut: EDHREC review: five swaps"
+    },
+    {
+      "name": "Bulk Up",
+      "note": "Cut: EDHREC review: five swaps"
+    },
+    {
+      "name": "Metallic Mimic",
+      "note": "Cut: EDHREC review: five swaps"
+    },
+    {
+      "name": "Goblin King",
+      "note": "Cut: EDHREC review: five swaps"
+    },
+    {
+      "name": "Curse of Opulence",
+      "note": "Cut: EDHREC review: five swaps"
+    },
+    {
+      "name": "Beetleback Chief",
+      "note": "Cut: Eldrazi Monument over Beetleback Chief"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 26, 2026",
+      "title": "Eldrazi Monument over Beetleback Chief",
+      "why": "deck_check found no team answer to destroy wipes; every protection card saved Krenko alone. Eldrazi Monument (returned by the Protection query, otag:gives-indestructible) gives the whole swarm indestructible, flying and +1/+1; its upkeep sacrifice is paid with a spare token. Beetleback Chief was the weakest Goblin maker left (three bodies once for 4).",
+      "in": [
+        "Eldrazi Monument"
+      ],
+      "out": [
+        "Beetleback Chief"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "EDHREC review: five swaps",
+      "why": "edhrec_check listed 10 cards left out. Each kept candidate came back from its package's query and beat a pick on the job: Stoneforge Masterwork and Bravado add +1 power per other creature on every attack, against Sword of Hours' +1 counter and Bulk Up's one-shot; Quest for the Goblin Lord gives Krenko and the team +2/+0 for {R} where Metallic Mimic grows only tokens; Goblin Trashmaster is a one-sided lord with repeatable artifact removal, where Goblin King pumps opponents' Goblins and its evasion needs an opponent's Mountain; Goblin Chirurgeon regenerates Krenko against destroy and damage for one token each time, more protection than Curse of Opulence's mana, which also feeds other opponents attacking the cursed player.",
+      "in": [
+        "Stoneforge Masterwork",
+        "Bravado",
+        "Quest for the Goblin Lord",
+        "Goblin Trashmaster",
+        "Goblin Chirurgeon"
+      ],
+      "out": [
+        "Sword of Hours",
+        "Bulk Up",
+        "Metallic Mimic",
+        "Goblin King",
+        "Curse of Opulence"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Goblin Motivator over Goblin Instigator",
+      "why": "deck_check put the chance of a haste or extra-combat card by turn 3 at 77%, under the 80% target. Goblin Instigator was the weakest Board Advantage card (two 1/1s once); a turn-1 Goblin Motivator gives Krenko haste on turn 3 and on every recast, and is still a Goblin body for lords and sacrifice.",
+      "in": [
+        "Goblin Motivator"
+      ],
+      "out": [
+        "Goblin Instigator"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Lands: 38 (Consistency profile)",
+      "why": "Profile minimum 38. Mono-red needs no fixing, so Consistency means untapped red sources plus lands that do a deck job: haste for Krenko (Arena of Glory, Hall of the Bandit Lord), evasion (Rogue's Passage), protection (Talon Gates, Plaza of Heroes), tokens and pump (Den of the Bugbear, Sokenzan, Castle Embereth, Dwarven Mine), and card draw from spare tokens (Fountainport, War Room). Six colorless-only lands at most; 32 red sources.",
+      "in": [
+        "Mountain",
+        "Arena of Glory",
+        "Hall of the Bandit Lord",
+        "Rogue's Passage",
+        "Talon Gates of Madara",
+        "Plaza of Heroes",
+        "Castle Embereth",
+        "Sokenzan, Crucible of Defiance",
+        "Den of the Bugbear",
+        "Dwarven Mine",
+        "Fountainport",
+        "War Room"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Card Advantage, Mana Advantage, Interaction, Protection",
+      "why": "General packages: repeatable card flow fed by tokens, non-rock mana beyond a land a turn, cheap removal plus Goblin sacrifice outlets, and phasing/indestructible protection for Krenko.",
+      "in": [
+        "Skullclamp",
+        "Idol of Oblivion",
+        "Moria Marauder",
+        "Rundvelt Hordemaster",
+        "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+        "Unexpected Windfall",
+        "Outpost Siege",
+        "Sol Ring",
+        "Goblin Warchief",
+        "Diamond Pick-Axe",
+        "Professional Face-Breaker",
+        "Curse of Opulence",
+        "Goldvein Pick",
+        "Skirk Prospector",
+        "Rose Room Treasurer",
+        "Chaos Warp",
+        "Abrade",
+        "Lightning Bolt",
+        "Wild Magic Surge",
+        "Goblin Cratermaker",
+        "Arms Dealer",
+        "Vandalblast",
+        "Delayed Blast Fireball",
+        "Mithril Coat",
+        "U.S.S. Defiant, Mirror Migrant"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Safe Attacks, Swarm Payoffs, Board Advantage",
+      "why": "Evasion and protection keep Krenko attacking every turn; payoffs turn the token stream into the win; other Goblin makers give bodies before and after Krenko.",
+      "in": [
+        "Commander's Plate",
+        "Brotherhood Regalia",
+        "Swiftfoot Boots",
+        "Goblin War Drums",
+        "Sticky Fingers",
+        "Rising of the Day",
+        "Goblin King",
+        "Goblin Chieftain",
+        "Shared Animosity",
+        "Impact Tremors",
+        "Purphoros, God of the Forge",
+        "Hellrider",
+        "Hobgoblin Bandit Lord",
+        "Roar of Resistance",
+        "Metallic Mimic",
+        "Burn Bright",
+        "Goblin Bombardment",
+        "Krenko, Mob Boss",
+        "Siege-Gang Commander",
+        "Legion Warboss",
+        "Siege-Gang Lieutenant",
+        "General Kreat, the Boltbringer",
+        "Goblin Instigator",
+        "Beetleback Chief"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Krenko Growth and Extra Combats",
+      "why": "Drill 6 order: win pieces and engine roles first. Power on Krenko before his trigger resolves is the deck's multiplier; extra combats fire the trigger again.",
+      "in": [
+        "Two-Handed Axe // Sweeping Cleave",
+        "Blackblade Reforged",
+        "Andúril, Flame of the West",
+        "Sword of Hours",
+        "Hero's Heirloom",
+        "Lavaspur Boots",
+        "Bulk Up",
+        "Hexplate Wallbreaker",
+        "Karlach, Fury of Avernus",
+        "Relentless Assault",
+        "Seize the Day",
+        "Great Train Heist"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Template changed",
+      "why": "8x8 because Krenko's one trigger has two value sources that need different cards: power on Krenko (Equipment, counters, lords) and payoffs for a wide 1/1 board (anthems, impact damage). The two queries share about 1% (4 of 328 power-boost results are also swarm payoffs), well under half. 38 lands is the profile minimum; the curve tops out at 5 with several equip costs, and the profile rules out plain rocks. Swarm Payoffs is the largest package because it is the win; Protection is small because mono-red has few wipe answers, and two lands (Talon Gates of Madara, Plaza of Heroes) plus Goblin Bombardment add to it."
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Deck created",
+      "why": "Win plan: Krenko attacks every turn from turn 4, growing and making Goblins; an anthem or mass pump on turn 7-8 turns the swarm into lethal across the table"
+    }
+  ],
+  "synergyPoints": [
+    "Pumps Krenko's power before his trigger resolves (Equipment, counters, Goblin lords, doublers): each point of power is one more Goblin every attack",
+    "Pays off a wide board of 1/1 Goblins (anthems, lords, mass pump, enter-the-battlefield damage, sacrifice for damage)",
+    "Lets Krenko attack safely, the turn he lands, or again (evasion, protection, haste, extra combats)",
+    "Makes more Goblin bodies without Krenko"
+  ],
+  "template": "8x8",
+  "valueSources": [
+    {
+      "source": "Attack trigger, half 1: tokens equal to Krenko's power",
+      "needs": "Power on Krenko before the trigger resolves: Equipment, +1/+1 counters, Goblin lords (Krenko is a Goblin), power doublers",
+      "query": "id<=R f:commander -is:gamechanger -t:land ((t:equipment (otag:vanilla-equipment or o:\"equipped creature gets +\" or o:\"double its power\")) or o:\"double target creature's power\" or o:\"+1/+1 counter on target creature\" or o:\"+1/+1 counters on target creature\" or (o:\"equipped creature attacks\" o:\"+1/+1 counter\"))"
+    },
+    {
+      "source": "Attack trigger, half 2: a growing pile of 1/1 Goblin tokens",
+      "needs": "Go-wide payoffs: anthems, Goblin lords, mass pump, enter-the-battlefield damage, sacrifice-for-damage",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:anthem or otag:power-boost-to-all or otag:impact-effect or otag:bombard or otag:typal-share or o:\"whenever a creature you control attacks\")",
+      "shared": 1
+    }
+  ],
+  "signature": {
+    "ability": "Whenever Krenko attacks, put a +1/+1 counter on it, then create Goblin tokens equal to its power",
+    "firedBy": "Krenko attacking. Without help he first attacks the turn after he lands; haste fires it the turn he lands, a turn-2 Krenko (Sol Ring, Skirk Prospector) attacks on turn 3, and extra combats fire it again the same turn (they repeat an attack, so they are not counted)",
+    "enablers": [
+      "Sol Ring",
+      "Skirk Prospector",
+      "Goblin Motivator",
+      "Arena of Glory",
+      "Hall of the Bandit Lord"
+    ],
+    "conditional": [],
+    "byTurn": 3,
+    "repeatable": "Krenko himself fires it every turn from the turn after he lands with no other card; Karlach, Fury of Avernus and Hexplate Wallbreaker fire it a second time every turn; Rising of the Day, Goblin Warchief, Goblin Chieftain, Goblin Motivator, Swiftfoot Boots, Lavaspur Boots and Hero's Heirloom give haste to a recast (the equipment and the three-mana haste cards need a fourth mana alongside Krenko, so they count from turn 4, not turn 3)"
+  },
+  "packageWhy": {
+    "Krenko Growth": "8 power boosters, plus 9 filed elsewhere that also pump Krenko (Commander's Plate, Diamond Pick-Axe, Goldvein Pick, Rising of the Day, Quest for the Goblin Lord and four Goblin lords): about 17 cards, so one is in hand by turn 4 in most games. The two scaling ones (Stoneforge Masterwork, Bravado) and Two-Handed Axe turn each attack into roughly a doubling",
+    "Safe Attacks": "7 evasion/protection/haste pieces, plus 8 haste or evasion cards filed elsewhere (Lavaspur Boots, Hero's Heirloom, Warchief, Chieftain, three lands): about 15 in all, so Krenko usually has a hasty or safe attack by turn 3-5. Goblin Motivator was added when the haste count fell short of the 80% turn-3 target",
+    "Extra Combats": "4 here plus Hexplate Wallbreaker in Krenko Growth: 5 cards, each fires the signature again; kept small because without a board they do little, and two (Karlach, Hexplate) repeat every turn",
+    "Swarm Payoffs": "11 because this package is the win: an anthem, mass pump or enter-damage card turns 10+ tokens into lethal, and the deck wants one by turn 7 in nearly every game",
+    "Board Advantage": "5 Goblin makers, plus Fable of the Mirror-Breaker, Sokenzan and Den of the Bugbear filed elsewhere (8 in all): Krenko himself is the main token maker, so these are bodies before he attacks, sacrifice fodder, and a rebuild after a wipe. Beetleback Chief and Goblin Instigator gave their slots to Eldrazi Monument and Goblin Motivator",
+    "Card Advantage": "7, all repeatable or more than one-for-one; Skullclamp and Idol of Oblivion feed on the tokens, so about 4 extra cards by turn 7",
+    "Mana Advantage": "7: Sol Ring (the profile's exemption) and 6 non-rock sources, plus Treasure from Sticky Fingers, Fable and Unexpected Windfall filed elsewhere: about 10, so 1-2 extra mana by turn 4-5 for equip costs and 4-5 drops. Curse of Opulence was cut for Goblin Chirurgeon",
+    "Interaction": "8: cheap removal (instants plus sorcery Vandalblast), one repeatable Goblin sacrifice outlet (Arms Dealer), Goblin Cratermaker (a one-shot: it sacrifices itself), and one one-sided sweeper",
+    "Protection": "4 cards plus Talon Gates of Madara and Plaza of Heroes (lands) and Goblin Bombardment: about 7 ways to keep Krenko or the board. Eldrazi Monument is the one team answer (destroy and damage); mono-red has no team phasing, so exile, -X/-X and sacrifice wipes are answered for Krenko alone (phasing). No red or colorless card phases out a whole team (Scryfall id<=R otag:phasing, 2026-12-26)"
+  },
+  "pool": [
+    {
+      "label": "Commander text: attack triggers (Krenko's 'whenever attacks')",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:attack-trigger or o:\"whenever you attack\") (o:goblin or o:\"creature you control\" or t:equipment)",
+      "slot": "Krenko Growth"
+    },
+    {
+      "label": "Commander text: +1/+1 counters on Krenko",
+      "query": "id<=R f:commander -is:gamechanger -t:land (o:\"+1/+1 counter on target creature\" or o:\"+1/+1 counters on target creature\" or otag:proliferate or o:\"additional +1/+1 counter\" or (o:\"equipped creature attacks\" o:\"+1/+1 counter\"))",
+      "slot": "Krenko Growth"
+    },
+    {
+      "label": "Commander text: Goblin token makers",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:repeatable-token-generator or o:\"goblin creature token\") o:goblin",
+      "slot": "Board Advantage"
+    },
+    {
+      "label": "Commander text: legendary (equip legendary, legendary-matters)",
+      "query": "id<=R f:commander -is:gamechanger (o:\"legendary creature\" or o:\"equip legendary\" or o:\"legendary creatures you control\") (t:equipment or t:enchantment or t:land)",
+      "slot": "Safe Attacks"
+    },
+    {
+      "label": "Krenko Growth: power on Krenko (flagbearer Bonesplitter, otag:vanilla-equipment)",
+      "query": "id<=R f:commander -is:gamechanger -t:land ((t:equipment (otag:vanilla-equipment or o:\"equipped creature gets +\" or o:\"double its power\")) or o:\"double target creature's power\" or o:\"+1/+1 counter on target creature\" or o:\"+1/+1 counters on target creature\" or (o:\"equipped creature attacks\" o:\"+1/+1 counter\"))",
+      "slot": "Krenko Growth"
+    },
+    {
+      "label": "Safe Attacks: haste, evasion, protection (flagbearer Swiftfoot Boots, otag:gives-hexproof/gives-haste)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:gives-haste or otag:gives-hexproof or otag:gives-evasion or otag:gives-unblockable or otag:gives-indestructible) (t:equipment or t:aura or t:enchantment or (t:creature mv<=3 o:goblin))",
+      "slot": "Safe Attacks"
+    },
+    {
+      "label": "Extra Combats (flagbearer Relentless Assault, otag:extra-combat-phase)",
+      "query": "id<=R f:commander -is:gamechanger otag:extra-combat-phase",
+      "slot": "Extra Combats"
+    },
+    {
+      "label": "Swarm Payoffs (flagbearers Impact Tremors otag:impact-effect, Goblin Bombardment otag:bombard, Coat of Arms otag:anthem)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:anthem or otag:power-boost-to-all or otag:impact-effect or otag:bombard or otag:typal-share or o:\"whenever a creature you control attacks\" or o:\"enters with an additional +1/+1 counter\")",
+      "slot": "Swarm Payoffs"
+    },
+    {
+      "label": "Board Advantage: Goblin token makers (otag:repeatable-token-generator)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:repeatable-token-generator or o:\"goblin creature token\") o:goblin",
+      "slot": "Board Advantage"
+    },
+    {
+      "label": "Card Advantage (flagbearer Skullclamp, otag:draw-engine; otag:draw/card-advantage)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:draw or otag:card-advantage) (o:goblin or o:\"creature you control attacks\" or o:\"creatures you control\" or o:\"you attack\" or o:dies or o:token or o:\"top card\")",
+      "slot": "Card Advantage"
+    },
+    {
+      "label": "Mana Advantage, rocks excluded (otag:ramp, repeatable-treasures, cost-reducer)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:ramp or otag:adds-multiple-mana or otag:repeatable-treasures or otag:cost-reducer or otag:ritual) -(t:artifact -t:creature o:\"{T}: add\" -!\"Sol Ring\")",
+      "slot": "Mana Advantage"
+    },
+    {
+      "label": "Interaction (otag:removal-creature/nonland/artifact/enchantment, one-sided sweepers)",
+      "query": "id<=R f:commander -is:gamechanger -t:land (otag:removal-creature or otag:removal-nonland or otag:removal-artifact or otag:removal-enchantment or otag:disenchant-naturalize or (otag:sweeper o:\"opponent\")) mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection by wipe type (otag:phasing, otag:gives-indestructible)",
+      "query": "id<=R f:commander -is:gamechanger (otag:phasing or otag:gives-indestructible or o:\"creatures you control gain indestructible\")",
+      "slot": "Protection"
+    },
+    {
+      "label": "Lands that do a deck job (haste, evasion, protection, tokens, pump, draw)",
+      "query": "id<=R f:commander -is:gamechanger t:land -t:basic (o:haste or o:goblin or o:\"can't be blocked\" or o:\"creatures you control get\" or o:\"phase out\" or o:\"draw a card\" or o:token or o:indestructible)",
+      "slot": "Lands"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Pumps Krenko",
+      "pattern": "equipped creature gets \\+|double (its|target creature's) power|other goblin(s| creatures)? (you control )?get \\+1/\\+1|legendary creatures you control get \\+|\\+1/\\+1 counter on (it|target creature)",
+      "field": "o",
+      "help": "Every point of power on Krenko is one more Goblin per attack",
+      "query": "(t:equipment o:\"equipped creature gets +\") or o:\"double its power\" or o:\"double target creature's power\" or (o:\"other goblin\" o:\"get +1/+1\") or o:\"legendary creatures you control get +\" or (o:\"equipped creature attacks\" o:\"+1/+1 counter\")"
+    },
+    {
+      "label": "Go-wide payoff",
+      "pattern": "creatures you control get \\+|whenever (another )?creature you control enters|whenever a creature you control attacks|sacrifice a creature: |other goblin",
+      "field": "o",
+      "help": "Turns many 1/1s into damage",
+      "query": "otag:anthem or otag:power-boost-to-all or otag:impact-effect or otag:bombard or otag:typal-share or o:\"whenever a creature you control attacks\""
+    },
+    {
+      "label": "Attack again or safely",
+      "pattern": "haste|can't be blocked|menace|protection from|hexproof|additional combat",
+      "field": "o",
+      "help": "Krenko fires only when he attacks",
+      "query": "otag:gives-haste or otag:gives-evasion or otag:gives-unblockable or otag:gives-hexproof or otag:extra-combat-phase"
+    },
+    {
+      "label": "Goblin",
+      "pattern": "goblin",
+      "field": "to",
+      "help": "Krenko is a Goblin and makes Goblins: lords pump him, typal cards count his tokens",
+      "query": "t:goblin or o:goblin"
+    }
+  ],
+  "engine": {
+    "name": "Growing attacker that makes a token stream (no engine page fits: the tokens don't carry the trigger; the swarm grows by Krenko's power each attack, and Stoneforge Masterwork, Bravado and the lords make his power grow with the swarm)",
+    "roles": [
+      {
+        "role": "Power on Krenko before the trigger resolves",
+        "cards": [
+          "Two-Handed Axe",
+          "Blackblade Reforged",
+          "Andúril, Flame of the West",
+          "Stoneforge Masterwork",
+          "Bravado",
+          "Hero's Heirloom",
+          "Lavaspur Boots",
+          "Hexplate Wallbreaker",
+          "Diamond Pick-Axe",
+          "Goldvein Pick",
+          "Commander's Plate",
+          "Goblin Chieftain",
+          "Goblin Trashmaster",
+          "Hobgoblin Bandit Lord",
+          "Rundvelt Hordemaster",
+          "Rising of the Day",
+          "Quest for the Goblin Lord",
+          "Eldrazi Monument"
+        ]
+      },
+      {
+        "role": "Attack safely (evasion, protection) and on the turn he lands (haste)",
+        "cards": [
+          "Commander's Plate",
+          "Brotherhood Regalia",
+          "Swiftfoot Boots",
+          "Goblin War Drums",
+          "Sticky Fingers",
+          "Rising of the Day",
+          "Lavaspur Boots",
+          "Hero's Heirloom",
+          "Goblin Warchief",
+          "Goblin Chieftain",
+          "Goblin Motivator",
+          "Eldrazi Monument",
+          "Rogue's Passage",
+          "Arena of Glory",
+          "Hall of the Bandit Lord"
+        ]
+      },
+      {
+        "role": "Extra combats (each fires the trigger again)",
+        "cards": [
+          "Karlach, Fury of Avernus",
+          "Hexplate Wallbreaker",
+          "Relentless Assault",
+          "Seize the Day",
+          "Great Train Heist"
+        ]
+      },
+      {
+        "role": "Swarm payoffs (anthems, pump, enter and sacrifice damage)",
+        "cards": [
+          "Goblin Chieftain",
+          "Goblin Trashmaster",
+          "Quest for the Goblin Lord",
+          "Shared Animosity",
+          "Impact Tremors",
+          "Purphoros, God of the Forge",
+          "Hellrider",
+          "Hobgoblin Bandit Lord",
+          "Roar of Resistance",
+          "Burn Bright",
+          "Goblin Bombardment",
+          "General Kreat, the Boltbringer",
+          "Eldrazi Monument"
+        ]
+      },
+      {
+        "role": "Haste for tokens (lets new tokens join extra combats)",
+        "cards": [
+          "Roar of Resistance",
+          "Goblin Chieftain",
+          "Goblin Warchief",
+          "Rising of the Day"
+        ]
+      },
+      {
+        "role": "Protection by wipe type",
+        "cards": [
+          "Eldrazi Monument",
+          "Mithril Coat",
+          "U.S.S. Defiant, Mirror Migrant",
+          "Goblin Chirurgeon",
+          "Talon Gates of Madara",
+          "Plaza of Heroes",
+          "Goblin Bombardment",
+          "Skirk Prospector"
+        ]
+      }
+    ]
+  },
+  "considered": [
+    {
+      "name": "Combat Celebrant",
+      "slot": "Extra Combats",
+      "why": "Reflection of Kiki-Jiki (Fable) copies it with haste each combat; the copy untaps Reflection, so for {1} a combat the pair makes unlimited combats. A two-card infinite is out at Bracket 2 and the player asked for no infinite combos"
+    },
+    {
+      "name": "Aggravated Assault",
+      "slot": "Extra Combats",
+      "why": "Repeatable extra combats ({3}{R}{R}, sorcery speed) that become a board loop when each combat's Goblins pay for the next: in this deck Skirk Prospector sacrificing Krenko's tokens does it (Howlsquad Heavy at max speed would too; Brightstone Ritual is one-shot). Not a Bracket 2 violation (three or more cards); the profile avoids board loops"
+    },
+    {
+      "name": "Hellkite Charger",
+      "slot": "Extra Combats",
+      "why": "Seven mana per extra combat; with Treasure and Goblin mana it trends toward a loop; Karlach repeats for free"
+    },
+    {
+      "name": "Port Razer",
+      "slot": "Extra Combats",
+      "why": "Needs combat damage to a new player each time; 5 mana; Karlach and Hexplate Wallbreaker repeat more reliably"
+    },
+    {
+      "name": "World at War",
+      "slot": "Extra Combats",
+      "why": "5 mana sorcery; Great Train Heist is an instant for 4 that also untaps"
+    },
+    {
+      "name": "Moraug, Fury of Akoum",
+      "slot": "Extra Combats",
+      "why": "6 mana and needs a land drop each extra combat"
+    },
+    {
+      "name": "Sword of Hours",
+      "slot": "Krenko Growth",
+      "why": "+1 counter per attack; Stoneforge Masterwork gives +1 per other Goblin for 1 mana (EDHREC review swap)"
+    },
+    {
+      "name": "Bulk Up",
+      "slot": "Krenko Growth",
+      "why": "Instant doubling, twice at most (flashback {4}{R}{R}); Bravado gives +1 per other creature on every attack (EDHREC review swap)"
+    },
+    {
+      "name": "Bonesplitter",
+      "slot": "Krenko Growth",
+      "why": "+2 power for 1, but Lavaspur Boots adds haste and ward, and haste is what the turn-3 signature chance needed"
+    },
+    {
+      "name": "Loxodon Warhammer",
+      "slot": "Krenko Growth",
+      "why": "+3 for 3 plus equip 3: Andúril gives +3 and two attacking fliers for the same 3 mana and equip 2"
+    },
+    {
+      "name": "Embercleave",
+      "slot": "Krenko Growth",
+      "why": "+1 power only; double strike adds damage, not tokens"
+    },
+    {
+      "name": "Helm of the Host",
+      "slot": "Krenko Growth",
+      "why": "Nonlegendary Krenko copies are strong but cost 4 plus equip 5 before the first copy"
+    },
+    {
+      "name": "Hammer of Nazahn",
+      "slot": "Krenko Growth",
+      "why": "4 mana, equip 4; Mithril Coat gives indestructible at flash speed for 3"
+    },
+    {
+      "name": "Kaldra Compleat",
+      "slot": "Krenko Growth",
+      "why": "7 mana plus equip 7"
+    },
+    {
+      "name": "Goblin Sledder",
+      "slot": "Krenko Growth",
+      "why": "Sacrificing a token for +1 power nets zero Goblins; EDHREC listed it"
+    },
+    {
+      "name": "Champion's Helm",
+      "slot": "Safe Attacks",
+      "why": "+2/+2 and hexproof (legendary) for 3, equip {1}: overlaps Swiftfoot Boots and Brotherhood Regalia, which cost {2} to cast, equip for the same {1}, and add haste or unblockable"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Safe Attacks",
+      "why": "Shroud stops your own Equipment and Bravado from targeting Krenko (Standing Orders 4.8)"
+    },
+    {
+      "name": "Whispersilk Cloak",
+      "slot": "Safe Attacks",
+      "why": "Unblockable, but shroud blocks your own equips and Auras on Krenko"
+    },
+    {
+      "name": "Goblin King",
+      "slot": "Swarm Payoffs",
+      "why": "Pumps opponents' Goblins too, and mountainwalk needs a defending Mountain; Goblin Trashmaster is one-sided and destroys artifacts (EDHREC review swap)"
+    },
+    {
+      "name": "Metallic Mimic",
+      "slot": "Swarm Payoffs",
+      "why": "Only Goblins that enter after it get a counter (tokens and cast Goblins; Krenko only if recast), and Krenko's power is what makes tokens; Quest for the Goblin Lord gives +2/+0 to Krenko and the team for {R} (EDHREC review swap)"
+    },
+    {
+      "name": "Coat of Arms",
+      "slot": "Swarm Payoffs",
+      "why": "Symmetric: every opponent's typal board grows too"
+    },
+    {
+      "name": "Goblin War Strike",
+      "slot": "Swarm Payoffs",
+      "why": "One-shot burn to one player; Goblin Bombardment and Impact Tremors repeat"
+    },
+    {
+      "name": "Fiery Confluence",
+      "slot": "Interaction",
+      "why": "Its creature mode kills your own 1/1s; Delayed Blast Fireball is one-sided"
+    },
+    {
+      "name": "Thornbite Staff",
+      "slot": "Interaction",
+      "why": "With Krenko, Mob Boss and a free sacrifice outlet (Goblin Bombardment, Skirk Prospector, Goblin Trashmaster, Goblin Chirurgeon are all in the deck) it is an infinite loop: each death untaps Mob Boss. A three-card loop, not a Bracket 2 violation, but the profile avoids it"
+    },
+    {
+      "name": "Goblin Rabblemaster",
+      "slot": "Board Advantage",
+      "why": "Forces your other Goblins to attack every combat, into blockers"
+    },
+    {
+      "name": "Goblin Instigator",
+      "slot": "Board Advantage",
+      "why": "Two 1/1s once; cut for Goblin Motivator to lift the turn-3 haste chance to the 80% target"
+    },
+    {
+      "name": "Beetleback Chief",
+      "slot": "Board Advantage",
+      "why": "A 2/2 and two 1/1s once for 4; cut for Eldrazi Monument, the only team answer to destroy wipes"
+    },
+    {
+      "name": "Hordeling Outburst",
+      "slot": "Board Advantage",
+      "why": "Three 1/1s once for 3; the kept makers repeat or stay as Goblin bodies"
+    },
+    {
+      "name": "Pashalik Mons",
+      "slot": "Board Advantage",
+      "why": "Death pings and a 4-mana token activation; EDHREC listed it; the kept makers do more per mana"
+    },
+    {
+      "name": "Goblin Ringleader",
+      "slot": "Card Advantage",
+      "why": "16 Goblin cards in the 99: four revealed cards average about 0.65 Goblins"
+    },
+    {
+      "name": "Goblin Matron",
+      "slot": "Card Advantage",
+      "why": "One-for-one tutor (thematic, Goblin): replaces itself only; EDHREC listed it"
+    },
+    {
+      "name": "Jeska's Will",
+      "slot": "Card Advantage",
+      "why": "Game Changer: not allowed at Bracket 2"
+    },
+    {
+      "name": "Mana Echoes",
+      "slot": "Mana Advantage",
+      "why": "Its mana arrives in combat when the tokens enter and empties at end of step"
+    },
+    {
+      "name": "Herald's Horn",
+      "slot": "Mana Advantage",
+      "why": "Discounts only Goblin creature spells, about a quarter of the nonland cards (Standing Orders: a reducer must cover about two-thirds)"
+    },
+    {
+      "name": "Brightstone Ritual",
+      "slot": "Mana Advantage",
+      "why": "One-shot ritual; EDHREC listed it; the kept sources repeat"
+    },
+    {
+      "name": "Curse of Opulence",
+      "slot": "Mana Advantage",
+      "why": "One Gold per turn, and other opponents attacking the cursed player get Gold too; cut for Goblin Chirurgeon"
+    },
+    {
+      "name": "Darksteel Plate",
+      "slot": "Protection",
+      "why": "Indestructible for Krenko at sorcery-speed equip; Mithril Coat does the same at flash speed and attaches free"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection",
+      "why": "Shroud: see Safe Attacks"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 1-2: Goblin Motivator, Sol Ring, Lavaspur Boots, Quest for the Goblin Lord, Skullclamp or a Goblin maker. Turn 3 on three lands: Krenko with haste from Motivator (played on an earlier turn), Arena of Glory or Hall of the Bandit Lord, so the first trigger fires the turn he lands. Sol Ring or Skirk Prospector instead casts him on turn 2, so he attacks turn 3. Lavaspur Boots, Swiftfoot Boots and the other haste cards need a fourth mana that turn (Krenko 3 plus equip), so on three lands they give haste from turn 4",
+        "Equip before combat, protection first (Commander's Plate, Brotherhood Regalia, Swiftfoot Boots) so later equips can't be answered in response, then the rest. Equip order doesn't change the **Two-Handed Axe** math: it doubles whatever power Krenko has when its attack trigger resolves (ruling), so all static power counts",
+        "When Krenko attacks with Two-Handed Axe, put Krenko's trigger on the stack first and the Axe's on top: the Axe resolves first, so power P becomes 2P, then the counter makes 2P+1 and that many Goblins",
+        "**Stoneforge Masterwork** counts other Goblins; **Bravado** counts every other creature. Both grow with the tokens, so each attack makes about as many Goblins as you already have",
+        "Tokens Krenko makes are not attacking and can't attack that combat (ruling). In an extra combat they can attack only with haste: Roar of Resistance, Goblin Chieftain, Goblin Warchief or Rising of the Day",
+        "Karlach and Hexplate Wallbreaker work only in the first combat: Krenko attacks, the triggers resolve, the attacking creatures untap (not the rest of your board), and the second combat fires Krenko again. With both out you get two extra combats but only one untap, so Krenko attacks twice, not three times. No main phase between combats: no equips or sorceries there (ruling)",
+        "Skullclamp goes on 1/1 tokens only (it dies at once: draw two). Never on Krenko",
+        "Andúril's two Spirits enter tapped and attacking because Krenko is legendary",
+        "Eldrazi Monument's upkeep sacrifice is mandatory: sacrifice a token, never Krenko"
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "**Talon Gates of Madara** in hand: {4} puts it onto the battlefield at instant speed and phases Krenko out in response to removal or a wipe",
+        "U.S.S. Defiant and Mithril Coat have flash: hold them up on opponents' turns",
+        "Burn Bright and Great Train Heist: cast after blockers are declared, or after Krenko's trigger resolves for the extra combat",
+        "Delayed Blast Fireball: foretell it for {2} on your turn and cast it from exile on a later turn for {4}{R}{R}: 5 damage to each opponent and each of their creatures (2 if cast from hand for {1}{R}{R})",
+        "Keep one token or Goblin Bombardment ready so a removal spell on Krenko still leaves value"
+      ]
+    },
+    {
+      "title": "What to play around",
+      "items": [
+        "Damage sweepers (Pyroclasm: 2 to each creature; Blasphemous Act: 13, which kills Krenko too) kill every token unless Eldrazi Monument is out: keep Goblin Bombardment on the battlefield and sacrifice tokens for damage in response; Skirk Prospector turns them into mana",
+        "Don't commit lords and token makers all at once into an open board wipe: Krenko alone rebuilds",
+        "Roar of Resistance triggers on any player's attack; its bonus goes to every creature attacking your opponents, so pay {1}{R} only on your own turn",
+        "Goblin War Drums' menace only means two or more blockers, of any color; Commander's Plate doesn't stop red or colorless blockers or red or colorless removal",
+        "Brotherhood Regalia's ward {2} can be paid; it is not hexproof"
+      ]
+    },
+    {
+      "title": "Wipe types and what each protection does not stop",
+      "items": [
+        "**Destroy:** Eldrazi Monument (whole team indestructible), Mithril Coat (Krenko), Plaza of Heroes (Krenko, until end of turn), Goblin Chirurgeon (regenerate; not against wipes that say it can't be regenerated, like Wrath of God and Damnation), U.S.S. Defiant and Talon Gates (phase Krenko out)",
+        "**Damage:** Eldrazi Monument (team), Mithril Coat, Plaza of Heroes, Goblin Chirurgeon, phasing",
+        "**Exile:** phasing only, Krenko only: U.S.S. Defiant, Talon Gates of Madara. Tokens are lost; sacrifice them to Goblin Bombardment in response",
+        "**-X/-X:** phasing only, Krenko only; Eldrazi Monument's +1/+1 and Commander's Plate's +3 toughness survive a small -X",
+        "**Sacrifice:** phasing for Krenko; against an edict, sacrifice a token",
+        "No red or colorless card phases out a whole team (Scryfall id<=R otag:phasing: 6 cards, none team-wide, 2026-12-26). After a wipe, Impact Tremors, Purphoros and Goblin Bombardment are enchantments and stay, and Krenko rebuilds from the command zone"
+      ]
+    },
+    {
+      "title": "Bracket 2 table notes",
+      "items": [
+        "No tutors and no Game Changers. No two-card infinite: Combat Celebrant (loops with Reflection of Kiki-Jiki for {1} a combat) was cut; Aggravated Assault and Thornbite Staff (three-card board loops with this deck's sacrifice outlets) were cut for the profile. Krenko, Mob Boss has no repeatable untapper in the deck; Seize the Day and Great Train Heist untap him once",
+        "Reflection of Kiki-Jiki copies only nonlegendary creatures: Siege-Gang Commander, Legion Warboss, Siege-Gang Lieutenant, Goblin Trashmaster and the like"
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-26",
+    "by": "Fresh agent that had not seen the build (Drill 8 claims audit, blind: no decks/ or other eval/ folders read)",
+    "struck": [
+      "Signature: Karlach, Fury of Avernus, Hexplate Wallbreaker, Relentless Assault, Seize the Day and Great Train Heist counted as enablers by turn 3. None gives haste; each only repeats an attack that already happens",
+      "notes.md: deck_check's 'under the 80% target' looks like a rounding edge (moot: the recounted chance is well under 80%)"
+    ],
+    "corrected": [
+      "Signature: Swiftfoot Boots, Lavaspur Boots, Hero's Heirloom, Rising of the Day, Goblin Warchief and Goblin Chieftain counted for turn 3. On three lands each needs a fourth mana that turn (Krenko {2}{R} plus equip, or a 3-mana haste card a turn early); they give haste from turn 4. Sol Ring and Skirk Prospector, unlisted, cast Krenko on turn 2 so he attacks turn 3. Enablers now: Sol Ring, Skirk Prospector, Goblin Motivator, Arena of Glory, Hall of the Bandit Lord (5, was 14)",
+      "Checklist Sequencing: turn-3 haste from Lavaspur Boots or Swiftfoot Boots (needs 4 mana on turn 3)",
+      "Skullclamp: a 1/1 token dies at once (only with no Goblin lord or Eldrazi Monument out; with one the token has 2+ toughness and survives +1/-1)",
+      "Impact Tremors: 'drains 5' (it deals damage; no life gain)",
+      "Krenko, Mob Boss and Bracket notes: 'no untapper in the deck' (Seize the Day and Great Train Heist untap him once; no repeatable untapper)",
+      "Goblin Warchief: 'about a quarter of the deck' (15 other Goblin cards: a quarter of the nonland cards, 15% of the 99)",
+      "Win plan backup: Hellrider pings every opponent (it hits only the player each attacker attacks)",
+      "packageWhy Interaction: Goblin Cratermaker is a repeatable sacrifice outlet, all removal instant (Cratermaker sacrifices itself, one-shot; Vandalblast is a sorcery)",
+      "packageWhy Mana Advantage: '7 non-rock sources' (the 7 include Sol Ring; 6 are non-rock)",
+      "packageWhy Protection, Field Orders, notes.md: 'no team phasing outside Game Changers' (no red or colorless team phasing exists at all; otag:phasing id<=R returns 6 cards, none team-wide)",
+      "Checklist: Karlach and Hexplate Wallbreaker 'everything untaps' (only attacking creatures untap; with both out there are two extra combats but one untap)",
+      "Checklist: equip order matters for Two-Handed Axe (it doesn't; the Axe doubles power as its trigger resolves, so all static power counts; trigger order matters)",
+      "Checklist: Delayed Blast Fireball 'cast it later for 5' (5 is damage; the foretold cast costs {4}{R}{R})",
+      "Checklist: 'small damage sweepers (Pyroclasm, Blasphemous Act)' (Blasphemous Act deals 13 and kills Krenko too)",
+      "Checklist: Goblin War Drums doesn't stop red or colorless blockers (menace is not color-based: it needs two blockers of any color)",
+      "Considered Champion's Helm: Boots and Regalia 'cost less to equip' (all three equip for {1}; Boots and Regalia cost {2} to cast against the Helm's {3})",
+      "Considered Metallic Mimic: 'only tokens get the counter' (any Goblin entering after it, tokens or cast; Krenko only if recast)",
+      "Considered Bulk Up: 'one-shot' (it has flashback {4}{R}{R})",
+      "Considered Thornbite Staff: infinite with Krenko, Mob Boss (needs a creature dying too: a free sacrifice outlet, of which the deck has four; a three-card loop)",
+      "Considered Aggravated Assault: loops with Brightstone Ritual (a one-shot ritual; in this deck Skirk Prospector sacrificing Krenko's tokens makes it loop)",
+      "Considered Beetleback Chief: 'three 1/1s' (a 2/2 and two 1/1 tokens)",
+      "Considered Goblin Ringleader: 'about 20 Goblin cards' (16 in the 99: about 0.65 per four revealed)",
+      "Considered Herald's Horn: 'a quarter of the deck' (a quarter of the nonland cards)",
+      "notes.md: '80% chance ... (14 enablers)' by turn 3 (5 cards really fire it by turn 3)",
+      "notes.md: Thornbite Staff 'is infinite with Krenko, Mob Boss' (with a sacrifice outlet as well)"
+    ],
+    "repicked": [
+      {
+        "claim": "Signature: Karlach, Fury of Avernus, Hexplate Wallbreaker, Relentless Assault, Seize the Day and Great Train Heist counted as enablers by turn 3. None gives haste; each only repeats an attack that already happens",
+        "card": "Karlach, Fury of Avernus",
+        "decision": "kept",
+        "reason": "All five keep their Extra Combats reason: each fires Krenko's trigger a second time in a turn he already attacks (card_lookup). Only the signature count changed"
+      },
+      {
+        "claim": "notes.md: deck_check's 'under the 80% target' looks like a rounding edge (moot: the recounted chance is well under 80%)",
+        "decision": "no card",
+        "reason": "Tool note, not a card's reason"
+      },
+      {
+        "claim": "Signature: Swiftfoot Boots, Lavaspur Boots, Hero's Heirloom, Rising of the Day, Goblin Warchief and Goblin Chieftain counted for turn 3. On three lands each needs a fourth mana that turn (Krenko {2}{R} plus equip, or a 3-mana haste card a turn early); they give haste from turn 4. Sol Ring and Skirk Prospector, unlisted, cast Krenko on turn 2 so he attacks turn 3. Enablers now: Sol Ring, Skirk Prospector, Goblin Motivator, Arena of Glory, Hall of the Bandit Lord (5, was 14)",
+        "card": "Swiftfoot Boots",
+        "decision": "kept",
+        "reason": "All six still give haste on a recast or a turn-4+ Krenko and carry other jobs (hexproof, power, lord). No swap by the auditor; audit.md lists turn-3 haste options if the builder wants the 80% back"
+      },
+      {
+        "claim": "Checklist Sequencing: turn-3 haste from Lavaspur Boots or Swiftfoot Boots (needs 4 mana on turn 3)",
+        "decision": "no card",
+        "reason": "Field Orders line rewritten"
+      },
+      {
+        "claim": "Skullclamp: a 1/1 token dies at once (only with no Goblin lord or Eldrazi Monument out; with one the token has 2+ toughness and survives +1/-1)",
+        "card": "Skullclamp",
+        "decision": "kept",
+        "reason": "Still draws two per token whenever no toughness anthem is out, and the lords can be removed or held; note rewritten"
+      },
+      {
+        "claim": "Impact Tremors: 'drains 5' (it deals damage; no life gain)",
+        "card": "Impact Tremors",
+        "decision": "kept",
+        "reason": "Wording only; the damage reason stands"
+      },
+      {
+        "claim": "Krenko, Mob Boss and Bracket notes: 'no untapper in the deck' (Seize the Day and Great Train Heist untap him once; no repeatable untapper)",
+        "card": "Krenko, Mob Boss",
+        "decision": "kept",
+        "reason": "One-shot untaps give one more activation; no loop"
+      },
+      {
+        "claim": "Goblin Warchief: 'about a quarter of the deck' (15 other Goblin cards: a quarter of the nonland cards, 15% of the 99)",
+        "card": "Goblin Warchief",
+        "decision": "kept",
+        "reason": "Main reason is Goblin haste; the discount reason stands at the corrected count"
+      },
+      {
+        "claim": "Win plan backup: Hellrider pings every opponent (it hits only the player each attacker attacks)",
+        "card": "Hellrider",
+        "decision": "kept",
+        "reason": "Still damage per attacker; win-plan line rewritten"
+      },
+      {
+        "claim": "packageWhy Interaction: Goblin Cratermaker is a repeatable sacrifice outlet, all removal instant (Cratermaker sacrifices itself, one-shot; Vandalblast is a sorcery)",
+        "card": "Goblin Cratermaker",
+        "decision": "kept",
+        "reason": "Its own note (2 damage or destroy a colorless nonland permanent) was right; it is cheap flexible removal on a Goblin body"
+      },
+      {
+        "claim": "packageWhy Mana Advantage: '7 non-rock sources' (the 7 include Sol Ring; 6 are non-rock)",
+        "decision": "no card",
+        "reason": "Package-size wording"
+      },
+      {
+        "claim": "packageWhy Protection, Field Orders, notes.md: 'no team phasing outside Game Changers' (no red or colorless team phasing exists at all; otag:phasing id<=R returns 6 cards, none team-wide)",
+        "decision": "no card",
+        "reason": "Wording; the warning stands"
+      },
+      {
+        "claim": "Checklist: Karlach and Hexplate Wallbreaker 'everything untaps' (only attacking creatures untap; with both out there are two extra combats but one untap)",
+        "card": "Karlach, Fury of Avernus",
+        "decision": "kept",
+        "reason": "Each still gives Krenko a second attack"
+      },
+      {
+        "claim": "Checklist: equip order matters for Two-Handed Axe (it doesn't; the Axe doubles power as its trigger resolves, so all static power counts; trigger order matters)",
+        "decision": "no card",
+        "reason": "Field Orders line rewritten; Axe reason (2P+1) confirmed"
+      },
+      {
+        "claim": "Checklist: Delayed Blast Fireball 'cast it later for 5' (5 is damage; the foretold cast costs {4}{R}{R})",
+        "decision": "no card",
+        "reason": "Cost added"
+      },
+      {
+        "claim": "Checklist: 'small damage sweepers (Pyroclasm, Blasphemous Act)' (Blasphemous Act deals 13 and kills Krenko too)",
+        "decision": "no card",
+        "reason": "Opponent's card"
+      },
+      {
+        "claim": "Checklist: Goblin War Drums doesn't stop red or colorless blockers (menace is not color-based: it needs two blockers of any color)",
+        "decision": "kept",
+        "reason": "Goblin War Drums: team menace reason stands"
+      },
+      {
+        "claim": "Considered Champion's Helm: Boots and Regalia 'cost less to equip' (all three equip for {1}; Boots and Regalia cost {2} to cast against the Helm's {3})",
+        "decision": "no card",
+        "reason": "Cut card; the cut still holds"
+      },
+      {
+        "claim": "Considered Metallic Mimic: 'only tokens get the counter' (any Goblin entering after it, tokens or cast; Krenko only if recast)",
+        "decision": "no card",
+        "reason": "Cut card; Quest still beats it on Krenko's power"
+      },
+      {
+        "claim": "Considered Bulk Up: 'one-shot' (it has flashback {4}{R}{R})",
+        "decision": "no card",
+        "reason": "Cut card"
+      },
+      {
+        "claim": "Considered Thornbite Staff: infinite with Krenko, Mob Boss (needs a creature dying too: a free sacrifice outlet, of which the deck has four; a three-card loop)",
+        "decision": "no card",
+        "reason": "Cut card; still excluded by the profile (board loops)"
+      },
+      {
+        "claim": "Considered Aggravated Assault: loops with Brightstone Ritual (a one-shot ritual; in this deck Skirk Prospector sacrificing Krenko's tokens makes it loop)",
+        "decision": "no card",
+        "reason": "Cut card; still excluded by the profile"
+      },
+      {
+        "claim": "Considered Beetleback Chief: 'three 1/1s' (a 2/2 and two 1/1 tokens)",
+        "decision": "no card",
+        "reason": "Cut card"
+      },
+      {
+        "claim": "Considered Goblin Ringleader: 'about 20 Goblin cards' (16 in the 99: about 0.65 per four revealed)",
+        "decision": "no card",
+        "reason": "Cut card; the cut is stronger"
+      },
+      {
+        "claim": "Considered Herald's Horn: 'a quarter of the deck' (a quarter of the nonland cards)",
+        "decision": "no card",
+        "reason": "Cut card"
+      },
+      {
+        "claim": "notes.md: '80% chance ... (14 enablers)' by turn 3 (5 cards really fire it by turn 3)",
+        "decision": "no card",
+        "reason": "Build note; see the signature entries"
+      },
+      {
+        "claim": "notes.md: Thornbite Staff 'is infinite with Krenko, Mob Boss' (with a sacrifice outlet as well)",
+        "decision": "no card",
+        "reason": "Cut card"
+      }
+    ],
+    "notes": "Bracket findings: no Game Changers, no two-card infinite (checked Reflection of Kiki-Jiki against every nonlegendary creature and every untapper; Krenko, Mob Boss against every untapper), no extra turns, no mass land destruction. Profile findings: none missed. Biggest correction: the signature count. By turn 3 on three lands only Sol Ring, Skirk Prospector, Goblin Motivator, Arena of Glory and Hall of the Bandit Lord let Krenko attack; the five extra-combat cards never count and the six other haste cards need a fourth mana. Trigger-ordering claim (Two-Handed Axe) confirmed: rule 603.3b (you order your own simultaneous triggers), 608.1 (the last put on the stack resolves first), 608.2h with the Axe ruling (power read as each trigger resolves). No card's only reason was struck; nothing to re-pick.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is the only rock and is exempt (its note names turn-2 Krenko). Idol of Oblivion taps to draw, not for mana; Eldrazi Monument makes no mana; Treasure makers are not rocks",
+      "Target win turn 7-8: met. Plan targets turn 8 (untested); no goldfish game on record",
+      "Tutors avoided: met. No card searches the library; Rundvelt Hordemaster, Outpost Siege, Moria Marauder and Professional Face-Breaker exile from the top (not tutors)",
+      "Land destruction (check by hand): met. No repeatable land destruction; Wild Magic Surge and Chaos Warp could hit one land once and replace it",
+      "Multi-card board loops (check by hand): met. None found: Karlach and Hexplate work only in the first combat; Seize the Day, Great Train Heist and Relentless Assault are one-shot; Rose Room Treasurer, Impact Tremors, Purphoros and Kreat are bounded by tokens made; Reflection of Kiki-Jiki has no untapper or Combat Celebrant; Mob Boss has no repeatable untapper. Aggravated Assault, Thornbite Staff and Combat Celebrant were left out",
+      "Mana profile Consistency: met. 27 Mountains plus 11 utility lands; the only lands that enter tapped have named jobs (Hall of the Bandit Lord haste, Den of the Bugbear manland, Dwarven Mine a Dwarf); Arena of Glory and Castle Embereth are untapped with a Mountain",
+      "Export format Archidekt: met. export.txt is in Archidekt syntax (1x Name [Category])"
+    ]
+  }
+}
