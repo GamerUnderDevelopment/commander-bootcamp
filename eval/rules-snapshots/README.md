@@ -19,6 +19,7 @@ that changes how decks are built, then snapshot the new version here.
 | 0.2.1 | `v0.2.1/` | c882ad76e22d | 2026-12-19. 0.2.0 plus the job test before synergy points: a card that fails its package's job is out whatever its score (Candlekeep Sage). |
 | 0.2.2 | `v0.2.2/` | c7f88141a56a | 2026-12-19. 0.2.1 plus: match an enabler's limit to its payoffs, speed tiebreak (+0.5 / +0.25 / 0), life taxes are not deterrents and No Mercy is. |
 | 0.3.0 | `v0.3.0/` | 067c10039e9e | 2026-12-19. Back to judgment: fill each package by reading the pool and judging every card on its job. Synergy points describe a card but don't rank it. Keeps 0.2.x's job test, enabler limits and deterrent rules. Adds a commander loop check, an otag coverage check and a land minimum from the profile. Rules features (profile `features`, stamped on each deck): `edhrecSafetyNet` on (`edhrec_check` lists high-synergy cards the deck skipped), `mvSecondPass` on (re-read the pool by mana value with a rising bar), `compoundQueries` off (one compound query per package). |
+| 0.3.1 | `v0.3.1/` | 067c10039e9e | 2026-12-26. 0.3.0 rules unchanged; `deck_check` counts a signature enabler only if the deck can pay for it by the signature turn (one land a turn, commander cast on curve, equip cost included) and flags extra-combat cards that give no haste. Fixes the most common audit correction (Nashi, Krenko). |
 
 ## Rules features
 

@@ -227,6 +227,37 @@ export function isOwnWipe(c: Card): boolean {
 }
 
 /** The opponent chooses whether the action happens: "its controller may search", "each opponent may scry". */
+/** Mana symbols in a cost string, generic numbers included ({2}{R} = 3; X counts 0). */
+function costOf(cost: string): number {
+  return [...cost.matchAll(/\{([^}]+)\}/g)].reduce((n, [, sym]) => n + (/^\d+$/.test(sym) ? Number(sym) : /^[xX]$/.test(sym) ? 0 : 1), 0);
+}
+
+/** The cheapest equip cost on an Equipment card, or 0. */
+export function equipCost(c: Card): number {
+  if (!/\bEquipment\b/.test(c.typeLine)) return 0;
+  const costs = [...ownText(c.oracle).matchAll(/\bEquip\b[^{\n]*?((?:\{[^}]+\})+)/g)].map(m => costOf(m[1]));
+  return costs.length ? Math.min(...costs) : 0;
+}
+
+/**
+ * Drill 6: can this enabler be paid for by turn `turn`, with one land a turn and the commander cast on curve (turn = its cost)?
+ * The enabler is cast on any turn up to `turn` from the mana left that turn; an Equipment also pays its equip cost on `turn`.
+ * Lands are not checked (no mana cost). Returns null when usable, else the reason.
+ */
+export function enablerUnusable(c: Card, commanderCost: number, turn: number): string | null {
+  if (/\bLand\b/.test(c.typeLine)) return null;
+  const front = c.manaCost.split(" // ")[0];
+  const mv = costOf(front), extra = equipCost(c);
+  const tc = Math.max(1, commanderCost);
+  if (tc > turn) return null; // the commander itself lands later: the count is not about this turn
+  for (let te = 1; te <= turn; te++) {
+    const left = (t: number) => t - (t === tc ? tc : 0) - (t === te ? mv : 0) - (t === turn ? extra : 0);
+    if (left(te) >= 0 && left(tc) >= 0 && left(turn) >= 0) return null;
+  }
+  const need = mv + extra;
+  return extra ? `costs ${mv} + equip ${extra}` : `costs ${need}`;
+}
+
 export const OPPONENT_MAY = /\b(its controller|that player|that opponent|each opponent|each player|target opponent|target player|an opponent|they) may\b/i;
 /** Slots every template has. Anything else is a plan pool or a package. */
 const CORE_SLOTS = /^(lands?|mana advantage|card advantage|interaction)$/i;
@@ -302,9 +333,15 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
   if (!sig) warnings.push("No signature ability named. Drill 2: name the commander ability the deck is built to repeat, what makes it fire, and the cards that fire it unless an opponent spends something to stop it (deck_plan signature).");
   else {
     const here = (ns: string[]) => [...new Set(ns.filter(n => inDeck.has(n.toLowerCase())).map(n => n.toLowerCase()))];
-    const solo = here(sig.enablers);
+    const cmdCost = Math.max(1, ...commanders.map(c => Math.round(c.cmc)));
+    const turn = Math.max(1, sig.byTurn ?? cmdCost), seen = Math.min(lib, 7 + turn);
+    // Count only enablers the deck can pay for by that turn on lands alone (held is not usable: Nashi and Krenko audits).
+    const listedSolo = here(sig.enablers);
+    const late = listedSolo.map(n => { const c = byName(n); const why = c ? enablerUnusable(c, cmdCost, turn) : null; return why ? `${c!.name} (${why})` : null; }).filter((x): x is string => !!x);
+    const lateSet = new Set(late.map(x => x.replace(/ \([^)]*\)$/, "").toLowerCase()));
+    const solo = listedSolo.filter(n => !lateSet.has(byName(n)?.name.toLowerCase() ?? n));
+    const repeatOnly = listedSolo.map(n => byName(n)).filter(c => c && /\badditional combat phase\b/i.test(ownText(c.oracle)) && !/\bhaste\b/i.test(ownText(c.oracle))).map(c => c!.name);
     const routes = (sig.routes ?? []).map(r => ({ label: r.label, parts: r.parts.map(p => ({ label: p.label, n: here(p.cards).filter(n => !solo.includes(n)).length })) }));
-    const turn = Math.max(1, sig.byTurn ?? Math.max(1, ...commanders.map(c => Math.round(c.cmc)))), seen = Math.min(lib, 7 + turn);
     // Chance that every part of a route is in the cards seen, with no solo enabler among them (inclusion-exclusion).
     const routeOnly = (sizes: number[]) => { let p = 0; for (let m = 0; m < 1 << sizes.length; m++) { let g = solo.length, bits = 0; sizes.forEach((z, i) => { if (m >> i & 1) { g += z; bits++; } }); p += (bits % 2 ? -1 : 1) * none(g, seen); } return p; };
     // Chance that every part of a route is in the cards seen, solo enablers aside.
@@ -315,6 +352,8 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
     const pct = (x: number) => `${(x * 100).toFixed(0)}%`;
     const line = `Signature ability: ${sig.ability}. Fired by: ${sig.firedBy}. Chance of holding what fires it by turn ${turn} (${seen} cards seen): ${routes.length > 1 ? "at least " : ""}${pct(chance)}. ${solo.length} cards work alone (${pct(pSolo)})${routes.map(r => `; ${r.label}: ${r.parts.map(p => `${p.n} ${p.label}`).join(" + ")}, both halves ${pct(allParts(r.parts.map(p => p.n)))}`).join("")}`;
     const target = pct(SIGNATURE_CHANCE);
+    if (late.length) info.push(`Signature enablers not counted for turn ${turn} (one land a turn, ${commanders.map(c => c.name).join(" and ")} cast on turn ${cmdCost}): ${late.join("; ")}. They still work later; add a ramp route (deck_plan signature.routes) if the deck plans to cast them sooner. ${listedSolo.length} listed, ${solo.length} counted.`);
+    if (repeatOnly.length) warnings.push(`Extra-combat cards listed as signature enablers: ${repeatOnly.join(", ")}. An extra combat repeats an attack that already happens; it gives no haste, so it can't fire the signature the turn the commander is cast. Move each to signature.repeatable (Drill 6), or say in its card note why it fires the signature on its own.`);
     if (chance >= SIGNATURE_CHANCE) info.push(`${line}. Target ${target}: met.`);
     else if (sig.repeatable?.trim()) info.push(`${line}. Under the ${target} target; repeatable enabler on record: ${sig.repeatable}`);
     else warnings.push(`${line}. Under the ${target} target. Drill 6: add enablers, name a repeatable enabler the deck can find (deck_plan signature.repeatable), or say in the win plan that the deck wins another way.`);

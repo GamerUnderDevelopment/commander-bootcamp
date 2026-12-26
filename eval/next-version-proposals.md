@@ -6,7 +6,7 @@ this list, make the changes together, bump the version, snapshot it, and test
 it against the last version on a held-out commander (eval/README.md,
 "Comparing rules versions").
 
-Current version: 0.3.0 (eval/rules-snapshots/v0.3.0).
+Current version: 0.3.1 (eval/rules-snapshots/v0.3.1).
 
 **Status after 0.3.0 (2026-12-19).** Adopted: 2 (as the `mvSecondPass`
 feature), 3, 4 (`landsMin` in the profile; the player's is 38), 5 (no change
@@ -166,8 +166,18 @@ stops in the Pillowfort package unless the pod is known to go wide.
 
 ## 8. Tool fixes owed
 
-- `deck_check` signature chance counts holding an enabler, not using it in
-  time. Audits found about 60% for a turn-3 Nashi hit against the reported 82%.
+- ~~`deck_check` signature chance counts holding an enabler, not using it in
+  time.~~ Fixed in 0.3.1 (2026-12-26): solo enablers count only if they can be
+  paid for by the signature turn with one land a turn and the commander cast on
+  curve (cast cost, plus equip cost on that turn); the rest are listed as not
+  counted. Extra-combat cards without haste are flagged as repeaters. Checked
+  against the Krenko audits (all four agree) and both Nashi lists. Known gap:
+  lands are not cost-checked, so a land enabler with an activation cost
+  (Hanweir Battlements) still counts.
+- `deck_check` wipe-answer reader also misses Mithril Coat, Goblin Chirurgeon
+  (regeneration) and Talon Gates (Krenko test, 2026-12-26).
+- `deck_export` writes no file (all four Krenko builders); `deck_swap` can't
+  edit a card note.
 - `deck_check` wipe-answer reader misses Vanishing, Talon Gates of Madara
   (phasing), Feign Death and Malakir Rebirth (die and return), and calls U.S.S.
   Defiant limited.

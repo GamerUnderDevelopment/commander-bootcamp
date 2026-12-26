@@ -172,7 +172,9 @@ const river = {
 const rv = await run(river), rvW = warningsOf(rv);
 check("two value sources with one plan pool: consider the 8x8", rvW.includes("Two value sources with one plan pool: consider the 8x8 (Drill 5)"), rvW);
 check("the signature check prints the chance of holding an enabler by the commander's turn and warns under the target",
-  /Chance of holding what fires it by turn 3 \(10 cards seen\): (2\d|3\d)%\. 3 cards work alone \((2\d|3\d)%\); Given away: 1 [^+]*\+ 2 [^,]*, both halves \d+%\. Under the 80% target/.test(rvW), rvW);
+  /Chance of holding what fires it by turn 3 \(10 cards seen\): \d+%\. 2 cards work alone \(\d+%\); Given away: 1 [^+]*\+ 2 [^,]*, both halves \d+%\. Under the 80% target/.test(rvW), rvW);
+check("an enabler the deck can't pay for by the signature turn is listed and not counted",
+  /Signature enablers not counted for turn 3[^\n]*Magmatic Hellkite \(costs 4\)[^\n]*3 listed, 2 counted/.test(rv), rv);
 check("a card the opponent may decline is flagged among the signature enablers", /Optional for the opponent among the signature enablers: Cleansing Wildfire\./.test(rv), rv);
 check("shuffles are flagged against a commander that draws from the bottom, unless the card note covers it",
   /Shuffles your library[^\n]*: Field of Ruin, Burnished Hart\./.test(rvW) && /kept with a note: Scalding Tarn/.test(rv) && !/Shuffles your library[^\n]*Donate/.test(rv), rv);
@@ -263,6 +265,17 @@ const sol = await run({ ...sorin, profile: "smoke-sol", cards: [...sorin.cards, 
 check("a rock the requirement exempts by name needs no note", sol.includes("rock Sol Ring: exempt by the requirement") && !sol.includes("rock Sol Ring: MISSED"), sol.split("PROFILE CHECKLIST")[1]);
 await fs.rm(solDir, { recursive: true, force: true });
 await client.close();
+
+// --- Signature enablers count only when the deck can pay for them by the signature turn (one land a turn).
+{
+  const { enablerUnusable } = await import(new URL("../dist/check.js", import.meta.url).href);
+  const { lookup, get } = await import(new URL("../dist/scryfall.js", import.meta.url).href);
+  const { cards: sigCards } = await lookup(["Swiftfoot Boots", "Aqueous Form", "Arena of Glory", "Relentless Assault"]);
+  const u = n => enablerUnusable(get(sigCards, n), 3, 3);
+  check("an equipment that needs cast plus equip beside a 3-mana commander on turn 3 is not counted", /equip 1/.test(u("Swiftfoot Boots") ?? ""), u("Swiftfoot Boots"));
+  check("a land enabler is not cost-checked, and a 1-mana Aura beside a 2-mana commander on turn 3 counts", u("Arena of Glory") === null && enablerUnusable(get(sigCards, "Aqueous Form"), 2, 3) === null);
+  check("a 4-mana extra-combat spell is not counted for turn 3", /costs 4/.test(u("Relentless Assault") ?? ""), u("Relentless Assault"));
+}
 
 // --- The disk cache: the first server saved what it fetched; a second server process reads it back.
 const cacheCards = JSON.parse(await fs.readFile(path.join(CACHE_DIR, "cards.json"), "utf8").catch(() => "{}"));
