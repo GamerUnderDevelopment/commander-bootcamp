@@ -278,11 +278,6 @@
       "note": "Wipe by -X/-X. It hits your creatures too, then drains 1 per creature of yours that dies."
     },
     {
-      "name": "Witness Protection",
-      "slot": "Interaction",
-      "note": "Shuts a creature off for {U}."
-    },
-    {
       "name": "Imprisoned in the Moon",
       "slot": "Interaction",
       "note": "Answers a creature, land or planeswalker. A commander stays on the battlefield as a land."
@@ -291,11 +286,6 @@
       "name": "Eaten by Piranhas",
       "slot": "Interaction",
       "note": "Flash: turns a creature into a vanilla 1/1. It also makes it black, so it can block through fear."
-    },
-    {
-      "name": "Nowhere to Run",
-      "slot": "Interaction",
-      "note": "Flash -3/-3. Opposing hexproof and ward stop working against your targeting."
     },
     {
       "name": "Oubliette",
@@ -459,6 +449,16 @@
       "name": "Ertai Resurrected",
       "slot": "Interaction",
       "note": "Flash. When it enters, counter a spell, an activated ability or a triggered ability, or destroy another creature or planeswalker; that player draws a card. Hold it for an enchantment wipe, including Nevinyrral's Disk, Oblivion Stone or Bane of Progress's trigger. Nashi can take it. From the graveyard, The Scarab God's ability or a flashed-in Necromancy brings it back at instant speed for another use."
+    },
+    {
+      "name": "Withering Torment",
+      "slot": "Interaction",
+      "note": "Instant: destroy a creature or an enchantment; you lose 2 life. The flexible answer, including opposing pillowfort and Auras."
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction",
+      "note": "Sorcery: destroy a creature or enchantment an opponent controls; you lose life equal to its mana value. Cast it precombat on Gossamer Chains-style enchantments that return themselves in response only when there is an attacker to target."
     }
   ],
   "maybeboard": [
@@ -489,9 +489,30 @@
     {
       "name": "Feast of Sanity",
       "note": "Cut: Ertai Resurrected for Feast of Sanity"
+    },
+    {
+      "name": "Witness Protection",
+      "note": "Cut: Enchantment answers"
+    },
+    {
+      "name": "Nowhere to Run",
+      "note": "Cut: Enchantment answers"
     }
   ],
   "history": [
+    {
+      "date": "December 20, 2026",
+      "title": "Enchantment answers",
+      "why": "Real-table games on 2026-12-20 showed opposing enchantments the deck couldn't remove (Gossamer Chains, With Great Power... on an indestructible creature). Only In Bolas's Clutches (6 mana) and Otawara's bounce answered an enchantment. Withering Torment and Feed the Swarm also kill creatures, so creature coverage stays; Witness Protection and Nowhere to Run were creature-only.",
+      "in": [
+        "Withering Torment",
+        "Feed the Swarm"
+      ],
+      "out": [
+        "Witness Protection",
+        "Nowhere to Run"
+      ]
+    },
     {
       "date": "December 17, 2026",
       "title": "Ertai Resurrected for Feast of Sanity",
@@ -1399,6 +1420,11 @@
     ]
   },
   "games": [
+    {
+      "date": "2026-12-20",
+      "result": "Lost (real table, game 1 of the Nashi comparison)",
+      "notes": "Played well and was in the driver's seat all game: disarmed both Smaug and Karlach, gained up to 53 life, and built a board that threatened the game. Stalled looking for actual discard outlets. Died when an opponent reanimated our Gray Merchant and mass-copied it. Lessons: outlet density is the bottleneck in this list (the same gap the player saw in build B's games); a Gray Merchant in our graveyard is a threat to us when opponents run reanimation. Compare against build B (decks/nashi-discard-b) in the next game."
+    },
     {
       "date": "2026-12-17",
       "result": "Goldfish: turn 10, kill not confirmed",

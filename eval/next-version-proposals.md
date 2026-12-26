@@ -11,7 +11,7 @@ Current version: 0.3.0 (eval/rules-snapshots/v0.3.0).
 **Status after 0.3.0 (2026-12-19).** Adopted: 2 (as the `mvSecondPass`
 feature), 3, 4 (`landsMin` in the profile; the player's is 38), 5 (no change
 needed), 7, 9 (coverage check), and from 1 the loop check and EDHREC safety
-net. Moved to the deterministic track: 1 and 6. Still open: 8 (tool fixes),
+net. Moved to the deterministic track: 1 and 6. Still open: 8 (tool fixes), 11 (Interaction coverage, added 2026-12-20),
 10, and the compound-query test (`compoundQueries` feature, off until a test
 shows it does no harm).
 
@@ -244,6 +244,47 @@ as a coverage check, and the wording counts show which conditions dominate
 
 Lifelink grants are a second wording the trial didn't cover (damage, not
 "gain life" text); harvest those from their own tag.
+
+## 11. Interaction must cover each permanent type
+
+**Problem (real table, 2026-12-20).** Both Nashi decks met opposing
+enchantments (Gossamer Chains, With Great Power... on an indestructible
+creature) with almost nothing to remove them: the player's deck had In Bolas's
+Clutches (6 mana) and Otawara's bounce; build B had Feed the Swarm and Otawara.
+Blue-black's flexible answers exist (Withering Torment, Feed the Swarm, Into
+the Roil, Ashiok, Nightmare Muse), so this was a building miss, not a color
+limit.
+
+**Why each build missed them.**
+- Player's deck (0.1.x): the Interaction query was "removal *on*
+  enchantments" (`t:enchantment otag:removal`), a Nashi synergy filter on the
+  card's own type. Enchantment-type removal in blue-black is almost all
+  creature-only (Auras, Oubliette), so the filter that made the cards takeable
+  also removed every answer *to* enchantments. Withering Torment was never in a
+  pool. The builder knew (In Bolas's Clutches note: "the one lasting answer to an
+  artifact or enchantment") but nothing asked it to fix that.
+- Build B (0.2.0): the pool included `otag:removal-enchantment`, and Withering
+  Torment and Feed the Swarm were in it. Synergy scoring then ranked
+  creature-only enchantment removal (Bind the Monster, Imprisoned in the Moon,
+  Sinister Concoction: 2 points each) above flexible instants (Withering
+  Torment: 1 point). Feed the Swarm made it in on its own note.
+- Both: the rules count Interaction slots and the chance of drawing one by
+  turn 7. Nothing asks what the package can answer. Protection already has the
+  matching check ("choose protection by wipe type"); Interaction has none.
+  The general lesson: a synergy filter applied to a support package can silently
+  remove a whole job from it.
+
+**Proposal.** After filling Interaction, list how many cards answer each
+permanent type an opponent can win with (creature, artifact, enchantment,
+planeswalker) and how many stop a spell (counters). Flag any type with fewer
+than 2 answers and record the reason or the fix. Synergy filters on a support
+package are a preference, never a filter: always read the unfiltered pool for
+the types the filtered one misses. `deck_check` could print the counts from
+card text, the way it already reads wipe answers.
+
+**Applied by hand (2026-12-20).** Player's deck: Withering Torment and Feed the
+Swarm for Witness Protection and Nowhere to Run. Build B: Withering Torment for
+Infernal Grasp.
 
 ## 10. Open questions
 
