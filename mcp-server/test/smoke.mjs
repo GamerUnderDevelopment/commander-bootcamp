@@ -314,6 +314,24 @@ await client.close();
   check("a 4-mana extra-combat spell is not counted for turn 3", /costs 4/.test(u("Relentless Assault") ?? ""), u("Relentless Assault"));
 }
 
+// --- Repeatable loops (Talrand audit 2026-12-26) and discard-triggered signatures (Anje audits 2026-12-26).
+{
+  const ck = await import(new URL("../dist/check.js", import.meta.url).href);
+  const { lookup, get } = await import(new URL("../dist/scryfall.js", import.meta.url).href);
+  const { cards: lc } = await lookup(["Archaeomancer", "Snap", "Frantic Search", "High Tide", "Caged Sun", "Baral, Chief of Compliance", "Gauntlet of Power", "Anje Falkenrath", "Fiery Temper", "Fireblast", "Sapphire Medallion"]);
+  const g = n => get(lc, n);
+  const loops = cs => ck.manaLoops(cs.map(g));
+  check("Archaeomancer + Snap + High Tide + Caged Sun is a loop", loops(["Archaeomancer", "Snap", "High Tide", "Caged Sun"]).some(w => /returns Snap/.test(w) && /High Tide and Caged Sun/.test(w)), loops(["Archaeomancer", "Snap", "High Tide", "Caged Sun"]));
+  check("Frantic Search never loops with Archaeomancer: nothing puts Archaeomancer back in hand", !loops(["Archaeomancer", "Frantic Search", "High Tide", "Caged Sun", "Baral, Chief of Compliance"]).length);
+  check("Snap + Archaeomancer with Caged Sun alone loops only with a reducer that also discounts Archaeomancer", !loops(["Archaeomancer", "Snap", "Caged Sun", "Baral, Chief of Compliance"]).length && loops(["Archaeomancer", "Snap", "Caged Sun", "Sapphire Medallion"]).length === 1);
+  check("Archaeomancer + Snap with one booster and no reducer loses mana: no warning", !loops(["Archaeomancer", "Snap", "Gauntlet of Power"]).length);
+  const deck = { commander: ["Anje Falkenrath"], cards: [{ name: "Anje Falkenrath", slot: "Commander" }, { name: "Fiery Temper", slot: "Madness" }, { name: "Mountain", slot: "Lands", qty: 40 }], structure: { Madness: 1, Lands: 40 },
+    signature: { ability: "Anje untaps", firedBy: "discarding a madness card", enablers: ["Fiery Temper"], byTurn: 1 } };
+  const r = await ck.checkDeck(deck);
+  const all = [...r.errors, ...r.warnings, ...r.info].join("\n");
+  check("a discard-triggered commander's enablers are not cost-checked", /fire from the hand/.test(all) && !/not counted for turn/.test(all), all.split("\n").filter(l => /ignature/.test(l)));
+}
+
 // --- The disk cache: the first server saved what it fetched; a second server process reads it back.
 const cacheCards = JSON.parse(await fs.readFile(path.join(CACHE_DIR, "cards.json"), "utf8").catch(() => "{}"));
 const cachedSol = cacheCards.cards?.["sol ring"];

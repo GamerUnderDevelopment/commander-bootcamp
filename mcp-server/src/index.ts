@@ -20,7 +20,7 @@ import { cardTags } from "./tags.js";
 import { packageTiers } from "./tiers.js";
 import { edhrecCards } from "./edhrec.js";
 
-const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.1" });
+const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.2" });
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
 const deckPath = z.string().describe("Path to a .deck.json file");
@@ -187,6 +187,7 @@ server.registerTool("deck_plan", {
       enablers: z.array(z.string()).describe("Cards that fire it by themselves, with no choice for an opponent. A card that says an opponent 'may' does not belong here"),
       routes: z.array(z.object({ label: z.string(), parts: z.array(z.object({ label: z.string(), cards: z.array(z.string()) })).min(2) })).optional().describe("Ways that need one card from each part, e.g. parts 'Permanents that make their controller scry, surveil or search' and 'Ways to give a permanent to an opponent'. A route counts as its smallest part"),
       conditional: z.array(z.object({ card: z.string(), needs: z.string().describe("What it needs that the opponent may not have, e.g. 'an exchange: needs an artifact on their board'") })).optional().describe("Enablers that need something on the opponent's side. Listed, never counted. An exchange belongs here, not in a route"),
+      fromHand: z.boolean().optional().describe("The enablers fire from the hand without being cast (the commander triggers on a discard or cycle), so their costs are not checked. Default: true when the commander's text says 'whenever you discard' or 'whenever you cycle'"),
       byTurn: z.number().int().optional().describe("The turn the signature should have fired by. Default: the commander's mana value"),
       repeatable: z.string().optional().describe("A repeatable enabler (a permanent that fires it every turn) the deck can find, when the chance is under 80%") }).optional().describe("Drills 2 and 6: the signature ability and the cards that make it happen without an opponent's consent"),
     pool: z.array(z.object({ label: z.string(), query: z.string(), slot: z.string().optional().describe("The deck slot this query feeds") })).optional(),

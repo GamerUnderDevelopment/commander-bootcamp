@@ -49,10 +49,14 @@ it, and nothing shows it helps: judged means are equal.
   Familiar). Builders who moved such cards to a plan package instead of
   cutting them (all three Talrand "on" builds, anje-on-3) did not lose them.
 - **One "on" build broke the profile:** talrand-on-1 added Caged Sun (job
-  test: helps only us, unlike Gauntlet of Power), which with High Tide,
-  Snap or Frantic Search and Archaeomancer makes unlimited Drakes. Caught by
-  both its audit and the judge. Not a job-test effect as such: no Drill
-  checks mana-positive recursion loops (proposal).
+  test: helps only us, unlike Gauntlet of Power), which with High Tide, Snap
+  and Archaeomancer makes unlimited Drakes (Snap bounces Archaeomancer and
+  untaps two Islands for 6 mana; recasting both costs 6). Caught by both its
+  audit and the judge. Correction (2026-12-27): the audit also said Frantic
+  Search loops with Archaeomancer; it doesn't, since nothing puts
+  Archaeomancer back in hand. The Frantic Search → Curate swap was not
+  needed. deck_check 0.4.2 now warns of this loop shape; a scan of all 74
+  saved decks finds it only in this list.
 - Candidate refinement for a later test: a card that fails its advantage
   package's job but serves the plan (a looter in a discard deck, a cantrip
   that triggers the commander) moves to the plan package instead of being

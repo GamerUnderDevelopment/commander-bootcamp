@@ -266,6 +266,47 @@ export function enablerUnusable(c: Card, commanderCost: number, turn: number): s
   return extra ? `costs ${mv} + equip ${extra}` : `costs ${need}`;
 }
 
+const WORD_N: Record<string, number> = { two: 2, three: 3, four: 4, five: 5, all: 5 };
+/** Extra mana a land tap gives with this card out (High Tide, Caged Sun, Gauntlet of Power, Mirari's Wake, Mana Reflection). */
+export function landBoost(c: Card): number {
+  const t = ownText(c.oracle);
+  return /\b(land|island|basic land)\b[^.]*\b(adds?|add) an additional\b|\badd one mana of any type that land produced\b|\btap a permanent for mana, it produces twice\b/i.test(t) ? 1 : 0;
+}
+/** Lands this card untaps (Snap 2, Frantic Search 3, Turnabout all), or 0. */
+export function landsUntapped(c: Card): number {
+  const m = ownText(c.oracle).match(/\buntap (?:up to )?(two|three|four|five|all)\b[^.]*\blands?\b/i);
+  return m ? WORD_N[m[1].toLowerCase()] : 0;
+}
+/** Cost reducers for the spells in a loop: "spells you cast cost {1} less". */
+const isReducer = (c: Card) => /\bspells you cast cost \{1\} less\b/i.test(ownText(c.oracle));
+/** A reducer that also discounts the recursion creature (Sapphire Medallion), not only instants and sorceries (Baral). */
+const reducesCreatures = (c: Card) => !/\b(instant|sorcery|noncreature)\b[^.]*spells you cast cost/i.test(ownText(c.oracle));
+/**
+ * Loops that make mana or break even: a creature that returns an instant or sorcery to hand when it enters, and a
+ * spell that bounces that creature and untaps lands (Snap), with land boosters and cost reducers. Assumes every untapped land gets every booster.
+ */
+export function manaLoops(cards: Card[]): string[] {
+  const recur = cards.filter(c => /\bCreature\b/.test(c.typeLine) && /\bwhen [^.]*enters\b[^.]*return target instant or sorcery card from your graveyard to your hand/i.test(ownText(c.oracle)));
+  // The spell has to put the creature back in hand too (Snap), or the creature's trigger never repeats (Frantic Search doesn't).
+  const untap = cards.filter(c => /\b(Instant|Sorcery)\b/.test(c.typeLine) && landsUntapped(c) > 0 && /\breturn (up to one )?target (creature|nonland permanent|permanent)\b[^.]*\bto (its owner's|their owner's) hand\b/i.test(ownText(c.oracle)));
+  const boosters = cards.filter(c => landBoost(c) > 0);
+  const reducers = cards.filter(isReducer).sort((x, y) => Number(reducesCreatures(y)) - Number(reducesCreatures(x)));
+  if (!recur.length || !untap.length || !boosters.length) return [];
+  const out: string[] = [];
+  for (const s of untap) {
+    const r = recur.reduce((a, b) => (a.cmc <= b.cmc ? a : b));
+    for (let b = 1; b <= Math.min(2, boosters.length); b++) for (let k = 0; k <= Math.min(2, reducers.length); k++) {
+      const used = reducers.slice(0, k), kc = used.filter(reducesCreatures).length;
+      const net = landsUntapped(s) * (1 + b) - Math.max(1, s.cmc - k) - Math.max(1, r.cmc - kc);
+      if (net < 0) continue;
+      const parts = [...boosters.slice(0, b).map(c => c.name), ...(k ? [`${k === 1 ? "a cost reducer" : `${k} cost reducers`} (${used.map(c => c.name).join(", ")}${reducers.length > k ? ` or another of ${reducers.length}` : ""})`] : [])];
+      out.push(`Repeatable loop: ${r.name} returns ${s.name}, which bounces it and untaps ${landsUntapped(s)} lands. With ${parts.join(" and ")} out, each pass nets ${net} mana, so it repeats until the deck runs out of a piece (and the spell's own effect repeats with it). Bracket 2 allows loops that need a board; check the request and the player's profile (avoid board loops, no infinite combos). Cut one piece, or say in the win plan that the deck plays this loop.`);
+      b = 3; break;
+    }
+  }
+  return out;
+}
+
 export const OPPONENT_MAY = /\b(its controller|that player|that opponent|each opponent|each player|target opponent|target player|an opponent|they) may\b/i;
 /** Slots every template has. Anything else is a plan pool or a package. */
 const CORE_SLOTS = /^(lands?|mana advantage|card advantage|interaction)$/i;
@@ -345,7 +386,10 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
     const turn = Math.max(1, sig.byTurn ?? cmdCost), seen = Math.min(lib, 7 + turn);
     // Count only enablers the deck can pay for by that turn on lands alone (held is not usable: Nashi and Krenko audits).
     const listedSolo = here(sig.enablers);
-    const late = listedSolo.map(n => { const c = byName(n); const why = c ? enablerUnusable(c, cmdCost, turn) : null; return why ? `${c!.name} (${why})` : null; }).filter((x): x is string => !!x);
+    // A commander that triggers on a discard or cycle fires off the card in hand: its mana cost doesn't matter (Anje audits, 2026-12-26).
+    const fromHand = sig.fromHand ?? commanders.some(c => /\bwhenever you (discard|cycle)\b/i.test(ownText(c.oracle)));
+    const late = fromHand ? [] : listedSolo.map(n => { const c = byName(n); const why = c ? enablerUnusable(c, cmdCost, turn) : null; return why ? `${c!.name} (${why})` : null; }).filter((x): x is string => !!x);
+    if (fromHand) info.push(`Signature enablers fire from the hand (${sig.fromHand ? "signature.fromHand" : "the commander triggers on a discard or cycle"}), so their mana costs are not checked.`);
     const lateSet = new Set(late.map(x => x.replace(/ \([^)]*\)$/, "").toLowerCase()));
     const solo = listedSolo.filter(n => !lateSet.has(byName(n)?.name.toLowerCase() ?? n));
     const repeatOnly = listedSolo.map(n => byName(n)).filter(c => c && /\badditional combat phase\b/i.test(ownText(c.oracle)) && !/\bhaste\b/i.test(ownText(c.oracle))).map(c => c!.name);
@@ -394,6 +438,9 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
   if ([...commanders, ...cards].some(x => /\btransforms? (up to one |any number of )?(other |another )?(target|each|all)\b/i.test(ownText(x.oracle))))
     flag(cards.filter(x => x.oracle.includes("\n//\n") && /\b(as|when|whenever) (this \w+|it) enters\b|\benters tapped\b|\bused to craft\b/i.test(ownText(x.oracle.split("\n//\n").slice(1).join(" ")))), /transform|flip/i,
       "The deck transforms its own permanents in place, and these back faces read 'enters' or 'used to craft', which a transformed permanent does not get");
+
+  // Bracket and profile: a recursion creature that returns a spell which untaps lands, with land-mana boosters, can repeat for free.
+  for (const w of manaLoops(cards)) warnings.push(w);
 
   // Drill 6: protection by wipe type.
   const by: Record<WipeType, string[]> = { destroy: [], exile: [], "-X/-X": [], sacrifice: [] };

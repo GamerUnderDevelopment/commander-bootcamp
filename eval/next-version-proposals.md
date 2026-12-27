@@ -334,9 +334,15 @@ the commander (same gap as Hanweir Battlements).
 
 ## 14. Checker gaps from the jobTest stress builds (2026-12-26)
 
-- Signature count for discard-triggered commanders: deck_check drops
+- ~~Signature count for discard-triggered commanders: deck_check drops
   madness cards whose cast cost is over the turn, but Anje fires when the
-  card is discarded, not cast.
+  card is discarded, not cast.~~ Fixed in 0.4.2 (`signature.fromHand`,
+  auto for "whenever you discard / cycle").
+- ~~Repeatable mana loops are not checked.~~ Fixed in 0.4.2: deck_check
+  warns when a recursion creature, a spell that bounces it and untaps lands,
+  and boosters or reducers break even. Not covered yet: creature untappers
+  with flicker (Peregrine Drake, Ghostly Flicker) and Mnemonic Wall loops
+  that make no mana.
 - Wipe readers miss Talon Gates of Madara (phasing from hand), Mithril Coat
   and Darksteel Plate (indestructible), The Moment and March of Swirling
   Mist (phasing). Extends the section 8 item.
