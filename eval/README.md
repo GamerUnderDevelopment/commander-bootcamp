@@ -164,3 +164,9 @@ Results so far:
   **disproved as written** on that condition. All three arms (off, jobTest,
   move) judge within 1 point: no measurable effect either way. Stays off
   (`mcp/jobtest-move-2026-12-27/scores.md`).
+- 2026-12-27, judge calibration: five Sonnet judges per group, one per
+  measurable, with prebuilt packs (`tools/judge-pack.mjs`,
+  `judge-rubric.md`). Steadier run to run (largest spread 3 vs Opus's 4)
+  but ranked both groups' top lists differently from Opus and missed a
+  loop the pack's facts line called "none". **Failed** the plan; not used
+  for scoring (`mcp/judge-calibration-2026-12-27/scores.md`).
