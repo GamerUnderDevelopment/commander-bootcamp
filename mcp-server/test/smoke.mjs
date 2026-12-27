@@ -79,13 +79,22 @@ for (const step of drills) {
   const r = await client.callTool({ name: "get_build_context", arguments: { step } });
   const t = textOf(r);
   check(`get_build_context(${step}) returns the drill with no missing order or page`, !r.isError && t.startsWith(`# Build context: Drill ${step}.`) && t.includes("## Standing Orders that apply") && !t.includes("is not in the Field Manual"));
-  check(`get_build_context(${step}) carries the player profile`, ["## Player profile", "Mana profile: basics", "Export format: plain", "Target win turn 7-8", "No mana rocks"].every(s => t.includes(s)));
+  if (step === 1) check(`get_build_context(1) carries the player profile`, ["## Player profile", "Mana profile: basics", "Export format: plain", "Target win turn 7-8", "No mana rocks"].every(s => t.includes(s)));
+  else check(`get_build_context(${step}) points back to the profile instead of repeating it`, t.includes("## Player profile") && t.includes("As served with Drill 1") && !t.includes("Export format: plain"));
 }
+const full8 = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 8, full: true } }));
+check("get_build_context full: true repeats the profile on a later drill", ["Mana profile: basics", "Export format: plain", "No mana rocks"].every(s => full8.includes(s)));
+const two = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 2 } }));
+const three = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 3 } }));
+const pagesOf = t => [...t.matchAll(/<page id="([^"]+)">/g)].map(m => m[1]);
+check("a later drill names pages an earlier drill served instead of repeating them",
+  !pagesOf(three).some(p => pagesOf(two).includes(p)) || three.includes("served with an earlier drill"));
 const eight = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 8 } }));
 check("Drill 8 tells the auditor to go through the profile checklist", /profile\s+checklist/.test(eight) && eight.includes("export format"));
-const three = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 3 } }));
-check("Drill 3 carries the search drill, the event chain and the tag registry in full",
-  ["<page id=\"drills/search-drill\">", "<page id=\"drills/event-chain\">", "<page id=\"roles/tag-registry\">", "4.3 **Use the search drill**"].every(s => three.includes(s)));
+const threeFull = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 3, full: true } }));
+check("Drill 3 (full) carries the search drill, the event chain and the tag registry in full",
+  ["<page id=\"drills/search-drill\">", "<page id=\"drills/event-chain\">", "<page id=\"roles/tag-registry\">", "4.3 **Use the search drill**"].every(s => threeFull.includes(s)));
+check("Drill 3 serves the search drill in full", three.includes("<page id=\"drills/search-drill\">"));
 check("Drill 3 does not repeat its Orders and Read lines in the body", !/^(Orders|Read):/m.test(three));
 check("get_build_context rejects a drill that doesn't exist", (await client.callTool({ name: "get_build_context", arguments: { step: 12 } })).isError === true);
 
@@ -213,7 +222,7 @@ check("deck_log_game records a game where the signature ability never fired as o
 
 const prof = textOf(await client.callTool({ name: "player_profile", arguments: {} }));
 check("player_profile prints an unset structure as not set", prof.includes("Structure: not set (template default applies)"), prof);
-check("get_build_context shows the structure as not set", three.includes("Structure: not set (template default applies)"));
+check("get_build_context shows the structure as not set", threeFull.includes("Structure: not set (template default applies)"));
 const fresh = await run({ ...sorin, winPlan: { ...sorin.winPlan, afterWipe: "Sanguine Bond is an enchantment" },
   pool: [...sorin.pool, { label: "Lifelink", query: "id<=wb keyword:lifelink", slot: "Plan" }, { label: "Food", query: "id<=wb o:food", slot: "Plan" }],
   claimsAudit: { ...sorin.claimsAudit, by: "Fresh agent that had not seen the build", repicked: [{ claim: "Fumigate gains life before it destroys", card: "Fumigate", decision: "kept", reason: "Still the cheapest wipe that gains life" }] } });
@@ -221,7 +230,23 @@ check("a fresh-agent audit with re-pick decisions passes", !/claims audit|re-pic
 const look = textOf(await client.callTool({ name: "card_lookup", arguments: { names: ["Sorin of House Markov", "Pristine Talisman"] } }));
 const tagsOut = textOf(await client.callTool({ name: "card_tags", arguments: { names: ["Prosperous Thief"] } }));
 check("card_tags lists a flagbearer's oracle tags with parents and counts", /- repeatable-treasures[^\n]*: \d+ cards/.test(tagsOut) && /combat-ramp \(child of ramp\)/.test(tagsOut), tagsOut.slice(0, 400));
-const tiersOut = textOf(await client.callTool({ name: "package_tiers", arguments: { query: 'id<=UB f:commander -is:gamechanger -t:land otag:card-advantage', points: [{ label: "Enchantment", query: "t:enchantment" }, { label: "Legendary", query: "t:legendary" }], show: 5 } }));
+const tiersDeck0 = () => path.join(tmp, "brief.deck.json");
+await client.callTool({ name: "deck_new", arguments: { path: path.join(tmp, "brief.deck.json"), name: "Brief", commander: ["Sorin of House Markov"] } });
+// --- Context savers: short reports after a change, no reminder text in searches.
+{
+  const swapOut = textOf(await client.callTool({ name: "deck_swap", arguments: { path: tiersDeck0(), add: [{ name: "Swamp", slot: "Lands" }], title: "smoke", why: "brief report check" } }));
+  check("deck_swap returns the brief report by default", swapOut.includes("run deck_check for the full report") && !/^INFO$/m.test(swapOut) && !swapOut.includes("PROFILE CHECKLIST"), swapOut.slice(0, 300));
+  const srch = textOf(await client.callTool({ name: "scryfall_search", arguments: { query: '!"Ninja of the Deep Hours"', limit: 1 } }));
+  const full = textOf(await client.callTool({ name: "card_lookup", arguments: { names: ["Ninja of the Deep Hours"] } }));
+  check("scryfall_search drops reminder text; card_lookup keeps it", srch.includes("Ninjutsu {1}{U}") && !srch.includes("Return an unblocked attacker") && full.includes("Return an unblocked attacker"), srch);
+}
+const tiersOff = textOf(await client.callTool({ name: "package_tiers", arguments: { query: "t:enchantment", points: [{ label: "Legendary", query: "t:legendary" }] } }));
+check("package_tiers is off unless the profile switches synergyTiers on", tiersOff.includes("synergyTiers feature is off"), tiersOff);
+await client.callTool({ name: "player_profile", arguments: { profile: "smoke-tiers", features: { synergyTiers: true } } });
+const tiersDeck = path.join(tmp, "tiers.deck.json");
+await client.callTool({ name: "deck_new", arguments: { path: tiersDeck, name: "Tiers", commander: ["Sorin of House Markov"], profile: "smoke-tiers" } });
+const tiersOut = textOf(await client.callTool({ name: "package_tiers", arguments: { path: tiersDeck, query: 'id<=UB f:commander -is:gamechanger -t:land otag:card-advantage', points: [{ label: "Enchantment", query: "t:enchantment" }, { label: "Legendary", query: "t:legendary" }], show: 5 } }));
+await fs.rm(path.join(ROOT, "test", "fixtures", "profiles", "smoke-tiers.json"), { force: true });
 check("package_tiers groups a package query by synergy score, top tier first, then package-only cards", /3 points \(2 of 2 synergy points\): \d+/.test(tiersOut) && /\[Enchantment, Legendary\]|\[Legendary, Enchantment\]/.test(tiersOut) && tiersOut.indexOf("3 points") < tiersOut.indexOf("2 points") && /1 point \(package only\)/.test(tiersOut), tiersOut.slice(0, 500));
 check("card_lookup shows loyalty and power/toughness for both faces", look.includes("Sorin, Ravenous Neonate (Legendary Planeswalker — Sorin) Loyalty 3") && look.includes("Sorin of House Markov (Legendary Creature — Human Noble) 1/4"), look.split("\n").slice(0, 3).join(" / "));
 const sheetOf = async (p, out) => { await client.callTool({ name: "deck_sheet", arguments: { path: p, out } }); return fs.readFile(out, "utf8"); };
@@ -243,18 +268,18 @@ check("deck_new records the profile in the deck file", JSON.parse(await fs.readF
   const bw = JSON.parse(await fs.readFile(defDeck, "utf8")).builtWith;
   const pkg = JSON.parse(await fs.readFile(new URL("../package.json", import.meta.url), "utf8"));
   check("deck_new stamps the rules version and content hash", bw?.version === pkg.version && /^[0-9a-f]{12}$/.test(bw?.content ?? ""));
-  check("deck_new stamps the rules features", bw?.features && bw.features.compoundQueries === false && bw.features.edhrecSafetyNet === true);
+  check("deck_new stamps the rules features, all off by default in 0.4.0", bw?.features && Object.values(bw.features).every(v => v === false) && "jobTest" in bw.features);
 }
 {
-  // Feature gates: compound queries are off by default, so their Field Manual section is not served.
-  const sd = textOf(await client.callTool({ name: "manual_page", arguments: { id: "drills/search-drill" } }));
-  check("feature gates hide text for features that are off, and drop the markers", !sd.includes("## Compact each package to one query") && sd.includes("## Read each package and judge on the job") && !sd.includes("<!-- feature:"), sd.slice(0, 300));
+  // Feature gates: the job test is off by default (0.4.0), so its Drill 6 paragraph is not served.
+  const d6 = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 6 } }));
+  check("feature gates hide text for features that are off, and drop the markers", d6.includes("Does the deck do the thing?") && !d6.includes("The job test comes first") && !d6.includes("<!-- feature:"), d6.slice(0, 300));
   const bad = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "smoke-features", features: { noSuchFeature: true } } }));
   check("player_profile rejects unknown features", bad.includes("Unknown features"), bad);
-  const ok = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "smoke-features", landsMin: 38, features: { compoundQueries: true } } }));
-  check("player_profile saves a land minimum and feature switches", ok.includes("Land minimum: 38") && ok.includes("compoundQueries on"), ok);
-  const ctx = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 3, profile: "smoke-features" } }));
-  check("get_build_context serves gated text for the profile's features", ctx.includes("compound query"), ctx.slice(0, 300));
+  const ok = textOf(await client.callTool({ name: "player_profile", arguments: { profile: "smoke-features", landsMin: 38, features: { jobTest: true } } }));
+  check("player_profile saves a land minimum and feature switches", ok.includes("Land minimum: 38") && ok.includes("jobTest on"), ok);
+  const ctx = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 6, profile: "smoke-features" } }));
+  check("get_build_context serves gated text for the profile's features", ctx.includes("The job test comes first") && !ctx.includes("<!-- feature:"), ctx.slice(0, 300));
   await fs.rm(path.join(ROOT, "test", "fixtures", "profiles", "smoke-features.json"), { force: true });
 }
 const defCheck = textOf(await client.callTool({ name: "deck_check", arguments: { path: defDeck } }));

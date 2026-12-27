@@ -3,6 +3,17 @@
 Newest first. One short entry per change; roll the oldest into a dated
 summary once this passes ~40 entries.
 
+## 2026-12-26
+
+- RULES.md, drills/search-drill.md, drills/mana-base.md, templates/8x8.md:
+  restored to their 0.1.1 text. Kept every knowledge page added since
+  (tag registry probes, trigger-doublers, trigger-multiplier, the
+  combat-damage-triggers correction). Every later rule comes back behind its
+  own feature switch, off by default. First one: the job test (Drill 6,
+  `jobTest`). Why: in two held-out tests (Dina, Krenko), 0.1.1 built the top
+  list and the higher average, and 0.3.0 took about 60% longer to build.
+  Version 0.4.0.
+
 ## 2026-12-19
 
 - RULES.md Drill 3 and section 8.1, drills/search-drill.md,

@@ -20,6 +20,7 @@ that changes how decks are built, then snapshot the new version here.
 | 0.2.2 | `v0.2.2/` | c7f88141a56a | 2026-12-19. 0.2.1 plus: match an enabler's limit to its payoffs, speed tiebreak (+0.5 / +0.25 / 0), life taxes are not deterrents and No Mercy is. |
 | 0.3.0 | `v0.3.0/` | 067c10039e9e | 2026-12-19. Back to judgment: fill each package by reading the pool and judging every card on its job. Synergy points describe a card but don't rank it. Keeps 0.2.x's job test, enabler limits and deterrent rules. Adds a commander loop check, an otag coverage check and a land minimum from the profile. Rules features (profile `features`, stamped on each deck): `edhrecSafetyNet` on (`edhrec_check` lists high-synergy cards the deck skipped), `mvSecondPass` on (re-read the pool by mana value with a rising bar), `compoundQueries` off (one compound query per package). |
 | 0.3.1 | `v0.3.1/` | 067c10039e9e | 2026-12-26. 0.3.0 rules unchanged; `deck_check` counts a signature enabler only if the deck can pay for it by the signature turn (one land a turn, commander cast on curve, equip cost included) and flags extra-combat cards that give no haste. Fixes the most common audit correction (Nashi, Krenko). |
+| 0.4.0 | `v0.4.0/` | 640b49119ecc | 2026-12-26. Rebase: RULES.md and the procedure pages (search drill, mana base, 8x8) are 0.1.1's text again; knowledge pages added since are kept, and so are the tools (0.3.1 signature count, cache, stamps, audit checks, profile land minimum). Every rule from 0.2.0-0.3.0 returns only behind its own feature switch, all off by default: `jobTest` (text restored, Drill 6), `synergyTiers` (`package_tiers`, synergy scores), `edhrecSafetyNet`, `compoundQueries`, `mvSecondPass` (text not restored yet). With every switch off, builders get 0.1.1's procedure. Why: 0.1.1 won both held-out tests (Dina, Krenko). |
 
 ## Rules features
 
@@ -30,4 +31,6 @@ feature is on; `<!-- feature:!name -->` serves text only when it is off.
 Defaults are in `mcp-server/src/profile.ts` (`FEATURES`). A profile overrides
 them with `player_profile features`. `deck_new` stamps the features a deck
 was built with, and `deck_check` prints them. To test a feature, build the
-same commander twice with only that flag changed.
+same commander twice with only that flag changed. From 0.4.0 the protocol is
+one switch per held-out test: two builds with it on, two with it off
+(eval/README.md, "Testing one switch").

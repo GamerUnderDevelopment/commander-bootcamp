@@ -118,3 +118,24 @@ commander the rules had been tuned on made results hard to read.
 6. **Record** builds, audits, the key and the verdict under
    `eval/mcp/<date>/`, with scores in that folder's `scores.md`.
 
+## Testing one switch (2026-12-26)
+
+From 0.4.0, rules are 0.1.1's procedure plus switches (rules-snapshots/README.md,
+"Rules features"). A rule comes back only by winning a test of its switch alone:
+
+1. Pick a held-out commander and one switch.
+2. Four builders, same request: two with the switch on (a named profile with
+   only that feature on), two with it off (the same profile, feature off).
+   Builders read the rules through `get_build_context` and `manual_page`, which
+   serve gated text; the raw files on disk still show the markers.
+   Give each builder [builder-prompt.md](builder-prompt.md), which also keeps
+   its context small.
+3. Fresh-agent audits, one blind judge, record as in "Comparing rules versions",
+   plus a row per agent in `test-runs.csv`.
+4. Keep the switch on by default only if the "on" builds win on average and
+   don't cost much more time. Otherwise leave it off and record why.
+
+Order, by evidence from real games first: `jobTest`; Interaction coverage
+(proposals section 11, text to write); enabler limits; deterrents vs
+punishers; the commander loop check; then the 0.2.x-0.3.0 search rules
+(`synergyTiers`, `edhrecSafetyNet`, `mvSecondPass`, `compoundQueries`).

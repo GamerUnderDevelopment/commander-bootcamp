@@ -437,7 +437,8 @@ async function checkDrills(deck: DeckFile, cards: Card[], commanders: Card[], er
       if (missed.length) warnings.push(`Cards their package's query doesn't return (widen the query or move the card): ${missed.join(" | ")}.`);
       // Drill 3, scored tiers: each card's synergy score.
       const pts = (deck.synergies ?? []).filter(x => x.query).map(x => ({ label: x.label, query: x.query! }));
-      if (!pts.length) info.push("No synergy point has a Scryfall filter, so no synergy scores are listed (optional: deck_plan synergies[].query).");
+      if (!features.synergyTiers) { /* scored tiers are a 0.2.x rule, behind the synergyTiers feature */ }
+      else if (!pts.length) info.push("No synergy point has a Scryfall filter, so no synergy scores are listed (optional: deck_plan synergies[].query).");
       else {
         try {
           const spells = cards.filter(c => !/\bLand\b/.test(c.typeLine) && !commanders.includes(c));
@@ -489,6 +490,13 @@ function choose(n: number, k: number): number {
   let r = 1;
   for (let i = 1; i <= k; i++) r = r * (n - k + i) / i;
   return r;
+}
+
+/** The short report after a change (deck_swap, deck_plan): errors, warnings and slot counts; the rest is in deck_check. */
+export function briefCheck(r: CheckResult): string {
+  const sec = (t: string, a: string[]) => (a.length ? `${t}\n${a.map(x => `- ${x}`).join("\n")}` : "");
+  const counts = r.info.filter(x => /^(Deck size|[^:]{1,40}): \d+ \/ \d+$/.test(x)).join(" | ");
+  return [sec("ERRORS", r.errors), sec("WARNINGS", r.warnings), counts ? `COUNTS: ${counts}` : "", `(${r.info.length} info lines and the profile checklist not shown: run deck_check for the full report.)`].filter(Boolean).join("\n\n");
 }
 
 export function formatCheck(r: CheckResult): string {

@@ -6,7 +6,12 @@ this list, make the changes together, bump the version, snapshot it, and test
 it against the last version on a held-out commander (eval/README.md,
 "Comparing rules versions").
 
-Current version: 0.3.1 (eval/rules-snapshots/v0.3.1).
+Current version: 0.4.0 (eval/rules-snapshots/v0.4.0).
+
+**0.4.0 rebase (2026-12-26).** The rules text went back to 0.1.1. Everything
+below marked "adopted" in 0.3.0 is now off: it returns only behind a feature
+switch that wins its own held-out test (eval/README.md, "Testing one
+switch"). First up: `jobTest`.
 
 **Status after 0.3.0 (2026-12-19).** Adopted: 2 (as the `mvSecondPass`
 feature), 3, 4 (`landsMin` in the profile; the player's is 38), 5 (no change

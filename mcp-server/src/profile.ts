@@ -30,9 +30,12 @@ export interface Profile {
  *  Field Manual mark gated text with <!-- feature:name --> ... <!-- /feature:name --> (shown when on) and
  *  <!-- feature:!name --> ... <!-- /feature:!name --> (shown when off). */
 export const FEATURES: Record<string, { default: boolean; what: string }> = {
+  // 0.4.0: the rules text is 0.1.1's; every later rule returns behind its own switch, off until a held-out test keeps it.
+  jobTest: { default: false, what: "Drill 6: a card that doesn't do its package's job by the target turn is out, however many synergies it touches (advantage packages need more than one-for-one)" },
   compoundQueries: { default: false, what: "One compound Scryfall query per package, saved and checked by deck_check (organizes the sheet; off until a test shows it doesn't hurt picks)" },
-  edhrecSafetyNet: { default: true, what: "edhrec_check: commander-specific EDHREC synergy flags strong cards a build left out, for review only (never adds cards, never lands)" },
-  mvSecondPass: { default: true, what: "Read each package pool a second time sorted by mana value ascending, with the rising cost bar" },
+  synergyTiers: { default: false, what: "package_tiers and deck_check's synergy-score line: score cards 1 per synergy point they match (0.2.x; ranked picks lost the Dina test)" },
+  edhrecSafetyNet: { default: false, what: "edhrec_check: commander-specific EDHREC synergy flags strong cards a build left out, for review only (never adds cards, never lands)" },
+  mvSecondPass: { default: false, what: "Read each package pool a second time sorted by mana value ascending, with the rising cost bar (rules text not yet restored in 0.4.0)" },
 };
 
 export function resolveFeatures(p: Profile): Record<string, boolean> {

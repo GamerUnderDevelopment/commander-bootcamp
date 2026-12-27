@@ -4,9 +4,9 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import { lookup, search, oneLine, rulings } from "./scryfall.js";
+import { lookup, search, oneLine, rulings, ownText } from "./scryfall.js";
 import { loadDeck, saveDeck, DEFAULT_STRUCTURE, type DeckFile } from "./deck.js";
-import { checkDeck, formatCheck } from "./check.js";
+import { checkDeck, formatCheck, briefCheck } from "./check.js";
 import { archidektExport, plainExport } from "./export.js";
 import { summarizePlaytest } from "./playtest.js";
 import { buildStamp } from "./content.js";
@@ -20,19 +20,19 @@ import { cardTags } from "./tags.js";
 import { packageTiers } from "./tiers.js";
 import { edhrecCards } from "./edhrec.js";
 
-const server = new McpServer({ name: "mtg-deck-mcp", version: "0.3.1" });
+const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.0" });
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
 const deckPath = z.string().describe("Path to a .deck.json file");
 
 server.registerTool("scryfall_search", {
   title: "Scryfall search",
-  description: "Search Scryfall with full query syntax (o:, t:, id<=, mv>=, f:commander, -is:gamechanger). Returns name, cost, type and oracle text. Use it to find synergy cards; look past the first results for fringe picks.",
+  description: "Search Scryfall with full query syntax (o:, t:, id<=, mv>=, f:commander, -is:gamechanger). Returns name, cost, type and oracle text, reminder text removed (card_lookup shows the full text). Use it to find synergy cards; look past the first results for fringe picks.",
   inputSchema: { query: z.string(), limit: z.number().int().min(1).max(175).default(25), order: z.enum(["edhrec", "name", "cmc", "released", "usd"]).default("edhrec") },
 }, async ({ query, limit, order }) => {
   try {
     const r = await search(query, limit, order);
-    return text(r.cards.length ? `${r.total} matches, showing ${r.cards.length}:\n\n${r.cards.map(oneLine).join("\n\n")}` : "No cards match.");
+    return text(r.cards.length ? `${r.total} matches, showing ${r.cards.length}:\n\n${r.cards.map(c => oneLine({ ...c, oracle: ownText(c.oracle).replace(/ {2,}/g, " ").replace(/ +\n/g, "\n").trim() })).join("\n\n")}` : "No cards match.");
   } catch (e) { return fail(e); }
 });
 
@@ -83,7 +83,7 @@ server.registerTool("card_tags", {
 
 server.registerTool("package_tiers", {
   title: "Package tiers by synergy score",
-  description: "Drill 3, scored tiers: run a package query against the deck's synergy points and group the results by score. A card scores 1 for being in the package query plus 1 for each synergy point it matches. Points rank only cards that pass the package's job test: strike a card that doesn't do the job by the target turn (for advantage packages, more than one-for-one) whatever its score. Fill the package from the top tier down, choosing within a tier by how well each card does the package's job; then check the base-only list for a general card strong enough to earn a slot over a low scorer.",
+  description: "Feature synergyTiers. Drill 3, scored tiers: run a package query against the deck's synergy points and group the results by score. A card scores 1 for being in the package query plus 1 for each synergy point it matches. Points rank only cards that pass the package's job test: strike a card that doesn't do the job by the target turn (for advantage packages, more than one-for-one) whatever its score. Fill the package from the top tier down, choosing within a tier by how well each card does the package's job; then check the base-only list for a general card strong enough to earn a slot over a low scorer.",
   inputSchema: {
     query: z.string().describe("The package's compound query, with the deck's color, format and bracket filters"),
     path: deckPath.optional().describe("Deck file whose synergy points (synergies with a query) to score against. Marks cards already in the deck"),
@@ -93,6 +93,7 @@ server.registerTool("package_tiers", {
 }, async (a) => {
   try {
     const deck = a.path ? await loadDeck(resolve(a.path)) : undefined;
+    if (!resolveFeatures(await loadProfile(deck?.profile)).synergyTiers) return text("The synergyTiers feature is off for this profile. Switch it on with player_profile features to use scored tiers.");
     const points = a.points ?? (deck?.synergies ?? []).filter(s => s.query).map(s => ({ label: s.label, query: s.query! }));
     if (!points.length) return text("No synergy points with a query. Pass points, or save them on the deck (deck_plan synergies with query).");
     const inDeck = new Set((deck?.cards ?? []).flatMap(c => [c.name, c.name.split(" // ")[0]]).map(n => n.toLowerCase()));
@@ -174,6 +175,7 @@ server.registerTool("deck_plan", {
   title: "Set deck plan",
   description: "Drills 2-8: save the deck's plan to its file: synergy points, the engine and its roles, pool queries (each with the slot it feeds), the win plan, considered-and-cut, Field Orders and the claims audit. Only the fields you pass change; list fields replace the old list.",
   inputSchema: {
+    report: z.enum(["brief", "full"]).default("brief").describe("brief: errors, warnings and slot counts (default, saves context); full: the whole deck_check report"),
     path: deckPath,
     synergyPoints: z.array(z.string()).optional(),
     structure: z.record(z.string(), z.number()).optional().describe("Drill 5: the template as slot name to card count; replaces the old structure. Default template: the five default slots, with the plan cards in one Plan pool. 8x8: Lands plus one slot per package"),
@@ -228,7 +230,8 @@ server.registerTool("deck_plan", {
       w.pieces = a.winPieces.map(n => get(cards, n)?.name ?? n);
     }
     await saveDeck(p, deck);
-    return text(`Saved plan for ${deck.name}.\n\n${formatCheck(await checkDeck(deck))}`);
+    const pr = await checkDeck(deck);
+    return text(`Saved plan for ${deck.name}.\n\n${a.report === "full" ? formatCheck(pr) : briefCheck(pr)}`);
   } catch (e) { return fail(e); }
 });
 
@@ -241,8 +244,9 @@ server.registerTool("deck_swap", {
     remove: z.array(z.string()).default([]),
     title: z.string().describe("Short name for this change"), why: z.string().describe("Reason for the change"),
     keepInMaybeboard: z.boolean().default(true),
+    report: z.enum(["brief", "full"]).default("brief").describe("brief: errors, warnings and slot counts (default, saves context); full: the whole deck_check report"),
   },
-}, async ({ path, add, remove, title, why, keepInMaybeboard }) => {
+}, async ({ path, add, remove, title, why, keepInMaybeboard, report }) => {
   try {
     const p = resolve(path), deck = await loadDeck(p);
     const { cards, notFound } = await lookup(add.map(a => a.name));
@@ -261,7 +265,7 @@ server.registerTool("deck_swap", {
     (deck.history ??= []).unshift({ date: today(), title, why, in: added.map(a => a.name), out: removed });
     await saveDeck(p, deck);
     const r = await checkDeck(deck);
-    return text(`In: ${added.map(a => a.name).join(", ") || "none"}\nOut: ${removed.join(", ") || "none"}${missing.length ? `\nNot in deck: ${missing.join(", ")}` : ""}\n\n${formatCheck(r)}`);
+    return text(`In: ${added.map(a => a.name).join(", ") || "none"}\nOut: ${removed.join(", ") || "none"}${missing.length ? `\nNot in deck: ${missing.join(", ")}` : ""}\n\n${report === "full" ? formatCheck(r) : briefCheck(r)}`);
   } catch (e) { return fail(e); }
 });
 
