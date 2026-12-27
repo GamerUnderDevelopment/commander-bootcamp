@@ -158,3 +158,9 @@ Results so far:
   produced the lowest list; next candidate is a variant that moves
   plan-serving cards instead of cutting them
   (`mcp/jobtest-full-2026-12-26/scores.md`).
+- 2026-12-27, `jobTestMove` (Talrand, Anje, 3 move builds a side against
+  the off builds): judged move 39.75, off 39.25; advantage slots cleaner
+  (2.7 non-netting vs 5.7) but half a card fewer whole-deck draw cards, so
+  **disproved as written** on that condition. All three arms (off, jobTest,
+  move) judge within 1 point: no measurable effect either way. Stays off
+  (`mcp/jobtest-move-2026-12-27/scores.md`).

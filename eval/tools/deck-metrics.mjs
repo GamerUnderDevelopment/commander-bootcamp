@@ -101,7 +101,9 @@ async function metrics(path) {
   const mv = nonland.map(r => card(r.name).cmc);
   const curve = [0, 1, 2, 3, 4, 5, 6].map(n => mv.filter(x => (n === 6 ? x >= 6 : x === n)).length);
 
-  const slot = s => rows.filter(r => (r.slot ?? "").toLowerCase() === s.toLowerCase()).map(r => card(r.name)).filter(Boolean);
+  // 8x8 builds name the two advantage slots their own way ("Mana", "Hand refill"): read them as the core slots.
+  const ALIAS = { "card advantage": /^(card advantage|hand refill|card draw|draw)$/i, "mana advantage": /^(mana advantage|mana|ramp)$/i };
+  const slot = s => rows.filter(r => (ALIAS[s.toLowerCase()] ?? new RegExp(`^${s}$`, "i")).test((r.slot ?? "").trim())).map(r => card(r.name)).filter(Boolean);
   const caOne = slot("Card advantage").filter(c => cardAdvantage(c) !== "nets").map(c => c.name);
   const maOne = slot("Mana advantage").filter(c => manaAdvantage(c) !== "nets").map(c => c.name);
 

@@ -1,0 +1,884 @@
+{
+  "name": "Anje Falkenrath: Madness Drain",
+  "commander": [
+    "Anje Falkenrath"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 madness: discard with Anje for value, drain and burn the table with discard payoffs. No infinite combos.",
+  "profile": "test-jobtest-move",
+  "builtWith": {
+    "version": "0.4.3",
+    "content": "96a5be46aabf",
+    "date": "December 27, 2026",
+    "features": {
+      "jobTest": true,
+      "jobTestMove": true,
+      "compoundQueries": false,
+      "synergyTiers": false,
+      "edhrecSafetyNet": false,
+      "mvSecondPass": false
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Madness": 12,
+    "Discard payoffs": 9,
+    "Hand refill": 7,
+    "Discard outlets": 10,
+    "Mana": 3,
+    "Interaction": 10,
+    "Protection": 5,
+    "Finishers": 5
+  },
+  "winPlan": {
+    "turn": 8,
+    "pieces": [
+      "Glint-Horn Buccaneer",
+      "Feast of Sanity",
+      "Cool but Rude",
+      "Magmakin Artillerist",
+      "Monument to Endurance",
+      "Exsanguinate"
+    ],
+    "primary": "Discard drain: two or three \"whenever you discard\" payoffs that hit each opponent (Glint-Horn Buccaneer, Brallin, Feast of Sanity, Cool but Rude, Magmakin Artillerist, Monument to Endurance, Faith of the Devoted), then Anje rummages through a hand of madness cards and a wheel discards a full hand at once. Each discard pings the whole table.",
+    "backup": "X drain and burn: Exsanguinate, Comet Storm, Fateful Showdown and Wound Reflection, plus madness burn (Fiery Temper, Violent Eruption, Avacyn's Judgment, Alms of the Vein) cast for its madness cost after Anje discards it.",
+    "afterWipe": "The noncreature payoffs survive a creature wipe: Feast of Sanity, Cool but Rude, Faith of the Devoted (enchantments) and Monument to Endurance (artifact) keep pinging off any discard outlet or wheel, and the X drain spells close.",
+    "alternates": [
+      "Considered: madness beatdown (Vampire madness creatures plus Stensia Masquerade). Slower, combat-dependent, does not use the discard payoffs; not chosen.",
+      "Considered: reanimate discarded fatties (Archfiend of Spite, Shadowgrange Archfiend). Leans on graveyard recursion rather than drain or burn; not chosen."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Fiery Temper",
+      "slot": "Madness"
+    },
+    {
+      "name": "Violent Eruption",
+      "slot": "Madness"
+    },
+    {
+      "name": "Alms of the Vein",
+      "slot": "Madness"
+    },
+    {
+      "name": "Anje's Ravager",
+      "slot": "Madness"
+    },
+    {
+      "name": "Kitchen Imp",
+      "slot": "Madness"
+    },
+    {
+      "name": "Asylum Visitor",
+      "slot": "Madness"
+    },
+    {
+      "name": "Blazing Rootwalla",
+      "slot": "Madness"
+    },
+    {
+      "name": "Stromkirk Occultist",
+      "slot": "Madness"
+    },
+    {
+      "name": "Bloodhall Priest",
+      "slot": "Madness"
+    },
+    {
+      "name": "Gisa's Bidding",
+      "slot": "Madness"
+    },
+    {
+      "name": "From Under the Floorboards",
+      "slot": "Madness"
+    },
+    {
+      "name": "Archfiend of Spite",
+      "slot": "Madness"
+    },
+    {
+      "name": "Glint-Horn Buccaneer",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Brallin, Skyshark Rider",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Feast of Sanity",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Cool but Rude",
+      "slot": "Discard payoffs",
+      "note": "Level 3 searches for any card (generic tutor, then a random discard); level 2 is the payoff, level 3 is optional"
+    },
+    {
+      "name": "Magmakin Artillerist",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Monument to Endurance",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Faith of the Devoted",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Spider-Man, New Champion",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Tinybones, Pocket Nuisance",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Reforge the Soul",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Magus of the Wheel",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Change of Fortune",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Bone Miser",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Chandra, Flamecaller",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Putrid Imp",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Olivia's Dragoon",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Hazoret the Fervent",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Moria Scavenger",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Rummaging Goblin",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Mishra, Excavation Prodigy",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana",
+      "note": "Profile exemption: lands turn 1, nets one mana a turn toward payoffs and X drains"
+    },
+    {
+      "name": "Bog Witch",
+      "slot": "Mana"
+    },
+    {
+      "name": "Terminal Agony",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Dark Withering",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Big Game Hunter",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Murderous Compulsion",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Alchemist's Greeting",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Terminate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Bedevil",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Blasphemous Act",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Protection"
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Protection"
+    },
+    {
+      "name": "Darksteel Plate",
+      "slot": "Protection"
+    },
+    {
+      "name": "Tibalt's Trickery",
+      "slot": "Protection"
+    },
+    {
+      "name": "Exsanguinate",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Comet Storm",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Avacyn's Judgment",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Wound Reflection",
+      "slot": "Finishers"
+    },
+    {
+      "name": "Blood Crypt",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfurous Springs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Dragonskull Summit",
+      "slot": "Lands"
+    },
+    {
+      "name": "Haunted Ridge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Luxury Suite",
+      "slot": "Lands"
+    },
+    {
+      "name": "Smoldering Marsh",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Graven Cairns",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Plaza of Heroes",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Talon Gates of Madara",
+      "slot": "Lands",
+      "also": [
+        "Protection"
+      ]
+    },
+    {
+      "name": "Fabled Passage",
+      "slot": "Lands"
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 13
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 13
+    },
+    {
+      "name": "Champion's Helm",
+      "slot": "Protection"
+    },
+    {
+      "name": "Collector's Vault",
+      "slot": "Discard outlets",
+      "note": "Moved from Mana: nets -1 mana per use, but rummages every turn (fires each discard payoff and the madness untap) and leaves a Treasure"
+    },
+    {
+      "name": "Big Score",
+      "slot": "Discard outlets",
+      "note": "Moved from Mana: instant-speed discard as a cost; card-neutral, two Treasures back"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Discard outlets",
+      "note": "Moved from Mana: instant-speed discard as a cost; card-neutral, two Treasures back"
+    },
+    {
+      "name": "Seize the Spoils",
+      "slot": "Discard outlets",
+      "note": "Moved from Mana: sorcery-speed discard as a cost, one Treasure"
+    },
+    {
+      "name": "Fateful Showdown",
+      "slot": "Finishers",
+      "note": "Moved from Hand refill: nets -1 card, but deals damage equal to hand size and discards the whole hand into the payoffs"
+    },
+    {
+      "name": "Phyrexian Arena",
+      "slot": "Hand refill"
+    },
+    {
+      "name": "Skirge Familiar",
+      "slot": "Mana"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Lightning Greaves",
+      "note": "Cut: Greaves out, Champion's Helm in"
+    },
+    {
+      "name": "Professional Face-Breaker",
+      "note": "Cut: Job test: Hand refill move, cuts, and replacements"
+    },
+    {
+      "name": "Pirate's Pillage",
+      "note": "Cut: Job test: Hand refill move, cuts, and replacements"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 27, 2026",
+      "title": "Template changed",
+      "why": "Two separate value sources (rummage feeds 'whenever you discard' payoffs; the madness untap needs madness cards; 0% overlap between their queries), so the 8x8. Lands stay at 38, the profile minimum. Job test moved four discard-as-cost spells and Collector's Vault from Mana (they net negative mana) to Discard outlets, so Mana shrinks to 3 and Discard outlets grows to 10; Fateful Showdown moved from Hand refill to Finishers, so Finishers is 5."
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "Job test: Hand refill move, cuts, and replacements",
+      "why": "Hand refill must net cards: Fateful Showdown discards N and draws N, so it nets -1 and fails. It moves to Finishers (burn equal to hand size plus a mass discard that fires every payoff at once). Phyrexian Arena replaces it: a card every upkeep, and an enchantment that survives creature wipes. Professional Face-Breaker fails Mana (Treasure only on combat damage; the deck seldom attacks) and does no plan package's job: cut. Skirge Familiar replaces it in Mana: each discard adds {B}, so a hand of cards becomes mana for Exsanguinate while every payoff fires. Pirate's Pillage, judged against Discard outlets after the move, is the weakest (4-mana sorcery; Big Score and Unexpected Windfall do the same at instant speed): cut.",
+      "in": [
+        "Fateful Showdown",
+        "Phyrexian Arena",
+        "Skirge Familiar"
+      ],
+      "out": [
+        "Fateful Showdown",
+        "Professional Face-Breaker",
+        "Pirate's Pillage"
+      ]
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "Job test: move before you cut (Mana)",
+      "why": "Job test on Mana (must net mana): Collector's Vault, Big Score, Unexpected Windfall, Pirate's Pillage and Seize the Spoils all cost more mana than they make, so they fail Mana. Each is a discard outlet the win plan runs on (the discard fires every payoff, and a madness card discarded to it untaps Anje), so they move to Discard outlets and are judged there. Vault is a repeatable rummage; the four spells discard as an additional cost.",
+      "in": [
+        "Collector's Vault",
+        "Big Score",
+        "Unexpected Windfall",
+        "Pirate's Pillage",
+        "Seize the Spoils"
+      ],
+      "out": [
+        "Collector's Vault",
+        "Big Score",
+        "Unexpected Windfall",
+        "Pirate's Pillage",
+        "Seize the Spoils"
+      ]
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "Greaves out, Champion's Helm in",
+      "why": "Lightning Greaves' shroud stops Mithril Coat's attach and the other equips from targeting Anje. Champion's Helm gives a legendary creature hexproof instead, so it stacks with the rest.",
+      "in": [
+        "Champion's Helm"
+      ],
+      "out": [
+        "Lightning Greaves"
+      ]
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "First fill",
+      "why": "Fill every package from the saved queries: madness fuel, discard payoffs, refill, outlets, mana, interaction, protection, finishers and a Consistency mana base.",
+      "in": [
+        "Fiery Temper",
+        "Violent Eruption",
+        "Alms of the Vein",
+        "Anje's Ravager",
+        "Kitchen Imp",
+        "Asylum Visitor",
+        "Blazing Rootwalla",
+        "Stromkirk Occultist",
+        "Bloodhall Priest",
+        "Gisa's Bidding",
+        "From Under the Floorboards",
+        "Archfiend of Spite",
+        "Glint-Horn Buccaneer",
+        "Brallin, Skyshark Rider",
+        "Feast of Sanity",
+        "Cool but Rude",
+        "Magmakin Artillerist",
+        "Monument to Endurance",
+        "Faith of the Devoted",
+        "Spider-Man, New Champion",
+        "Tinybones, Pocket Nuisance",
+        "Wheel of Fortune",
+        "Reforge the Soul",
+        "Magus of the Wheel",
+        "Change of Fortune",
+        "Bone Miser",
+        "Fateful Showdown",
+        "Chandra, Flamecaller",
+        "Putrid Imp",
+        "Olivia's Dragoon",
+        "Hazoret the Fervent",
+        "Moria Scavenger",
+        "Rummaging Goblin",
+        "Mishra, Excavation Prodigy",
+        "Sol Ring",
+        "Bog Witch",
+        "Big Score",
+        "Unexpected Windfall",
+        "Pirate's Pillage",
+        "Seize the Spoils",
+        "Collector's Vault",
+        "Professional Face-Breaker",
+        "Terminal Agony",
+        "Dark Withering",
+        "Big Game Hunter",
+        "Murderous Compulsion",
+        "Alchemist's Greeting",
+        "Terminate",
+        "Bedevil",
+        "Infernal Grasp",
+        "Chaos Warp",
+        "Blasphemous Act",
+        "Swiftfoot Boots",
+        "Lightning Greaves",
+        "Mithril Coat",
+        "Darksteel Plate",
+        "Tibalt's Trickery",
+        "Exsanguinate",
+        "Comet Storm",
+        "Avacyn's Judgment",
+        "Wound Reflection",
+        "Blood Crypt",
+        "Sulfurous Springs",
+        "Dragonskull Summit",
+        "Haunted Ridge",
+        "Luxury Suite",
+        "Smoldering Marsh",
+        "Bloodstained Mire",
+        "Graven Cairns",
+        "Command Tower",
+        "Plaza of Heroes",
+        "Talon Gates of Madara",
+        "Fabled Passage",
+        "Mountain",
+        "Swamp"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "Template changed",
+      "why": "Two separate value sources (rummage feeds 'whenever you discard' payoffs; the madness untap needs madness cards; 0% overlap between their queries), so the 8x8. Lands stay at 38, the profile minimum. Packages are chosen around the signature first: madness cards are the largest package."
+    },
+    {
+      "date": "December 27, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Madness cards: each one discarded untaps Anje and can be cast for its madness cost",
+    "Discard payoffs: 'whenever you discard' cards that damage or drain each opponent are the win",
+    "Hand refill: wheels and draw keep the hand full of discard fodder",
+    "Extra outlets: other rummage or discard-as-cost cards keep the chain going without Anje"
+  ],
+  "valueSources": [
+    {
+      "source": "{T}, Discard a card: Draw a card (rummage)",
+      "needs": "Discard payoffs that turn each discard into damage, drain, tokens or cards",
+      "query": "id<=br f:commander o:\"whenever you discard\" -is:gamechanger",
+      "shared": 0
+    },
+    {
+      "source": "Madness untap: whenever you discard a madness card, untap Anje",
+      "needs": "Madness cards, so each rummage untaps her and the chain continues",
+      "query": "id<=br f:commander keyword:madness -is:gamechanger",
+      "shared": 0
+    }
+  ],
+  "signature": {
+    "ability": "Madness untap: whenever you discard a card with madness, untap Anje so she can rummage again",
+    "firedBy": "Discarding a card with madness (usually to Anje's own rummage)",
+    "enablers": [
+      "Fiery Temper",
+      "Violent Eruption",
+      "Alms of the Vein",
+      "Anje's Ravager",
+      "Kitchen Imp",
+      "Asylum Visitor",
+      "Blazing Rootwalla",
+      "Stromkirk Occultist",
+      "Bloodhall Priest",
+      "Gisa's Bidding",
+      "From Under the Floorboards",
+      "Archfiend of Spite",
+      "Terminal Agony",
+      "Dark Withering",
+      "Big Game Hunter",
+      "Murderous Compulsion",
+      "Alchemist's Greeting",
+      "Avacyn's Judgment"
+    ],
+    "fromHand": true
+  },
+  "pool": [
+    {
+      "label": "Haste (commander keyword)",
+      "query": "id<=br f:commander (keyword:\"haste\" or o:\"haste\") -is:gamechanger"
+    },
+    {
+      "label": "Discard a card (activated ability cost)",
+      "query": "id<=br f:commander o:\"discard a card\" -is:gamechanger"
+    },
+    {
+      "label": "Draw (activated ability effect)",
+      "query": "id<=br f:commander o:\"draw\" o:\"discard\" -is:gamechanger"
+    },
+    {
+      "label": "Madness cards (untap trigger), exemplar Fiery Temper probed in otag:madness 2026-12-27; keyword fallback, 50 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:madness or keyword:madness)",
+      "slot": "Madness"
+    },
+    {
+      "label": "Discard payoffs, exemplar Glint-Horn Buccaneer probed in otag:discard-matters 2026-12-27; o: fallback 30 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:discard-matters or o:\"whenever you discard\")",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Wheels and hand refill, 88 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:wheel or o:\"discard your hand, then draw\" or o:\"discards their hand, then draws\")",
+      "slot": "Hand refill"
+    },
+    {
+      "label": "Permanent discard outlets, 108 results",
+      "query": "id<=br f:commander -is:gamechanger otag:discard-outlet (t:creature or t:artifact or t:enchantment) o:\"discard a card:\" -keyword:madness",
+      "slot": "Discard outlets"
+    },
+    {
+      "label": "Ramp that discards or makes Treasure, 49 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:ramp or o:\"treasure\") (o:\"discard a card\" or o:\"you discard\" or o:\"discard\") -t:land",
+      "slot": "Mana"
+    },
+    {
+      "label": "Ramp creatures mv<=3, 194 results",
+      "query": "id<=br f:commander -is:gamechanger otag:ramp t:creature mv<=3 -o:\"sacrifice this creature\"",
+      "slot": "Mana"
+    },
+    {
+      "label": "Cheap removal, 839 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:removal-nonland or otag:removal-creature) mv<=3 (t:instant or t:sorcery)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection by wipe type, 71 results",
+      "query": "id<=br f:commander -is:gamechanger (otag:gives-hexproof or otag:gives-indestructible or otag:phasing or otag:counterspell) mv<=3",
+      "slot": "Protection"
+    },
+    {
+      "label": "Table-wide closers, otag:group-slug from card_tags on Exsanguinate, 156 results; o: phrases as fallback",
+      "query": "id<=br f:commander -is:gamechanger (otag:group-slug or o:\"each opponent loses x\" or o:\"x damage to each opponent\")",
+      "slot": "Finishers"
+    }
+  ],
+  "synergies": [
+    {
+      "label": "Madness",
+      "pattern": "Madness",
+      "field": "o",
+      "query": "keyword:madness"
+    },
+    {
+      "label": "Discard payoff",
+      "pattern": "[Ww]henever you discard",
+      "field": "o",
+      "query": "o:\"whenever you discard\""
+    },
+    {
+      "label": "Discard outlet",
+      "pattern": "[Dd]iscard (a|one or more|X) cards?:|, [Dd]iscard a card:|[Dd]iscard a card: ",
+      "field": "o",
+      "query": "o:\"discard a card:\""
+    }
+  ],
+  "engine": {
+    "name": "Discard chain: each madness discard untaps Anje for another rummage; each discard fires stacked payoffs",
+    "roles": [
+      {
+        "role": "Madness cards (untap fuel, cast cheap from exile)",
+        "cards": [
+          "Fiery Temper",
+          "Violent Eruption",
+          "Alms of the Vein",
+          "Anje's Ravager",
+          "Kitchen Imp",
+          "Asylum Visitor",
+          "Blazing Rootwalla",
+          "Stromkirk Occultist",
+          "Bloodhall Priest",
+          "Gisa's Bidding",
+          "From Under the Floorboards",
+          "Archfiend of Spite",
+          "Terminal Agony",
+          "Dark Withering",
+          "Big Game Hunter",
+          "Murderous Compulsion",
+          "Alchemist's Greeting",
+          "Avacyn's Judgment"
+        ]
+      },
+      {
+        "role": "Discard payoffs that ping, drain or burn each opponent",
+        "cards": [
+          "Glint-Horn Buccaneer",
+          "Brallin, Skyshark Rider",
+          "Feast of Sanity",
+          "Cool but Rude",
+          "Magmakin Artillerist",
+          "Monument to Endurance",
+          "Faith of the Devoted",
+          "Spider-Man, New Champion",
+          "Tinybones, Pocket Nuisance"
+        ]
+      },
+      {
+        "role": "Discard-value payoffs (tokens, cards, treasure)",
+        "cards": [
+          "Bone Miser",
+          "Monument to Endurance"
+        ]
+      },
+      {
+        "role": "Hand refill so there is always something to discard",
+        "cards": [
+          "Wheel of Fortune",
+          "Reforge the Soul",
+          "Magus of the Wheel",
+          "Change of Fortune",
+          "Fateful Showdown",
+          "Chandra, Flamecaller",
+          "Anje's Ravager"
+        ]
+      },
+      {
+        "role": "Extra discard outlets (reliability when Anje is removed)",
+        "cards": [
+          "Putrid Imp",
+          "Olivia's Dragoon",
+          "Hazoret the Fervent",
+          "Moria Scavenger",
+          "Rummaging Goblin",
+          "Mishra, Excavation Prodigy",
+          "Bog Witch",
+          "Collector's Vault"
+        ]
+      },
+      {
+        "role": "Protection for Anje",
+        "cards": [
+          "Swiftfoot Boots",
+          "Champion's Helm",
+          "Mithril Coat",
+          "Darksteel Plate",
+          "Tibalt's Trickery",
+          "Talon Gates of Madara",
+          "Plaza of Heroes"
+        ]
+      }
+    ]
+  },
+  "template": "8x8",
+  "packageWhy": {
+    "Madness": "12 madness cards: about 2 in an opening hand plus draws, so Anje has a madness card to untap on by turn 3 in most games; several double as removal and burn",
+    "Discard payoffs": "9 'whenever you discard' payoffs that hit each opponent or make value: two on board by turn 6-7 turns each rummage chain into a real drain",
+    "Hand refill": "7 wheels and draw-discard spells: one by turn 7 in about two thirds of games, so the hand never runs dry and a wheel becomes a 7-trigger turn",
+    "Discard outlets": "10 outlets after the job-test move: one by turn 7 in about 80% of games, so payoffs keep firing when Anje is removed or tapped out; four are instant or sorcery discards that also refill",
+    "Mana": "3 pieces that net mana (Sol Ring, Bog Witch, Skirge Familiar); the deck's madness costs are cheap and Treasures from the outlets add more, so few dedicated ramp pieces are needed",
+    "Interaction": "10 removal spells and a wipe on top of the madness removal filed under Madness, for about 14 answers in all",
+    "Protection": "5 pieces that keep Anje on the table: one by turn 5 in about half of games",
+    "Finishers": "5 table-wide closers (X drain, X burn, Wound Reflection, Fateful Showdown): one by turn 7 in about half of games, the rest of the reach comes from madness burn"
+  },
+  "considered": [
+    {
+      "name": "Professional Face-Breaker",
+      "slot": "Mana",
+      "why": "Job test: makes Treasure only on combat damage and the deck seldom attacks; does no plan package's job. Cut."
+    },
+    {
+      "name": "Pirate's Pillage",
+      "slot": "Discard outlets",
+      "why": "Moved from Mana by the job test, then the weakest outlet: 4-mana sorcery, where Big Score and Unexpected Windfall do the same at instant speed. Cut."
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection",
+      "why": "Shroud stops Mithril Coat, Darksteel Plate and Champion's Helm from attaching to Anje. Replaced by Champion's Helm."
+    },
+    {
+      "name": "Necrogoyf",
+      "slot": "Madness",
+      "why": "Makes every player discard each upkeep, including me when I want to sculpt with Anje; symmetric."
+    },
+    {
+      "name": "Gibbering Descent",
+      "slot": "Madness",
+      "why": "Symmetric life loss and discard; the hellbent skip clause fights the refill plan."
+    },
+    {
+      "name": "Curse of Fool's Wisdom",
+      "slot": "Madness",
+      "why": "Drains only one player per draw; 4-mana madness cost is high for the untap package."
+    },
+    {
+      "name": "Markov Baron",
+      "slot": "Madness",
+      "why": "Vampire lord in a deck that is not a Vampire combat deck."
+    },
+    {
+      "name": "Shadowgrange Archfiend",
+      "slot": "Madness",
+      "why": "Madness cost costs 8 life on top of mana; Archfiend of Spite is the one big madness body kept."
+    },
+    {
+      "name": "Archfiend of Ifnir",
+      "slot": "Discard payoffs",
+      "why": "Shrinks creatures rather than hitting life totals; off the drain plan."
+    },
+    {
+      "name": "Cryptcaller Chariot",
+      "slot": "Discard payoffs",
+      "why": "Makes tapped Zombies, not damage; needs crew to attack."
+    },
+    {
+      "name": "Containment Construct",
+      "slot": "Discard payoffs",
+      "why": "Recasts the discarded card but no damage; madness already gives the cast."
+    },
+    {
+      "name": "Dark Deal",
+      "slot": "Hand refill",
+      "why": "Symmetric and nets minus one card."
+    },
+    {
+      "name": "Valakut Awakening",
+      "slot": "Hand refill",
+      "why": "Puts cards on the bottom instead of discarding them, so no payoff fires."
+    },
+    {
+      "name": "Goblin Picker",
+      "slot": "Discard outlets",
+      "why": "A third card-neutral rummager after Rummaging Goblin and Moria Scavenger; Moria has deathtouch and haste."
+    },
+    {
+      "name": "Torment of Hailfire",
+      "slot": "Finishers",
+      "why": "Opponents choose to sacrifice or discard instead of losing life (Standing Orders 4.9); Exsanguinate always drains."
+    },
+    {
+      "name": "Crackle with Power",
+      "slot": "Finishers",
+      "why": "XXX cost: 8 mana for 10 damage to two targets; Comet Storm scales better."
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Interaction",
+      "why": "Hits enchantments too, but costs life equal to mana value in a deck that already pays life; Bedevil and Chaos Warp cover noncreature threats."
+    },
+    {
+      "name": "Go for the Throat",
+      "slot": "Interaction",
+      "why": "Misses artifact creatures; Infernal Grasp and Terminate hit any creature."
+    },
+    {
+      "name": "Toxic Deluge",
+      "slot": "Interaction",
+      "why": "Kills my own payoff creatures as surely as Blasphemous Act and costs life; one wipe is enough for a payoff-creature deck."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turns 1-2: a cheap outlet (Putrid Imp, Olivia's Dragoon) or Sol Ring; hold madness cards, they are Anje's fuel.",
+        "Turn 3: **Anje** (haste). Rummage at once: discard a madness card, untap, rummage again. Discard madness cards first, then lands you don't need.",
+        "Turns 4-6: land discard payoffs before long chains. **Cool but Rude** to level 2 at once; level 2 is the payoff.",
+        "Each discard is one trigger for Glint-Horn, Brallin, Feast of Sanity, Cool but Rude, Faith of the Devoted, Monument and Tinybones; Magmakin Artillerist and Spider-Man count 'one or more cards' as one trigger for that many damage, so a wheel or Fateful Showdown is their best turn.",
+        "Set up a wheel after two payoffs are down: Wheel of Fortune, Reforge the Soul or Magus discard your whole hand at once, and Tinybones also fires once for each opponent who discards.",
+        "Close with Exsanguinate or Comet Storm. Skirge Familiar turns the last cards in hand into {B} for X while every payoff fires. Wound Reflection doubles a big ping turn at end step."
+      ]
+    },
+    {
+      "title": "Madness timing",
+      "items": [
+        "A madness card discarded goes to exile; cast it for its madness cost then or it goes to the graveyard. It still counts as a discard for every payoff.",
+        "Anje's untap trigger and the madness cast can go in either order, but you can't untap after choosing to cast before the spell resolves (Anje ruling 2019-08-23). Untap first, then cast.",
+        "Keep mana open for madness costs: Fiery Temper {R}, Alms of the Vein {B}, Dark Withering {B}, Big Game Hunter {B}, Blazing Rootwalla {0}."
+      ]
+    },
+    {
+      "title": "What to hold and play around",
+      "items": [
+        "Hold Tibalt's Trickery for a board wipe aimed at your payoffs, not for a creature spell. It gives the caster a random replacement spell.",
+        "Hold Talon Gates of Madara in hand: {4} puts it onto the battlefield at instant speed and phases out Anje (or your best payoff) in response to any wipe.",
+        "Don't wheel when an opponent is low on cards and you have no payoffs out: a wheel refills them too.",
+        "Blasphemous Act kills your creature payoffs too. Cast it when the noncreature payoffs (Feast of Sanity, Cool but Rude, Faith of the Devoted, Monument) are out.",
+        "Cool but Rude level 3 is a generic tutor: don't take it (profile avoids tutors)."
+      ]
+    },
+    {
+      "title": "Protection by wipe type",
+      "items": [
+        "Swiftfoot Boots, Champion's Helm: hexproof only. They stop spot removal, **not** any wipe.",
+        "Mithril Coat, Darksteel Plate, Plaza of Heroes: indestructible. Stop destroy wipes and damage; **not** exile, -X/-X or sacrifice.",
+        "Talon Gates of Madara: phasing. Stops every wipe type (destroy, exile, -X/-X, sacrifice), one creature.",
+        "Tibalt's Trickery: counters any wipe spell, but not an activated or triggered wipe."
+      ]
+    }
+  ]
+}

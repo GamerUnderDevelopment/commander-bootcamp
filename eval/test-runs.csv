@@ -53,3 +53,14 @@ jobtest-full,2026-12-26,Anje Falkenrath,anje-on-2,0.4.0+jobTest,auditor,95512,19
 jobtest-full,2026-12-26,"Talrand, Sky Summoner",4-way,mixed,judge,73873,11,2.9,,,,,
 jobtest-full,2026-12-26,Anje Falkenrath,4-way,mixed,judge,80008,10,3.2,,,,,
 jobtest-full,2026-12-26,Anje Falkenrath,anje-on-1,0.4.0+jobTest,auditor,94928,25,3.9,40,1,1,11,
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",talrand-move-1,0.4.3+jobTest+jobTestMove,builder,155507,42,6.8,40,1,1,7,"loop check caught Snap at build time"
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",talrand-move-2,0.4.3+jobTest+jobTestMove,builder,155183,40,7.5,37,4,2,10,"loop via High Tide copies; audit swapped Mnemonic Wall"
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",talrand-move-3,0.4.3+jobTest+jobTestMove,builder,158588,42,6.7,,,,,script only
+jobtest-move,2026-12-27,Anje Falkenrath,anje-move-1,0.4.3+jobTest+jobTestMove,builder,199513,59,10.3,41,2,1,8,
+jobtest-move,2026-12-27,Anje Falkenrath,anje-move-2,0.4.3+jobTest+jobTestMove,builder,192987,56,10.4,41,3,2,9,
+jobtest-move,2026-12-27,Anje Falkenrath,anje-move-3,0.4.3+jobTest+jobTestMove,builder,181706,50,8.2,,,,,script only
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",talrand-move-1,0.4.3+jobTest+jobTestMove,auditor,87256,21,4.7,,,1,7,
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",talrand-move-2,0.4.3+jobTest+jobTestMove,auditor,104228,25,6.1,,,2,10,
+jobtest-move,2026-12-27,Anje Falkenrath,anje-move-1,0.4.3+jobTest+jobTestMove,auditor,91709,21,4.0,,,1,8,
+jobtest-move,2026-12-27,"Talrand, Sky Summoner",4-way,mixed,judge,76019,10,3.6,,,,,
+jobtest-move,2026-12-27,Anje Falkenrath,4-way,mixed,judge,88738,17,3.9,,,,,
