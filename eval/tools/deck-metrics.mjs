@@ -21,15 +21,29 @@ const text = c => ownText(c.oracle).replace(/\s+/g, " ");
 const abilities = c => ownText(c.oracle).split("\n").map(l => l.replace(/\s+/g, " ").trim()).filter(Boolean)
   .reduce((out, l) => (/^\u2022/.test(l) && out.length ? (out[out.length - 1] += " " + l, out) : (out.push(l), out)), []);
 // An ability that can happen more than once: a trigger, an activated or loyalty ability, or a lasting "you may play" window.
-const REPEAT = /\b(whenever|at the beginning of|each (upkeep|turn|end step))\b|^[^"]*?(\{[^}]+\}|\bsacrifice\b|\bpay\b|\btap\b|^[+\u2212-]\d+|^0)[^.":]*:/i;
+const REPEAT = /\b(whenever|at the beginning of|each (upkeep|turn|end step))\b|^[^"]*?(\{[^}]+\}|\bsacrifice\b|\bpay\b|\btap\b|\bdiscard\b|^[+\u2212-]\d+|^0)[^.":]*:/i;
 const DRAWS = /\bdraws? (a|one|two|three|four|five|x|that many|cards equal|\w+ cards)\b|\binvestigate\b|\bexile the top\b[^]*\byou may (play|cast)\b|\binto your hand\b|\bconjure\b|\bbecome the monarch\b|\btake the initiative\b/i;
 const MANY = /\bdraws? (two|three|four|five|x|that many|cards equal|\w+ cards)\b|draw a card for each|for each [^.]*draw|\bexile the top (two|three|four|five|x|\w+ cards)\b|look at the top (two|three|four|five|six|seven|x)\b[^]*into your hand[^.]*(and|then)|reveal the top (two|three|four|five|six|seven|x)\b[^]*into your hand|investigate (twice|two|three|x|for each)|\bbecome the monarch\b|\btake the initiative\b/i;
 
 // Card advantage: does the card net cards (an engine or two-plus cards), or only replace itself?
+const NUM = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, x: 2 };
+// Cards an ability draws minus cards it discards or puts back: a looter or Brainstorm nets nothing.
+function netOf(a, extraCost) {
+  const d = a.match(/\bdraws? (a|an|one|two|three|four|five|x)\b/i);
+  if (!d) return null;
+  let n = NUM[d[1].toLowerCase()] - extraCost;
+  a = a.replace(/\bwhenever (you|a player|an opponent) discards? [^,]*,/gi, "");
+  for (const m of a.matchAll(/\b(?:then )?discards? (a|an|one|two|three|four|five|x)\b|\bput (a|an|one|two|three|four|five|x) cards? from your hand (?:on|onto|on the bottom|on top)/gi)) n -= NUM[(m[1] ?? m[2]).toLowerCase()];
+  return n;
+}
 function cardAdvantage(c) {
-  const ab = abilities(c).filter(a => DRAWS.test(a));
+  const all = abilities(c);
+  const extraCost = all.some(a => /\badditional cost[^.]*\bdiscard (a|one) card/i.test(a)) ? 1 : 0;
+  const ab = all.filter(a => DRAWS.test(a));
   if (!ab.length) return "none";
-  if (ab.some(a => REPEAT.test(a) || MANY.test(a))) return "nets";
+  // An ability that nets no cards is filtering, however often it repeats.
+  const nets = a => { const n = netOf(a, extraCost); return n === null ? (REPEAT.test(a) || MANY.test(a)) : (n >= 2 || (n >= 1 && REPEAT.test(a))); };
+  if (ab.some(nets)) return "nets";
   if (/\b(Saga|Class)\b/.test(front(c))) return "nets";
   return "one-for-one";
 }
@@ -91,6 +105,8 @@ async function metrics(path) {
   const caOne = slot("Card advantage").filter(c => cardAdvantage(c) !== "nets").map(c => c.name);
   const maOne = slot("Mana advantage").filter(c => manaAdvantage(c) !== "nets").map(c => c.name);
 
+  const deckCa = nonland.filter(r => cardAdvantage(card(r.name)) === "nets").length;
+  const deckMa = nonland.filter(r => manaAdvantage(card(r.name)) === "nets").length;
   const cover = Object.fromEntries(["creature", "artifact", "enchantment", "planeswalker", "stack"].map(k => [k, []]));
   for (const r of nonland) for (const k of interactionTypes(card(r.name))) cover[k].push(r.name);
 
@@ -114,7 +130,7 @@ async function metrics(path) {
   return {
     deck: basename(dirname(path)), path, nonland: new Set(nonland.map(r => r.name)),
     lands, avgMv: mv.length ? (mv.reduce((a, b) => a + b, 0) / mv.length).toFixed(2) : "-", curve: curve.join("/"),
-    caSlot: slot("Card advantage").length, caOne, maSlot: slot("Mana advantage").length, maOne,
+    caSlot: slot("Card advantage").length, caOne, deckCa, deckMa, maSlot: slot("Mana advantage").length, maOne,
     cover, wipeTypes: [...wipeTypes].join(", ") || "none", givers, targeters, breaks,
     signature: sig ? `${sig[2]}% by t${sig[1]}` : "n/a",
     errors: chk.errors.length, warnings: chk.warnings.length,
@@ -137,6 +153,7 @@ for (const m of res.values()) {
   console.log(`- Lands ${m.lands} | avg MV ${m.avgMv} | curve 0/1/2/3/4/5/6+ ${m.curve} | signature ${m.signature} | deck_check ${m.errors} errors, ${m.warnings} warnings`);
   console.log(`- Card advantage not netting cards: ${list(m.caOne)} of ${m.caSlot}`);
   console.log(`- Mana advantage not netting mana: ${list(m.maOne)} of ${m.maSlot}`);
+  console.log(`- Whole deck (any slot): ${m.deckCa} cards net cards, ${m.deckMa} net mana`);
   console.log(`- Removal by type: ${Object.entries(m.cover).map(([k, v]) => `${k} ${v.length}`).join(" | ")}`);
   console.log(`- Wipe answers: ${m.wipeTypes}`);
   console.log(`- Self-shroud: ${m.givers.length ? `${m.givers.join(", ")} vs ${list(m.targeters)} own-targeting cards` : "none"}`);
