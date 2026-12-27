@@ -29,19 +29,25 @@ export async function sessionBrief(mode: Mode = "cadet"): Promise<string> {
 }
 
 /** One drill with the Standing Orders it cites, the pages it names and the pages that match the commander. */
-export async function buildContext(step: number, commander: string[] = [], profileName?: string): Promise<string> {
+export async function buildContext(step: number, commander: string[] = [], profileName?: string, full = false): Promise<string> {
   const profile = await loadProfile(profileName);
   const features = resolveFeatures(profile);
   const all = await drills(features);
   const drill = all.find(d => d.step === step);
   if (!drill) throw new Error(`No Drill ${step}. Drills run from 1 to ${all.length}.`);
   const out: string[] = [`# Build context: Drill ${drill.step}. ${drill.title}`, drill.body];
+  // Drills run in order, so what an earlier drill served is named here, not repeated (saves the builder's context).
+  const earlier = full ? [] : all.filter(d => d.step < step);
+  const servedOrders = new Set(earlier.flatMap(d => d.orders));
+  const servedPages = new Set(earlier.flatMap(d => d.read));
 
-  // The profile rides along with every drill, so it arrives whether or not the agent asks for it.
-  out.push(`## Player profile\n\nThe player's saved preferences. They outrank the Field Manual (Standing Orders 2); say so when a choice departs from one.\n\n${Object.keys(profile).length ? describeProfile(profile, profileName) : "No profile saved. Ask the player for bracket, mana profile and requirements, and save them with player_profile.\n" + describeProfile(profile)}`);
+  // The profile rides along with the first drill, so it arrives whether or not the agent asks for it.
+  if (!full && step > 1) out.push(`## Player profile\n\nAs served with Drill 1 (reread it with player_profile; deck_check prints its checklist). It outranks the Field Manual (Standing Orders 2).`);
+  else out.push(`## Player profile\n\nThe player's saved preferences. They outrank the Field Manual (Standing Orders 2); say so when a choice departs from one.\n\n${Object.keys(profile).length ? describeProfile(profile, profileName) : "No profile saved. Ask the player for bracket, mana profile and requirements, and save them with player_profile.\n" + describeProfile(profile)}`);
 
-  const orders = (await Promise.all(drill.orders.map(r => orderText(r, features)))).filter(Boolean) as string[];
-  if (orders.length) out.push(`## Standing Orders that apply\n\n${orders.join("\n\n")}`);
+  const newOrders = drill.orders.filter(r => !servedOrders.has(r)), oldOrders = drill.orders.filter(r => servedOrders.has(r));
+  const orders = (await Promise.all(newOrders.map(r => orderText(r, features)))).filter(Boolean) as string[];
+  if (orders.length || oldOrders.length) out.push(`## Standing Orders that apply\n\n${orders.join("\n\n")}${oldOrders.length ? `${orders.length ? "\n\n" : ""}Also apply, served with an earlier drill: ${oldOrders.join(", ")}.` : ""}`);
 
   const included = new Set<string>();
   const page = async (id: string) => {
@@ -50,7 +56,9 @@ export async function buildContext(step: number, commander: string[] = [], profi
     included.add(meta.id);
     return `<page id="${meta.id}">\n${(await pageText(meta.id, features)).trim()}\n</page>`;
   };
-  if (drill.read.length) out.push(`## Field Manual pages for this drill\n\n${(await Promise.all(drill.read.map(page))).join("\n\n")}`);
+  const newReads = drill.read.filter(r => !servedPages.has(r)), oldReads = drill.read.filter(r => servedPages.has(r));
+  oldReads.forEach(r => included.add(r));
+  if (drill.read.length) out.push(`## Field Manual pages for this drill\n\n${(await Promise.all(newReads.map(page))).join("\n\n")}${oldReads.length ? `${newReads.length ? "\n\n" : ""}Also apply, served with an earlier drill (manual_page to reread): ${oldReads.join(", ")}.` : ""}`);
 
   if (commander.length) {
     const { cards, notFound } = await lookup(commander);
@@ -58,13 +66,16 @@ export async function buildContext(step: number, commander: string[] = [], profi
     if (found.length) {
       out.push(`## Commander (live card text)\n\n${found.map(oneLine).join("\n\n")}`);
       const matches = await pagesMatching(found.map(c => `${c.typeLine}\n${c.oracle}`).join("\n"), included);
-      if (matches.length) out.push(`## Pages that share wording with this commander\n\nMatched by words, so read them as candidates.\n\n${(await Promise.all(matches.map(m => page(m.id)))).join("\n\n")}`);
+      // Served in full up to Drill 3 (where the pool is built); later drills name them.
+      if (matches.length && (full || step <= 3)) out.push(`## Pages that share wording with this commander\n\nMatched by words, so read them as candidates.\n\n${(await Promise.all(matches.map(m => page(m.id)))).join("\n\n")}`);
+      else if (matches.length) { matches.forEach(m => included.add(m.id)); out.push(`## Pages that share wording with this commander\n\nServed in full with Drills 1-3 (manual_page to reread): ${matches.map(m => m.id).join(", ")}.`); }
     }
     if (notFound.length) out.push(`Commander not found on Scryfall: ${notFound.join(", ")}`);
   }
 
   const rest = (await listPages()).filter(p => !included.has(p.id) && p.category !== "orders" && p.category !== "index");
-  if (rest.length) out.push(`## Other pages (fetch with manual_page)\n\n${rest.map(p => `- ${p.id}: ${p.description || p.title}`).join("\n")}`);
+  if (rest.length && !full && step > 1) out.push(`## Other pages\n\n${rest.length} more pages, listed with Drill 1 (manual_list to see them again).`);
+  else if (rest.length) out.push(`## Other pages (fetch with manual_page)\n\n${rest.map(p => `- ${p.id}: ${p.description || p.title}`).join("\n")}`);
   const next = all.find(d => d.step === step + 1);
   out.push(next ? `Next: Drill ${next.step}. ${next.title}` : "This is the last drill.");
   return out.join("\n\n");
@@ -73,11 +84,11 @@ export async function buildContext(step: number, commander: string[] = [], profi
 export function registerKnowledge(server: McpServer): void {
   server.registerTool("get_build_context", {
     title: "Build context for a drill",
-    description: "Call this before starting each drill. Returns the drill's instructions, the player's saved profile, the Standing Orders it cites, the Field Manual pages it names in full, and, when a commander is given, its live card text and the rule and engine pages that match it.",
-    inputSchema: { step: z.number().int().min(1).max(11).describe("Drill number, 1-11"), commander: z.array(z.string()).max(2).optional().describe("Commander name(s)"), profile: z.string().optional().describe("The profile the deck is built under: omit for the player's own, 'default', or a saved name. Use the same one as deck_new") },
+    description: "Call this before starting each drill, in order. Returns the drill's instructions, the Standing Orders it cites, the Field Manual pages it names in full, and, when a commander is given, its live card text and the rule and engine pages that match it. Drill 1 also carries the player's profile and the page list. Anything an earlier drill already served is named, not repeated: pass full: true to get it again (e.g. after skipping drills).",
+    inputSchema: { step: z.number().int().min(1).max(11).describe("Drill number, 1-11"), commander: z.array(z.string()).max(2).optional().describe("Commander name(s)"), profile: z.string().optional().describe("The profile the deck is built under: omit for the player's own, 'default', or a saved name. Use the same one as deck_new"), full: z.boolean().optional().describe("Repeat everything earlier drills served (profile, Standing Orders, pages)") },
     annotations: readOnly,
-  }, async ({ step, commander, profile }) => {
-    try { return text(await buildContext(step, commander, profile)); } catch (e) { return fail(e); }
+  }, async ({ step, commander, profile, full }) => {
+    try { return text(await buildContext(step, commander, profile, full)); } catch (e) { return fail(e); }
   });
 
   server.registerTool("manual_list", {

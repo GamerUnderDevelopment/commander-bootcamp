@@ -492,6 +492,13 @@ function choose(n: number, k: number): number {
   return r;
 }
 
+/** The short report after a change (deck_swap, deck_plan): errors, warnings and slot counts; the rest is in deck_check. */
+export function briefCheck(r: CheckResult): string {
+  const sec = (t: string, a: string[]) => (a.length ? `${t}\n${a.map(x => `- ${x}`).join("\n")}` : "");
+  const counts = r.info.filter(x => /^(Deck size|[^:]{1,40}): \d+ \/ \d+$/.test(x)).join(" | ");
+  return [sec("ERRORS", r.errors), sec("WARNINGS", r.warnings), counts ? `COUNTS: ${counts}` : "", `(${r.info.length} info lines and the profile checklist not shown: run deck_check for the full report.)`].filter(Boolean).join("\n\n");
+}
+
 export function formatCheck(r: CheckResult): string {
   const sec = (t: string, a: string[]) => (a.length ? `${t}\n${a.map(x => `- ${x}`).join("\n")}` : "");
   return [sec("ERRORS", r.errors), sec("WARNINGS", r.warnings), sec("INFO", r.info), sec("PROFILE CHECKLIST (Drill 8: mark each item met or missed and tell the player)", r.profile)].filter(Boolean).join("\n\n");
