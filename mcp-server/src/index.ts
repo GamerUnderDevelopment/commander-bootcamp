@@ -20,7 +20,7 @@ import { cardTags } from "./tags.js";
 import { packageTiers } from "./tiers.js";
 import { edhrecCards } from "./edhrec.js";
 
-const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.0" });
+const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.1" });
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
 const deckPath = z.string().describe("Path to a .deck.json file");

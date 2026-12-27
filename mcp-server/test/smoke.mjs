@@ -142,6 +142,18 @@ const deckFile = path.join(tmp, "smoke.deck.json");
 const run = async deck => { await fs.writeFile(deckFile, JSON.stringify(deck)); return textOf(await client.callTool({ name: "deck_check", arguments: { path: deckFile } })); };
 const self = await run(sorin);
 check("the only rock is Pristine Talisman, with its note; a Treasure maker is not a rock", self.includes('mana rocks in the deck (1)') && self.includes('rock Pristine Talisman: "Each tap is a life-gain event"') && !self.includes("rock Nuka-Cola"), self.split("PROFILE CHECKLIST")[1]);
+{
+  const ck = await import(new URL("../dist/check.js", import.meta.url).href);
+  const sc = await import(new URL("../dist/scryfall.js", import.meta.url).href);
+  const { cards: tc } = await sc.lookup(["Sterling Grove", "Enlightened Tutor", "Demonic Tutor", "Sythis, Harvest's Hand", "Ghostly Prison", "Rancor", "Llanowar Elves", "Swords to Plowshares"]);
+  const g = n => sc.get(tc, n);
+  const ench = [g("Ghostly Prison"), g("Rancor"), g("Sterling Grove"), g("Llanowar Elves")];
+  const spells = [g("Llanowar Elves"), g("Swords to Plowshares"), g("Demonic Tutor"), g("Sterling Grove")];
+  check("Sterling Grove reads as thematic in a deck that is mostly enchantments", ck.tutorFinds(g("Sterling Grove"), ench).every(t => !t.broad));
+  check("Sterling Grove reads as generic where enchantments are under half the deck", ck.tutorFinds(g("Sterling Grove"), spells).some(t => t.broad));
+  check("Enlightened Tutor (two card types) and Demonic Tutor (any card) read as generic in an enchantment deck",
+    ck.tutorFinds(g("Enlightened Tutor"), ench).some(t => t.broad) && ck.tutorFinds(g("Demonic Tutor"), ench).some(t => t.broad));
+}
 check("land searches are not tutors", self.includes("no tutors in the deck") && !/Tutors \(\d/.test(self));
 const stone = await run({ ...sorin, cards: [...sorin.cards, { name: "Mind Stone", slot: "Plan", note: "Draws a card later" }, { name: "Treasure Map // Treasure Cove", slot: "Plan", note: "Scries" }] });
 check("a rock that sacrifices itself for a one-time draw is flagged; other rocks are not",

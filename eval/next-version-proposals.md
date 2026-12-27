@@ -324,9 +324,10 @@ the commander (same gap as Hanweir Battlements).
 - Tool fix: raise deck_check's self-shroud flag (Greater Auramancy, Sterling
   Grove with the deck's own targeted cards) from info to warning. Three of
   four builders kept the conflict; audits and the judge marked it down.
-- Tool fix: the generic-tutor reader calls Sterling Grove generic in a deck
-  that is two-thirds enchantments; auditors and the judge called it
-  thematic. Decide which reading is right and make the reader agree.
+- Fixed in 0.4.1 (player ruling): a tutor for one card type is thematic
+  when that type is at least half the deck's nonland cards (Sterling Grove
+  in an enchantment deck). Any-card tutors and two-type tutors (Demonic,
+  Enlightened, Mystical) stay generic.
 - Drill text: "Sol Ring gets the commander out a turn early" is false for a
   commander with only colored pips (three of four Sythis builders wrote it).
 - Signature byTurn default: see section 12; every Sythis builder moved it.

@@ -18,15 +18,23 @@ const LAND_WORDS = /\b(basic|land|plains|island|swamp|mountain|forest)\b/i;
 const BROAD_TYPES = /\b(creature|artifact|enchantment|instant|sorcery|planeswalker|permanent|legendary|nonland|noncreature)\b/i;
 
 /** What a card searches the library for, land searches left out. Empty when the card is not a tutor.
- *  broad = it finds any card or a whole card type, which reads as a generic tutor. */
-export function tutorFinds(c: Card): { finds: string; broad: boolean }[] {
+ *  broad = it reads as a generic tutor: it finds any card, or two or more card types (Enlightened Tutor,
+ *  Mystical Tutor), or one card type that isn't the deck's theme. One type that makes up at least half the
+ *  deck's nonland cards is thematic (Sterling Grove in an enchantment deck; player ruling 2026-12-26).
+ *  Without `deck`, a single card type reads as broad. */
+export function tutorFinds(c: Card, deck?: Card[]): { finds: string; broad: boolean }[] {
   if (/\bLand\b/.test(front(c))) return [];
   const out: { finds: string; broad: boolean }[] = [];
+  const nonland = deck?.filter(d => !/\bLand\b/.test(front(d))) ?? [];
+  const share = (t: string) => nonland.length ? nonland.filter(d => new RegExp(`\\b${t}\\b`, "i").test(front(d))).length / nonland.length : 0;
   for (const m of ownText(c.oracle).matchAll(/search your library (?:and\/or graveyard )?for ([^.]*?)\bcards?\b( named)?/gi)) {
     const finds = m[1].trim();
     if (LAND_WORDS.test(finds)) continue;
     const kind = finds.replace(/^(a|an|up to \w+|one|two|three|X|any number of)\b/i, "").trim();
-    out.push({ finds: m[2] ? `${finds} card named...` : `${finds} card`, broad: !m[2] && (kind === "" || BROAD_TYPES.test(kind)) });
+    const types = [...kind.matchAll(new RegExp(BROAD_TYPES.source, "gi"))].map(x => x[1].toLowerCase());
+    const single = types.length === 1 && !/\b(non\w+|legendary|permanent)\b/i.test(types[0]) ? types[0] : null;
+    const broad = !m[2] && (kind === "" || (types.length > 0 && !(single && share(single) >= 0.5)));
+    out.push({ finds: m[2] ? `${finds} card named...` : `${finds} card`, broad });
   }
   return out;
 }
@@ -61,10 +69,10 @@ export function profileChecklist(deck: DeckFile, cards: Card[], p: Profile): str
       facts.push(t == null ? "the deck has no target turn" : `the deck targets ${turnLabel(deck)}: ${t >= lo && t <= hi ? "met" : "MISSED. Do not round the turn down, and do not only report the miss: name the smallest change that would close the gap (e.g. two more cheap ramp pieces, one more finisher) and let the player choose (Drill 4)"}`);
     }
     if (/tutor/i.test(r)) {
-      const tutors = cards.filter(c => tutorFinds(c).length);
+      const tutors = cards.filter(c => tutorFinds(c, cards).length);
       if (!tutors.length) facts.push("no tutors in the deck (land searches are not tutors)");
       for (const c of tutors) {
-        const t = tutorFinds(c), n = noteOf(c.name);
+        const t = tutorFinds(c, cards), n = noteOf(c.name);
         const shape = `finds ${t.map(x => x.finds).join(" and ")}; ${t.some(x => x.broad) ? "reads as generic" : "a narrow type"}`;
         if (!n || !/\b(thematic|generic)\b/i.test(n)) facts.push(`tutor ${c.name} (${shape}): MISSED, the note must say thematic (what it finds and why that is the deck's theme) or generic`);
         else facts.push(`tutor ${c.name} (${shape}): "${n}"${/\bgeneric\b/i.test(n) && !/\bthematic\b/i.test(n) ? " MISSED, a generic tutor" : ""}`);
