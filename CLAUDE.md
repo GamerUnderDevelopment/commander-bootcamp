@@ -59,6 +59,12 @@ authorized this agent for every build; spawn it without asking. A self-check
 does not satisfy Drill 8. `deck_check` reports a build without one as an
 error.
 
+Exception (player-approved 2026-12-26): test builds measured only by script
+under `eval/METHODOLOGY.md` may skip the audit. Their notes.md must say
+"Test only, not audited", they are never handed to the player as a deck, and
+the missing-audit error in their `deck_check` is expected. Any test deck a
+judge scores is audited first.
+
 **Keep raw sources raw.** Files in `raw/` are never edited. Summaries and
 extractions go in the Field Manual with a link back to the source.
 

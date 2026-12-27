@@ -33,6 +33,8 @@ Keep your context small:
 - Don't reread a file you just wrote.
 
 Finish with deck_check. Do not run the claims audit: a fresh agent does it.
+[Script-only builds, METHODOLOGY.md section 5: add "Start notes.md with the
+line 'Test only, not audited.' The missing-audit error is expected."]
 Report the final deck_check errors and warnings, the signature-turn chance,
 and anything the rules left you unsure about.
 ```

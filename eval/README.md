@@ -120,6 +120,10 @@ commander the rules had been tuned on made results hard to read.
 
 ## Testing one switch (2026-12-26)
 
+From 2026-12-26 tests follow [METHODOLOGY.md](METHODOLOGY.md): try to disprove
+the rule, about 10 builds a side, stress and control commanders, scripted
+metrics. The steps below are the earlier two-builds-a-side protocol.
+
 From 0.4.0, rules are 0.1.1's procedure plus switches (rules-snapshots/README.md,
 "Rules features"). A rule comes back only by winning a test of its switch alone:
 
@@ -139,3 +143,9 @@ Order, by evidence from real games first: `jobTest`; Interaction coverage
 (proposals section 11, text to write); enabler limits; deterrents vs
 punishers; the commander loop check; then the 0.2.x-0.3.0 search rules
 (`synergyTiers`, `edhrecSafetyNet`, `mvSecondPass`, `compoundQueries`).
+
+Results so far:
+- 2026-12-26, `jobTest` on Sythis: on 38.0, off 39.5. **Inconclusive**:
+  two builds a side, inside judge noise, and Sythis barely tests the rule
+  (nearly every enchantment draws). Stays off until it is retested under
+  [METHODOLOGY.md](METHODOLOGY.md) (`mcp/jobtest-2026-12-26/scores.md`).
