@@ -292,6 +292,7 @@ check("deck_new records the profile in the deck file", JSON.parse(await fs.readF
   check("player_profile saves a land minimum and feature switches", ok.includes("Land minimum: 38") && ok.includes("jobTest on"), ok);
   const ctx = textOf(await client.callTool({ name: "get_build_context", arguments: { step: 6, profile: "smoke-features" } }));
   check("get_build_context serves gated text for the profile's features", ctx.includes("The job test comes first") && !ctx.includes("<!-- feature:"), ctx.slice(0, 300));
+  check("jobTestMove's paragraph stays off when only jobTest is on", !ctx.includes("Move before you cut"));
   await fs.rm(path.join(ROOT, "test", "fixtures", "profiles", "smoke-features.json"), { force: true });
 }
 const defCheck = textOf(await client.callTool({ name: "deck_check", arguments: { path: defDeck } }));

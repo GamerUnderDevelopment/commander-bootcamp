@@ -377,7 +377,17 @@ mana. *Why: Candlekeep Sage touched three of Nashi's synergies but costs a
 card and 3 mana to draw only when the commander enters or leaves; it made the
 build and drew nothing in the player's game (2026-12-19).*
 
-<!-- /feature:jobTest -->**Does the deck do the thing?** List the cards that make the signature
+<!-- /feature:jobTest --><!-- feature:jobTestMove -->**Move before you cut.** When a card fails its advantage package's job, check
+it against the plan's packages before cutting it. If it does a plan
+package's job (it fires the signature ability, fills an engine role, or is
+the discard outlet, cantrip or token maker the win plan runs on), move it
+there with `deck_swap`, say which job in the reason, and judge it against
+that package's other cards. Cut only cards that do no package's job. *Why:
+in the jobTest test (2026-12-26) the Anje build that cut its rummagers
+judged lowest, "no card-neutral rummagers besides Anje"; builds that moved
+them to the plan package kept them.*
+
+<!-- /feature:jobTestMove -->**Does the deck do the thing?** List the cards that make the signature
 ability fire unless an opponent spends something to stop it (Standing Orders
 4.9). Record them with `deck_plan` (`signature`): `enablers` for cards
 that work alone, `routes` for a two-package route (outright give-aways only),
