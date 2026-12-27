@@ -71,7 +71,14 @@ Any change waits for the next test.
 **Judge scores, on a sample:** the five-category score out of 50
 ([README.md](README.md) rubric).
 
-Write the scripts once, in `eval/tools/`, and reuse them in every test.
+The script is [tools/deck-metrics.mjs](tools/deck-metrics.mjs) (run from the
+repo root after building the server; `--group name=a,b` adds overlap). Its
+readers are text heuristics and list every card they count, so check the
+names before trusting a number. Known gaps (2026-12-26): a discard or
+sacrifice cost is not subtracted from cards drawn; "you may play" windows
+from your graveyard read as no draw; the self-shroud reader lists every card
+that targets your own things, not only the ones the shroud blocks. Change a
+reader only between tests.
 
 ## 5. Audits and judges
 
