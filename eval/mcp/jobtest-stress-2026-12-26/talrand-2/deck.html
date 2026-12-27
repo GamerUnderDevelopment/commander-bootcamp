@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-house">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talrand Drake Storm (B2) deck sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>/* Deck sheet. The default is the neutral house layout: no corner frame, no colored bars, quiet palette.
+   A deck may change the palette (CSS variables) for a light nod to its commander (Standing Orders 8.4).
+   .theme-trek, at the end, is the Star Trek console look: used only for commanders printed in the Star Trek sets.
+   TYPE Barlow throughout; the Trek theme sets condensed caps (Antonio) for labels and figures
+   LAYOUT header with figures; curve + colors; slots + synergy; deck list by category; checklist; export; stacks under 600px */
+:root{color-scheme:dark;--head:Barlow,system-ui;--case:none;--bg:#121416;--panel:#1b1e22;--ink:#eceae4;--mute:#aab0b8;--or:#e6e0d2;--li:#9aa1ab;--pe:#a9bccf;--pc:#cfc8b8;--w:#f3e9b5;--u:#6aa8ff;--b:#a58fb5;--r:#ff7a4f;--g:#5fc27a;--gold:#d8b75a;--c:#9aa0ad;--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--pe)}
+.band{padding:clamp(18px,3vw,40px) max(4vw,14px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.fig-num,.lab{font-family:var(--head),"Arial Narrow",sans-serif;text-transform:var(--case);letter-spacing:.02em}
+h1{font-size:clamp(30px,5vw,52px);margin:0;line-height:1.05;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 12px;font-weight:700;color:var(--or)}
+.elbow{display:none}
+.topbar{margin-bottom:10px;color:var(--mute);font:600 14px var(--head),sans-serif;letter-spacing:.08em}
+.sub{color:var(--mute);margin:8px 0 0;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:8px;margin-top:18px}
+.figs div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.fig-num{font-size:clamp(24px,4vw,40px);display:block;font-weight:700;white-space:nowrap}
+.figs small{color:var(--mute);font-size:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chips button{font:700 15px var(--head),sans-serif;letter-spacing:.06em;text-transform:var(--case);color:#000;background:var(--li);border:0;border-radius:22px;padding:10px 16px;min-height:44px;cursor:pointer;opacity:.6}
+.chips button[aria-pressed=true]{opacity:1;background:var(--or)}
+.chips button:focus-visible,.cardrow:focus-visible,.copyrow button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.curve{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;align-items:end;height:250px;border-bottom:2px solid var(--line);padding-top:34px;margin-top:8px}
+.col{display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.seg{width:100%}
+.seg:last-child{border-radius:6px 6px 0 0}
+.col b{position:absolute;left:0;right:0;text-align:center;font:700 18px var(--head),sans-serif;transform:translateY(-100%)}
+.xl{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;text-align:center;color:var(--mute);font-size:14px;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:3px}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.pipbar{display:flex;height:34px;margin:6px 0 4px;border-radius:17px;overflow:hidden}
+.pipbar span{display:flex;align-items:center;justify-content:center;font:700 15px var(--head),sans-serif;color:#000;white-space:nowrap;overflow:hidden}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.4em;gap:10px;align-items:center;margin:9px 0}
+.meter{height:14px;background:rgba(255,255,255,.08);position:relative;border-radius:7px;overflow:hidden}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--pe);border-radius:7px}
+.meter i.full{background:var(--or)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cat{margin-top:24px}
+.cat h3{font-size:20px;font-weight:700;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid var(--line);padding:4px 0}
+.cat h3 span{font-weight:600}
+.cardrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 8px;border-bottom:1px solid var(--line);cursor:pointer}
+.cardrow:hover{background:rgba(201,156,207,.08)}
+.nm{font-weight:600}
+.opt{font-size:13px;color:var(--pc);margin-left:8px}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute)}
+.dots{display:inline-flex;gap:5px;flex-wrap:wrap}
+.dot{font:600 12px var(--head),sans-serif;letter-spacing:.05em;text-transform:var(--case);padding:1px 8px;border:1px solid var(--line);border-radius:10px;color:var(--mute)}
+.dot.on{border-color:transparent;color:#000;background:var(--pe)}
+.ot{grid-column:1/-1;display:none;font-size:15px;white-space:pre-line;background:#15141b;border-left:4px solid var(--or);border-radius:0 10px 10px 0;padding:8px 12px;margin-top:4px}
+.cardrow.open .ot{display:block}
+.mana{display:inline-flex;gap:2px;align-items:center;white-space:nowrap}
+.mana svg{width:20px;height:20px;display:block}
+.empty{color:var(--mute);font-style:italic;padding:10px 6px}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.checks h3{font-size:19px;margin:0 0 8px;color:var(--pc)}
+.checks ul{margin:0;padding-left:1.1em}
+.checks li{margin:6px 0}
+.checks b{color:#fff}
+#exp{width:100%;min-height:300px;background:#0a0a0d;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.copyrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+.copyrow button{font:700 15px var(--head),sans-serif;letter-spacing:.06em;text-transform:var(--case);color:#000;background:var(--or);border:0;border-radius:22px;padding:10px 18px;min-height:44px;cursor:pointer}
+footer{color:var(--mute);font-size:14px}
+.hist{margin-bottom:12px}
+.hist .hd{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-size:16px;color:var(--mute)}
+.hist .hd b{font-size:20px;color:var(--pc)}
+.hist p{margin:8px 0}
+.io{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.io ul{margin:6px 0 0;padding-left:1.1em}
+.io .lab{display:inline-block;color:#000;border-radius:12px;padding:1px 12px;font-weight:700}
+.io .in{background:var(--pe)}.io .outl{background:var(--li)}
+/* Star Trek console theme */
+:root.theme-trek{--head:Antonio;--case:uppercase;--bg:#000;--panel:#0e0e12;--ink:#f4f1ea;--mute:#b9b3c9;--or:#ff9c33;--li:#c99ccf;--pe:#9aa6ff;--pc:#ffb07a;--w:#f3e9b5;--u:#6aa8ff;--b:#a58fb5;--r:#ff7a4f;--g:#5fc27a;--gold:#d8b75a;--c:#9aa0ad;--line:rgba(201,156,207,.35)}
+.theme-trek h1,.theme-trek h2,.theme-trek h3,.theme-trek .fig-num,.theme-trek .lab{letter-spacing:.04em}
+.theme-trek .lcars{display:grid;grid-template-columns:clamp(70px,12vw,150px) minmax(0,1fr);gap:0 14px}
+.theme-trek .elbow{display:block;background:var(--or);border-radius:0 0 0 46px;min-height:100%}
+.theme-trek .topbar{height:22px;background:var(--or);border-radius:0 11px 11px 0;margin-bottom:14px;display:flex;justify-content:flex-end;align-items:center;padding:0 14px;color:#000;font:700 14px Antonio,sans-serif;letter-spacing:.12em}
+.theme-trek .figs div{border:0;border-left:6px solid var(--li);border-radius:0 14px 14px 0}
+.theme-trek .figs div:nth-child(2){border-color:var(--pe)}.theme-trek .figs div:nth-child(3){border-color:var(--pc)}.theme-trek .figs div:nth-child(4){border-color:var(--or)}
+.theme-trek .cat h3{font-size:22px;border-bottom:0;background:var(--li);color:#000;border-radius:0 18px 18px 0;padding:4px 16px}
+.theme-trek .cat:nth-of-type(2n) h3{background:var(--pe)}.theme-trek .cat:nth-of-type(3n) h3{background:var(--pc)}
+@media(max-width:600px){.row{grid-template-columns:7.5em minmax(0,1fr) 4.2em}.curve{height:190px;gap:4px}.xl{gap:4px}.theme-trek .lcars{grid-template-columns:40px minmax(0,1fr)}.theme-trek .elbow{border-radius:0 0 0 24px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap lcars">
+  <div class="elbow" aria-hidden="true"></div>
+  <div>
+    <div class="topbar" aria-hidden="true" id="topbar"></div>
+    <h1 id="title"></h1>
+    <p class="sub" id="desc"></p>
+    <div class="figs" id="figs"></div>
+  </div>
+</div></header>
+
+<main>
+<section class="band" style="padding-top:0" id="winsec"><div class="wrap">
+  <div class="card"><h2>How this deck wins</h2><div id="win"></div></div>
+  <div class="card" id="poolcard" style="margin-top:20px"><h2>Synergy points</h2><div id="pool"></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="card">
+    <h2>Mana curve</h2>
+    <div class="chips" id="curvechips" role="group" aria-label="Curve view" style="margin-bottom:6px"></div>
+    <div class="curve" id="curve"></div>
+    <div class="xl" id="xl"></div>
+    <div class="legend" id="legend"></div>
+    <p class="note" id="curvenote"></p>
+  </div>
+  <div class="card">
+    <h2>Colored pips</h2>
+    <div class="pipbar" id="pipbar"></div>
+    <p class="note" id="piptext"></p>
+    <h2 style="margin-top:20px">Land sources</h2>
+    <div id="lands"></div>
+    <p class="note" id="landnote"></p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="card"><h2>Slots</h2><div id="slots"></div></div>
+  <div class="card"><h2>Synergy coverage</h2><div id="syn"></div><p class="note" id="synnote"></p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Deck list</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filter by synergy"></div>
+  <div id="list"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="checksec"><div class="wrap">
+  <h2>Pilot checklist</h2>
+  <div class="checks" id="checks"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="gamesec"><div class="wrap">
+  <h2>Games</h2>
+  <div id="games"></div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="histsec"><div class="wrap">
+  <h2>Deck changes</h2>
+  <div id="history"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Archidekt export</h2>
+  <div class="copyrow"><button type="button" id="copyexp">Copy list</button><span class="note" id="copymsg" style="margin:0" aria-live="polite"></span></div>
+  <textarea id="exp" readonly aria-label="Archidekt import list"></textarea>
+  <p class="note">The first category in brackets is the card's main slot; any after it are other slots it covers. The maybeboard stays out of the deck count and price.</p>
+</div></section>
+</main>
+
+<footer class="band" style="padding-top:0"><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const D=[{"n":"Talrand, Sky Summoner","m":"{2}{U}{U}","v":4,"t":"Legendary Creature — Merfolk Wizard","o":"Whenever you cast an instant or sorcery spell, create a 2/2 blue Drake creature token with flying.","u":"https://scryfall.com/card/otc/116/talrand-sky-summoner","c":"Commander"},{"n":"Island","m":"","v":0,"t":"Basic Land — Island","o":"({T}: Add {U}.)","u":"https://scryfall.com/card/mdd/294/island","c":"Lands","q":35},{"n":"Mystic Sanctuary","m":"","v":0,"t":"Land — Island","o":"({T}: Add {U}.)\nThis land enters tapped unless you control three or more other Islands.\nWhen this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library.","u":"https://scryfall.com/card/soc/388/mystic-sanctuary","c":"Lands","q":1,"note":"Island; with 3+ other Islands, puts a spent instant/sorcery back on top: one more Drake"},{"n":"Otawara, Soaring City","m":"","v":0,"t":"Legendary Land","o":"{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.","u":"https://scryfall.com/card/neo/271/otawara-soaring-city","c":"Lands","q":1,"note":"Also interaction: channel bounce, cheaper with Talrand out"},{"n":"Castle Vantress","m":"","v":0,"t":"Land","o":"This land enters tapped unless you control an Island.\n{T}: Add {U}.\n{2}{U}{U}, {T}: Scry 2.","u":"https://scryfall.com/card/dsc/267/castle-vantress","c":"Lands","q":1,"note":"Mana sink: scry 2 late"},{"n":"Sol Ring","m":"{1}","v":1,"t":"Artifact","o":"{T}: Add {C}{C}.","u":"https://scryfall.com/card/frc/21/sol-ring","c":"Mana advantage","q":1,"note":"Profile exemption: turn-1 ramp that makes one more mana than it costs; casts Talrand turn 3"},{"n":"Heraldic Banner","m":"{3}","v":3,"t":"Artifact","o":"As this artifact enters, choose a color.\nCreatures you control of the chosen color get +1/+0.\n{T}: Add one mana of the chosen color.","u":"https://scryfall.com/card/fdn/254/heraldic-banner","c":"Mana advantage","q":1,"note":"Rock that feeds the win: choose blue, every Drake gets +1/+0"},{"n":"Baral, Chief of Compliance","m":"{1}{U}","v":2,"t":"Legendary Creature — Human Wizard","o":"Instant and sorcery spells you cast cost {1} less to cast.\nWhenever a spell or ability you control counters a spell, you may draw a card. If you do, discard a card.","u":"https://scryfall.com/card/aer/28/baral-chief-of-compliance","c":"Mana advantage","q":1,"note":"Cost reducer: every cantrip costs 0 extra after the first pip, more Drakes per turn"},{"n":"Thunderclap Drake","m":"{1}{U}","v":2,"t":"Creature — Drake","o":"Flying\nInstant and sorcery spells you cast cost {1} less to cast.\n{2}{U}, Sacrifice this creature: When you next cast an instant or sorcery spell this turn, copy it for each time you've cast your commander from the command zone this game. You may choose new targets for the copies.","u":"https://scryfall.com/card/soc/204/thunderclap-drake","c":"Mana advantage","q":1,"note":"Cost reducer on a 2-mana flying body"},{"n":"Mocking Sprite","m":"{2}{U}","v":3,"t":"Creature — Faerie Rogue","o":"Flying\nInstant and sorcery spells you cast cost {1} less to cast.","u":"https://scryfall.com/card/fdn/744/mocking-sprite","c":"Mana advantage","q":1,"note":"Cost reducer on a flying body"},{"n":"Jace's Sanctum","m":"{3}{U}","v":4,"t":"Enchantment","o":"Instant and sorcery spells you cast cost {1} less to cast.\nWhenever you cast an instant or sorcery spell, scry 1.","u":"https://scryfall.com/card/c19/88/jaces-sanctum","c":"Mana advantage","q":1,"note":"Cost reducer that scries on each spell; survives creature wipes"},{"n":"Case of the Ransacked Lab","m":"{2}{U}","v":3,"t":"Enchantment — Case","o":"Instant and sorcery spells you cast cost {1} less to cast.\nTo solve — You've cast four or more instant and sorcery spells this turn. (If unsolved, solve at the beginning of your end step.)\nSolved — Whenever you cast an instant or sorcery spell, draw a card.","u":"https://scryfall.com/card/mkm/45/case-of-the-ransacked-lab","c":"Mana advantage","q":1,"note":"Cost reducer; solved, draws on each spell"},{"n":"Archmage of Runes","m":"{3}{U}{U}","v":5,"t":"Creature — Giant Wizard","o":"Instant and sorcery spells you cast cost {1} less to cast.\nWhenever you cast an instant or sorcery spell, draw a card.","u":"https://scryfall.com/card/fdn/30/archmage-of-runes","c":"Mana advantage","q":1,"note":"Cost reducer that also draws on each spell"},{"n":"Frantic Search","m":"{2}{U}","v":3,"t":"Instant","o":"Draw two cards, then discard two cards. Untap up to three lands.","u":"https://scryfall.com/card/tle/159/frantic-search","c":"Mana advantage","q":1,"note":"Untaps 3 lands: free Drake, filters hand"},{"n":"High Tide","m":"{U}","v":1,"t":"Instant","o":"Until end of turn, whenever a player taps an Island for mana, that player adds an additional {U}.","u":"https://scryfall.com/card/dmr/54/high-tide","c":"Mana advantage","q":1,"note":"Mono-blue ritual: doubles Island mana for a big spell turn"},{"n":"Archmage Emeritus","m":"{2}{U}{U}","v":4,"t":"Creature — Human Wizard","o":"Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.","u":"https://scryfall.com/card/soc/188/archmage-emeritus","c":"Card advantage","q":1},{"n":"Mu Yanling, Wind Rider","m":"{2}{U}{U}","v":4,"t":"Legendary Creature — Human Wizard Pilot","o":"When Mu Yanling enters, create a 3/2 colorless Vehicle artifact token with crew 1.\nVehicles you control have flying.\nWhenever one or more creatures you control with flying deal combat damage to a player, draw a card.","u":"https://scryfall.com/card/dft/52/mu-yanling-wind-rider","c":"Card advantage","q":1},{"n":"Vulture, Feathered Fiend","m":"{2}{U}{U}","v":4,"t":"Legendary Creature — Human Artificer Villain","o":"Flying\nWhenever one or more creatures you control with flying deal combat damage to a player, put a +1/+1 counter on each of those creatures and draw a card.","u":"https://scryfall.com/card/msc/645/vulture-feathered-fiend","c":"Card advantage","q":1},{"n":"Quick Study","m":"{2}{U}","v":3,"t":"Instant","o":"Draw two cards.","u":"https://scryfall.com/card/sos/65/quick-study","c":"Card advantage","q":1},{"n":"Behold the Multiverse","m":"{3}{U}","v":4,"t":"Instant","o":"Scry 2, then draw two cards.\nForetell {1}{U} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)","u":"https://scryfall.com/card/khm/46/behold-the-multiverse","c":"Card advantage","q":1},{"n":"Deep Analysis","m":"{3}{U}","v":4,"t":"Sorcery","o":"Target player draws two cards.\nFlashback—{1}{U}, Pay 3 life. (You may cast this card from your graveyard for its flashback cost. Then exile it.)","u":"https://scryfall.com/card/msc/149/deep-analysis","c":"Card advantage","q":1},{"n":"Think Twice","m":"{1}{U}","v":2,"t":"Instant","o":"Draw a card.\nFlashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)","u":"https://scryfall.com/card/msc/787/think-twice","c":"Card advantage","q":1},{"n":"Chart a Course","m":"{1}{U}","v":2,"t":"Sorcery","o":"Draw two cards. Then discard a card unless you attacked this turn.","u":"https://scryfall.com/card/fdn/586/chart-a-course","c":"Card advantage","q":1},{"n":"Fact or Fiction","m":"{3}{U}","v":4,"t":"Instant","o":"Reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.","u":"https://scryfall.com/card/frc/41/fact-or-fiction","c":"Card advantage","q":1},{"n":"Glimmer of Genius","m":"{3}{U}","v":4,"t":"Instant","o":"Scry 2, then draw two cards. You get {E}{E} (two energy counters).","u":"https://scryfall.com/card/kld/49/glimmer-of-genius","c":"Card advantage","q":1},{"n":"Counterspell","m":"{U}{U}","v":2,"t":"Instant","o":"Counter target spell.","u":"https://scryfall.com/card/dsc/114/counterspell","c":"Interaction","q":1},{"n":"Arcane Denial","m":"{1}{U}","v":2,"t":"Instant","o":"Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep.\nYou draw a card at the beginning of the next turn's upkeep.","u":"https://scryfall.com/card/msc/147/arcane-denial","c":"Interaction","q":1},{"n":"Negate","m":"{1}{U}","v":2,"t":"Instant","o":"Counter target noncreature spell.","u":"https://scryfall.com/card/tmt/47/negate","c":"Interaction","q":1},{"n":"Swan Song","m":"{U}","v":1,"t":"Instant","o":"Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.","u":"https://scryfall.com/card/eoc/46/swan-song","c":"Interaction","q":1},{"n":"Mana Leak","m":"{1}{U}","v":2,"t":"Instant","o":"Counter target spell unless its controller pays {3}.","u":"https://scryfall.com/card/2x2/58/mana-leak","c":"Interaction","q":1},{"n":"Remand","m":"{1}{U}","v":2,"t":"Instant","o":"Counter target spell. If that spell is countered this way, put it into its owner's hand instead of into that player's graveyard.\nDraw a card.","u":"https://scryfall.com/card/j25/349/remand","c":"Interaction","q":1},{"n":"Unwind","m":"{2}{U}","v":3,"t":"Instant","o":"Counter target noncreature spell. Untap up to three lands.","u":"https://scryfall.com/card/dom/72/unwind","c":"Interaction","q":1},{"n":"Into the Roil","m":"{1}{U}","v":2,"t":"Instant","o":"Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)\nReturn target nonland permanent to its owner's hand. If this spell was kicked, draw a card.","u":"https://scryfall.com/card/fdn/509/into-the-roil","c":"Interaction","q":1},{"n":"Pongify","m":"{U}","v":1,"t":"Instant","o":"Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature token.","u":"https://scryfall.com/card/tdc/160/pongify","c":"Interaction","q":1},{"n":"Rapid Hybridization","m":"{U}","v":1,"t":"Instant","o":"Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.","u":"https://scryfall.com/card/soc/198/rapid-hybridization","c":"Interaction","q":1},{"n":"Reality Shift","m":"{1}{U}","v":2,"t":"Instant","o":"Exile target creature. Its controller manifests the top card of their library. (That player puts the top card of their library onto the battlefield face down as a 2/2 creature. If it's a creature card, it can be turned face up any time for its mana cost.)","u":"https://scryfall.com/card/soc/199/reality-shift","c":"Interaction","q":1},{"n":"Sink into Stupor // Soporific Springs","m":"{1}{U}{U}","v":3,"t":"Instant // Land","o":"Sink into Stupor: Return target spell or nonland permanent an opponent controls to its owner's hand.\n//\nSoporific Springs: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.","u":"https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs","c":"Interaction","q":1},{"n":"Aetherspouts","m":"{3}{U}{U}","v":5,"t":"Instant","o":"For each attacking creature, its owner puts it on their choice of the top or bottom of their library.","u":"https://scryfall.com/card/mic/97/aetherspouts","c":"Interaction","q":1},{"n":"March of Swirling Mist","m":"{X}{U}","v":1,"t":"Instant","o":"As an additional cost to cast this spell, you may exile any number of blue cards from your hand. This spell costs {2} less to cast for each card exiled this way.\nUp to X target creatures phase out. (While they're phased out, they're treated as though they don't exist. Each one phases in before its controller untaps during their next untap step.)","u":"https://scryfall.com/card/neo/61/march-of-swirling-mist","c":"Interaction","q":1},{"n":"Lazotep Plating","m":"{1}{U}","v":2,"t":"Instant","o":"Amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nYou and permanents you control gain hexproof until end of turn. (You and they can't be the targets of spells or abilities your opponents control.)","u":"https://scryfall.com/card/war/59/lazotep-plating","c":"Interaction","q":1},{"n":"Ponder","m":"{U}","v":1,"t":"Sorcery","o":"Look at the top three cards of your library, then put them back in any order. You may shuffle.\nDraw a card.","u":"https://scryfall.com/card/tdc/159/ponder","c":"Plan","q":1},{"n":"Preordain","m":"{U}","v":1,"t":"Sorcery","o":"Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)","u":"https://scryfall.com/card/tdc/161/preordain","c":"Plan","q":1},{"n":"Opt","m":"{U}","v":1,"t":"Instant","o":"Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.","u":"https://scryfall.com/card/tdc/158/opt","c":"Plan","q":1},{"n":"Consider","m":"{U}","v":1,"t":"Instant","o":"Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nDraw a card.","u":"https://scryfall.com/card/tle/157/consider","c":"Plan","q":1},{"n":"Brainstorm","m":"{U}","v":1,"t":"Instant","o":"Draw three cards, then put two cards from your hand on top of your library in any order.","u":"https://scryfall.com/card/frc/39/brainstorm","c":"Plan","q":1},{"n":"Serum Visions","m":"{U}","v":1,"t":"Sorcery","o":"Draw a card. Scry 2.","u":"https://scryfall.com/card/otc/112/serum-visions","c":"Plan","q":1},{"n":"Gitaxian Probe","m":"{U/P}","v":1,"t":"Sorcery","o":"({U/P} can be paid with either {U} or 2 life.)\nLook at target player's hand.\nDraw a card.","u":"https://scryfall.com/card/nph/35/gitaxian-probe","c":"Plan","q":1},{"n":"Sleight of Hand","m":"{U}","v":1,"t":"Sorcery","o":"Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.","u":"https://scryfall.com/card/woe/67/sleight-of-hand","c":"Plan","q":1},{"n":"Deliberate","m":"{1}{U}","v":2,"t":"Instant","o":"Scry 2, then draw a card.","u":"https://scryfall.com/card/znr/56/deliberate","c":"Plan","q":1},{"n":"Borne Upon a Wind","m":"{1}{U}","v":2,"t":"Instant","o":"You may cast spells this turn as though they had flash.\nDraw a card.","u":"https://scryfall.com/card/ltr/44/borne-upon-a-wind","c":"Plan","q":1},{"n":"Murmuring Mystic","m":"{3}{U}","v":4,"t":"Creature — Human Wizard","o":"Whenever you cast an instant or sorcery spell, create a 1/1 blue Bird Illusion creature token with flying.","u":"https://scryfall.com/card/j25/107/murmuring-mystic","c":"Plan","q":1},{"n":"Metallurgic Summonings","m":"{3}{U}{U}","v":5,"t":"Enchantment","o":"Whenever you cast an instant or sorcery spell, create an X/X colorless Construct artifact creature token, where X is that spell's mana value.\n{3}{U}{U}, Exile this enchantment: Return all instant and sorcery cards from your graveyard to your hand. Activate only if you control six or more artifacts.","u":"https://scryfall.com/card/c21/122/metallurgic-summonings","c":"Plan","q":1},{"n":"Docent of Perfection // Final Iteration","m":"{3}{U}{U}","v":5,"t":"Creature — Insect Horror // Creature — Eldrazi Insect","o":"Docent of Perfection: Flying\nWhenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token. Then if you control three or more Wizards, transform this creature.\n//\nFinal Iteration: Flying\nWizards you control get +2/+1 and have flying.\nWhenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token.","u":"https://scryfall.com/card/inr/62/docent-of-perfection-final-iteration","c":"Plan","q":1},{"n":"Stormchaser's Talent","m":"{U}","v":1,"t":"Enchantment — Class","o":"(Gain the next level as a sorcery to add its ability.)\nWhen this Class enters, create a 1/1 blue and red Otter creature token with prowess.\n{3}{U}: Level 2\nWhen this Class becomes level 2, return target instant or sorcery card from your graveyard to your hand.\n{5}{U}: Level 3\nWhenever you cast an instant or sorcery spell, create a 1/1 blue and red Otter creature token with prowess.","u":"https://scryfall.com/card/blb/75/stormchasers-talent","c":"Plan","q":1},{"n":"Haughty Djinn","m":"{1}{U}{U}","v":3,"t":"Creature — Djinn","o":"Flying\nHaughty Djinn's power is equal to the number of instant and sorcery cards in your graveyard.\nInstant and sorcery spells you cast cost {1} less to cast.","u":"https://scryfall.com/card/tdc/154/haughty-djinn","c":"Plan","q":1},{"n":"Favorable Winds","m":"{1}{U}","v":2,"t":"Enchantment","o":"Creatures you control with flying get +1/+1.","u":"https://scryfall.com/card/gnt/21/favorable-winds","c":"Plan","q":1},{"n":"Gravitational Shift","m":"{3}{U}{U}","v":5,"t":"Enchantment","o":"Creatures with flying get +2/+0.\nCreatures without flying get -2/-0.","u":"https://scryfall.com/card/roe/69/gravitational-shift","c":"Plan","q":1},{"n":"Windstorm Drake","m":"{4}{U}","v":5,"t":"Creature — Drake","o":"Flying\nOther creatures you control with flying get +1/+0.","u":"https://scryfall.com/card/j25/392/windstorm-drake","c":"Plan","q":1},{"n":"Cynette, Jelly Drover","m":"{3}{U}","v":4,"t":"Legendary Creature — Human Wizard","o":"When Cynette enters or dies, create a 1/1 blue Jellyfish creature token with flying.\nCreatures you control with flying get +1/+1.","u":"https://scryfall.com/card/j25/35/cynette-jelly-drover","c":"Plan","q":1},{"n":"Grand Architect","m":"{1}{U}{U}","v":3,"t":"Creature — Vedalken Artificer","o":"Other blue creatures you control get +1/+1.\n{U}: Target artifact creature becomes blue until end of turn.\nTap an untapped blue creature you control: Add {C}{C}. Spend this mana only to cast artifact spells or activate abilities of artifacts.","u":"https://scryfall.com/card/2xm/53/grand-architect","c":"Plan","q":1},{"n":"Soulblade Djinn","m":"{3}{U}{U}","v":5,"t":"Creature — Djinn","o":"Flying\nWhenever you cast a noncreature spell, creatures you control get +1/+1 until end of turn.","u":"https://scryfall.com/card/gnt/24/soulblade-djinn","c":"Plan","q":1},{"n":"Archaeomancer","m":"{2}{U}{U}","v":4,"t":"Creature — Human Wizard","o":"When this creature enters, return target instant or sorcery card from your graveyard to your hand.","u":"https://scryfall.com/card/j25/285/archaeomancer","c":"Plan","q":1},{"n":"Snapcaster Mage","m":"{1}{U}","v":2,"t":"Creature — Human Wizard","o":"Flash\nWhen this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)","u":"https://scryfall.com/card/inr/478/snapcaster-mage","c":"Plan","q":1},{"n":"Mission Briefing","m":"{U}{U}","v":2,"t":"Instant","o":"Surveil 2, then choose an instant or sorcery card in your graveyard. You may cast it this turn. If that spell would be put into your graveyard, exile it instead. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)","u":"https://scryfall.com/card/mkc/110/mission-briefing","c":"Plan","q":1},{"n":"Alandra, Sky Dreamer","m":"{2}{U}{U}","v":4,"t":"Legendary Creature — Merfolk Wizard","o":"Whenever you draw your second card each turn, create a 2/2 blue Drake creature token with flying.\nWhenever you draw your fifth card each turn, Alandra and Drakes you control each get +X/+X until end of turn, where X is the number of cards in your hand.","u":"https://scryfall.com/card/mkc/94/alandra-sky-dreamer","c":"Plan","q":1},{"n":"Shipwreck Dowser","m":"{3}{U}{U}","v":5,"t":"Creature — Merfolk Wizard","o":"Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhen this creature enters, return target instant or sorcery card from your graveyard to your hand.","u":"https://scryfall.com/card/fdn/596/shipwreck-dowser","c":"Plan","q":1}], M={"title":"Talrand Drake Storm (B2)","description":"Mono-blue spellslinger: cheap instants and sorceries make 2/2 flying Drakes; win by Drake beats with anthems.","bracket":2,"commander":["Talrand, Sky Summoner"],"structure":{"Lands":38,"Mana advantage":10,"Card advantage":10,"Interaction":15,"Plan":26},"identity":["U"],"winPlan":{"pieces":["Talrand, Sky Summoner","Favorable Winds","Gravitational Shift","Murmuring Mystic","Metallurgic Summonings"],"primary":"Drake air force: Talrand plus 8-12 cheap instants/sorceries over turns 4-7 makes a flying army; flier/blue anthems (Favorable Winds, Gravitational Shift, Grand Architect, Windstorm Drake, Cynette) turn it into a lethal swing around turn 8.","turn":8,"backup":"Other cast-trigger token makers (Murmuring Mystic, Metallurgic Summonings, Docent of Perfection, Stormchaser's Talent) build the same flying board when Talrand is answered; Haughty Djinn as a lone flying threat.","afterWipe":"Metallurgic Summonings (enchantment) and Stormchaser's Talent keep making tokens from spells after a bounce/destroy wipe; Talrand recast from the command zone rebuilds; spells held in hand rebuild the board at instant speed.","alternates":["Alternate considered: Haughty Djinn/Murktide big-flier beats (fewer bodies, weaker to removal)","Alternate considered: mill via Jace emblem (off-theme, rejected)"]},"turnLabel":"turn 8 (untested)","checklist":[{"title":"Sequencing","items":["Turns 1-3: cantrips and a cost reducer (Baral, Thunderclap Drake, Mocking Sprite); keep counterspell mana once Talrand is near.","Turn 4: Talrand with one spell up, or hold him a turn and cast him with 1-2 cantrips the next turn so the Drakes come at once.","**Chain cheap spells on your own turn** after Talrand: each one is a 2/2 flier. Frantic Search, Unwind and High Tide pay for the extra casts.","Land anthems (Favorable Winds, Gravitational Shift, Heraldic Banner on blue) the turn before the big swing, not before you have Drakes."]},{"title":"What to hold","items":["Hold one counterspell for a wipe or for removal on Talrand.","Hold 2-3 spells after a wipe: they rebuild the board at instant speed on an opponent's end step.","Keep Snapcaster Mage / Mission Briefing for a key spent counterspell or Frantic Search."]},{"title":"Play around","items":["Gravitational Shift is symmetric: it pumps opponents' fliers too and shrinks your ground creatures (Talrand becomes 0/2). Cast it only when your air force is bigger.","Swan Song and Pongify give the opponent a token; Arcane Denial lets its target's controller draw up to two.","Ponder's shuffle is harmless here: Talrand reads no part of the library. Do not shuffle away a card put on top by Mystic Sanctuary or Brainstorm.","Bracket 2: no infinite combos. Ghostly Flicker is left out on purpose: flickering two of Archaeomancer / Shipwreck Dowser would return Flicker every time, a repeatable loop."]},{"title":"Protection by wipe type","items":["Counterspell, Arcane Denial, Remand: stop any wipe spell (destroy, exile, -X/-X, sacrifice). Negate and Unwind stop noncreature wipe spells only; Swan Song only enchantment/instant/sorcery; Mana Leak only if they cannot pay 3. None stop a wipe from an activated ability.","March of Swirling Mist: phases out up to X creatures; phased-out creatures survive every wipe type.","Otawara, Soaring City: bounce Talrand in response to any wipe and recast from hand with no tax. Drakes still die.","Lazotep Plating: hexproof only. Does **not** stop any untargeted wipe.","Metallurgic Summonings, Jace's Sanctum and Case of the Ransacked Lab are noncreature engines that survive creature wipes."]}],"history":[{"date":"December 26, 2026","title":"Template changed","why":"One value source (casting instants/sorceries) with a pool of hundreds of feeders: default template kept. 38 lands is the profile minimum, so no cut despite the low curve; Sink into Stupor (MDFC) is a 39th land source."},{"date":"December 26, 2026","title":"Initial fill","why":"Drill 6 fill from saved pool queries: default template 38/10/10/15/26.","in":["Island","Mystic Sanctuary","Otawara, Soaring City","Castle Vantress","Sol Ring","Heraldic Banner","Baral, Chief of Compliance","Thunderclap Drake","Mocking Sprite","Jace's Sanctum","Case of the Ransacked Lab","Archmage of Runes","Frantic Search","High Tide","Archmage Emeritus","Mu Yanling, Wind Rider","Vulture, Feathered Fiend","Quick Study","Behold the Multiverse","Deep Analysis","Think Twice","Chart a Course","Fact or Fiction","Glimmer of Genius","Counterspell","Arcane Denial","Negate","Swan Song","Mana Leak","Remand","Unwind","Into the Roil","Pongify","Rapid Hybridization","Reality Shift","Sink into Stupor // Soporific Springs","Aetherspouts","March of Swirling Mist","Lazotep Plating","Ponder","Preordain","Opt","Consider","Brainstorm","Serum Visions","Gitaxian Probe","Sleight of Hand","Deliberate","Borne Upon a Wind","Murmuring Mystic","Metallurgic Summonings","Docent of Perfection // Final Iteration","Stormchaser's Talent","Haughty Djinn","Favorable Winds","Gravitational Shift","Windstorm Drake","Cynette, Jelly Drover","Grand Architect","Soulblade Djinn","Archaeomancer","Snapcaster Mage","Mission Briefing","Alandra, Sky Dreamer","Shipwreck Dowser"],"out":[]},{"date":"December 26, 2026","title":"Deck created"}],"theme":"house","export":"1x Talrand, Sky Summoner [Commander{top}]\n1x Sol Ring [Mana advantage]\n1x Heraldic Banner [Mana advantage]\n1x Baral, Chief of Compliance [Mana advantage]\n1x Thunderclap Drake [Mana advantage]\n1x Mocking Sprite [Mana advantage]\n1x Jace's Sanctum [Mana advantage]\n1x Case of the Ransacked Lab [Mana advantage]\n1x Archmage of Runes [Mana advantage]\n1x Frantic Search [Mana advantage]\n1x High Tide [Mana advantage]\n1x Archmage Emeritus [Card advantage]\n1x Mu Yanling, Wind Rider [Card advantage]\n1x Vulture, Feathered Fiend [Card advantage]\n1x Quick Study [Card advantage]\n1x Behold the Multiverse [Card advantage]\n1x Deep Analysis [Card advantage]\n1x Think Twice [Card advantage]\n1x Chart a Course [Card advantage]\n1x Fact or Fiction [Card advantage]\n1x Glimmer of Genius [Card advantage]\n1x Counterspell [Interaction]\n1x Arcane Denial [Interaction]\n1x Negate [Interaction]\n1x Swan Song [Interaction]\n1x Mana Leak [Interaction]\n1x Remand [Interaction]\n1x Unwind [Interaction]\n1x Into the Roil [Interaction]\n1x Pongify [Interaction]\n1x Rapid Hybridization [Interaction]\n1x Reality Shift [Interaction]\n1x Sink into Stupor // Soporific Springs [Interaction]\n1x Aetherspouts [Interaction]\n1x March of Swirling Mist [Interaction]\n1x Lazotep Plating [Interaction]\n1x Ponder [Plan]\n1x Preordain [Plan]\n1x Opt [Plan]\n1x Consider [Plan]\n1x Brainstorm [Plan]\n1x Serum Visions [Plan]\n1x Gitaxian Probe [Plan]\n1x Sleight of Hand [Plan]\n1x Deliberate [Plan]\n1x Borne Upon a Wind [Plan]\n1x Murmuring Mystic [Plan]\n1x Metallurgic Summonings [Plan]\n1x Docent of Perfection // Final Iteration [Plan]\n1x Stormchaser's Talent [Plan]\n1x Haughty Djinn [Plan]\n1x Favorable Winds [Plan]\n1x Gravitational Shift [Plan]\n1x Windstorm Drake [Plan]\n1x Cynette, Jelly Drover [Plan]\n1x Grand Architect [Plan]\n1x Soulblade Djinn [Plan]\n1x Archaeomancer [Plan]\n1x Snapcaster Mage [Plan]\n1x Mission Briefing [Plan]\n1x Alandra, Sky Dreamer [Plan]\n1x Shipwreck Dowser [Plan]\n35x Island [Lands]\n1x Mystic Sanctuary [Lands]\n1x Otawara, Soaring City [Lands]\n1x Castle Vantress [Lands]","links":{"Commander":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Talrand%2C%20Sky%20Summoner%22","Lands":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Island%22%20or%20!%22Mystic%20Sanctuary%22%20or%20!%22Otawara%2C%20Soaring%20City%22%20or%20!%22Castle%20Vantress%22","Mana advantage":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Sol%20Ring%22%20or%20!%22Heraldic%20Banner%22%20or%20!%22Baral%2C%20Chief%20of%20Compliance%22%20or%20!%22Thunderclap%20Drake%22%20or%20!%22Mocking%20Sprite%22%20or%20!%22Jace's%20Sanctum%22%20or%20!%22Case%20of%20the%20Ransacked%20Lab%22%20or%20!%22Archmage%20of%20Runes%22%20or%20!%22Frantic%20Search%22%20or%20!%22High%20Tide%22","Card advantage":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Archmage%20Emeritus%22%20or%20!%22Mu%20Yanling%2C%20Wind%20Rider%22%20or%20!%22Vulture%2C%20Feathered%20Fiend%22%20or%20!%22Quick%20Study%22%20or%20!%22Behold%20the%20Multiverse%22%20or%20!%22Deep%20Analysis%22%20or%20!%22Think%20Twice%22%20or%20!%22Chart%20a%20Course%22%20or%20!%22Fact%20or%20Fiction%22%20or%20!%22Glimmer%20of%20Genius%22","Interaction":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Counterspell%22%20or%20!%22Arcane%20Denial%22%20or%20!%22Negate%22%20or%20!%22Swan%20Song%22%20or%20!%22Mana%20Leak%22%20or%20!%22Remand%22%20or%20!%22Unwind%22%20or%20!%22Into%20the%20Roil%22%20or%20!%22Pongify%22%20or%20!%22Rapid%20Hybridization%22%20or%20!%22Reality%20Shift%22%20or%20!%22Sink%20into%20Stupor%22%20or%20!%22Aetherspouts%22%20or%20!%22March%20of%20Swirling%20Mist%22%20or%20!%22Lazotep%20Plating%22","Plan":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Ponder%22%20or%20!%22Preordain%22%20or%20!%22Opt%22%20or%20!%22Consider%22%20or%20!%22Brainstorm%22%20or%20!%22Serum%20Visions%22%20or%20!%22Gitaxian%20Probe%22%20or%20!%22Sleight%20of%20Hand%22%20or%20!%22Deliberate%22%20or%20!%22Borne%20Upon%20a%20Wind%22%20or%20!%22Murmuring%20Mystic%22%20or%20!%22Metallurgic%20Summonings%22%20or%20!%22Docent%20of%20Perfection%22%20or%20!%22Stormchaser's%20Talent%22%20or%20!%22Haughty%20Djinn%22%20or%20!%22Favorable%20Winds%22%20or%20!%22Gravitational%20Shift%22%20or%20!%22Windstorm%20Drake%22%20or%20!%22Cynette%2C%20Jelly%20Drover%22%20or%20!%22Grand%20Architect%22%20or%20!%22Soulblade%20Djinn%22%20or%20!%22Archaeomancer%22%20or%20!%22Snapcaster%20Mage%22%20or%20!%22Mission%20Briefing%22%20or%20!%22Alandra%2C%20Sky%20Dreamer%22%20or%20!%22Shipwreck%20Dowser%22","Win plan pieces":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=!%22Talrand%2C%20Sky%20Summoner%22%20or%20!%22Favorable%20Winds%22%20or%20!%22Gravitational%20Shift%22%20or%20!%22Murmuring%20Mystic%22%20or%20!%22Metallurgic%20Summonings%22"},"synergyPoints":["Instant or sorcery (triggers Talrand)","Cheap cantrip (trigger without card loss)","Cost reduction for instants/sorceries","Pumps fliers or tokens","Instant/sorcery recursion"],"pool":[{"label":"Commander trigger: instants and sorceries (Talrand's own text)","query":"id<=u f:commander -is:gamechanger (t:instant or t:sorcery) mv<=3","slot":"Plan","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D3"},{"label":"Cheap cantrips (card-neutral Drakes)","query":"id<=u f:commander -is:gamechanger (t:instant or t:sorcery) mv<=2 o:\"draw a card\"","slot":"Plan","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D2%20o%3A%22draw%20a%20card%22"},{"label":"Cost reducers and other cast-trigger payoffs","query":"id<=u f:commander -is:gamechanger -t:instant -t:sorcery (otag:cost-reducer o:\"instant and sorcery spells\" or o:\"instant or sorcery spell\")","slot":"Mana advantage","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20-t%3Ainstant%20-t%3Asorcery%20(otag%3Acost-reducer%20o%3A%22instant%20and%20sorcery%20spells%22%20or%20o%3A%22instant%20or%20sorcery%20spell%22)"},{"label":"Instant/sorcery recursion","query":"id<=u f:commander -is:gamechanger o:\"instant or sorcery card\" o:graveyard","slot":"Plan","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20o%3A%22instant%20or%20sorcery%20card%22%20o%3Agraveyard"},{"label":"Draw-two+ instants and sorceries","query":"id<=u f:commander -is:gamechanger (t:instant or t:sorcery) mv<=4 (o:\"draw two\" or o:\"draw three\" or o:\"draws two\" or o:\"draw cards equal\")","slot":"Card advantage","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D4%20(o%3A%22draw%20two%22%20or%20o%3A%22draw%20three%22%20or%20o%3A%22draws%20two%22%20or%20o%3A%22draw%20cards%20equal%22)"},{"label":"Anthems for fliers / tokens","query":"id<=u f:commander -is:gamechanger (otag:anthem or otag:power-boost-to-all) (o:flying or o:tokens or o:\"creatures you control\")","slot":"Plan","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(otag%3Aanthem%20or%20otag%3Apower-boost-to-all)%20(o%3Aflying%20or%20o%3Atokens%20or%20o%3A%22creatures%20you%20control%22)"},{"label":"Instant-speed counters and bounce","query":"id<=u f:commander -is:gamechanger (t:instant) mv<=3 (otag:counterspell or otag:removal-nonland or o:\"return target nonland permanent\")","slot":"Interaction","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant)%20mv%3C%3D3%20(otag%3Acounterspell%20or%20otag%3Aremoval-nonland%20or%20o%3A%22return%20target%20nonland%20permanent%22)"},{"label":"Mana-positive spells (untap lands, rituals)","query":"id<=u f:commander -is:gamechanger (t:instant or t:sorcery) (otag:ramp or o:\"untap up to\" or o:\"untap all lands\" or o:\"add {U}\")","slot":"Mana advantage","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20(otag%3Aramp%20or%20o%3A%22untap%20up%20to%22%20or%20o%3A%22untap%20all%20lands%22%20or%20o%3A%22add%20%7BU%7D%22)"},{"label":"Wipes and protection","query":"id<=u f:commander -is:gamechanger (otag:board-wipe or otag:gives-hexproof or otag:phasing) (t:instant or t:sorcery or t:artifact or t:enchantment)","slot":"Interaction","url":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(otag%3Aboard-wipe%20or%20otag%3Agives-hexproof%20or%20otag%3Aphasing)%20(t%3Ainstant%20or%20t%3Asorcery%20or%20t%3Aartifact%20or%20t%3Aenchantment)"}],"template":"default","poolLinks":{"Plan":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D3)%20or%20(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D2%20o%3A%22draw%20a%20card%22)%20or%20(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20o%3A%22instant%20or%20sorcery%20card%22%20o%3Agraveyard)%20or%20(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(otag%3Aanthem%20or%20otag%3Apower-boost-to-all)%20(o%3Aflying%20or%20o%3Atokens%20or%20o%3A%22creatures%20you%20control%22))","Mana advantage":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20-t%3Ainstant%20-t%3Asorcery%20(otag%3Acost-reducer%20o%3A%22instant%20and%20sorcery%20spells%22%20or%20o%3A%22instant%20or%20sorcery%20spell%22))%20or%20(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20(otag%3Aramp%20or%20o%3A%22untap%20up%20to%22%20or%20o%3A%22untap%20all%20lands%22%20or%20o%3A%22add%20%7BU%7D%22))","Card advantage":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant%20or%20t%3Asorcery)%20mv%3C%3D4%20(o%3A%22draw%20two%22%20or%20o%3A%22draw%20three%22%20or%20o%3A%22draws%20two%22%20or%20o%3A%22draw%20cards%20equal%22))","Interaction":"https://scryfall.com/search?as=grid&unique=cards&order=cmc&q=(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(t%3Ainstant)%20mv%3C%3D3%20(otag%3Acounterspell%20or%20otag%3Aremoval-nonland%20or%20o%3A%22return%20target%20nonland%20permanent%22))%20or%20(id%3C%3Du%20f%3Acommander%20-is%3Agamechanger%20(otag%3Aboard-wipe%20or%20otag%3Agives-hexproof%20or%20otag%3Aphasing)%20(t%3Ainstant%20or%20t%3Asorcery%20or%20t%3Aartifact%20or%20t%3Aenchantment))"},"fetched":"December 26, 2026"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const SLOTS=Object.entries(M.structure).filter(([k])=>k!=="Lands");
+const CATS=[["Commander",M.commander.length],...SLOTS];
+const LANDS=M.structure.Lands??38;
+const ID=M.identity.length?M.identity:["C"];
+const syms=m=>(m.match(/\{[^}]+\}/g)||[]).map(x=>x.slice(1,-1));
+const COL={W:["White","var(--w)"],U:["Blue","var(--u)"],B:["Black","var(--b)"],R:["Red","var(--r)"],G:["Green","var(--g)"]};
+const ICON={
+ W:['#f3e9b5','<circle cx="12" cy="12" r="4.2" fill="#1a1814"/><g stroke="#1a1814" stroke-width="2" stroke-linecap="round"><path d="M12 3.2v3M12 17.8v3M3.2 12h3M17.8 12h3M5.8 5.8l2.1 2.1M16.1 16.1l2.1 2.1M5.8 18.2l2.1-2.1M16.1 7.9l2.1-2.1"/></g>'],
+ U:['#a9c8f2','<path d="M12 4c-2.8 4.3-5 7-5 9.6A5 5 0 0 0 17 13.6C17 11 14.8 8.3 12 4z" fill="#0b1f4a"/>'],
+ B:['#c7bcc9','<path d="M12 4.5c-4 0-6.5 2.7-6.5 6 0 2.2 1.1 3.6 2.4 4.4V18h2v-2h1.1v2h2v-2h1.1v2h2v-3.1c1.3-.8 2.4-2.2 2.4-4.4 0-3.3-2.5-6-6.5-6z" fill="#1b141c"/><circle cx="9.4" cy="11" r="1.6" fill="#c7bcc9"/><circle cx="14.6" cy="11" r="1.6" fill="#c7bcc9"/>'],
+ R:['#f5a98a','<path d="M13 3.5c.8 3-1.8 4.2-2.3 6.6-.6-.9-.8-1.9-.6-3-2.8 2-4.1 4.7-4.1 7.2a6 6 0 0 0 12 .2c0-3.3-2.3-4.9-2.2-7.7-1 1-1.5 2-1.4 3.2-1.3-2.1.7-4.2-1.4-6.5z" fill="#1a110e"/>'],
+ G:['#a3d3a8','<path d="M12 3.5 6.5 12h3L6 17.5h5V20.5h2V17.5h5L14.5 12h3z" fill="#0f2414"/>']
+};
+const pip=s=>{
+  if(ICON[s])return `<svg viewBox="0 0 24 24" aria-label="${s}"><circle cx="12" cy="12" r="11" fill="${ICON[s][0]}"/>${ICON[s][1]}</svg>`;
+  const hy=s.split("/");
+  if(hy.length===2&&ICON[hy[0]]&&ICON[hy[1]])return `<svg viewBox="0 0 24 24" aria-label="${esc(s)}"><path d="M12 1a11 11 0 0 0 0 22z" fill="${ICON[hy[0]][0]}"/><path d="M12 1a11 11 0 0 1 0 22z" fill="${ICON[hy[1]][0]}"/><text x="12" y="16" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="9" fill="#1a1a1a">${esc(s)}</text></svg>`;
+  return `<svg viewBox="0 0 24 24" aria-label="${esc(s)}"><circle cx="12" cy="12" r="11" fill="#cbc5c0"/><text x="12" y="16.5" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="${s.length>1?11:14}" fill="#1a1a1a">${esc(s)}</text></svg>`;
+};
+const manaHTML=m=>`<span class="mana" aria-label="${esc(m)}">${syms(m).map(pip).join("")}</span>`;
+const colorsIn=c=>[..."WUBRG"].filter(k=>syms(c.m).some(s=>s.split("/").includes(k)));
+const colorOf=c=>{const k=colorsIn(c);return k.length>1?"gold":k.length?k[0].toLowerCase():"c"};
+const WIN=new Set((M.winPlan?.pieces||[]).map(x=>x.toLowerCase()));
+const SYN={},SYNL={};
+(M.synergies||[]).forEach((s,i)=>{const re=new RegExp(s.pattern,"im");const f=s.field||"o";const raw=c=>f==="t"?c.t:f==="n"?c.n:f==="to"?c.t+"\n"+c.o:c.o;const txt=c=>s.strip?raw(c).replace(/\([^)]*\)/g,""):raw(c);SYN["s"+i]=c=>c.v>=(s.minMv??0)&&c.c!=="Lands"&&re.test(txt(c));SYNL["s"+i]=s.label});
+if(WIN.size){SYN.win=c=>WIN.has(c.n.toLowerCase());SYNL.win="Win plan"}
+const inPkg=(c,p)=>c.c===p||(c.also||"").split(", ").includes(p);
+const PKG={},PKGL={};
+if(M.template==="8x8"||M.template==="custom")CATS.forEach(([p],i)=>{if(p==="Commander")return;PKG["p"+i]=c=>c.c!=="Lands"&&c.c!=="Maybeboard"&&inPkg(c,p);PKGL["p"+i]=p});
+const TEST={...PKG,...SYN},TESTL={...PKGL,...SYNL};
+const core=D.filter(c=>c.c!=="Lands"&&c.c!=="Maybeboard");
+const landCards=D.filter(c=>c.c==="Lands");
+const landCount=landCards.reduce((a,c)=>a+(c.q||1),0);
+const nonCmd=core.filter(c=>c.c!=="Commander");
+const avgOf=a=>a.length?(a.reduce((s,c)=>s+c.v,0)/a.length).toFixed(2):"0";
+$("topbar").textContent=M.topbar||`BRACKET ${M.bracket??"?"} · ${ID.join("")}`;
+$("title").textContent=M.title;
+$("desc").textContent=M.description||"";
+document.title=M.title+" deck sheet";
+if(M.palette)Object.entries(M.palette).forEach(([k,v])=>document.documentElement.style.setProperty("--"+k,v));
+const synKeys=Object.keys(SYN);
+$("figs").innerHTML=[
+ [(core.reduce((a,c)=>a+(c.q||1),0)+landCount)+" / 100","cards in the deck"],
+ [avgOf(nonCmd),"average mana value, commander excluded"],
+ ...synKeys.slice(0,2).map(k=>[core.filter(SYN[k]).length,SYNL[k]])
+].map(([a,b])=>`<div><span class="fig-num">${esc(a)}</span><small>${esc(b)}</small></div>`).join("");
+/* win plan */
+const FLOOR={1:9,2:8,3:6,4:4,5:1};
+if(M.winPlan?.primary){
+ const wt=M.winPlan.turn,fl=FLOOR[M.bracket??2];
+ $("win").innerHTML=`${wt!=null?`<p class="lab" style="color:${wt<fl?"var(--r)":"var(--pe)"};margin:0 0 6px">Target: ${esc(M.turnLabel||("turn "+wt))} · Bracket ${esc(M.bracket??2)} floor: turn ${fl}${wt<fl?" · plays above bracket":""}</p>`:""}<p><b>Primary.</b> ${esc(M.winPlan.primary)}</p>${M.winPlan.backup?`<p><b>Backup.</b> ${esc(M.winPlan.backup)}</p>`:""}${M.winPlan.afterWipe?`<p><b>After our own wipe.</b> ${esc(M.winPlan.afterWipe)}</p>`:""}${(M.winPlan.alternates||[]).map(a=>`<p><b>Alternate.</b> ${esc(a)}</p>`).join("")}${WIN.size?`<p class="note">Pieces: ${[...(M.winPlan.pieces||[])].map(esc).join(", ")}</p>`:""}`;
+}else $("win").closest(".card").remove();
+if((M.synergyPoints||[]).length){
+ $("pool").innerHTML=`<ul>${M.synergyPoints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+}else $("poolcard").remove();
+if(!M.winPlan?.primary&&!(M.synergyPoints||[]).length)$("winsec").remove();
+/* curve */
+const CV={all:["All cards",c=>true],noint:["Without interaction",c=>c.c!=="Interaction"]};
+let cv="noint";
+const drawCurve=()=>{
+ $("curvechips").innerHTML=Object.entries(CV).map(([k,[l]])=>`<button type="button" data-k="${k}" aria-pressed="${cv===k}">${l}</button>`).join("");
+ const pool=core.filter(CV[cv][1]);
+ const keys=["w","u","b","r","g","gold","c"];
+ const bins=[...Array(9)].map(()=>Object.fromEntries([...keys,"t"].map(k=>[k,0])));
+ pool.forEach(c=>{const b=bins[Math.min(c.v,8)];b[colorOf(c)]++;b.t++});
+ const mx=Math.max(1,...bins.map(b=>b.t));
+ $("curvenote").textContent=`${pool.length} cards shown, average mana value ${avgOf(pool.filter(c=>c.c!=="Commander"))} without the commander.`;
+ $("curve").innerHTML=bins.map(b=>`<div class="col" title="${b.t} cards">${b.t?`<b style="bottom:${b.t/mx*100}%">${b.t}</b>`:""}${keys.map(k=>b[k]?`<div class="seg" style="height:${b[k]/mx*100}%;background:var(--${k})"></div>`:"").join("")}</div>`).join("");
+ $("xl").innerHTML=bins.map((b,i)=>`<span>${i===8?"8+":i}</span>`).join("");
+};
+$("curvechips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cv=b.dataset.k;drawCurve()});
+drawCurve();
+$("legend").innerHTML=[...ID.filter(k=>COL[k]).map(k=>COL[k]),["Multicolor","var(--gold)"],["Colorless","var(--c)"]].map(([l,c])=>`<span><i style="background:${c}"></i>${l}</span>`).join("");
+/* pips */
+const pc={};ID.forEach(k=>{if(COL[k])pc[k]=0});
+core.forEach(c=>syms(c.m).forEach(s=>s.split("/").forEach(x=>{if(x in pc)pc[x]+=(c.q||1)})));
+const tot=Object.values(pc).reduce((a,b)=>a+b,0)||1;
+$("pipbar").innerHTML=Object.keys(pc).map(k=>pc[k]?`<span style="width:${pc[k]/tot*100}%;background:${COL[k][1]}">${k} ${pc[k]}</span>`:"").join("");
+const top=Object.keys(pc).sort((a,b)=>pc[b]-pc[a])[0];
+$("piptext").textContent=Object.keys(pc).length?Object.keys(pc).map(k=>`${pc[k]} ${COL[k][0].toLowerCase()}`).join(", ")+` pips.${Object.keys(pc).length>1?` ${COL[top][0]} carries ${Math.round(pc[top]/tot*100)}% of the color weight.`:""}`:"Colorless deck.";
+const BASIC={W:"Plains",U:"Island",B:"Swamp",R:"Mountain",G:"Forest"};
+const makes=(c,k)=>c.t.includes(BASIC[k])||c.o.includes("{"+k+"}")||/any color|commander's color identity|basic land card/i.test(c.o)||(/Search your library/.test(c.o)&&c.o.includes(BASIC[k]));
+$("lands").innerHTML=Object.keys(pc).map(k=>{const n=landCards.filter(c=>makes(c,k)).reduce((a,c)=>a+(c.q||1),0);return `<div class="row"><span>${COL[k][0]} sources</span><div class="meter"><i style="width:${Math.min(n/LANDS,1)*100}%;background:${COL[k][1]}"></i></div><span>${n}</span></div>`}).join("");
+$("landnote").textContent=`Lands that can make or fetch each color, out of ${landCount}. Fetch lands count for every color they can find.`;
+/* slots */
+const cnt=k=>core.filter(c=>c.c===k).reduce((a,c)=>a+(c.q||1),0);
+$("slots").innerHTML=[["Lands",landCount,LANDS],...CATS.map(([k,t])=>[k,cnt(k),t])].map(([l,h,t])=>`<div class="row"><span>${esc(l)}</span><div class="meter"><i class="${h>=t?"full":""}" style="width:${t?Math.min(h/t,1)*100:0}%"></i></div><span>${h} / ${t}</span></div>`).join("");
+$("syn").innerHTML=synKeys.map(k=>{const n=core.filter(SYN[k]).length;return `<div class="row"><span>${esc(SYNL[k])}</span><div class="meter"><i style="width:${n/core.length*100}%"></i></div><span>${n} / ${core.length}</span></div>`}).join("")||`<p class="note">Add "synergies" to the deck file to track themes here.</p>`;
+$("synnote").textContent=(M.synergies||[]).filter(s=>s.help).map(s=>`${s.label}: ${s.help}`).join(" ");
+/* list */
+let filt=null;
+const drawChips=()=>{$("chips").innerHTML=[["all","All cards"],...Object.entries(TESTL)].map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${(filt||"all")===k}">${esc(l)}</button>`).join("")};
+const extraCats=[...new Set(core.map(c=>c.c).filter(c=>!CATS.some(x=>x[0]===c)))];
+const drawList=()=>{
+ $("list").innerHTML=[...CATS.map(x=>x[0]),...extraCats,"Lands","Maybeboard"].map(cat=>{
+  const mb=cat==="Maybeboard";
+  const all=D.filter(c=>c.c===cat);
+  if(!all.length&&mb)return "";
+  const cs=all.filter(c=>!filt||TEST[filt](c));
+  const have=all.reduce((a,c)=>a+(c.q||1),0);
+  const tgt=cat==="Lands"?LANDS:(CATS.find(x=>x[0]===cat)||[0,"?"])[1];
+  const lk=M.links?.[cat];
+  const pq=(M.pool||[]).filter(q=>q.slot===cat);
+  const pl=pq.length?(pq.length===1?pq[0].url:M.poolLinks?.[cat]):null;
+  return `<div class="cat"><h3>${esc(cat)} <span>${pl?`<a href="${esc(pl)}" title="The pool these cards were picked from: ${esc(pq.map(q=>q.query).join(" or "))}" style="color:inherit;margin-right:12px">Scryfall ↗</a>`:lk?`<a href="${esc(lk)}" style="color:inherit;margin-right:12px">Scryfall ↗</a>`:""}${mb?have+" cards, not counted":have+" / "+tgt}</span></h3>${cs.length?cs.map(c=>`<div class="cardrow" tabindex="0" role="button" aria-expanded="false"><div><span class="nm">${c.q>1?c.q+"× ":""}${esc(c.n)}</span>${c.opt?`<span class="opt">${esc(c.opt)}</span>`:""}</div>${manaHTML(c.m)}<div class="meta"><span>${esc(c.t)}</span>${c.also?`<span>Also: ${esc(c.also)}</span>`:""}${cat==="Lands"||!synKeys.length?"":`<span class="dots">${synKeys.map(k=>`<span class="dot ${SYN[k](c)?"on":""}">${esc(SYNL[k])}</span>`).join("")}</span>`}</div><div class="ot">${c.note?esc(c.note)+"\n\n":""}${esc(c.o)}\n<a href="${esc(c.u)}">Open on Scryfall</a></div></div>`).join(""):`<div class="empty">No cards here match this filter.</div>`}</div>`}).join("");
+};
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filt=b.dataset.k==="all"?null:b.dataset.k;drawChips();drawList()});
+const toggle=r=>{r.classList.toggle("open");r.setAttribute("aria-expanded",r.classList.contains("open"))};
+$("list").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".cardrow");if(r)toggle(r)});
+$("list").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("cardrow")){e.preventDefault();toggle(e.target)}});
+drawChips();drawList();
+/* checklist: **bold** in items */
+const rich=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+if((M.checklist||[]).length)$("checks").innerHTML=M.checklist.map(g=>`<div class="card"><h3>${esc(g.title)}</h3><ul>${g.items.map(i=>`<li>${rich(i)}</li>`).join("")}</ul></div>`).join("");
+else $("checksec").remove();
+/* history: newest first */
+const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+if((M.history||[]).length)$("history").innerHTML=M.history.map(h=>`<div class="card hist"><div class="lab hd"><span>${esc(h.date)}</span><b>${esc(h.title)}</b></div>${h.why?`<p>${esc(h.why)}</p>`:""}${(h.in||[]).length||(h.out||[]).length?`<div class="io"><div><span class="lab in">In</span><ul>${li(h.in)}</ul></div><div><span class="lab outl">Out</span><ul>${li(h.out)}</ul></div></div>`:""}</div>`).join("");
+else $("histsec").remove();
+/* games */
+if((M.games||[]).length)$("games").innerHTML=M.games.map(g=>`<div class="card hist"><div class="lab hd"><span>${esc(g.date)}</span><b>${esc(g.result)}</b></div>${g.notes?`<p>${esc(g.notes)}</p>`:""}</div>`).join("");
+else $("gamesec").remove();
+/* export */
+$("exp").value=M.export;
+$("copyexp").addEventListener("click",async()=>{const msg=$("copymsg");try{await navigator.clipboard.writeText($("exp").value);msg.textContent="Copied."}catch(e){$("exp").focus();$("exp").select();msg.textContent="Selected. Press Ctrl+C or Cmd+C to copy."}});
+$("foot").textContent=`Card text from Scryfall, fetched ${M.fetched}. Tap a card to read its text.`;
+}
+</script>
+
+</body>
+</html>

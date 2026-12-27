@@ -1,0 +1,695 @@
+{
+  "name": "Talrand Drake Storm",
+  "commander": [
+    "Talrand, Sky Summoner"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 mono-blue spellslinger: cheap instants and sorceries make Drakes, which win in the air.",
+  "profile": "test-jobtest-on",
+  "builtWith": {
+    "version": "0.4.0",
+    "content": "640b49119ecc",
+    "date": "December 26, 2026",
+    "features": {
+      "jobTest": true,
+      "compoundQueries": false,
+      "synergyTiers": false,
+      "edhrecSafetyNet": false,
+      "mvSecondPass": false
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": [
+      "Talrand, Sky Summoner",
+      "Grand Architect",
+      "Favorable Winds",
+      "Murmuring Mystic",
+      "Shark Typhoon"
+    ],
+    "primary": "Talrand lands turn 4 (turn 3 with Sol Ring or a reducer); cheap cantrips and interaction each make a 2/2 flying Drake. By turn 8 (untested) 6-10 Drakes, pumped by blue anthems (Grand Architect, Favorable Winds, Heraldic Banner, Coat of Arms), swing in the air for lethal over two turns.",
+    "turn": 8,
+    "backup": "If Talrand is answered: Murmuring Mystic, Hermes and Shark Typhoon make flying tokens off the same spells; Talrand's Invocation and recast Talrand (counterspells keep him alive).",
+    "afterWipe": "The deck runs no wipe that kills its own creatures. After an opponent's wipe, Shark Typhoon (enchantment) and recast Talrand rebuild from the hand of cheap spells."
+  },
+  "cards": [
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Profile exemption: turn-1 rock making one more mana than it costs; puts Talrand down turn 3."
+    },
+    {
+      "name": "Heraldic Banner",
+      "slot": "Mana advantage",
+      "note": "Rock that feeds the win: name blue, every Drake gets +1/+0."
+    },
+    {
+      "name": "Baral, Chief of Compliance",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Thunderclap Drake",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Mocking Sprite",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Haughty Djinn",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Case of the Ransacked Lab",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Jace's Sanctum",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Curious Homunculus // Voracious Reader",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "High Tide",
+      "slot": "Mana advantage"
+    },
+    {
+      "name": "Archmage Emeritus",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Archmage of Runes",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Deep Analysis",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Behold the Multiverse",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Think Twice",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Trail of Evidence",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "The Mechanist, Aerial Artisan",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Fact or Fiction",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Quick Study",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Thirst for Discovery",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Counterspell",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Arcane Denial",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Negate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Swan Song",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Mana Leak",
+      "slot": "Interaction"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Pongify",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Rapid Hybridization",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Reality Shift",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Into the Roil",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Snap",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Unwind",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Resculpt",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Slip Out the Back",
+      "slot": "Interaction",
+      "note": "Phases out Talrand: survives destroy, exile, -X/-X and sacrifice wipes. Protects one creature only."
+    },
+    {
+      "name": "Spell Pierce",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Ponder",
+      "slot": "Plan"
+    },
+    {
+      "name": "Preordain",
+      "slot": "Plan"
+    },
+    {
+      "name": "Opt",
+      "slot": "Plan"
+    },
+    {
+      "name": "Consider",
+      "slot": "Plan"
+    },
+    {
+      "name": "Brainstorm",
+      "slot": "Plan"
+    },
+    {
+      "name": "Serum Visions",
+      "slot": "Plan"
+    },
+    {
+      "name": "Gitaxian Probe",
+      "slot": "Plan"
+    },
+    {
+      "name": "Thought Scour",
+      "slot": "Plan"
+    },
+    {
+      "name": "Frantic Search",
+      "slot": "Plan"
+    },
+    {
+      "name": "Murmuring Mystic",
+      "slot": "Plan"
+    },
+    {
+      "name": "Shark Typhoon",
+      "slot": "Plan"
+    },
+    {
+      "name": "Hermes, Overseer of Elpis",
+      "slot": "Plan"
+    },
+    {
+      "name": "Talrand's Invocation",
+      "slot": "Plan"
+    },
+    {
+      "name": "Grand Architect",
+      "slot": "Plan"
+    },
+    {
+      "name": "Favorable Winds",
+      "slot": "Plan"
+    },
+    {
+      "name": "Coat of Arms",
+      "slot": "Plan",
+      "note": "Symmetric: also pumps opponents' tribal boards. Cast when your Drake count outnumbers any opponent's shared-type creatures."
+    },
+    {
+      "name": "Snapcaster Mage",
+      "slot": "Plan"
+    },
+    {
+      "name": "Archaeomancer",
+      "slot": "Plan"
+    },
+    {
+      "name": "Mnemonic Wall",
+      "slot": "Plan"
+    },
+    {
+      "name": "Sphinx of Forgotten Lore",
+      "slot": "Plan"
+    },
+    {
+      "name": "Niblis of Frost",
+      "slot": "Plan"
+    },
+    {
+      "name": "Deduce",
+      "slot": "Plan"
+    },
+    {
+      "name": "Dreams of Laguna",
+      "slot": "Plan"
+    },
+    {
+      "name": "Lórien Revealed",
+      "slot": "Plan"
+    },
+    {
+      "name": "Stormchaser's Talent",
+      "slot": "Plan"
+    },
+    {
+      "name": "Dive Down",
+      "slot": "Plan"
+    },
+    {
+      "name": "Island",
+      "slot": "Lands",
+      "qty": 35
+    },
+    {
+      "name": "Mystic Sanctuary",
+      "slot": "Lands"
+    },
+    {
+      "name": "Otawara, Soaring City",
+      "slot": "Lands",
+      "also": [
+        "Interaction"
+      ]
+    },
+    {
+      "name": "Castle Vantress",
+      "slot": "Lands"
+    }
+  ],
+  "maybeboard": [],
+  "history": [
+    {
+      "date": "December 26, 2026",
+      "title": "Initial fill",
+      "why": "Drill 6 fill from the saved queries. Mana and card advantage slots hold only cards that pass the job test (net mana / net cards by turn 8); interaction and most advantage cards are instants or sorceries so they also make Drakes.",
+      "in": [
+        "Sol Ring",
+        "Heraldic Banner",
+        "Baral, Chief of Compliance",
+        "Thunderclap Drake",
+        "Mocking Sprite",
+        "Haughty Djinn",
+        "Case of the Ransacked Lab",
+        "Jace's Sanctum",
+        "Curious Homunculus // Voracious Reader",
+        "High Tide",
+        "Archmage Emeritus",
+        "Archmage of Runes",
+        "Deep Analysis",
+        "Behold the Multiverse",
+        "Think Twice",
+        "Trail of Evidence",
+        "The Mechanist, Aerial Artisan",
+        "Fact or Fiction",
+        "Quick Study",
+        "Thirst for Discovery",
+        "Counterspell",
+        "Arcane Denial",
+        "Negate",
+        "Swan Song",
+        "Mana Leak",
+        "An Offer You Can't Refuse",
+        "Pongify",
+        "Rapid Hybridization",
+        "Reality Shift",
+        "Into the Roil",
+        "Snap",
+        "Unwind",
+        "Resculpt",
+        "Slip Out the Back",
+        "Spell Pierce",
+        "Ponder",
+        "Preordain",
+        "Opt",
+        "Consider",
+        "Brainstorm",
+        "Serum Visions",
+        "Gitaxian Probe",
+        "Thought Scour",
+        "Frantic Search",
+        "Murmuring Mystic",
+        "Shark Typhoon",
+        "Hermes, Overseer of Elpis",
+        "Talrand's Invocation",
+        "Grand Architect",
+        "Favorable Winds",
+        "Coat of Arms",
+        "Snapcaster Mage",
+        "Archaeomancer",
+        "Mnemonic Wall",
+        "Sphinx of Forgotten Lore",
+        "Niblis of Frost",
+        "Deduce",
+        "Dreams of Laguna",
+        "Lórien Revealed",
+        "Stormchaser's Talent",
+        "Dive Down",
+        "Island",
+        "Mystic Sanctuary",
+        "Otawara, Soaring City",
+        "Castle Vantress"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Template changed",
+      "why": "One value source (cast an instant or sorcery) and the cantrip query alone returns 107 feeders, so the default holds. Numbers unchanged: 38 lands is the profile minimum, and with a 4-drop commander and a deck of 1-2 mana spells the curve gives no reason to cut mana. Interaction and card advantage slots are filled with instants and sorceries so they also fire Talrand. Proposal in place of player sign-off (player unavailable)."
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Instant or sorcery (casts trigger Talrand)",
+    "Cheap (mv<=2) so several cast per turn",
+    "Replaces itself (cantrip)",
+    "Rewards casting noncreature/instant-sorcery spells",
+    "Pumps or uses flyers / tokens"
+  ],
+  "valueSources": [
+    {
+      "source": "Talrand: whenever you cast an instant or sorcery, create a 2/2 flying Drake",
+      "needs": "Cheap instants and sorceries, ideally ones that replace themselves; ways to recast them; payoffs for a wide flying board",
+      "query": "id<=u f:commander (t:instant or t:sorcery) mv<=3"
+    }
+  ],
+  "signature": {
+    "ability": "Create a 2/2 flying Drake whenever you cast an instant or sorcery",
+    "firedBy": "Casting an instant or sorcery spell (copies are not cast and do not trigger)",
+    "enablers": [
+      "Ponder",
+      "Preordain",
+      "Opt",
+      "Consider",
+      "Brainstorm",
+      "Serum Visions",
+      "Gitaxian Probe",
+      "Thought Scour",
+      "Frantic Search",
+      "Deduce",
+      "Dreams of Laguna",
+      "Think Twice",
+      "Deep Analysis",
+      "Behold the Multiverse",
+      "Fact or Fiction",
+      "Quick Study",
+      "Thirst for Discovery",
+      "High Tide",
+      "Talrand's Invocation",
+      "Lórien Revealed",
+      "Dive Down",
+      "Counterspell",
+      "Arcane Denial",
+      "Negate",
+      "Swan Song",
+      "Mana Leak",
+      "An Offer You Can't Refuse",
+      "Pongify",
+      "Rapid Hybridization",
+      "Reality Shift",
+      "Into the Roil",
+      "Snap",
+      "Unwind",
+      "Resculpt",
+      "Slip Out the Back",
+      "Spell Pierce"
+    ],
+    "byTurn": 4,
+    "repeatable": "Snapcaster Mage, Archaeomancer, Mnemonic Wall and Sphinx of Forgotten Lore recast spent spells; Think Twice and Deep Analysis cast twice."
+  },
+  "synergies": [
+    {
+      "label": "Instant or sorcery",
+      "pattern": "^(Instant|Sorcery)",
+      "field": "t",
+      "query": "(t:instant or t:sorcery)"
+    },
+    {
+      "label": "Draws a card",
+      "pattern": "draw a card",
+      "field": "o",
+      "query": "o:\"draw a card\""
+    },
+    {
+      "label": "Spell-cast payoff",
+      "pattern": "(cast|copy) an instant or sorcery|noncreature spell",
+      "field": "o",
+      "query": "(o:\"cast an instant or sorcery\" or o:\"cast a noncreature spell\")"
+    },
+    {
+      "label": "Flyers / tokens",
+      "pattern": "creatures? you control (get|gain|have)|flying",
+      "field": "o",
+      "query": "o:\"creatures you control get\""
+    }
+  ],
+  "engine": {
+    "name": "Spell-cast token maker (linear: Drakes do not carry the trigger)",
+    "roles": [
+      {
+        "role": "Fuel: cheap cantrip instants/sorceries",
+        "cards": [
+          "Ponder",
+          "Preordain",
+          "Opt",
+          "Consider",
+          "Brainstorm",
+          "Serum Visions",
+          "Gitaxian Probe",
+          "Thought Scour",
+          "Frantic Search",
+          "Deduce",
+          "Dreams of Laguna",
+          "Think Twice"
+        ]
+      },
+      {
+        "role": "Cost reducers",
+        "cards": [
+          "Baral, Chief of Compliance",
+          "Thunderclap Drake",
+          "Mocking Sprite",
+          "Haughty Djinn",
+          "Case of the Ransacked Lab",
+          "Jace's Sanctum",
+          "Curious Homunculus",
+          "Archmage of Runes"
+        ]
+      },
+      {
+        "role": "Spell recursion (recast fuel)",
+        "cards": [
+          "Snapcaster Mage",
+          "Archaeomancer",
+          "Mnemonic Wall",
+          "Sphinx of Forgotten Lore",
+          "Mystic Sanctuary",
+          "Stormchaser's Talent"
+        ]
+      },
+      {
+        "role": "Payoffs for a wide flying board (anthems, overrun)",
+        "cards": [
+          "Grand Architect",
+          "Favorable Winds",
+          "Coat of Arms",
+          "Heraldic Banner"
+        ]
+      },
+      {
+        "role": "Second cast-trigger payoffs (stack value on the same trigger)",
+        "cards": [
+          "Murmuring Mystic",
+          "Shark Typhoon",
+          "Hermes, Overseer of Elpis",
+          "Archmage Emeritus",
+          "Trail of Evidence",
+          "The Mechanist, Aerial Artisan",
+          "Niblis of Frost"
+        ]
+      },
+      {
+        "role": "Protection for Talrand and the board",
+        "cards": [
+          "Slip Out the Back",
+          "Dive Down",
+          "Counterspell",
+          "Negate",
+          "Swan Song",
+          "Otawara, Soaring City"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander trigger: cheap cantrip instants/sorceries (107)",
+      "query": "id<=u f:commander -is:gamechanger (t:instant or t:sorcery) mv<=2 o:\"draw a card\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Instant/sorcery cost reducers (20)",
+      "query": "id<=u f:commander -is:gamechanger (otag:cost-reducer-instant or otag:cost-reducer-sorcery or o:\"instant and sorcery spells you cast cost\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Spells that make or untap mana (29)",
+      "query": "id<=u f:commander -is:gamechanger (t:instant or t:sorcery) (o:\"untap up to\" or o:\"untap all lands\" or o:\"add {\" or o:\"Treasure\")",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Second cast-trigger payoffs (87)",
+      "query": "id<=u f:commander -is:gamechanger -t:land (o:\"whenever you cast an instant or sorcery\" or o:\"whenever you cast a noncreature spell\" or o:\"magecraft\") -t:instant -t:sorcery",
+      "slot": "Plan"
+    },
+    {
+      "label": "Spell recursion (38)",
+      "query": "id<=u f:commander -is:gamechanger (o:\"instant or sorcery card from your graveyard\" or o:\"instant and sorcery cards from your graveyard\" or (o:\"flashback\" o:\"instant or sorcery\"))",
+      "slot": "Plan"
+    },
+    {
+      "label": "Team pumps for a flying token board (97)",
+      "query": "id<=u f:commander -is:gamechanger (otag:power-boost-to-all or o:\"creatures you control get\" or o:\"creature tokens you control\" or o:\"flying creatures you control\") -t:land",
+      "slot": "Plan"
+    },
+    {
+      "label": "Instant/sorcery interaction mv<=3 (339)",
+      "query": "id<=u f:commander -is:gamechanger (t:instant or t:sorcery) mv<=3 (otag:counterspell or otag:removal or otag:bounce) -o:\"draw a card\"",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Instant/sorcery card advantage (168)",
+      "query": "id<=u f:commander -is:gamechanger (t:instant or t:sorcery) (otag:card-advantage or otag:draw) (o:\"draw two\" or o:\"draw three\" or o:\"draws two\" or o:\"draw cards\" or o:\"investigate\")",
+      "slot": "Card advantage"
+    }
+  ],
+  "template": "default",
+  "considered": [
+    {
+      "name": "Primal Amulet",
+      "slot": "Mana advantage",
+      "why": "4 mana for a 1-mana discount; needs four spells to flip. Slower than the 2-3 mana reducers taken."
+    },
+    {
+      "name": "Wizards of Thay",
+      "slot": "Mana advantage",
+      "why": "4-mana reducer; the 2-3 mana reducers pay back sooner."
+    },
+    {
+      "name": "Chakra Meditation",
+      "slot": "Card advantage",
+      "why": "Job test: draw-then-discard on each spell is a loot, not net cards, without three Lessons."
+    },
+    {
+      "name": "Pirate's Prize",
+      "slot": "Card advantage",
+      "why": "4 mana for two cards plus a Treasure; Quick Study and Behold do the job cheaper at instant speed."
+    },
+    {
+      "name": "Divination",
+      "slot": "Card advantage",
+      "why": "Sorcery-speed Quick Study; Quick Study taken."
+    },
+    {
+      "name": "Metallurgic Summonings",
+      "slot": "Plan",
+      "why": "5 mana; with a curve of 1-2 mana spells it makes 1/1 and 2/2 Constructs, worse than Shark Typhoon's flying Sharks."
+    },
+    {
+      "name": "Swarm Intelligence",
+      "slot": "Plan",
+      "why": "7 mana, and copies are not cast so they make no Drakes."
+    },
+    {
+      "name": "Docent of Perfection",
+      "slot": "Plan",
+      "why": "Its flip anthem pumps Wizards, not Drakes."
+    },
+    {
+      "name": "Eldrazi Monument",
+      "slot": "Plan",
+      "why": "Upkeep sacrifice costs a Drake every turn; Favorable Winds and Grand Architect pump without the tax."
+    },
+    {
+      "name": "Remand",
+      "slot": "Interaction",
+      "why": "Tempo only at a four-player table; Mana Leak and Counterspell answer for good."
+    },
+    {
+      "name": "Force of Negation",
+      "slot": "Interaction",
+      "why": "The free mode exiles a card from hand; Negate does the job at Bracket 2."
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turns 1-3: cantrips (Ponder, Preordain, Opt, Consider) and a reducer (Baral, Thunderclap Drake, Mocking Sprite, Curious Homunculus). Sol Ring on turn 1 puts Talrand down on turn 3.",
+        "Cast **Talrand before** your spells: every instant or sorcery cast before him makes nothing. Hold cheap spells until he is on the board, unless you need to dig for lands.",
+        "Play at instant speed on opponents' turns: counterspells, removal and draw spells each make a Drake at the end of their turn, so the Drakes can attack on yours.",
+        "Recursion (Snapcaster, Archaeomancer, Mnemonic Wall) brings back a counterspell or Deep Analysis; each recast is one more Drake.",
+        "Anthems (Grand Architect, Favorable Winds, Heraldic Banner naming blue) go down once you have 3+ Drakes; Coat of Arms only when your board outnumbers any opponent's shared-type creatures."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Keep one counterspell up once Talrand and a Drake board are out: a counterspell is the deck's only answer to a sacrifice or -X/-X wipe of the whole board.",
+        "Hold Slip Out the Back or Dive Down for Talrand himself when removal is likely.",
+        "Don't dump every Drake-maker in one turn into an open opponent with a wipe; keep spells in hand to rebuild."
+      ]
+    },
+    {
+      "title": "Protection by wipe type",
+      "items": [
+        "**Counterspell, Negate, Swan Song, Arcane Denial, Mana Leak**: stop any wipe spell (destroy, exile, -X/-X, sacrifice, damage). They do not stop a wipe from an activated ability or a creature's enters trigger (Negate, Swan Song also don't stop creature spells).",
+        "**Slip Out the Back**: phases out one creature (Talrand); survives destroy, exile, -X/-X and sacrifice. The Drakes are not protected.",
+        "**Dive Down**: hexproof against targeted removal only; does nothing against a wipe.",
+        "**Otawara**: bounce Talrand to hand in response to a wipe, recast without tax (from hand)."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Pongify and Rapid Hybridization give the opponent a 3/3; use them on threats bigger than 3/3.",
+        "Thought Scour, Deep Analysis and Thirst for Discovery can target you; Thought Scour fuels Haughty Djinn and recursion.",
+        "Gitaxian Probe can cost 2 life in place of {U}."
+      ]
+    }
+  ]
+}

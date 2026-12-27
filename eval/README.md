@@ -149,3 +149,12 @@ Results so far:
   two builds a side, inside judge noise, and Sythis barely tests the rule
   (nearly every enchantment draws). Stays off until it is retested under
   [METHODOLOGY.md](METHODOLOGY.md) (`mcp/jobtest-2026-12-26/scores.md`).
+- 2026-12-26, `jobTest` stress (Talrand, Anje, off only): 5.7 non-netting
+  advantage cards per deck; the problem exists. Not disproved
+  (`mcp/jobtest-stress-2026-12-26/scores.md`).
+- 2026-12-26, `jobTest` full on/off (Talrand, Anje, 6 builds a side): judged
+  on 38.25, off 38.5; on had 2.0 fewer non-netting cards (all on Anje).
+  **Inconclusive, stays off.** A strict job test cut Anje's rummagers and
+  produced the lowest list; next candidate is a variant that moves
+  plan-serving cards instead of cutting them
+  (`mcp/jobtest-full-2026-12-26/scores.md`).

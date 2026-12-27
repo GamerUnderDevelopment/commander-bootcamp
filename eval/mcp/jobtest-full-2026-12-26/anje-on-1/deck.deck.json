@@ -1,0 +1,1023 @@
+{
+  "name": "Anje Falkenrath Madness Burn",
+  "commander": [
+    "Anje Falkenrath"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 Rakdos madness: Anje loots, madness untaps her, discards drain and burn the table. No infinite combos.",
+  "profile": "test-jobtest-on",
+  "builtWith": {
+    "version": "0.4.0",
+    "content": "640b49119ecc",
+    "date": "December 26, 2026",
+    "features": {
+      "jobTest": true,
+      "compoundQueries": false,
+      "synergyTiers": false,
+      "edhrecSafetyNet": false,
+      "mvSecondPass": false
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Madness": 12,
+    "Discard payoffs": 11,
+    "Discard outlets": 8,
+    "Card advantage": 7,
+    "Mana advantage": 9,
+    "Removal": 9,
+    "Wipes and protection": 5
+  },
+  "winPlan": {
+    "pieces": [
+      "Glint-Horn Buccaneer",
+      "Magmakin Artillerist",
+      "Faith of the Devoted",
+      "Feast of Sanity",
+      "Exsanguinate"
+    ],
+    "primary": "Discard-trigger drain: with one or two per-discard payoffs out, Anje loots several times a turn off madness untaps. Glint-Horn Buccaneer, Magmakin Artillerist, Tinybones, Brallin and Faith of the Devoted (pay {1} each) hit every opponent on each discard; Feast of Sanity and Spider-Man hit one target per discard; Monument to Endurance drains 3 once per turn; Psychosis Crawler drains each opponent per loot draw. Madness burn (Fiery Temper, Alms, Avacyn's Judgment) adds reach. Proposal in place of sign-off (player unavailable).",
+    "turn": 8,
+    "backup": "X drain/burn top-off once opponents are low: Exsanguinate and Firestorm (its discard-X cost fires per-card payoffs X times, Magmakin and Spider-Man once for X), plus draw-trigger drains (Psychosis Crawler, Ro Laren once per turn) and Fiery Confluence (6 to each opponent).",
+    "afterWipe": "Noncreature payoffs survive creature wipes (Blasphemous Act, Mount Doom): Faith of the Devoted (each opponent), Feast of Sanity (one target) and Monument to Endurance (3 drain once per turn) keep working off any discard (rummage spells, channel lands, Fogwell's Gym, Anje recast), and Exsanguinate, Firestorm and Fiery Confluence are spells.",
+    "alternates": [
+      "Alternative (not chosen): reanimator, discarding fatties to Anje and returning them (Archon of Cruelty-style) - more swingy, needs tutors/reanimation density.",
+      "Alternative (not chosen): madness aggro with Vampires (Falkenrath Gorger, Bloodmad Vampire) - combat-based, weaker to blockers."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Fiery Temper",
+      "slot": "Madness"
+    },
+    {
+      "name": "Alms of the Vein",
+      "slot": "Madness"
+    },
+    {
+      "name": "Avacyn's Judgment",
+      "slot": "Madness",
+      "note": "Madness X burn split among players: a finisher off Anje"
+    },
+    {
+      "name": "Blazing Rootwalla",
+      "slot": "Madness",
+      "note": "Madness {0}: free Anje untap"
+    },
+    {
+      "name": "Call to the Netherworld",
+      "slot": "Madness",
+      "note": "Madness {0}: free untap, returns a black creature (Kitchen Imp, Bone Miser)"
+    },
+    {
+      "name": "Kitchen Imp",
+      "slot": "Madness"
+    },
+    {
+      "name": "Asylum Visitor",
+      "slot": "Madness"
+    },
+    {
+      "name": "Bloodhall Priest",
+      "slot": "Madness"
+    },
+    {
+      "name": "Violent Eruption",
+      "slot": "Madness"
+    },
+    {
+      "name": "Stromkirk Occultist",
+      "slot": "Madness"
+    },
+    {
+      "name": "Anje's Ravager",
+      "slot": "Madness",
+      "note": "Attacks each combat; discarding your hand fires per-card payoffs (Glint-Horn, Faith, Feast, Brallin) once per card, and Magmakin and Spider-Man once for that much damage"
+    },
+    {
+      "name": "Grave Scrabbler",
+      "slot": "Madness"
+    },
+    {
+      "name": "Glint-Horn Buccaneer",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Magmakin Artillerist",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Faith of the Devoted",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Feast of Sanity",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Tinybones, Pocket Nuisance",
+      "slot": "Discard payoffs",
+      "note": "Hits each opponent for 1 whenever any player discards one or more cards, ours included"
+    },
+    {
+      "name": "Brallin, Skyshark Rider",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Spider-Man, New Champion",
+      "slot": "Discard payoffs"
+    },
+    {
+      "name": "Archfiend of Ifnir",
+      "slot": "Discard payoffs",
+      "note": "Each discard shrinks every opposing creature: one-sided wipe over a loot turn"
+    },
+    {
+      "name": "Psychosis Crawler",
+      "slot": "Discard payoffs",
+      "note": "Every Anje loot draws, so every loot drains each opponent 1"
+    },
+    {
+      "name": "Exsanguinate",
+      "slot": "Discard payoffs",
+      "note": "Finisher"
+    },
+    {
+      "name": "Faithless Looting",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Cathartic Reunion",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Thrill of Possibility",
+      "slot": "Discard outlets",
+      "note": "Instant: discard a madness card in response or on an opponent's turn"
+    },
+    {
+      "name": "Putrid Imp",
+      "slot": "Discard outlets",
+      "note": "Free instant-speed outlet"
+    },
+    {
+      "name": "Moria Scavenger",
+      "slot": "Discard outlets",
+      "note": "A second Anje: tap, discard, draw"
+    },
+    {
+      "name": "Hell Mongrel",
+      "slot": "Discard outlets",
+      "note": "Free instant-speed outlet, and itself a madness card"
+    },
+    {
+      "name": "Ro Laren, Double Agent",
+      "slot": "Discard outlets",
+      "note": "Loot outlet; the second draw each turn burns each opponent 2"
+    },
+    {
+      "name": "Grab the Prize",
+      "slot": "Discard outlets"
+    },
+    {
+      "name": "Bone Miser",
+      "slot": "Card advantage",
+      "note": "Every discard nets a card, a 2/2 or BB"
+    },
+    {
+      "name": "Inti, Seneschal of the Sun",
+      "slot": "Card advantage",
+      "note": "Each discard event exiles a playable card: nets a card per loot"
+    },
+    {
+      "name": "Shadow of the Grave",
+      "slot": "Card advantage",
+      "note": "After a loot turn, returns cards discarded this turn that are still in the graveyard (not madness cards that were cast, not cards exiled by Construct, Moonstone or Theorist)"
+    },
+    {
+      "name": "Conspiracy Theorist",
+      "slot": "Card advantage",
+      "note": "Discarded nonland card can be cast this turn: nets the card back"
+    },
+    {
+      "name": "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+      "slot": "Card advantage",
+      "note": "Discard any number, draw that many plus one. Flips into a red land only after three of your turns in which you descended"
+    },
+    {
+      "name": "Containment Construct",
+      "slot": "Card advantage",
+      "note": "Discarded card can be played this turn (land discards become land drops)"
+    },
+    {
+      "name": "Moonstone, Harsh Mistress",
+      "slot": "Card advantage",
+      "note": "Discarded card playable until the end of your next turn"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Profile exemption: makes one more mana than it costs on turn 1"
+    },
+    {
+      "name": "Skirge Familiar",
+      "slot": "Mana advantage",
+      "note": "Discard: add B. Free instant-speed outlet that pays for madness costs"
+    },
+    {
+      "name": "Bog Witch",
+      "slot": "Mana advantage",
+      "note": "Nets BB per turn and is a discard outlet"
+    },
+    {
+      "name": "Monument to Endurance",
+      "slot": "Mana advantage",
+      "note": "Each mode once per turn on a discard: the first three discards in a turn give a Treasure, a card and 3 drain to each opponent"
+    },
+    {
+      "name": "Ultimate Green Goblin",
+      "slot": "Mana advantage",
+      "note": "Treasure each upkeep and a forced discard (madness card or land)"
+    },
+    {
+      "name": "Rubble Rouser",
+      "slot": "Mana advantage",
+      "note": "Taps for R by exiling a graveyard card and pings each opponent; ETB loot"
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Mana advantage",
+      "note": "Treasure and/or a card every turn"
+    },
+    {
+      "name": "Murmuring Volume",
+      "slot": "Mana advantage",
+      "note": "Rock that is also a discard outlet ({2},T, discard: draw), so it feeds the plan"
+    },
+    {
+      "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+      "slot": "Mana advantage",
+      "note": "Each spell, madness casts included, refunds R"
+    },
+    {
+      "name": "Terminal Agony",
+      "slot": "Removal"
+    },
+    {
+      "name": "Dark Withering",
+      "slot": "Removal",
+      "note": "Madness {B}: one-mana removal off Anje"
+    },
+    {
+      "name": "Big Game Hunter",
+      "slot": "Removal"
+    },
+    {
+      "name": "Terminate",
+      "slot": "Removal"
+    },
+    {
+      "name": "Bitter Triumph",
+      "slot": "Removal",
+      "note": "Discard is a cost: fires payoffs and madness"
+    },
+    {
+      "name": "Lightning Axe",
+      "slot": "Removal",
+      "note": "Discard is a cost: fires payoffs and madness"
+    },
+    {
+      "name": "Bedevil",
+      "slot": "Removal"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Removal"
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Removal"
+    },
+    {
+      "name": "Blasphemous Act",
+      "slot": "Wipes and protection",
+      "note": "Kills our creatures too; the enchantment payoffs keep draining after"
+    },
+    {
+      "name": "Fiery Confluence",
+      "slot": "Wipes and protection",
+      "note": "Up to 6 to each opponent, or small-creature sweep, or artifact removal"
+    },
+    {
+      "name": "Swiftfoot Boots",
+      "slot": "Wipes and protection",
+      "note": "Hexproof for Anje against spot removal; stops no wipe"
+    },
+    {
+      "name": "Mithril Coat",
+      "slot": "Wipes and protection",
+      "note": "Flash indestructible for Anje: answers destroy wipes and damage, not exile, -X/-X or sacrifice"
+    },
+    {
+      "name": "Rakdos Charm",
+      "slot": "Wipes and protection",
+      "note": "Artifact removal or graveyard hate"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sulfurous Springs",
+      "slot": "Lands"
+    },
+    {
+      "name": "Blightstep Pathway // Searstep Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Blood Crypt",
+      "slot": "Lands"
+    },
+    {
+      "name": "Dragonskull Summit",
+      "slot": "Lands"
+    },
+    {
+      "name": "Luxury Suite",
+      "slot": "Lands"
+    },
+    {
+      "name": "Haunted Ridge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "slot": "Lands"
+    },
+    {
+      "name": "Graven Cairns",
+      "slot": "Lands"
+    },
+    {
+      "name": "Blazemire Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Smoldering Marsh",
+      "slot": "Lands"
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Lands",
+      "note": "Channel by discarding: fires discard payoffs and returns a creature"
+    },
+    {
+      "name": "Sokenzan, Crucible of Defiance",
+      "slot": "Lands",
+      "note": "Channel by discarding: fires discard payoffs"
+    },
+    {
+      "name": "Mount Doom",
+      "slot": "Lands",
+      "note": "Pings each opponent; its wipe mode needs a legendary artifact (Mithril Coat, Tunnel-Grinder)"
+    },
+    {
+      "name": "Geier Reach Sanitarium",
+      "slot": "Lands",
+      "note": "Instant-speed outlet; each player draws then discards, so it also fires Tinybones. Symmetrical: opponents loot too"
+    },
+    {
+      "name": "Fogwell's Gym",
+      "slot": "Lands",
+      "note": "Discard outlet land"
+    },
+    {
+      "name": "Canyon Slough",
+      "slot": "Lands",
+      "note": "Enters tapped; cycling feeds Faith of the Devoted and Archfiend of Ifnir"
+    },
+    {
+      "name": "Exotic Orchard",
+      "slot": "Lands"
+    },
+    {
+      "name": "Swamp",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Mountain",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Firestorm",
+      "slot": "Discard payoffs",
+      "note": "Finisher: discard X (per-card payoffs fire X times, Magmakin and Spider-Man deal X once, madness cards cast), then X damage to each of X different targets"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Cool but Rude",
+      "note": "Cut: Cut Cool but Rude for Firestorm"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 26, 2026",
+      "title": "Cut Cool but Rude for Firestorm",
+      "why": "Profile checklist: Cool but Rude's level 3 is a generic tutor (any card), a miss against a profile that avoids tutors, even if never leveled. Firestorm is an instant finisher whose discard-X cost fires every discard payoff X times and casts any discarded madness cards; X damage to each of X targets (opponents and blockers).",
+      "in": [
+        "Firestorm"
+      ],
+      "out": [
+        "Cool but Rude"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Lands",
+      "why": "Consistency profile: untapped duals, one fetch, utility lands that are discard outlets or drain (Fogwell's Gym, Geier Reach, Mount Doom, channel lands). Canyon Slough is the one always-tapped land; its cycling feeds Faith of the Devoted and Archfiend. Even B/R split.",
+      "in": [
+        "Command Tower",
+        "Sulfurous Springs",
+        "Blightstep Pathway // Searstep Pathway",
+        "Blood Crypt",
+        "Dragonskull Summit",
+        "Luxury Suite",
+        "Haunted Ridge",
+        "Bloodstained Mire",
+        "Graven Cairns",
+        "Blazemire Verge",
+        "Smoldering Marsh",
+        "Takenuma, Abandoned Mire",
+        "Sokenzan, Crucible of Defiance",
+        "Mount Doom",
+        "Geier Reach Sanitarium",
+        "Fogwell's Gym",
+        "Canyon Slough",
+        "Exotic Orchard",
+        "Swamp",
+        "Mountain"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Advantage, removal, protection",
+      "why": "Job test: card advantage cards net cards off discards; mana cards net mana and touch the discard plan. Removal leans on madness and discard costs.",
+      "in": [
+        "Bone Miser",
+        "Inti, Seneschal of the Sun",
+        "Shadow of the Grave",
+        "Conspiracy Theorist",
+        "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+        "Containment Construct",
+        "Moonstone, Harsh Mistress",
+        "Sol Ring",
+        "Skirge Familiar",
+        "Bog Witch",
+        "Monument to Endurance",
+        "Ultimate Green Goblin",
+        "Rubble Rouser",
+        "Black Market Connections",
+        "Murmuring Volume",
+        "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+        "Terminal Agony",
+        "Dark Withering",
+        "Big Game Hunter",
+        "Terminate",
+        "Bitter Triumph",
+        "Lightning Axe",
+        "Bedevil",
+        "Chaos Warp",
+        "Feed the Swarm",
+        "Blasphemous Act",
+        "Fiery Confluence",
+        "Swiftfoot Boots",
+        "Mithril Coat",
+        "Rakdos Charm"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Madness, payoffs and outlets",
+      "why": "Signature and win-plan packages first: madness cards untap Anje; per-discard payoffs drain/burn; extra outlets for instant-speed madness.",
+      "in": [
+        "Fiery Temper",
+        "Alms of the Vein",
+        "Avacyn's Judgment",
+        "Blazing Rootwalla",
+        "Call to the Netherworld",
+        "Kitchen Imp",
+        "Asylum Visitor",
+        "Bloodhall Priest",
+        "Violent Eruption",
+        "Stromkirk Occultist",
+        "Anje's Ravager",
+        "Grave Scrabbler",
+        "Glint-Horn Buccaneer",
+        "Magmakin Artillerist",
+        "Faith of the Devoted",
+        "Feast of Sanity",
+        "Cool but Rude",
+        "Tinybones, Pocket Nuisance",
+        "Brallin, Skyshark Rider",
+        "Spider-Man, New Champion",
+        "Archfiend of Ifnir",
+        "Psychosis Crawler",
+        "Exsanguinate",
+        "Faithless Looting",
+        "Cathartic Reunion",
+        "Thrill of Possibility",
+        "Putrid Imp",
+        "Moria Scavenger",
+        "Hell Mongrel",
+        "Ro Laren, Double Agent",
+        "Grab the Prize"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Template changed",
+      "why": "Two value sources with 0% overlap (madness cards vs whenever-you-discard payoffs), so the 8x8 per Drill 5 (proposal in place of player sign-off). 38 lands is the profile minimum. Madness gets the biggest package because it fires the signature (Anje's untap); three more madness cards sit in Removal (Terminal Agony, Dark Withering, Big Game Hunter), so 15 madness cards in all."
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Every discard is a trigger: payoffs that drain or burn whenever you discard turn Anje's loot into reach.",
+    "Madness cards untap Anje, so one turn can loot several times and cast each madness card at a discount.",
+    "Extra discard outlets let madness cards be cast in response, even when Anje is tapped.",
+    "Chain: outlet -> discard (madness card exiled, Anje untaps) -> madness cast trigger -> payoffs per discard -> draw."
+  ],
+  "valueSources": [
+    {
+      "source": "{T}, Discard a card: Draw a card (repeatable loot)",
+      "needs": "Payoffs that trigger whenever you discard (drain/burn/draw/tokens) and cards that are good to discard",
+      "query": "id<=br f:commander (o:\"whenever you discard\" OR o:\"whenever you cycle or discard\" OR o:\"whenever a player discards\") -is:gamechanger",
+      "shared": 0
+    },
+    {
+      "source": "Madness untap: whenever you discard a madness card, untap Anje",
+      "needs": "Madness cards, ideally ones that drain/burn or remove creatures when cast for their madness cost",
+      "query": "id<=br f:commander keyword:madness -is:gamechanger",
+      "shared": 0
+    }
+  ],
+  "signature": {
+    "ability": "Anje's loot ({T}, discard: draw), repeated in one turn by discarding madness cards that untap her",
+    "firedBy": "Holding a madness card when Anje is on the battlefield: discarding it to her ability untaps her (and any other outlet that discards a madness card untaps her too)",
+    "enablers": [
+      "Fiery Temper",
+      "Alms of the Vein",
+      "Avacyn's Judgment",
+      "Blazing Rootwalla",
+      "Call to the Netherworld",
+      "Kitchen Imp",
+      "Asylum Visitor",
+      "Bloodhall Priest",
+      "Violent Eruption",
+      "Stromkirk Occultist",
+      "Anje's Ravager",
+      "Grave Scrabbler",
+      "Hell Mongrel",
+      "Terminal Agony",
+      "Dark Withering",
+      "Big Game Hunter"
+    ],
+    "byTurn": 3,
+    "repeatable": "Anje herself is the repeatable outlet; Call to the Netherworld (madness {0}) and Grave Scrabbler return creature madness cards to hand to discard again"
+  },
+  "engine": {
+    "name": "Discard loop: Anje is a repeatable discard outlet; madness cards untap her for more discards; each discard triggers drain/burn payoffs and madness casts",
+    "roles": [
+      {
+        "role": "Madness spells (untap Anje and cast cheap)",
+        "cards": [
+          "Fiery Temper",
+          "Alms of the Vein",
+          "Avacyn's Judgment",
+          "Blazing Rootwalla",
+          "Call to the Netherworld",
+          "Kitchen Imp",
+          "Asylum Visitor",
+          "Bloodhall Priest",
+          "Violent Eruption",
+          "Stromkirk Occultist",
+          "Anje's Ravager",
+          "Grave Scrabbler",
+          "Hell Mongrel",
+          "Terminal Agony",
+          "Dark Withering",
+          "Big Game Hunter"
+        ]
+      },
+      {
+        "role": "Discard payoffs (drain/burn per discard)",
+        "cards": [
+          "Glint-Horn Buccaneer",
+          "Magmakin Artillerist",
+          "Faith of the Devoted",
+          "Feast of Sanity",
+          "Tinybones, Pocket Nuisance",
+          "Brallin, Skyshark Rider",
+          "Spider-Man, New Champion",
+          "Monument to Endurance",
+          "Psychosis Crawler",
+          "Ro Laren, Double Agent"
+        ]
+      },
+      {
+        "role": "Extra discard outlets (loot/rummage)",
+        "cards": [
+          "Faithless Looting",
+          "Cathartic Reunion",
+          "Thrill of Possibility",
+          "Putrid Imp",
+          "Moria Scavenger",
+          "Hell Mongrel",
+          "Ro Laren, Double Agent",
+          "Grab the Prize",
+          "Skirge Familiar",
+          "Bog Witch",
+          "Murmuring Volume",
+          "Fogwell's Gym",
+          "Geier Reach Sanitarium"
+        ]
+      },
+      {
+        "role": "Value from the graveyard (reanimate/flashback discarded cards)",
+        "cards": [
+          "Call to the Netherworld",
+          "Grave Scrabbler",
+          "Shadow of the Grave",
+          "Conspiracy Theorist",
+          "Containment Construct",
+          "Moonstone, Harsh Mistress",
+          "Takenuma, Abandoned Mire",
+          "Faithless Looting"
+        ]
+      },
+      {
+        "role": "Finishers (big drain/burn)",
+        "cards": [
+          "Exsanguinate",
+          "Firestorm",
+          "Avacyn's Judgment",
+          "Fiery Confluence",
+          "Psychosis Crawler"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: haste (reviewed; Anje already has it)",
+      "query": "id<=br f:commander -is:gamechanger (keyword:haste or o:\"haste\")",
+      "slot": "Discard outlets"
+    },
+    {
+      "label": "Commander ability: discard outlets (otag:discard-outlet; permanents mv<=3)",
+      "query": "id<=br f:commander -is:gamechanger otag:discard-outlet mv<=3 (t:creature OR t:artifact OR t:enchantment) o:\"discard a card\"",
+      "slot": "Discard outlets"
+    },
+    {
+      "label": "Free/instant outlets: 'Discard a card:'",
+      "query": "id<=br f:commander -is:gamechanger o:\"discard a card:\"",
+      "slot": "Discard outlets"
+    },
+    {
+      "label": "Rummage/loot spells",
+      "query": "id<=br f:commander -is:gamechanger (t:instant OR t:sorcery) mv<=3 (o:\"discard a card, then draw\" OR o:\"discard a card. if you do\" OR o:\"as an additional cost to cast this spell, discard\" OR o:\"discard your hand\" OR o:\"draw two cards, then discard\")",
+      "slot": "Discard outlets"
+    },
+    {
+      "label": "Commander trigger: madness cards (50)",
+      "query": "id<=br f:commander keyword:madness -is:gamechanger",
+      "slot": "Madness"
+    },
+    {
+      "label": "Madness via otag:discard-matters (probed: Fiery Temper returns, 2026-12-26)",
+      "query": "id<=br f:commander -is:gamechanger otag:discard-matters (keyword:madness OR o:\"madness\")",
+      "slot": "Madness"
+    },
+    {
+      "label": "Discard payoffs: whenever you discard (29)",
+      "query": "id<=br f:commander o:\"whenever you discard\" -is:gamechanger",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Discard payoffs via otag:discard-matters (probed: Glint-Horn Buccaneer returns, 2026-12-26)",
+      "query": "id<=br f:commander -is:gamechanger otag:discard-matters (o:\"whenever you discard\" OR o:\"cycle or discard\" OR o:\"whenever a player discards\")",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Discard payoffs: cycle or discard / any player discards",
+      "query": "id<=br f:commander (o:\"cycle or discard\" OR o:\"discards a card\" o:\"whenever\") -is:gamechanger",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Draw-trigger drains (Anje's loot draws)",
+      "query": "id<=br f:commander -is:gamechanger o:\"whenever you draw\" (o:\"each opponent\" OR o:\"any target\" OR o:\"target opponent\")",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Finisher pass: repeatable/X drain and burn",
+      "query": "id<=br f:commander -is:gamechanger (o:\"damage to each opponent\" OR o:\"each opponent loses\") (o:\"for each\" OR o:\"X\" OR o:\"whenever\") mv<=6",
+      "slot": "Discard payoffs"
+    },
+    {
+      "label": "Card advantage off discards (otag:discard-matters, exemplar Waste Not)",
+      "query": "id<=br f:commander -is:gamechanger otag:discard-matters -keyword:madness -o:\"whenever you discard\" -o:\"cycle or discard\"",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Card advantage that triggers on discard (otag:card-advantage)",
+      "query": "id<=br f:commander -is:gamechanger otag:card-advantage o:\"whenever you discard\"",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Ramp that discards (otag:ramp + discard)",
+      "query": "id<=br f:commander -is:gamechanger otag:ramp o:discard",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Repeatable treasures and cheap mana creatures",
+      "query": "id<=br f:commander -is:gamechanger (otag:repeatable-treasures OR (otag:ramp t:creature mv<=3) OR (otag:mana-rock o:discard))",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Removal, cheap spells",
+      "query": "id<=br f:commander -is:gamechanger (otag:removal-nonland OR otag:removal-enchantment OR otag:removal-artifact OR otag:removal-creature) mv<=3 (t:instant OR t:sorcery)",
+      "slot": "Removal"
+    },
+    {
+      "label": "Wipes and protection",
+      "query": "id<=br f:commander -is:gamechanger (otag:board-wipe OR otag:phasing OR otag:gives-indestructible OR otag:gives-hexproof) (t:instant OR t:sorcery OR t:artifact OR t:enchantment)",
+      "slot": "Wipes and protection"
+    },
+    {
+      "label": "Lands: untapped BR and utility",
+      "query": "id<=br f:commander t:land -t:basic (o:\"{B}\" OR o:\"{R}\" OR o:discard OR o:\"any color\") -o:\"enters tapped\" -is:gamechanger",
+      "slot": "Lands"
+    }
+  ],
+  "template": "8x8",
+  "packageWhy": {
+    "Madness": "12 here + Hell Mongrel (Discard outlets) + 3 madness removal = 16 madness cards: one in hand by turn 3 in about 84% of games (16 in 99, ten cards seen), so Anje untaps at least once on her first turn. The untap fires on the discard and needs no mana.",
+    "Discard payoffs": "11 cards: 7 per-discard drain/burn payoffs (Glint-Horn, Magmakin, Faith, Feast, Tinybones, Brallin, Spider-Man), Psychosis Crawler (drain per loot draw), Archfiend of Ifnir (-1/-1 per discard), and finishers Exsanguinate and Firestorm. Counting Monument to Endurance, 9 payoffs damage on an Anje loot: one by turn 5 in about 70% of games, two by turn 7 in about 37%.",
+    "Discard outlets": "8 extra outlets so madness cards can be cast at instant speed or when Anje is tapped/removed; one by turn 5 in most games.",
+    "Card advantage": "7 cards that net cards off discards (Bone Miser, Inti, Moonstone, Construct, Conspiracy Theorist, Shadow of the Grave, Tunnel-Grinder); Anje herself filters, so fewer than the default 10 are needed.",
+    "Mana advantage": "9 ramp pieces that net mana and touch the plan (discard outlets that make mana, madness-cast refunds, Treasures off discards); 9 because madness costs are cheap and Anje is 3 mana.",
+    "Removal": "9 spot removal, 3 of them madness and 2 with discard as a cost, so interaction feeds the engine.",
+    "Wipes and protection": "5: two wipes that also burn (Fiery Confluence) or reset (Blasphemous Act), two Equipment protecting Anje, Rakdos Charm for artifacts/graveyards."
+  },
+  "considered": [
+    {
+      "name": "Cool but Rude",
+      "slot": "Discard payoffs",
+      "why": "Was in the deck; cut at the profile checklist: level 3 is a generic tutor (searches for any card), a miss against a profile that avoids tutors"
+    },
+    {
+      "name": "Big Score",
+      "slot": "Mana advantage",
+      "why": "Job test: costs 4, makes 2 Treasures, so it nets no mana; card-neutral after the discard"
+    },
+    {
+      "name": "Unexpected Windfall",
+      "slot": "Mana advantage",
+      "why": "Job test: same as Big Score, 4 mana for 2 Treasures nets no mana"
+    },
+    {
+      "name": "Seize the Spoils",
+      "slot": "Mana advantage",
+      "why": "Job test: 3 mana for one Treasure, nets negative mana"
+    },
+    {
+      "name": "Collector's Vault",
+      "slot": "Mana advantage",
+      "why": "Job test: {2},T for one Treasure nets -1 mana each use"
+    },
+    {
+      "name": "Fable of the Mirror-Breaker",
+      "slot": "Card advantage",
+      "why": "Job test: chapter II is a rummage (card-neutral); its value is a token and Treasures, not cards"
+    },
+    {
+      "name": "Laughing Mad",
+      "slot": "Card advantage",
+      "why": "Job test: discard one, draw two from a card spent is card-neutral until flashback at 4 mana"
+    },
+    {
+      "name": "Currency Converter",
+      "slot": "Card advantage",
+      "why": "Loot is card-neutral; its tokens need a second tap. Moonstone and Containment Construct net more"
+    },
+    {
+      "name": "Key to the City",
+      "slot": "Discard outlets",
+      "why": "Outlet with evasion; Ro Laren and Grab the Prize also deal damage"
+    },
+    {
+      "name": "Rummaging Goblin",
+      "slot": "Discard outlets",
+      "why": "Plain tap outlet; Moria Scavenger does the same with deathtouch and haste"
+    },
+    {
+      "name": "Murderous Compulsion",
+      "slot": "Removal",
+      "why": "Only hits tapped creatures; Terminal Agony and Dark Withering are unconditional madness removal"
+    },
+    {
+      "name": "Curse of Fool's Wisdom",
+      "slot": "Madness",
+      "why": "Drains one player only, and madness cost 4 is high"
+    },
+    {
+      "name": "Gibbering Descent",
+      "slot": "Madness",
+      "why": "Symmetric upkeep discard; hellbent skips our own upkeep"
+    },
+    {
+      "name": "Torment of Hailfire",
+      "slot": "Discard payoffs",
+      "why": "Who chooses: each opponent may sacrifice or discard instead of losing life; Exsanguinate cannot be declined"
+    },
+    {
+      "name": "Toxic Deluge",
+      "slot": "Wipes and protection",
+      "why": "Blasphemous Act and Fiery Confluence already cover wipes; Deluge costs life the deck spends on Sulfurous lands and Black Market"
+    },
+    {
+      "name": "Bag of Holding",
+      "slot": "Card advantage",
+      "why": "Exiles every discarded card, which would stop Shadow of the Grave and Call to the Netherworld targets"
+    },
+    {
+      "name": "Surly Badgersaur",
+      "slot": "Discard payoffs",
+      "why": "No damage to players; fight and counters only"
+    },
+    {
+      "name": "Green Goblin, Nemesis",
+      "slot": "Mana advantage",
+      "why": "Treasure only on land discards; counters only go on Goblins"
+    },
+    {
+      "name": "Infernal Grasp",
+      "slot": "Removal",
+      "why": "Fine removal but does not feed discard; Bitter Triumph and Lightning Axe do"
+    },
+    {
+      "name": "Sickening Dreams",
+      "slot": "Wipes and protection",
+      "why": "Hits our own creatures and us too; Fiery Confluence is one-sided to players"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 1-2: a cheap outlet or payoff (Putrid Imp, Faithless Looting, Inti, Sol Ring; Faith of the Devoted costs 3, so turn 2 only off Sol Ring). Turn 3: **Anje**.",
+        "Before looting, put a payoff down first: each loot then drains the table. Order: payoffs, then Anje's loots, then the rummage spells.",
+        "Discard madness cards to Anje to untap her; the untap needs no mana, only the madness cast does. Loot a non-madness card last, since that ends the chain.",
+        "Leave mana up for madness costs: Rootwalla and Call to the Netherworld are free; Fiery Temper, Alms, Dark Withering and Big Game Hunter cost one. Skirge Familiar and Birgi pay for the chain.",
+        "Faith of the Devoted asks {1} per discard: count mana before a long loot turn."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold one madness card and one instant outlet (Thrill of Possibility, Putrid Imp, Hell Mongrel, Skirge Familiar) to cast Fiery Temper or Dark Withering on an opponent's turn.",
+        "Hold Exsanguinate, Firestorm and Avacyn's Judgment for the kill turn; madness Judgment X splits damage among players.",
+        "Hold Shadow of the Grave until after a big loot turn: it returns every card discarded that turn that is still in the graveyard (madness cards cast from exile are not)."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Anje is the engine: equip Swiftfoot Boots against spot removal; keep Mithril Coat (flash) for a destroy wipe.",
+        "Geier Reach Sanitarium lets every opponent loot too; use it at the end of the turn before yours, and only with Tinybones or two payoffs out.",
+        "No two-card infinite combo found in the list; Anje's untaps end when the hand runs out of madness cards."
+      ]
+    },
+    {
+      "title": "Wipe matrix for the protection",
+      "items": [
+        "Mithril Coat (indestructible): stops destroy wipes and damage (Blasphemous Act). Does not stop exile, -X/-X or sacrifice.",
+        "Swiftfoot Boots (hexproof): stops targeted removal only; stops no wipe.",
+        "Exile, -X/-X and sacrifice wipes: no answer in the deck. Plan: the enchantment and artifact payoffs (Faith of the Devoted, Feast of Sanity, Monument to Endurance) survive creature wipes, and Anje recast restarts the loot. Don't overcommit creatures."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-26",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "Tinybones note and Geier Reach Sanitarium note: 'Geier Reach fires Tinybones once per player'. Tinybones says 'Whenever a player discards one or more cards'; it has no rulings and the tools cannot confirm one trigger per player for a simultaneous each-player discard."
+    ],
+    "corrected": [
+      "Win plan: 'each discard hits every opponent'. Only Glint-Horn, Magmakin, Tinybones, Brallin and Faith (pay {1}) hit each opponent; Feast of Sanity and Spider-Man deal damage to one target ('any target'); Monument drains 3 once per turn (each mode once per turn).",
+      "Firestorm note and win backup: 'fires each payoff X times'. Discarding X as a cost is one event: per-card payoffs fire X times, but Magmakin and Spider-Man ('one or more cards ... that much damage') fire once for X, and Tinybones and Monument once.",
+      "Anje's Ravager note: 'fires every discard payoff once per card'. Same one-event rule: Magmakin, Spider-Man, Tinybones fire once.",
+      "Shadow of the Grave note: 'returns every discarded card'. Ruling: a madness card that was cast is not returned; cards exiled by Construct, Moonstone or Theorist are gone.",
+      "Brass's Tunnel-Grinder note: 'flips into a red land' off its ETB discard. It gets one bore counter per end step in which you descended and transforms at three, so it needs three such turns.",
+      "Monument to Endurance note: 'each turn's discards give a Treasure, a card and 3 drain'. Each mode once per turn; all three need three discards.",
+      "packageWhy Madness / template reason: '15 madness cards'. There are 16 (Hell Mongrel sits in Discard outlets); 16 in 99 with ten seen is 84%, not ~80%/83%.",
+      "packageWhy Discard payoffs: '11 per-discard drain/burn payoffs'. 7 of the 11 are; Archfiend shrinks creatures, Crawler drains per draw, Exsanguinate and Firestorm are finishers. With Monument and Crawler, 9 damage on a loot: one by turn 5 ~70%, two by turn 7 ~37% (was 'most games' / 'about half').",
+      "notes.md job test: 'Bone Miser draws a card per noncreature discard'. It draws per noncreature, nonland discard; a land gives {B}{B}.",
+      "Field Orders Sequencing: Faith of the Devoted listed as a turn 1-2 play. It costs {2}{B}; turn 2 only off Sol Ring.",
+      "Signature figure: deck_check 35% (4 counted) understates it. Anje's ruling and text: the untap triggers on discarding a madness card whether or not it is cast, so no mana is needed. All 16 madness cards fire it: 84% by turn 3. Confirmed builder's flag; the tool's model counts only castable cards."
+    ],
+    "repicked": [
+      {
+        "claim": "Tinybones note and Geier Reach Sanitarium note: 'Geier Reach fires Tinybones once per player'. Tinybones says 'Whenever a player discards one or more cards'; it has no rulings and the tools cannot confirm one trigger per player for a simultaneous each-player discard.",
+        "card": "Tinybones, Pocket Nuisance",
+        "decision": "kept",
+        "reason": "Its slot reason is a per-discard payoff: 1 damage to each opponent on each of our discard events, confirmed by text."
+      },
+      {
+        "claim": "Tinybones note and Geier Reach Sanitarium note: 'Geier Reach fires Tinybones once per player'. Tinybones says 'Whenever a player discards one or more cards'; it has no rulings and the tools cannot confirm one trigger per player for a simultaneous each-player discard.",
+        "card": "Geier Reach Sanitarium",
+        "decision": "kept",
+        "reason": "Instant-speed discard outlet land that untaps Anje off a madness card and fires payoffs; confirmed by text."
+      },
+      {
+        "claim": "Monument to Endurance note: 'each turn's discards give a Treasure, a card and 3 drain'. Each mode once per turn; all three need three discards.",
+        "card": "Monument to Endurance",
+        "decision": "kept",
+        "reason": "Corrected note: still a Treasure per turn (Mana advantage) and a 3-drain each turn the deck discards; a loot turn easily makes three discards."
+      },
+      {
+        "claim": "Brass's Tunnel-Grinder note: 'flips into a red land' off its ETB discard. It gets one bore counter per end step in which you descended and transforms at three, so it needs three such turns.",
+        "card": "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+        "decision": "kept",
+        "reason": "Slot reason is Card advantage: discard N, draw N+1, confirmed; the flip was a side note."
+      },
+      {
+        "claim": "Firestorm note and win backup: 'fires each payoff X times'. Discarding X as a cost is one event: per-card payoffs fire X times, but Magmakin and Spider-Man ('one or more cards ... that much damage') fire once for X, and Tinybones and Monument once.",
+        "card": "Firestorm",
+        "decision": "kept",
+        "reason": "Still X damage to each of X targets plus X discards for per-card payoffs and madness; a finisher either way."
+      },
+      {
+        "claim": "Anje's Ravager note: 'fires every discard payoff once per card'. Same one-event rule: Magmakin, Spider-Man, Tinybones fire once.",
+        "card": "Anje's Ravager",
+        "decision": "kept",
+        "reason": "Madness card (untaps Anje) and a hand refill each attack; its slot is Madness."
+      },
+      {
+        "claim": "Shadow of the Grave note: 'returns every discarded card'. Ruling: a madness card that was cast is not returned; cards exiled by Construct, Moonstone or Theorist are gone.",
+        "card": "Shadow of the Grave",
+        "decision": "kept",
+        "reason": "Still returns non-madness and uncast discards from a loot turn; nets several cards."
+      },
+      {
+        "claim": "Win plan: 'each discard hits every opponent'. Only Glint-Horn, Magmakin, Tinybones, Brallin and Faith (pay {1}) hit each opponent; Feast of Sanity and Spider-Man deal damage to one target ('any target'); Monument drains 3 once per turn (each mode once per turn).",
+        "decision": "no card",
+        "reason": "Plan wording; five payoffs still hit each opponent per discard."
+      },
+      {
+        "claim": "packageWhy Madness / template reason: '15 madness cards'. There are 16 (Hell Mongrel sits in Discard outlets); 16 in 99 with ten seen is 84%, not ~80%/83%.",
+        "decision": "no card",
+        "reason": "Count only."
+      },
+      {
+        "claim": "packageWhy Discard payoffs: '11 per-discard drain/burn payoffs'. 7 of the 11 are; Archfiend shrinks creatures, Crawler drains per draw, Exsanguinate and Firestorm are finishers. With Monument and Crawler, 9 damage on a loot: one by turn 5 ~70%, two by turn 7 ~37% (was 'most games' / 'about half').",
+        "decision": "no card",
+        "reason": "Package description; each card has its own confirmed role."
+      },
+      {
+        "claim": "notes.md job test: 'Bone Miser draws a card per noncreature discard'. It draws per noncreature, nonland discard; a land gives {B}{B}.",
+        "decision": "no card",
+        "reason": "Bone Miser still nets a card, token or {B}{B} per discard."
+      },
+      {
+        "claim": "Field Orders Sequencing: Faith of the Devoted listed as a turn 1-2 play. It costs {2}{B}; turn 2 only off Sol Ring.",
+        "decision": "no card",
+        "reason": "Sequencing only."
+      },
+      {
+        "claim": "Signature figure: deck_check 35% (4 counted) understates it. Anje's ruling and text: the untap triggers on discarding a madness card whether or not it is cast, so no mana is needed. All 16 madness cards fire it: 84% by turn 3. Confirmed builder's flag; the tool's model counts only castable cards.",
+        "decision": "no card",
+        "reason": "Figure only; audited 84%."
+      }
+    ],
+    "notes": "Bracket findings (Standing Orders 6): no Game Changers, no two-card infinite combo, no mass land destruction, no extra turns: Bracket 2 holds. Win plan survives the deck's own wipes: Blasphemous Act and Mount Doom leave the enchantment/artifact payoffs and the spells. Opponent-action roles: none; Geier Reach makes every player discard (cannot be declined). Cards against the commander's text: none; Blasphemous Act (13 damage) and a triple 1-damage Fiery Confluence kill Anje unless Mithril Coat is on her. Confirmed and kept: Mithril Coat (flash, attaches to a legendary creature, indestructible) answers destroy and damage wipes, which deck_check does not read; exile, -X/-X and sacrifice wipes have no answer (warning stands).",
+    "profile": [
+      "Mana rocks: met. Sol Ring exempt (ruled 2026-12-14). Murmuring Volume's note names the job: {2},{T}, discard: draw is an extra Anje-style outlet that untaps Anje off a madness card and fires the discard payoffs. Monument to Endurance has no mana ability, so it is not a rock.",
+      "Target win turn 7-8: met on paper (turn 8, untested; no goldfish logged).",
+      "Tutors: met. None. Takenuma, Call to the Netherworld and Grave Scrabbler return from the graveyard; Brallin's partner search names Shabraz, who is not in the deck.",
+      "Land destruction (by hand): met. None; Mount Doom's wipe destroys creatures only.",
+      "Multi-card loops that need a board (by hand): met. None found; Call to the Netherworld and Shadow of the Grave do not loop because cast madness cards are not returned.",
+      "Mana profile consistency: met. 38 lands; Canyon Slough is the only land that always enters tapped (Smoldering Marsh, Haunted Ridge, Luxury Suite, Dragonskull Summit are conditional).",
+      "Export format archidekt: met. export.txt is in Archidekt form ('1x Name [Category]')."
+    ]
+  }
+}

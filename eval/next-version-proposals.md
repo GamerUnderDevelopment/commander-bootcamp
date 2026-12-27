@@ -331,3 +331,14 @@ the commander (same gap as Hanweir Battlements).
 - Drill text: "Sol Ring gets the commander out a turn early" is false for a
   commander with only colored pips (three of four Sythis builders wrote it).
 - Signature byTurn default: see section 12; every Sythis builder moved it.
+
+## 14. Checker gaps from the jobTest stress builds (2026-12-26)
+
+- Signature count for discard-triggered commanders: deck_check drops
+  madness cards whose cast cost is over the turn, but Anje fires when the
+  card is discarded, not cast.
+- Wipe readers miss Talon Gates of Madara (phasing from hand), Mithril Coat
+  and Darksteel Plate (indestructible), The Moment and March of Swirling
+  Mist (phasing). Extends the section 8 item.
+- Cool but Rude reads as a generic tutor by its level 3; a Class level the
+  deck never takes should not count. Decide how a level-gated tutor reads.

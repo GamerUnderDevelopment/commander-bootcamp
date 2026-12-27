@@ -31,3 +31,25 @@ jobtest-sythis,2026-12-26,"Sythis, Harvest's Hand",sythis-on-b,0.4.0+jobTest,aud
 jobtest-sythis,2026-12-26,"Sythis, Harvest's Hand",sythis-off-a,0.4.0,auditor,102559,27,4.5,,,3,10,
 jobtest-sythis,2026-12-26,"Sythis, Harvest's Hand",sythis-off-b,0.4.0,auditor,96152,22,4.1,,,1,7,
 jobtest-sythis,2026-12-26,"Sythis, Harvest's Hand",4-way,mixed,judge,81974,12,3.5,,,,,
+jobtest-stress,2026-12-26,"Talrand, Sky Summoner",talrand-1,0.4.0,builder,149545,40,4.4,,,,,"script only, 2 non-netting"
+jobtest-stress,2026-12-26,"Talrand, Sky Summoner",talrand-2,0.4.0,builder,147185,37,4.1,,,,,"script only, 4 non-netting"
+jobtest-stress,2026-12-26,"Talrand, Sky Summoner",talrand-3,0.4.0,builder,133770,34,3.7,,,,,"script only, 3 non-netting"
+jobtest-stress,2026-12-26,Anje Falkenrath,anje-1,0.4.0,builder,162796,41,5.1,,,,,"script only, 7 non-netting"
+jobtest-stress,2026-12-26,Anje Falkenrath,anje-2,0.4.0,builder,163342,40,5.2,,,,,"script only, 8 non-netting"
+jobtest-stress,2026-12-26,Anje Falkenrath,anje-3,0.4.0,builder,166040,45,5.6,,,,,"script only, 10 non-netting"
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-on-1,0.4.0+jobTest,builder,162832,44,5.8,38,4,3,5,"infinite loop; audit swapped Snap, Frantic Search"
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-on-2,0.4.0+jobTest,builder,157441,41,5.4,40,2,1,8,
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-on-3,0.4.0+jobTest,builder,142490,35,4.3,,,,,script only
+jobtest-full,2026-12-26,Anje Falkenrath,anje-on-1,0.4.0+jobTest,builder,200478,,,40,1,,,"resumed after usage limit; tokens lower bound"
+jobtest-full,2026-12-26,Anje Falkenrath,anje-on-2,0.4.0+jobTest,builder,174799,49,7.2,35,4,1,11,
+jobtest-full,2026-12-26,Anje Falkenrath,anje-on-3,0.4.0+jobTest,builder,179565,49,6.5,,,,,script only
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-1,0.4.0,auditor,88184,19,3.4,40,1,0,5,
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-2,0.4.0,auditor,84706,17,2.9,36,3,0,8,
+jobtest-full,2026-12-26,Anje Falkenrath,anje-1,0.4.0,auditor,93149,21,3.6,40,2,1,8,
+jobtest-full,2026-12-26,Anje Falkenrath,anje-2,0.4.0,auditor,103511,28,4.4,38,3,2,8,
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-on-1,0.4.0+jobTest,auditor,102928,13,,,,3,5,resumed
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",talrand-on-2,0.4.0+jobTest,auditor,89556,8,,,,1,8,resumed
+jobtest-full,2026-12-26,Anje Falkenrath,anje-on-2,0.4.0+jobTest,auditor,95512,19,3.8,,,1,11,
+jobtest-full,2026-12-26,"Talrand, Sky Summoner",4-way,mixed,judge,73873,11,2.9,,,,,
+jobtest-full,2026-12-26,Anje Falkenrath,4-way,mixed,judge,80008,10,3.2,,,,,
+jobtest-full,2026-12-26,Anje Falkenrath,anje-on-1,0.4.0+jobTest,auditor,94928,25,3.9,40,1,1,11,
