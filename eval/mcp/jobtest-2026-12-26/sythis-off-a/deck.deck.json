@@ -1,0 +1,1055 @@
+{
+  "name": "Sythis Enchantress",
+  "commander": [
+    "Sythis, Harvest's Hand"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 enchantress: draw off enchantment casts, win with enchantments. No infinite combos.",
+  "profile": "test-jobtest-off",
+  "builtWith": {
+    "version": "0.4.0",
+    "content": "640b49119ecc",
+    "date": "December 26, 2026",
+    "features": {
+      "jobTest": false,
+      "compoundQueries": false,
+      "synergyTiers": false,
+      "edhrecSafetyNet": false,
+      "mvSecondPass": false
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 9,
+    "Card advantage": 10,
+    "Interaction": 14,
+    "Plan": 28
+  },
+  "winPlan": {
+    "pieces": [
+      "Sigil of the Empty Throne",
+      "Archon of Sun's Grace",
+      "Hallowed Haunting",
+      "Boon of the Spirit Realm",
+      "Starfield of Nyx"
+    ],
+    "primary": "Flying token army from enchantment-cast token makers (Sigil of the Empty Throne, Archon of Sun's Grace, Hallowed Haunting, Ghostly Dancers, Ajani's Chosen), pumped by enchantment anthems (Boon of the Spirit Realm, Intangible Virtue, Celestial Ancient), swinging over the table turn 8 (untested). Proposal in place of player sign-off (player unavailable): chosen over the Starfield plan because it uses the card flow Sythis creates every turn.",
+    "turn": 8,
+    "backup": "Starfield of Nyx: with five or more enchantments, each other non-Aura enchantment you control becomes a creature with base power and toughness equal to its mana value, and each upkeep you may return an enchantment card from the graveyard to the battlefield. Alternative considered: lifegain incidental from Sythis is not a win path.",
+    "afterWipe": "The token makers Sigil of the Empty Throne and Hallowed Haunting, and the anthem Boon of the Spirit Realm, are noncreature enchantments and survive a creature wipe, unless Starfield of Nyx is animating them (five or more enchantments), in which case they are creatures and die with the rest. The next enchantment cast rebuilds the board. The deck runs no creature wipe of its own.",
+    "alternates": [
+      "Starfield of Nyx animate-the-enchantments (promoted to backup)",
+      "Voltron one creature with Auras and Strength of the Harvest (rejected: weaker draw density, one removal spell ends it)"
+    ]
+  },
+  "cards": [
+    {
+      "name": "Sigil of the Empty Throne",
+      "slot": "Plan",
+      "note": "Primary win piece: a 4/4 flying Angel per enchantment cast; noncreature, survives creature wipes"
+    },
+    {
+      "name": "Archon of Sun's Grace",
+      "slot": "Plan",
+      "note": "Win piece: a 2/2 flying lifelink Pegasus per enchantment entering"
+    },
+    {
+      "name": "Hallowed Haunting",
+      "slot": "Plan",
+      "note": "Win piece: Spirit token per cast; at seven enchantments the whole team flies"
+    },
+    {
+      "name": "Boon of the Spirit Realm",
+      "slot": "Plan",
+      "note": "Finisher anthem that grows with each enchantment entering"
+    },
+    {
+      "name": "Starfield of Nyx",
+      "slot": "Plan",
+      "note": "Backup win: animates non-Aura enchantments at five or more; returns one enchantment each upkeep"
+    },
+    {
+      "name": "Ajani's Chosen",
+      "slot": "Plan",
+      "note": "2/2 Cat per enchantment entering; can move an entering Aura onto the token"
+    },
+    {
+      "name": "Ghostly Dancers",
+      "slot": "Plan",
+      "note": "Regrows an enchantment on entry; 3/1 flier per enchantment entering"
+    },
+    {
+      "name": "Celestial Ancient",
+      "slot": "Plan",
+      "note": "Team +1/+1 counter per enchantment cast"
+    },
+    {
+      "name": "Intangible Virtue",
+      "slot": "Plan",
+      "note": "Cheap fuel and token anthem"
+    },
+    {
+      "name": "Cathars' Crusade",
+      "slot": "Plan",
+      "note": "Each token entering grows the whole board"
+    },
+    {
+      "name": "Calix, Guided by Fate",
+      "slot": "Plan",
+      "note": "Enchantment creature; counters on each enchantment entering"
+    },
+    {
+      "name": "Destiny Spinner",
+      "slot": "Plan",
+      "note": "Enchantment and creature spells can't be countered; late game turns a land into a large trampler"
+    },
+    {
+      "name": "Replenish",
+      "slot": "Plan",
+      "note": "Recursion after an enchantment wipe; returns the whole engine"
+    },
+    {
+      "name": "Sterling Grove",
+      "slot": "Plan",
+      "note": "Thematic tutor (enchantments only, to the top): finds Sigil or a missing engine piece. Its shroud on your other enchantments stops your own Clever Concealment, Calix -3, Heliod and Auras from targeting them: sacrifice it to tutor before you need those"
+    },
+    {
+      "name": "Generous Visitor",
+      "slot": "Plan",
+      "note": "1-drop that grows a creature per enchantment cast"
+    },
+    {
+      "name": "Rancor",
+      "slot": "Plan",
+      "note": "Returns to hand when it goes to the graveyard from the battlefield (not when it is exiled or bounced): recast it for another Sythis draw"
+    },
+    {
+      "name": "Kami of Transience",
+      "slot": "Plan",
+      "note": "Grows per enchantment cast; at end step returns from the graveyard to hand if an enchantment of yours went to the graveyard from the battlefield that turn"
+    },
+    {
+      "name": "Historian's Boon",
+      "slot": "Plan",
+      "note": "Soldier per nontoken enchantment entering"
+    },
+    {
+      "name": "Ondu Spiritdancer",
+      "slot": "Plan",
+      "note": "Once a turn, copies an entering enchantment (a second Sigil or anthem)"
+    },
+    {
+      "name": "Auramancer",
+      "slot": "Plan",
+      "note": "Regrows an enchantment"
+    },
+    {
+      "name": "Sentinel's Eyes",
+      "slot": "Plan",
+      "note": "1-mana fuel that can be recast from the graveyard with escape"
+    },
+    {
+      "name": "Heliod, Sun-Crowned",
+      "slot": "Plan",
+      "note": "Indestructible enchantment; each Sythis lifegain puts a counter on a creature or enchantment"
+    },
+    {
+      "name": "Ancestral Mask",
+      "slot": "Plan",
+      "note": "Alternate finisher on an evasive creature"
+    },
+    {
+      "name": "Angelic Gift",
+      "slot": "Plan",
+      "note": "Cantrip Aura: draws twice with Sythis and gives flying"
+    },
+    {
+      "name": "Feather of Flight",
+      "slot": "Plan",
+      "note": "Flash cantrip Aura: draws twice with Sythis"
+    },
+    {
+      "name": "Mirari's Wake",
+      "slot": "Plan",
+      "note": "Anthem that doubles land mana for big turns"
+    },
+    {
+      "name": "Hardened Scales",
+      "slot": "Plan",
+      "note": "1-mana fuel; extra counter on each counter effect (Celestial Ancient, Cathars' Crusade, Heliod)"
+    },
+    {
+      "name": "Enchantress's Presence",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Argothian Enchantress",
+      "slot": "Card advantage",
+      "note": "Shroud: can't wear your Auras"
+    },
+    {
+      "name": "Mesa Enchantress",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Verduran Enchantress",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Satyr Enchanter",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Eidolon of Blossoms",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Setessan Champion",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Weaver of Harmony",
+      "slot": "Card advantage",
+      "note": "Copies Sythis's draw trigger (Sythis is an enchantment source) or Sigil's token trigger"
+    },
+    {
+      "name": "Sylvan Library",
+      "slot": "Card advantage"
+    },
+    {
+      "name": "Calix, Destiny's Hand",
+      "slot": "Card advantage",
+      "note": "+1 digs four for an enchantment; -3 removal"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Profile exemption. Plan reason: it makes only colorless mana, so it can't add Sythis's {G}{W} on turn 2. On turn 3 three lands plus Sol Ring make 5 mana, enough for Sigil of the Empty Throne or Boon of the Spirit Realm ({3}{W}{W}) two turns early."
+    },
+    {
+      "name": "Wild Growth",
+      "slot": "Mana advantage",
+      "note": "1-mana enchantment ramp: draws off Sythis"
+    },
+    {
+      "name": "Utopia Sprawl",
+      "slot": "Mana advantage",
+      "note": "1-mana enchantment ramp: draws off Sythis"
+    },
+    {
+      "name": "Abundant Growth",
+      "slot": "Mana advantage",
+      "note": "Fixing that draws twice with Sythis"
+    },
+    {
+      "name": "Fertile Ground",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp, any color"
+    },
+    {
+      "name": "Overgrowth",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp, two mana"
+    },
+    {
+      "name": "Sanctum Weaver",
+      "slot": "Mana advantage",
+      "note": "Taps for one mana per enchantment"
+    },
+    {
+      "name": "Dryad of the Ilysian Grove",
+      "slot": "Mana advantage",
+      "note": "Extra land drop; makes every land a Forest for Utopia Sprawl"
+    },
+    {
+      "name": "Herald of the Pantheon",
+      "slot": "Mana advantage",
+      "note": "Enchantments cost 1 less"
+    },
+    {
+      "name": "Swords to Plowshares",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Oblivion Ring",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Banishing Light",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Grasp of Fate",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Kenrith's Transformation",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Song of the Dryads",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Sheltered by Ghosts",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Chains of Custody",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Ossification",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Cast Out",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Elspeth Conquers Death",
+      "slot": "Interaction"
+    },
+    {
+      "name": "Heroic Intervention",
+      "slot": "Interaction",
+      "note": "Hexproof and indestructible: stops destroy wipes and targeted removal, not exile, -X/-X or sacrifice"
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "note": "Phasing: answers destroy, exile, -X/-X, sacrifice and damage wipes, including enchantment wipes, for the nonland permanents you target. It targets, so it can't phase out enchantments that Sterling Grove is giving shroud"
+    },
+    {
+      "name": "Ethereal Armor",
+      "slot": "Plan",
+      "note": "1-mana fuel; scales with enchantment count"
+    },
+    {
+      "name": "Savannah",
+      "slot": "Lands"
+    },
+    {
+      "name": "Temple Garden",
+      "slot": "Lands"
+    },
+    {
+      "name": "Branchloft Pathway // Boulderloft Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunpetal Grove",
+      "slot": "Lands"
+    },
+    {
+      "name": "Brushland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Horizon Canopy",
+      "slot": "Lands"
+    },
+    {
+      "name": "Overgrown Farmland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Bountiful Promenade",
+      "slot": "Lands"
+    },
+    {
+      "name": "Fortified Village",
+      "slot": "Lands"
+    },
+    {
+      "name": "Hushwood Verge",
+      "slot": "Lands"
+    },
+    {
+      "name": "Razorverge Thicket",
+      "slot": "Lands"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Windswept Heath",
+      "slot": "Lands",
+      "note": "Finds Savannah or Temple Garden. Shuffles: don't crack it after Sterling Grove or Sylvan Library has set the top"
+    },
+    {
+      "name": "Wooded Foothills",
+      "slot": "Lands",
+      "note": "Finds a Forest (Savannah, Temple Garden). Same shuffle note as Windswept Heath"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands",
+      "note": "Finds a Plains (Savannah, Temple Garden). Same shuffle note"
+    },
+    {
+      "name": "Gavony Township",
+      "slot": "Lands",
+      "note": "Also: finisher, counters on the whole token team"
+    },
+    {
+      "name": "Boseiju, Who Endures",
+      "slot": "Lands",
+      "note": "Also: interaction (an opponent's artifact, enchantment or nonbasic land); that player may search for a land with a basic land type"
+    },
+    {
+      "name": "Hall of Heliod's Generosity",
+      "slot": "Lands",
+      "note": "Also: enchantment recursion to the top of library"
+    },
+    {
+      "name": "Forest",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 10
+    },
+    {
+      "name": "Privileged Position",
+      "slot": "Interaction",
+      "note": "Other permanents you control have hexproof: stops opponents' targeted removal, not wipes; unlike shroud it lets Clever Concealment, Heliod and your Auras still target your permanents"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Greater Auramancy",
+      "note": "Cut: Audit re-pick: Greater Auramancy -> Privileged Position"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 26, 2026",
+      "title": "Audit re-pick: Greater Auramancy -> Privileged Position",
+      "why": "Claims audit: Greater Auramancy sat in \"Protection by wipe type\" but stops no wipe, and its shroud stops Clever Concealment (the deck's only enchantment-wipe answer, which targets) from targeting your other enchantments and enchanted creatures. It also blocks Calix, Destiny's Hand -3, Heliod and your own Auras on Sythis. Privileged Position does the same job (it stops targeted removal on your other permanents) with hexproof, which only stops opponents' targeting, and it is still an enchantment cast for Sythis.",
+      "in": [
+        "Privileged Position"
+      ],
+      "out": [
+        "Greater Auramancy"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Lands and last plan card",
+      "why": "Consistency mana profile: untapped duals, fetches that find the typed duals, utility lands that fill roles; 38 lands per the profile minimum. Ethereal Armor as one more 1-mana fuel enchantment.",
+      "in": [
+        "Ethereal Armor",
+        "Savannah",
+        "Temple Garden",
+        "Branchloft Pathway // Boulderloft Pathway",
+        "Sunpetal Grove",
+        "Brushland",
+        "Horizon Canopy",
+        "Overgrown Farmland",
+        "Bountiful Promenade",
+        "Fortified Village",
+        "Hushwood Verge",
+        "Razorverge Thicket",
+        "Command Tower",
+        "Windswept Heath",
+        "Wooded Foothills",
+        "Flooded Strand",
+        "Gavony Township",
+        "Boseiju, Who Endures",
+        "Hall of Heliod's Generosity",
+        "Forest",
+        "Plains"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Initial fill: nonland cards",
+      "why": "Drill 6 fill from the saved pool queries: win pieces first, then enchantress engines, fuel, mana, interaction, protection.",
+      "in": [
+        "Sigil of the Empty Throne",
+        "Archon of Sun's Grace",
+        "Hallowed Haunting",
+        "Boon of the Spirit Realm",
+        "Starfield of Nyx",
+        "Ajani's Chosen",
+        "Ghostly Dancers",
+        "Celestial Ancient",
+        "Intangible Virtue",
+        "Cathars' Crusade",
+        "Calix, Guided by Fate",
+        "Destiny Spinner",
+        "Replenish",
+        "Sterling Grove",
+        "Generous Visitor",
+        "Rancor",
+        "Kami of Transience",
+        "Historian's Boon",
+        "Ondu Spiritdancer",
+        "Auramancer",
+        "Sentinel's Eyes",
+        "Heliod, Sun-Crowned",
+        "Ancestral Mask",
+        "Angelic Gift",
+        "Feather of Flight",
+        "Mirari's Wake",
+        "Hardened Scales",
+        "Enchantress's Presence",
+        "Argothian Enchantress",
+        "Mesa Enchantress",
+        "Verduran Enchantress",
+        "Satyr Enchanter",
+        "Eidolon of Blossoms",
+        "Setessan Champion",
+        "Weaver of Harmony",
+        "Sylvan Library",
+        "Calix, Destiny's Hand",
+        "Sol Ring",
+        "Wild Growth",
+        "Utopia Sprawl",
+        "Abundant Growth",
+        "Fertile Ground",
+        "Overgrowth",
+        "Sanctum Weaver",
+        "Dryad of the Ilysian Grove",
+        "Herald of the Pantheon",
+        "Swords to Plowshares",
+        "Oblivion Ring",
+        "Banishing Light",
+        "Grasp of Fate",
+        "Kenrith's Transformation",
+        "Song of the Dryads",
+        "Sheltered by Ghosts",
+        "Chains of Custody",
+        "Ossification",
+        "Cast Out",
+        "Elspeth Conquers Death",
+        "Heroic Intervention",
+        "Clever Concealment",
+        "Greater Auramancy"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Template changed",
+      "why": "One value source (enchantment casts) and the engine's direct feeders fill the pool many times over (46 enchantress payoffs alone), so the default template stays. Lands stay at 38: the profile's land minimum outranks the 2-drop-commander case for 37. Mana advantage drops to 9: Sythis costs 2 and most ramp here is a cheap enchantment that also draws off Sythis. Interaction drops to 14 because most of it is enchantment-based removal that also feeds the engine; the two freed slots go to the plan pool (28) for more enchantment fuel. Card advantage holds the stacked enchantress draw engines. Template and numbers are a proposal in place of player sign-off (player unavailable); bracket 2 and the Consistency mana profile come from the request and profile."
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Every enchantment spell cast draws a card and gains 1 life off Sythis",
+    "Additional enchantress payoffs stack per cast, turning each enchantment into 2-3 cards",
+    "Enchantment-cast token makers (Sigil-style) turn the card flow into a board",
+    "Event chain: mana available -> enchantment spell cast -> Sythis/enchantress draw -> more enchantments found; after: ETB and constellation triggers"
+  ],
+  "valueSources": [
+    {
+      "source": "Whenever you cast an enchantment spell: gain 1 life and draw a card",
+      "needs": "Enchantment spells, ideally cheap, and more cast-enchantment payoffs",
+      "query": "id<=WG f:commander t:enchantment -is:gamechanger",
+      "shared": 100
+    },
+    {
+      "source": "Incidental lifegain from the same trigger",
+      "needs": "Nothing of its own: every enchantment cast that feeds the draw also gains the life, so it is not a separate source",
+      "query": "id<=WG f:commander t:enchantment -is:gamechanger",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "Whenever you cast an enchantment spell, you gain 1 life and draw a card",
+    "firedBy": "Casting an enchantment spell (any enchantment, including Auras, enchantment creatures and Sagas)",
+    "enablers": [
+      "Sigil of the Empty Throne",
+      "Hallowed Haunting",
+      "Boon of the Spirit Realm",
+      "Starfield of Nyx",
+      "Intangible Virtue",
+      "Cathars' Crusade",
+      "Calix, Guided by Fate",
+      "Destiny Spinner",
+      "Sterling Grove",
+      "Rancor",
+      "Historian's Boon",
+      "Sentinel's Eyes",
+      "Heliod, Sun-Crowned",
+      "Ancestral Mask",
+      "Angelic Gift",
+      "Feather of Flight",
+      "Mirari's Wake",
+      "Hardened Scales",
+      "Ethereal Armor",
+      "Enchantress's Presence",
+      "Eidolon of Blossoms",
+      "Weaver of Harmony",
+      "Sylvan Library",
+      "Wild Growth",
+      "Utopia Sprawl",
+      "Abundant Growth",
+      "Fertile Ground",
+      "Overgrowth",
+      "Sanctum Weaver",
+      "Dryad of the Ilysian Grove",
+      "Oblivion Ring",
+      "Banishing Light",
+      "Grasp of Fate",
+      "Kenrith's Transformation",
+      "Song of the Dryads",
+      "Sheltered by Ghosts",
+      "Chains of Custody",
+      "Ossification",
+      "Cast Out",
+      "Elspeth Conquers Death",
+      "Privileged Position"
+    ],
+    "byTurn": 3,
+    "repeatable": "Rancor (returns to hand whenever it goes to the graveyard from the battlefield) and Sentinel's Eyes (escape) can be recast for more triggers; Starfield of Nyx returns an enchantment each upkeep (that is not a cast)"
+  },
+  "engine": {
+    "name": "Cast-trigger card flow (no engine page fits): each enchantment cast draws a card, the cards drawn are mostly more enchantments, and stacked enchantress payoffs multiply the draws per cast. Linear per cast, not exponential.",
+    "roles": [
+      {
+        "role": "Cheap enchantment fuel (1-2 mana) so the chain starts on turns 2-4",
+        "cards": [
+          "Wild Growth",
+          "Utopia Sprawl",
+          "Abundant Growth",
+          "Rancor",
+          "Sentinel's Eyes",
+          "Ethereal Armor",
+          "Hardened Scales",
+          "Intangible Virtue",
+          "Angelic Gift",
+          "Feather of Flight",
+          "Sylvan Library",
+          "Sterling Grove"
+        ]
+      },
+      {
+        "role": "Stacked enchantress payoffs (more draw per cast/ETB)",
+        "cards": [
+          "Enchantress's Presence",
+          "Argothian Enchantress",
+          "Mesa Enchantress",
+          "Verduran Enchantress",
+          "Satyr Enchanter",
+          "Eidolon of Blossoms",
+          "Setessan Champion",
+          "Weaver of Harmony"
+        ]
+      },
+      {
+        "role": "Enchantment-cast payoffs that build the board (tokens, counters)",
+        "cards": [
+          "Sigil of the Empty Throne",
+          "Archon of Sun's Grace",
+          "Hallowed Haunting",
+          "Ajani's Chosen",
+          "Ghostly Dancers",
+          "Historian's Boon",
+          "Celestial Ancient",
+          "Generous Visitor",
+          "Kami of Transience",
+          "Calix, Guided by Fate",
+          "Heliod, Sun-Crowned"
+        ]
+      },
+      {
+        "role": "Finishers that turn enchantment count into damage",
+        "cards": [
+          "Boon of the Spirit Realm",
+          "Starfield of Nyx",
+          "Cathars' Crusade",
+          "Intangible Virtue",
+          "Mirari's Wake",
+          "Ancestral Mask",
+          "Destiny Spinner",
+          "Gavony Township"
+        ]
+      },
+      {
+        "role": "Mana: ramp that is itself an enchantment, or that untaps for more casts",
+        "cards": [
+          "Wild Growth",
+          "Utopia Sprawl",
+          "Abundant Growth",
+          "Fertile Ground",
+          "Overgrowth",
+          "Sanctum Weaver",
+          "Dryad of the Ilysian Grove",
+          "Herald of the Pantheon",
+          "Sol Ring"
+        ]
+      },
+      {
+        "role": "Enchantment-based interaction (removal that also draws)",
+        "cards": [
+          "Oblivion Ring",
+          "Banishing Light",
+          "Grasp of Fate",
+          "Kenrith's Transformation",
+          "Song of the Dryads",
+          "Sheltered by Ghosts",
+          "Chains of Custody",
+          "Ossification",
+          "Cast Out",
+          "Elspeth Conquers Death",
+          "Calix, Destiny's Hand"
+        ]
+      },
+      {
+        "role": "Protection (wipe answers: Clever Concealment, Heroic Intervention; targeted-removal and counter protection: Privileged Position, Sterling Grove, Destiny Spinner)",
+        "cards": [
+          "Clever Concealment",
+          "Heroic Intervention",
+          "Privileged Position",
+          "Sterling Grove",
+          "Destiny Spinner"
+        ]
+      },
+      {
+        "role": "Recursion for enchantments after a wipe",
+        "cards": [
+          "Replenish",
+          "Starfield of Nyx",
+          "Auramancer",
+          "Ghostly Dancers",
+          "Hall of Heliod's Generosity",
+          "Calix, Destiny's Hand"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Commander keyword: Enchantment (all enchantments in colors)",
+      "query": "id<=WG f:commander -is:gamechanger (o:\"enchantment\" or t:\"enchantment\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Commander keyword: Draw",
+      "query": "id<=WG f:commander -is:gamechanger (o:\"draw\" or t:\"draw\")",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Commander keyword: Legendary (theme word, not a real synergy; skimmed)",
+      "query": "id<=WG f:commander -is:gamechanger (o:\"legendary\" or t:\"legendary\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enchantress payoffs: cast-enchantment and constellation triggers (46 results, 2026-12-26)",
+      "query": "id<=WG f:commander -is:gamechanger (o:\"whenever you cast an enchantment spell\" or o:\"enchantment spell you cast\" or o:\"whenever an enchantment you control enters\" or o:\"whenever another enchantment you control enters\" or o:\"enchantment you control enters\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Ramp that is an enchantment (otag:ramp, 136 results)",
+      "query": "id<=WG f:commander -is:gamechanger t:enchantment otag:ramp",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Removal that is an enchantment (203 results)",
+      "query": "id<=WG f:commander -is:gamechanger t:enchantment (otag:removal-nonland or otag:removal-creature or otag:board-wipe) mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Protection: phasing, team indestructible/hexproof, enchantment shroud (128 results)",
+      "query": "id<=WG f:commander -is:gamechanger (otag:phasing or otag:gives-indestructible or otag:gives-hexproof or o:\"other enchantments you control have shroud\" or o:\"enchantments you control have\") (t:enchantment or t:instant)",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Enchantment recursion (21 results)",
+      "query": "id<=WG f:commander -is:gamechanger (o:\"return all enchantment cards\" or o:\"return target enchantment card\" or o:\"enchantment cards from your graveyard\" or o:\"return up to two target enchantment\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Finishers: anthems and team pumps that are enchantments (121 results)",
+      "query": "id<=WG f:commander -is:gamechanger (otag:anthem or otag:power-boost-to-all) (t:enchantment or o:\"enchantment\")",
+      "slot": "Plan"
+    },
+    {
+      "label": "Lands: GW duals and enchantment utility lands (52 results)",
+      "query": "id<=WG f:commander -is:gamechanger t:land -t:basic (o:\"{G}\" and o:\"{W}\" or o:\"enchantment\")",
+      "slot": "Lands"
+    }
+  ],
+  "template": "default",
+  "considered": [
+    {
+      "name": "Exploration",
+      "slot": "Mana advantage",
+      "why": "Extra land drop without the lands to fill it; Dryad of the Ilysian Grove does the same on a body"
+    },
+    {
+      "name": "Cryptolith Rite",
+      "slot": "Mana advantage",
+      "why": "Needs a creature-heavy board; this deck is about half noncreature enchantments"
+    },
+    {
+      "name": "Enduring Vitality",
+      "slot": "Mana advantage",
+      "why": "Same creature-board dependence as Cryptolith Rite at 3 mana"
+    },
+    {
+      "name": "Burgeoning",
+      "slot": "Mana advantage",
+      "why": "Depends on opponents' land drops and lands in hand"
+    },
+    {
+      "name": "Composer of Spring",
+      "slot": "Mana advantage",
+      "why": "Needs lands in hand; the Aura ramp is better"
+    },
+    {
+      "name": "Spelunking",
+      "slot": "Card advantage",
+      "why": "Draws once and drops a land; weaker than another enchantress"
+    },
+    {
+      "name": "Nessian Wanderer",
+      "slot": "Card advantage",
+      "why": "Only finds lands"
+    },
+    {
+      "name": "Skybind",
+      "slot": "Interaction",
+      "why": "Temporary flicker; 5 mana"
+    },
+    {
+      "name": "Darksteel Mutation",
+      "slot": "Interaction",
+      "why": "Leaves an indestructible body; the exile-based enchantments are cleaner"
+    },
+    {
+      "name": "Static Prison",
+      "slot": "Interaction",
+      "why": "Energy upkeep makes it temporary without energy sources"
+    },
+    {
+      "name": "Aang's Iceberg",
+      "slot": "Interaction",
+      "why": "Close cut; Cast Out has flash and cycling"
+    },
+    {
+      "name": "Pacifism",
+      "slot": "Interaction",
+      "why": "Leaves abilities active"
+    },
+    {
+      "name": "Fall of the First Civilization",
+      "slot": "Interaction",
+      "why": "Chapter III wipe is symmetric and hits the deck's own board"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Interaction",
+      "why": "Creatures only; Heroic Intervention also covers noncreature enchantments"
+    },
+    {
+      "name": "Asceticism",
+      "slot": "Interaction",
+      "why": "Hexproof does not stop wipes; Greater Auramancy covers targeted removal for enchantments"
+    },
+    {
+      "name": "Brilliant Restoration",
+      "slot": "Plan",
+      "why": "Seven mana with WWWW; Replenish does the job for four"
+    },
+    {
+      "name": "Silent Sentinel",
+      "slot": "Plan",
+      "why": "Seven mana"
+    },
+    {
+      "name": "Monk Idealist",
+      "slot": "Plan",
+      "why": "Auramancer does the same; one regrowth creature is enough"
+    },
+    {
+      "name": "Nylea's Colossus",
+      "slot": "Plan",
+      "why": "Seven mana"
+    },
+    {
+      "name": "Unnatural Growth",
+      "slot": "Plan",
+      "why": "GGGG at five mana in a two-color deck; Boon of the Spirit Realm is the anthem"
+    },
+    {
+      "name": "Always Watching",
+      "slot": "Plan",
+      "why": "Nontoken only; the win is tokens"
+    },
+    {
+      "name": "Champions from Beyond",
+      "slot": "Plan",
+      "why": "X tokens are 1/1s; Sigil and Hallowed Haunting make better ones per cast"
+    },
+    {
+      "name": "Skrelv's Hive",
+      "slot": "Plan",
+      "why": "Toxic subtheme the deck doesn't build"
+    },
+    {
+      "name": "Luminarch Ascension",
+      "slot": "Plan",
+      "why": "Needs you to take no damage; slow"
+    },
+    {
+      "name": "Captivating Unicorn",
+      "slot": "Plan",
+      "why": "Taps blockers but five mana with no draw"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "Turn 1: a 1-mana land Aura (Utopia Sprawl on a Forest, Wild Growth) or Sol Ring. Turn 2: **Sythis**, then every enchantment after her draws.",
+        "Cast enchantress creatures (Argothian, Verduran, Mesa, Satyr Enchanter) before the cheap Auras so each Aura draws two or three.",
+        "Cast **Sigil of the Empty Throne** or **Hallowed Haunting** before the turn you chain several cheap enchantments, not after.",
+        "Rancor returns to hand when it goes to the graveyard from the battlefield; Sentinel's Eyes can be recast with escape (W plus exiling two other graveyard cards). Both are repeat fuel.",
+        "Put Auras on non-enchantment creatures or tokens while Sterling Grove is out: its shroud stops your own Auras, Heliod, Calix and Clever Concealment from targeting your other enchantments, Sythis included. Argothian Enchantress has shroud and can't wear Auras."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold **Clever Concealment** and **Heroic Intervention** once the token engine is out; keep W or G open.",
+        "Hold Replenish until after an enchantment wipe; don't fire it for one card.",
+        "Hold one or two token makers in hand against a creature-wipe player; the noncreature token makers rebuild the board."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "Enchantment wipes are the deck's worst case: Clever Concealment phases out the nonland permanents you target (sacrifice Sterling Grove first, its shroud blocks the targeting); after a destroy-based wipe Replenish returns the enchantment cards (Auras only onto permanents already on the battlefield, so creature Auras may have to go on an opponent's creature or stay in the graveyard). Replenish does nothing after an exile wipe, and Starfield of Nyx dies to the wipe itself.",
+        "Don't crack a fetch land after Sterling Grove or Sylvan Library has set the top of your library: it shuffles.",
+        "Sterling Grove is a tutor: tell the table it finds an enchantment to the top.",
+        "Boseiju lets its target's controller search for a land with a basic land type."
+      ]
+    },
+    {
+      "title": "Protection vs wipe types",
+      "items": [
+        "**Clever Concealment** (phasing): stops destroy, exile, -X/-X, sacrifice and damage wipes.",
+        "**Heroic Intervention** (hexproof + indestructible): stops destroy and damage wipes and targeted removal; does **not** stop exile, -X/-X or sacrifice wipes.",
+        "**Privileged Position** (hexproof) and **Sterling Grove** (shroud): stop opponents' targeted removal only; stop **no** wipe. Hexproof still lets you target your own permanents; shroud doesn't.",
+        "Heliod, Sun-Crowned is indestructible: survives destroy wipes, not exile."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-26",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "Sol Ring note: 'casts Sythis plus a 1-drop enchantment on turn 2'. Sol Ring adds only {C}{C}; Sythis takes both colored land drops and every 1-drop enchantment in the deck needs {G} or {W}.",
+      "Greater Auramancy in 'Protection by wipe type'. It stops no wipe, and its shroud ('Other enchantments you control have shroud. Enchanted creatures you control have shroud.') stops Clever Concealment, which targets, from phasing out your other enchantments and enchanted creatures. So it disables the deck's only enchantment-wipe answer.",
+      "Field Orders: 'Starfield of Nyx rebuilds after an enchantment wipe'. Starfield is an enchantment and dies to the same wipe; only Replenish returns it."
+    ],
+    "corrected": [
+      "Clever Concealment 'phases everything out / answers every wipe type' -> phases out the nonland permanents you target; it can't target enchantments that Sterling Grove (or Greater Auramancy) gives shroud.",
+      "Replenish rebuilds after an enchantment wipe -> only after a destroy-based one, never an exile wipe. Per the rulings, Auras can go only onto permanents already on the battlefield before it resolves, and must be returned if possible, even onto an opponent's permanent.",
+      "afterWipe: noncreature token makers survive a creature wipe -> not while Starfield of Nyx animates them (five or more enchantments). Boon of the Spirit Realm is an anthem, not a token maker.",
+      "Starfield backup 'every non-Aura enchantment ... power equal to MV, returns one each upkeep' -> each OTHER non-Aura enchantment, base P/T equal to MV; the upkeep return is optional ('you may').",
+      "Rancor 'returns to hand when it leaves' -> only when put into the graveyard from the battlefield; exile or bounce doesn't return it.",
+      "Kami of Transience 'returns from graveyard' -> only to hand, at an end step, if an enchantment of yours went to the graveyard from the battlefield that turn.",
+      "Boseiju 'the opponent may search for a basic' -> a land card with a basic land type (a dual such as a shockland qualifies).",
+      "Mana profile 'untapped duals' -> mostly. Overgrown Farmland is tapped with fewer than two other lands, Fortified Village without a Forest/Plains card to reveal, Sunpetal Grove without a Forest/Plains, and Razorverge Thicket after three other lands.",
+      "Protection role (5 cards) -> only 2 answer wipes (Clever Concealment, Heroic Intervention). Sterling Grove and the replacement Privileged Position stop targeted removal only; Destiny Spinner stops counterspells. Wipe coverage is thin (2 cards); reported to the player rather than fixed.",
+      "Sterling Grove shroud note -> its shroud also blocks Clever Concealment, Calix, Destiny's Hand -3 (target enchantment you control) and Calix, Guided by Fate's counters on enchantment creatures, not just Auras and Heliod. Sacrifice it to tutor before you need those."
+    ],
+    "repicked": [
+      {
+        "claim": "Sol Ring note: 'casts Sythis plus a 1-drop enchantment on turn 2'. Sol Ring adds only {C}{C}; Sythis takes both colored land drops and every 1-drop enchantment in the deck needs {G} or {W}.",
+        "card": "Sol Ring",
+        "decision": "kept",
+        "reason": "Profile exemption for Sol Ring, plus a true plan reason: on turn 3, three lands plus Sol Ring make 5 mana, enough to cast Sigil of the Empty Throne or Boon of the Spirit Realm ({3}{W}{W}) two turns early. Note rewritten."
+      },
+      {
+        "claim": "Greater Auramancy in 'Protection by wipe type'. It stops no wipe, and its shroud ('Other enchantments you control have shroud. Enchanted creatures you control have shroud.') stops Clever Concealment, which targets, from phasing out your other enchantments and enchanted creatures. So it disables the deck's only enchantment-wipe answer.",
+        "card": "Greater Auramancy",
+        "decision": "swapped",
+        "reason": "Searched GW permanents-protection cards; swapped for Privileged Position (enchantment, 'Other permanents you control have hexproof'). It does the targeted-removal job without blocking your own Clever Concealment, Heliod, Calix or Auras, and it is still an enchantment cast for Sythis."
+      },
+      {
+        "claim": "Field Orders: 'Starfield of Nyx rebuilds after an enchantment wipe'. Starfield is an enchantment and dies to the same wipe; only Replenish returns it.",
+        "decision": "no card",
+        "reason": "Starfield's reasons for its slot (backup win, recursion after creature wipes) still hold."
+      },
+      {
+        "claim": "Clever Concealment 'phases everything out / answers every wipe type' -> phases out the nonland permanents you target; it can't target enchantments that Sterling Grove (or Greater Auramancy) gives shroud.",
+        "card": "Clever Concealment",
+        "decision": "kept",
+        "reason": "With Greater Auramancy cut, it is the deck's enchantment-wipe answer; it only needs Sterling Grove sacrificed first."
+      },
+      {
+        "claim": "Replenish rebuilds after an enchantment wipe -> only after a destroy-based one, never an exile wipe. Per the rulings, Auras can go only onto permanents already on the battlefield before it resolves, and must be returned if possible, even onto an opponent's permanent.",
+        "card": "Replenish",
+        "decision": "kept",
+        "reason": "Holds for destroy-based enchantment wipes, the common case; noted that exile wipes and creature Auras are the gap."
+      },
+      {
+        "claim": "afterWipe: noncreature token makers survive a creature wipe -> not while Starfield of Nyx animates them (five or more enchantments). Boon of the Spirit Realm is an anthem, not a token maker.",
+        "decision": "no card",
+        "reason": "Plan text; the cards keep their slots."
+      },
+      {
+        "claim": "Starfield backup 'every non-Aura enchantment ... power equal to MV, returns one each upkeep' -> each OTHER non-Aura enchantment, base P/T equal to MV; the upkeep return is optional ('you may').",
+        "decision": "no card",
+        "reason": "Wording fix only."
+      },
+      {
+        "claim": "Rancor 'returns to hand when it leaves' -> only when put into the graveyard from the battlefield; exile or bounce doesn't return it.",
+        "card": "Rancor",
+        "decision": "kept",
+        "reason": "Graveyard return still makes it repeat fuel."
+      },
+      {
+        "claim": "Kami of Transience 'returns from graveyard' -> only to hand, at an end step, if an enchantment of yours went to the graveyard from the battlefield that turn.",
+        "card": "Kami of Transience",
+        "decision": "kept",
+        "reason": "Main reason (grows per enchantment cast) holds; Rancor dying turns on the return."
+      },
+      {
+        "claim": "Boseiju 'the opponent may search for a basic' -> a land card with a basic land type (a dual such as a shockland qualifies).",
+        "card": "Boseiju, Who Endures",
+        "decision": "kept",
+        "reason": "Downside wording only; still a land that is also interaction."
+      },
+      {
+        "claim": "Mana profile 'untapped duals' -> mostly. Overgrown Farmland is tapped with fewer than two other lands, Fortified Village without a Forest/Plains card to reveal, Sunpetal Grove without a Forest/Plains, and Razorverge Thicket after three other lands.",
+        "decision": "no card",
+        "reason": "The listed lands are the best untapped-leaning GW duals; the condition is noted."
+      },
+      {
+        "claim": "Protection role (5 cards) -> only 2 answer wipes (Clever Concealment, Heroic Intervention). Sterling Grove and the replacement Privileged Position stop targeted removal only; Destiny Spinner stops counterspells. Wipe coverage is thin (2 cards); reported to the player rather than fixed.",
+        "decision": "no card",
+        "reason": "Role relabelled; thin wipe coverage reported to the player."
+      },
+      {
+        "claim": "Sterling Grove shroud note -> its shroud also blocks Clever Concealment, Calix, Destiny's Hand -3 (target enchantment you control) and Calix, Guided by Fate's counters on enchantment creatures, not just Auras and Heliod. Sacrifice it to tutor before you need those.",
+        "card": "Sterling Grove",
+        "decision": "kept",
+        "reason": "Thematic tutor reason holds, and its shroud ends when you sacrifice it to tutor."
+      }
+    ],
+    "notes": "Bracket findings (Standing Orders 6): no Game Changers (card_lookup), no infinite combos (Weaver of Harmony, Ondu Spiritdancer, Heliod checked), no extra turns, no mass land destruction: Bracket 2 holds. Opponent-choice roles: none. The only opponent 'may' is Boseiju's land search, a downside they can decline. Starfield of Nyx with Heliod, Sun-Crowned: no ruling covers it and no claim is made; left unclaimed. Works against the commander: none directly. Sterling Grove's shroud keeps Auras off Sythis but doesn't touch her trigger. Signature: 98% claimed -> 98% audited (30 enablers at MV<=3 after the swap; Privileged Position costs 5. 97% if Utopia Sprawl (needs a Forest) and Ossification (needs a basic you control) are counted as conditional).",
+    "profile": [
+      "Mana rocks: met. Sol Ring is the only rock and is exempt by the requirement; it now also has a true plan reason (turn-3 Sigil/Boon).",
+      "Target win turn 7-8: met on paper (turn 8, untested; no goldfish logged).",
+      "Tutors generally avoided, thematic acceptable: met. Sterling Grove finds an enchantment card, the deck's theme type (about 40 of its 61 nonland cards); thematic by judgment, though deck_check's heuristic reads it as generic. Tell the table.",
+      "Bracket 2 land destruction (by hand): met. No repeatable land destruction; Boseiju is a one-shot channel on one nonbasic, and Song of the Dryads changes a permanent's type without destroying it.",
+      "Multi-card loops that need a board (by hand): met. Weaver of Harmony costs {G} and a tap with no untapper in the deck; Ondu Spiritdancer and Calix, Guided by Fate copy only once each turn; Rancor and Sentinel's Eyes cost mana every recast. No loop found.",
+      "Mana profile consistency: met with a note. Untapped-leaning duals, the three fetches find Savannah/Temple Garden or basics, utility lands have named jobs; four duals are conditionally tapped.",
+      "Export format archidekt: met. export.txt uses Archidekt '1x Name [Category]' lines."
+    ]
+  }
+}

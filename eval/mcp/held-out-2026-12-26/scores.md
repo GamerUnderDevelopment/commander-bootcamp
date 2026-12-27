@@ -67,3 +67,37 @@ Commander's Plate, Herald's Horn to Karlach, Fury of Avernus, Goblin Burrows to
 Hall of the Bandit Lord. Strong cards no deck runs: Torbran, Thane of Red Fell;
 Embercleave; Goblin Bushwhacker; Ogre Battledriver; Fervor; Raid Bombardment;
 Pashalik Mons; Shadowspear; Hellkite Charger; Kuldotha Rebirth.
+
+## 0.4.0 check: token savings and the 40-card search limit (2026-12-26)
+
+Two 0.4.0 builds (all switches off, the player's profile), given
+`eval/builder-prompt.md`: rules through the tools only, brief reports,
+`get_build_context` served once per item, `limit: 40` on every search. A new
+blind judge scored them against the two 0.1.1 lists above (key in
+`head-to-head-040/krenko-040-4way.key.json`, verdict in
+`head-to-head-040/krenko-040-4way-verdict.md`).
+
+| Build | Version | Letter | Lands | Audit (struck / corrected) | Signature by turn 3 (claimed → audited) | Cons. | Thing | Resil. | Ceiling | Interact. | Total | Rank | Earlier judge |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| krenko-040b | 0.4.0 | W | 38 | 2 / 8 | 35% → 28% | 8 | 8 | 9 | 8 | 7 | 40 | 1 | – |
+| krenko-011a | 0.1.1 | X | 38 | 2 / 16 | 80% → 71% | 8 | 7 | 7 | 7 | 9 | 38 | 2 | 40 (1st) |
+| krenko-040a | 0.4.0 | Y | 38 | 3 / 10 | 19% → 10% | 7 | 8 | 7 | 7 | 8 | 37 | 3 | – |
+| krenko-011b | 0.1.1 | Z | 37 | 0 / 13 | 48% | 6 | 9 | 6 | 9 | 6 | 36 | 4 | 36 (tie 2nd) |
+
+Means under this judge: 0.4.0 38.5, 0.1.1 37.0. The 0.1.1 lists scored
+within 2 points of the first judge, so the judges agree. **The token changes
+and the 40-card limit cost no measurable quality** (two builds a side: a drop
+under about 4 points would not show). Builds took 6.5 and 7.3 minutes (0.1.1:
+8.9, 10.0) and reported 193k and 196k tokens (0.1.1: 243k average).
+
+Signature figures are not comparable across versions: the 0.1.1 builders
+counted cards that give haste from turn 4, and the 0.4.0 checker counts only
+cards payable on turn 3 (0.3.1 cost check). Found here: deck_check counted
+Battle Cry Goblin, whose haste needs mana on top of Krenko; the 80% target
+does not fit a commander whose attack trigger works alone (Krenko attacks
+from turn 4 every game).
+
+Judge flags: X runs Urza's Incubator with about 36% of spells discounted
+(under the two-thirds reducer bar); Y and Z run Patchwork Banner (a rock with
+a Goblin anthem; Y's auditor allowed it, the judge called it borderline);
+Z runs Heraldic Banner too and 37 lands.

@@ -307,3 +307,26 @@ Infernal Grasp.
   synergy-point filters by archetype, such as life gain, sacrifice, discard)?
 - Should the speed tiebreak be computed by the script or left to the builder?
   Reading speed from text is hard (activated abilities, flash, Sagas).
+
+## 12. Signature target for commanders whose trigger works alone (2026-12-26)
+
+Krenko attacks and triggers by himself from turn 4 every game, so the 80% by
+turn 3 target measures only early haste: the 0.4.0 Krenko builders reported
+19% and 35% (audited 10% and 28%) for decks the judge ranked 1st and 3rd.
+Proposal: when the commander fires its own signature with no enabler, the
+default byTurn is the turn after it is cast, and haste sources are counted as
+"earlier" routes, not as the target. Tool fix (section 8): deck_check counted
+Battle Cry Goblin as a turn-3 enabler; activated haste costs mana on top of
+the commander (same gap as Hanweir Battlements).
+
+## 13. Findings from the Sythis job-test run (2026-12-26)
+
+- Tool fix: raise deck_check's self-shroud flag (Greater Auramancy, Sterling
+  Grove with the deck's own targeted cards) from info to warning. Three of
+  four builders kept the conflict; audits and the judge marked it down.
+- Tool fix: the generic-tutor reader calls Sterling Grove generic in a deck
+  that is two-thirds enchantments; auditors and the judge called it
+  thematic. Decide which reading is right and make the reader agree.
+- Drill text: "Sol Ring gets the commander out a turn early" is false for a
+  commander with only colored pips (three of four Sythis builders wrote it).
+- Signature byTurn default: see section 12; every Sythis builder moved it.

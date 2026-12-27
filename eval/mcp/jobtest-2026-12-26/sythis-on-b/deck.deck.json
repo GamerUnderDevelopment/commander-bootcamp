@@ -1,0 +1,975 @@
+{
+  "name": "Sythis Enchantress (jobtest on B)",
+  "commander": [
+    "Sythis, Harvest's Hand"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 enchantress: cast enchantments, draw off them, win with enchantment payoffs. No infinite combos.",
+  "profile": "test-jobtest-on",
+  "builtWith": {
+    "version": "0.4.0",
+    "content": "640b49119ecc",
+    "date": "December 26, 2026",
+    "features": {
+      "jobTest": true,
+      "compoundQueries": false,
+      "synergyTiers": false,
+      "edhrecSafetyNet": false,
+      "mvSecondPass": false
+    }
+  },
+  "structure": {
+    "Lands": 38,
+    "Mana advantage": 10,
+    "Card advantage": 10,
+    "Interaction": 15,
+    "Plan": 26
+  },
+  "winPlan": {
+    "pieces": [
+      "Sigil of the Empty Throne",
+      "Hallowed Haunting",
+      "Archon of Sun's Grace",
+      "Ajani's Chosen",
+      "Boon of the Spirit Realm",
+      "Celestial Ancient",
+      "Starfield of Nyx"
+    ],
+    "primary": "Enchantment-cast token army: Sigil of the Empty Throne, Hallowed Haunting, Archon of Sun's Grace and Ajani's Chosen turn each enchantment cast (which also draws off Sythis) into flying bodies; Boon of the Spirit Realm and Celestial Ancient grow the team; swing for lethal around turn 8 (untested).",
+    "turn": 8,
+    "backup": "Starfield of Nyx: with five or more enchantments, every non-Aura enchantment becomes a creature with P/T equal to its mana value, and it returns an enchantment from the graveyard each upkeep. Sphere of Safety holds the table off while the board rebuilds.",
+    "afterWipe": "The deck runs no creature wipe of its own. After an opponent's creature wipe, noncreature enchantments stay: Starfield of Nyx animates them, and Sigil/Hallowed Haunting keep making tokens on the next casts.",
+    "alternates": [
+      "Proposal in place of sign-off (player unavailable): alternates considered were Test of Endurance (50 life via Sythis gains; too slow at 1 life per cast) and an Ethereal Armor voltron line on Sythis (too fragile to removal). Token army chosen as it fits 'wins with enchantments' and the turn 7-8 target."
+    ]
+  },
+  "cards": [
+    {
+      "name": "Sigil of the Empty Throne",
+      "slot": "Plan",
+      "note": "Win piece: each enchantment cast makes a 4/4 flier"
+    },
+    {
+      "name": "Hallowed Haunting",
+      "slot": "Plan",
+      "note": "Win piece: each enchantment cast makes a growing Spirit; flying and vigilance at 7 enchantments"
+    },
+    {
+      "name": "Archon of Sun's Grace",
+      "slot": "Plan",
+      "note": "Win piece: each enchantment entering makes a 2/2 lifelink flier"
+    },
+    {
+      "name": "Ajani's Chosen",
+      "slot": "Plan",
+      "note": "Win piece: each enchantment entering makes a 2/2 Cat"
+    },
+    {
+      "name": "Boon of the Spirit Realm",
+      "slot": "Plan",
+      "note": "Anthem that grows with every enchantment entering"
+    },
+    {
+      "name": "Celestial Ancient",
+      "slot": "Plan",
+      "note": "Each enchantment cast puts a counter on every creature"
+    },
+    {
+      "name": "Starfield of Nyx",
+      "slot": "Plan",
+      "note": "Backup win: animates non-Aura enchantments at 5+, recurs one each upkeep; works after a creature wipe"
+    },
+    {
+      "name": "Sphere of Safety",
+      "slot": "Plan",
+      "note": "Pillowfort that scales with enchantment count"
+    },
+    {
+      "name": "Destiny Spinner",
+      "slot": "Plan",
+      "note": "Enchantment creature: our enchantments can't be countered; land becomes an X/X finisher"
+    },
+    {
+      "name": "Ethereal Armor",
+      "slot": "Plan",
+      "note": "1-mana fuel; grows with enchantment count. Can't target Sythis while Sterling Grove/Greater Auramancy are out"
+    },
+    {
+      "name": "Calix, Guided by Fate",
+      "slot": "Plan",
+      "note": "Enchantment creature; constellation counters, copies an enchantment on hit"
+    },
+    {
+      "name": "Court of Grace",
+      "slot": "Plan",
+      "note": "Monarch draw plus an Angel or Spirit every upkeep"
+    },
+    {
+      "name": "Mirari's Wake",
+      "slot": "Plan",
+      "note": "Anthem for the token army and doubles land mana for chaining casts"
+    },
+    {
+      "name": "Wedding Announcement // Wedding Festivity",
+      "slot": "Plan",
+      "note": "Cheap enchantment: draws or makes tokens, flips to an anthem"
+    },
+    {
+      "name": "Angelic Gift",
+      "slot": "Plan",
+      "note": "Cantrip aura: draws two with Sythis, gives a token flying"
+    },
+    {
+      "name": "Feather of Flight",
+      "slot": "Plan",
+      "note": "Flash cantrip aura: draws two with Sythis"
+    },
+    {
+      "name": "Chosen by Heliod",
+      "slot": "Plan",
+      "note": "Cantrip aura: draws two with Sythis"
+    },
+    {
+      "name": "Frog Tongue",
+      "slot": "Plan",
+      "note": "1-mana cantrip aura: draws two with Sythis"
+    },
+    {
+      "name": "Bonds of Mortality",
+      "slot": "Plan",
+      "note": "Cantrip non-Aura enchantment (a 2/2 under Starfield)"
+    },
+    {
+      "name": "Spelunking",
+      "slot": "Plan",
+      "note": "Cantrip enchantment, puts a land in, lands enter untapped"
+    },
+    {
+      "name": "Kor Spiritdancer",
+      "slot": "Plan",
+      "note": "Extra draw on each Aura cast; grows from auras"
+    },
+    {
+      "name": "Ondu Spiritdancer",
+      "slot": "Plan",
+      "note": "Copies one entering enchantment a turn (e.g. a second Sigil)"
+    },
+    {
+      "name": "Anointed Procession",
+      "slot": "Plan",
+      "note": "Doubles every token from Sigil, Haunting, Archon, Chosen"
+    },
+    {
+      "name": "Intangible Virtue",
+      "slot": "Plan",
+      "note": "Cheap token anthem"
+    },
+    {
+      "name": "Cathars' Crusade",
+      "slot": "Plan",
+      "note": "Each token entering grows the whole team"
+    },
+    {
+      "name": "Rancor",
+      "slot": "Plan",
+      "note": "1-mana aura that returns to hand: recast for repeat Sythis draws"
+    },
+    {
+      "name": "Argothian Enchantress",
+      "slot": "Card advantage",
+      "note": "Second draw per enchantment cast; shroud"
+    },
+    {
+      "name": "Enchantress's Presence",
+      "slot": "Card advantage",
+      "note": "Second draw per enchantment cast"
+    },
+    {
+      "name": "Satyr Enchanter",
+      "slot": "Card advantage",
+      "note": "Second draw per enchantment cast"
+    },
+    {
+      "name": "Eidolon of Blossoms",
+      "slot": "Card advantage",
+      "note": "Draws on each enchantment entering, including itself"
+    },
+    {
+      "name": "Setessan Champion",
+      "slot": "Card advantage",
+      "note": "Draws and grows on each enchantment entering"
+    },
+    {
+      "name": "Mesa Enchantress",
+      "slot": "Card advantage",
+      "note": "Second draw per enchantment cast"
+    },
+    {
+      "name": "Verduran Enchantress",
+      "slot": "Card advantage",
+      "note": "Second draw per enchantment cast"
+    },
+    {
+      "name": "Elvish Archivist",
+      "slot": "Card advantage",
+      "note": "Draws once a turn when enchantments enter"
+    },
+    {
+      "name": "Femeref Enchantress",
+      "slot": "Card advantage",
+      "note": "Draws when Seals, O-Rings or any enchantment hit a graveyard"
+    },
+    {
+      "name": "Sigarda's Splendor",
+      "slot": "Card advantage",
+      "note": "Upkeep draw; Sythis's life gain keeps it firing"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Mana advantage",
+      "note": "Profile exemption: Sol Ring nets one mana on turn 1, ramps Sythis to turn 2 and a payoff a turn early"
+    },
+    {
+      "name": "Utopia Sprawl",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp: triggers Sythis (draw) and nets mana; needs a Forest"
+    },
+    {
+      "name": "Wild Growth",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp: triggers Sythis and nets mana"
+    },
+    {
+      "name": "Fertile Ground",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp, any color: triggers Sythis"
+    },
+    {
+      "name": "Overgrowth",
+      "slot": "Mana advantage",
+      "note": "Enchantment ramp, +GG: triggers Sythis"
+    },
+    {
+      "name": "Karametra's Favor",
+      "slot": "Mana advantage",
+      "note": "Aura: draws on entering, plus Sythis draw, creature taps for any color"
+    },
+    {
+      "name": "Sanctum Weaver",
+      "slot": "Mana advantage",
+      "note": "Enchantment creature: taps for one mana per enchantment"
+    },
+    {
+      "name": "Jukai Naturalist",
+      "slot": "Mana advantage",
+      "note": "Enchantment creature: enchantments cost 1 less"
+    },
+    {
+      "name": "Herald of the Pantheon",
+      "slot": "Mana advantage",
+      "note": "Enchantments cost 1 less; extra life per cast"
+    },
+    {
+      "name": "Starfield Mystic",
+      "slot": "Mana advantage",
+      "note": "Enchantments cost 1 less"
+    },
+    {
+      "name": "Kenrith's Transformation",
+      "slot": "Interaction",
+      "note": "Creature removal that draws (two with Sythis)"
+    },
+    {
+      "name": "Sheltered by Ghosts",
+      "slot": "Interaction",
+      "note": "Exiles a nonland permanent; must target one of our creatures (not Sythis under Grove/Auramancy)"
+    },
+    {
+      "name": "Grasp of Fate",
+      "slot": "Interaction",
+      "note": "Exiles one nonland permanent from each opponent"
+    },
+    {
+      "name": "Banishing Light",
+      "slot": "Interaction",
+      "note": "Exiles a nonland permanent"
+    },
+    {
+      "name": "Oblivion Ring",
+      "slot": "Interaction",
+      "note": "Exiles a nonland permanent"
+    },
+    {
+      "name": "Cast Out",
+      "slot": "Interaction",
+      "note": "Flash exile, or cycles"
+    },
+    {
+      "name": "Seal of Cleansing",
+      "slot": "Interaction",
+      "note": "Artifact/enchantment removal held on board; feeds Femeref"
+    },
+    {
+      "name": "Seal of Primordium",
+      "slot": "Interaction",
+      "note": "Artifact/enchantment removal held on board; feeds Femeref"
+    },
+    {
+      "name": "Song of the Dryads",
+      "slot": "Interaction",
+      "note": "Turns any permanent into a Forest"
+    },
+    {
+      "name": "Ossification",
+      "slot": "Interaction",
+      "note": "2-mana exile for a creature or planeswalker; enchants a basic land"
+    },
+    {
+      "name": "Darksteel Mutation",
+      "slot": "Interaction",
+      "note": "Neuters a creature (beats indestructible commanders)"
+    },
+    {
+      "name": "Heroic Intervention",
+      "slot": "Interaction",
+      "note": "Answers destroy wipes and targeted removal; not exile, -X/-X or sacrifice"
+    },
+    {
+      "name": "Clever Concealment",
+      "slot": "Interaction",
+      "note": "Phasing: answers every wipe type; convoke with tokens"
+    },
+    {
+      "name": "Greater Auramancy",
+      "slot": "Interaction",
+      "note": "Shroud for other enchantments and enchanted creatures; untargeted wipes still hit"
+    },
+    {
+      "name": "Temple Garden",
+      "slot": "Lands"
+    },
+    {
+      "name": "Savannah",
+      "slot": "Lands"
+    },
+    {
+      "name": "Brushland",
+      "slot": "Lands"
+    },
+    {
+      "name": "Sunpetal Grove",
+      "slot": "Lands"
+    },
+    {
+      "name": "Windswept Heath",
+      "slot": "Lands"
+    },
+    {
+      "name": "Wooded Foothills",
+      "slot": "Lands",
+      "note": "Fetches Temple Garden, Savannah or a Forest"
+    },
+    {
+      "name": "Flooded Strand",
+      "slot": "Lands",
+      "note": "Fetches Temple Garden, Savannah or a Plains"
+    },
+    {
+      "name": "Canopy Vista",
+      "slot": "Lands"
+    },
+    {
+      "name": "Branchloft Pathway // Boulderloft Pathway",
+      "slot": "Lands"
+    },
+    {
+      "name": "Razorverge Thicket",
+      "slot": "Lands"
+    },
+    {
+      "name": "Horizon Canopy",
+      "slot": "Lands",
+      "note": "Cycles for a card late"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Lands"
+    },
+    {
+      "name": "Gavony Township",
+      "slot": "Lands",
+      "also": [
+        "Plan"
+      ],
+      "note": "Mana sink: counters on the token army"
+    },
+    {
+      "name": "Hall of Heliod's Generosity",
+      "slot": "Lands",
+      "note": "Recursion: puts an enchantment back on top"
+    },
+    {
+      "name": "Krosan Verge",
+      "slot": "Lands",
+      "note": "Enters tapped; job: fetches Forest + Plains (two lands)"
+    },
+    {
+      "name": "Forest",
+      "slot": "Lands",
+      "qty": 12
+    },
+    {
+      "name": "Plains",
+      "slot": "Lands",
+      "qty": 11
+    },
+    {
+      "name": "Touch the Spirit Realm",
+      "slot": "Interaction",
+      "note": "Exiles an artifact or creature while it stays; channel {1}{W} flickers instead (channel is not a cast, no Sythis draw)"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Sterling Grove",
+      "note": "Cut: Sterling Grove out, Touch the Spirit Realm in"
+    }
+  ],
+  "history": [
+    {
+      "date": "December 26, 2026",
+      "title": "Sterling Grove out, Touch the Spirit Realm in",
+      "why": "deck_check reads Sterling Grove as a generic tutor: in a deck where nearly every card is an enchantment it finds anything, which the profile avoids. Greater Auramancy already covers enchantment shroud; Touch the Spirit Realm is another enchantment removal that draws with Sythis.",
+      "in": [
+        "Touch the Spirit Realm"
+      ],
+      "out": [
+        "Sterling Grove"
+      ]
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Initial fill: win pieces, engine, mana, draw, interaction",
+      "why": "Fill from the saved pool queries in drill order: win pieces first, then enchantress draws, enchantment ramp, enchantment removal and protection by wipe type.",
+      "in": [
+        "Sigil of the Empty Throne",
+        "Hallowed Haunting",
+        "Archon of Sun's Grace",
+        "Ajani's Chosen",
+        "Boon of the Spirit Realm",
+        "Celestial Ancient",
+        "Starfield of Nyx",
+        "Sphere of Safety",
+        "Destiny Spinner",
+        "Ethereal Armor",
+        "Calix, Guided by Fate",
+        "Court of Grace",
+        "Mirari's Wake",
+        "Wedding Announcement // Wedding Festivity",
+        "Angelic Gift",
+        "Feather of Flight",
+        "Chosen by Heliod",
+        "Frog Tongue",
+        "Bonds of Mortality",
+        "Spelunking",
+        "Kor Spiritdancer",
+        "Ondu Spiritdancer",
+        "Anointed Procession",
+        "Intangible Virtue",
+        "Cathars' Crusade",
+        "Rancor",
+        "Argothian Enchantress",
+        "Enchantress's Presence",
+        "Satyr Enchanter",
+        "Eidolon of Blossoms",
+        "Setessan Champion",
+        "Mesa Enchantress",
+        "Verduran Enchantress",
+        "Elvish Archivist",
+        "Femeref Enchantress",
+        "Sigarda's Splendor",
+        "Sol Ring",
+        "Utopia Sprawl",
+        "Wild Growth",
+        "Fertile Ground",
+        "Overgrowth",
+        "Karametra's Favor",
+        "Sanctum Weaver",
+        "Jukai Naturalist",
+        "Herald of the Pantheon",
+        "Starfield Mystic",
+        "Kenrith's Transformation",
+        "Sheltered by Ghosts",
+        "Grasp of Fate",
+        "Banishing Light",
+        "Oblivion Ring",
+        "Cast Out",
+        "Seal of Cleansing",
+        "Seal of Primordium",
+        "Song of the Dryads",
+        "Ossification",
+        "Darksteel Mutation",
+        "Heroic Intervention",
+        "Clever Concealment",
+        "Sterling Grove",
+        "Greater Auramancy",
+        "Temple Garden",
+        "Savannah",
+        "Brushland",
+        "Sunpetal Grove",
+        "Windswept Heath",
+        "Wooded Foothills",
+        "Flooded Strand",
+        "Canopy Vista",
+        "Branchloft Pathway // Boulderloft Pathway",
+        "Razorverge Thicket",
+        "Horizon Canopy",
+        "Command Tower",
+        "Gavony Township",
+        "Hall of Heliod's Generosity",
+        "Krosan Verge",
+        "Forest",
+        "Plains"
+      ],
+      "out": []
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Template changed",
+      "why": "One value source (enchantment casts) and the enchantress/payoff pool fills the plan many times over, so the default template stays. Numbers kept at the default: the profile's land minimum is 38, and most mana and interaction slots are themselves enchantments that draw off Sythis, so the curve does not call for fewer lands. Proposal in place of sign-off (player unavailable): Bracket 2, no budget limit stated, Consistency mana profile from the saved profile."
+    },
+    {
+      "date": "December 26, 2026",
+      "title": "Deck created"
+    }
+  ],
+  "synergyPoints": [
+    "Enchantment spells (each cast draws with Sythis)",
+    "Other enchantress draw engines (cast/ETB enchantment draws)",
+    "Enchantment-count payoffs (wins with enchantments)",
+    "Lifegain payoffs (1 life per enchantment cast)",
+    "Enchantment protection and recursion"
+  ],
+  "valueSources": [
+    {
+      "source": "Sythis: whenever you cast an enchantment spell, gain 1 life and draw a card",
+      "needs": "Cheap enchantment spells (auras, sagas, enchantment creatures, removal enchantments)",
+      "query": "t:enchantment id<=gw f:commander",
+      "shared": 100
+    }
+  ],
+  "signature": {
+    "ability": "Whenever you cast an enchantment spell, you gain 1 life and draw a card",
+    "firedBy": "Casting any enchantment spell with Sythis on the battlefield; every enchantment card in the deck fires it with no opponent choice",
+    "enablers": [
+      "Sigil of the Empty Throne",
+      "Hallowed Haunting",
+      "Boon of the Spirit Realm",
+      "Starfield of Nyx",
+      "Sphere of Safety",
+      "Destiny Spinner",
+      "Ethereal Armor",
+      "Calix, Guided by Fate",
+      "Court of Grace",
+      "Mirari's Wake",
+      "Wedding Announcement // Wedding Festivity",
+      "Angelic Gift",
+      "Feather of Flight",
+      "Chosen by Heliod",
+      "Frog Tongue",
+      "Bonds of Mortality",
+      "Spelunking",
+      "Anointed Procession",
+      "Intangible Virtue",
+      "Cathars' Crusade",
+      "Rancor",
+      "Enchantress's Presence",
+      "Eidolon of Blossoms",
+      "Sigarda's Splendor",
+      "Utopia Sprawl",
+      "Wild Growth",
+      "Fertile Ground",
+      "Overgrowth",
+      "Karametra's Favor",
+      "Sanctum Weaver",
+      "Jukai Naturalist",
+      "Kenrith's Transformation",
+      "Sheltered by Ghosts",
+      "Grasp of Fate",
+      "Banishing Light",
+      "Oblivion Ring",
+      "Cast Out",
+      "Seal of Cleansing",
+      "Seal of Primordium",
+      "Song of the Dryads",
+      "Ossification",
+      "Darksteel Mutation",
+      "Greater Auramancy",
+      "Touch the Spirit Realm"
+    ],
+    "byTurn": 3,
+    "repeatable": "Rancor returns to hand when it goes to the graveyard, so it can be recast for another trigger"
+  },
+  "engine": {
+    "name": "Enchantress cast-chain (no page fits): each enchantment cast draws a card, and the deck is mostly enchantments, so each draw tends to find the next cast; linear per cast, compounded by stacked enchantress draws and cost reducers",
+    "roles": [
+      {
+        "role": "Cheap enchantments (fuel, 1-2 MV)",
+        "cards": [
+          "Utopia Sprawl",
+          "Wild Growth",
+          "Frog Tongue",
+          "Rancor",
+          "Ethereal Armor",
+          "Fertile Ground",
+          "Karametra's Favor",
+          "Angelic Gift",
+          "Feather of Flight",
+          "Chosen by Heliod",
+          "Bonds of Mortality",
+          "Wedding Announcement // Wedding Festivity",
+          "Intangible Virtue",
+          "Seal of Cleansing",
+          "Seal of Primordium",
+          "Ossification",
+          "Kenrith's Transformation",
+          "Sheltered by Ghosts",
+          "Darksteel Mutation",
+          "Greater Auramancy",
+          "Sanctum Weaver",
+          "Jukai Naturalist",
+          "Destiny Spinner"
+        ]
+      },
+      {
+        "role": "Stacked enchantress draws (more cards per cast)",
+        "cards": [
+          "Argothian Enchantress",
+          "Enchantress's Presence",
+          "Satyr Enchanter",
+          "Eidolon of Blossoms",
+          "Setessan Champion",
+          "Mesa Enchantress",
+          "Verduran Enchantress",
+          "Elvish Archivist",
+          "Kor Spiritdancer",
+          "Femeref Enchantress"
+        ]
+      },
+      {
+        "role": "Cost reducers / mana for chaining casts",
+        "cards": [
+          "Jukai Naturalist",
+          "Herald of the Pantheon",
+          "Starfield Mystic",
+          "Sanctum Weaver",
+          "Utopia Sprawl",
+          "Wild Growth",
+          "Fertile Ground",
+          "Overgrowth",
+          "Mirari's Wake",
+          "Sol Ring"
+        ]
+      },
+      {
+        "role": "Enchantment payoffs / win cards",
+        "cards": [
+          "Sigil of the Empty Throne",
+          "Hallowed Haunting",
+          "Archon of Sun's Grace",
+          "Ajani's Chosen",
+          "Boon of the Spirit Realm",
+          "Celestial Ancient",
+          "Starfield of Nyx",
+          "Anointed Procession",
+          "Cathars' Crusade",
+          "Intangible Virtue",
+          "Ondu Spiritdancer"
+        ]
+      },
+      {
+        "role": "Interaction as enchantments (removal that also draws)",
+        "cards": [
+          "Kenrith's Transformation",
+          "Sheltered by Ghosts",
+          "Grasp of Fate",
+          "Banishing Light",
+          "Oblivion Ring",
+          "Cast Out",
+          "Seal of Cleansing",
+          "Seal of Primordium",
+          "Song of the Dryads",
+          "Ossification",
+          "Darksteel Mutation",
+          "Touch the Spirit Realm"
+        ]
+      },
+      {
+        "role": "Protection (wipe-proof enchantment board) and recursion",
+        "cards": [
+          "Clever Concealment",
+          "Heroic Intervention",
+          "Greater Auramancy",
+          "Destiny Spinner",
+          "Starfield of Nyx",
+          "Hall of Heliod's Generosity",
+          "Sphere of Safety"
+        ]
+      }
+    ]
+  },
+  "pool": [
+    {
+      "label": "Enchantress draw engines (commander trigger; otag:enchantress probed on Enchantress's Presence 2026-12-26), 41 results",
+      "query": "id<=gw f:commander -is:gamechanger (otag:enchantress OR o:\"whenever you cast an enchantment spell\" OR o:\"whenever an enchantment you control enters\") -t:land",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Enchantment-count payoffs and constellation, 19 results",
+      "query": "id<=gw f:commander -is:gamechanger (o:\"for each enchantment you control\" OR o:\"number of enchantments you control\" OR o:\"enchantments you control\" OR keyword:constellation) (t:enchantment OR t:planeswalker OR t:land) -o:\"enchantment creature\"",
+      "slot": "Plan"
+    },
+    {
+      "label": "Enchantment cost reducers, 5 results",
+      "query": "id<=gw f:commander -is:gamechanger (o:\"enchantment spells you cast cost\" OR o:\"enchantment spells cost\" OR (o:\"add\" o:\"for each enchantment\"))",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Enchantment token makers and anthems (win cards), 224 results",
+      "query": "id<=gw f:commander -is:gamechanger t:enchantment (o:\"creatures you control get\" OR o:\"create\" o:\"creature token\") mv<=5 -t:creature",
+      "slot": "Plan"
+    },
+    {
+      "label": "Removal that is an enchantment (draws with Sythis), 213 results",
+      "query": "id<=gw f:commander -is:gamechanger t:enchantment (otag:removal-nonland OR otag:removal-creature OR otag:removal-enchantment) mv<=4",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Ramp that is an enchantment (land auras etc.), 118 results",
+      "query": "id<=gw f:commander -is:gamechanger t:enchantment (otag:ramp OR o:\"enchanted land is tapped for mana\" OR o:\"search your library for a basic land\") mv<=4",
+      "slot": "Mana advantage"
+    },
+    {
+      "label": "Cheap enchantments that draw, 143 results",
+      "query": "id<=gw f:commander -is:gamechanger t:enchantment (otag:draw OR otag:card-advantage) mv<=3 -o:\"enchanted land\"",
+      "slot": "Card advantage"
+    },
+    {
+      "label": "Protection: phasing, indestructible, enchantment shroud, 156 results",
+      "query": "id<=gw f:commander -is:gamechanger (otag:phasing OR otag:gives-indestructible OR o:\"enchantments you control have\" OR o:\"permanents you control gain\") (t:instant OR t:enchantment OR t:creature) mv<=5",
+      "slot": "Interaction"
+    },
+    {
+      "label": "Wipes that are enchantments, 20 results",
+      "query": "id<=gw f:commander -is:gamechanger t:enchantment (otag:board-wipe OR o:\"destroy all\" OR o:\"exile all\")",
+      "slot": "Interaction"
+    }
+  ],
+  "template": "default",
+  "considered": [
+    {
+      "name": "Sterling Grove",
+      "slot": "Interaction",
+      "why": "Cut after deck_check: reads as a generic tutor in a deck that is mostly enchantments, which the profile avoids; Greater Auramancy covers the shroud half"
+    },
+    {
+      "name": "Serra's Sanctum",
+      "slot": "Lands",
+      "why": "Game Changer: not allowed at Bracket 2"
+    },
+    {
+      "name": "Test of Endurance",
+      "slot": "Plan",
+      "why": "Alt-win at 50 life; Sythis gains only 1 per cast, too slow for the turn 7-8 target"
+    },
+    {
+      "name": "Sungrass Prairie",
+      "slot": "Lands",
+      "why": "Filter land costs {1} to make two colors; worse than an untapped dual"
+    },
+    {
+      "name": "Lush Portico",
+      "slot": "Lands",
+      "why": "Always enters tapped; surveil 1 is a weak second job under the Consistency profile"
+    },
+    {
+      "name": "Plaza of Harmony",
+      "slot": "Lands",
+      "why": "No Gates in the deck"
+    },
+    {
+      "name": "Ground Seal",
+      "slot": "Plan",
+      "why": "Cantrip, but it stops Starfield of Nyx and Hall of Heliod's Generosity from targeting our graveyard"
+    },
+    {
+      "name": "Divine Visitation",
+      "slot": "Plan",
+      "why": "Turns Hallowed Haunting's scaling Spirits into plain 4/4s; Anointed Procession doubles instead"
+    },
+    {
+      "name": "Up the Beanstalk",
+      "slot": "Plan",
+      "why": "Only a one-time draw here: the deck has few spells at mana value 5 or more"
+    },
+    {
+      "name": "Tanglespan Lookout",
+      "slot": "Card advantage",
+      "why": "Draws only on Auras; the full enchantresses draw on every enchantment"
+    },
+    {
+      "name": "Pearl-Ear, Imperial Advisor",
+      "slot": "Card advantage",
+      "why": "Draws only for Auras targeting a modified permanent; too narrow"
+    },
+    {
+      "name": "Mana Matrix",
+      "slot": "Mana advantage",
+      "why": "6-mana artifact reducer, far too slow"
+    },
+    {
+      "name": "Starnheim Courser",
+      "slot": "Mana advantage",
+      "why": "3-mana reducer; the 2-mana reducers come first"
+    },
+    {
+      "name": "Static Prison",
+      "slot": "Interaction",
+      "why": "1-mana exile, but sacrificed after two turns without more energy"
+    },
+    {
+      "name": "Aura of Silence",
+      "slot": "Interaction",
+      "why": "Taxes opponents' artifacts/enchantments; the Seals do the removal half for 2 mana"
+    },
+    {
+      "name": "Flawless Maneuver",
+      "slot": "Interaction",
+      "why": "Creatures only and indestructible only; Heroic Intervention also covers noncreature enchantments"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "Sequencing",
+      "items": [
+        "**Turn 1**: Utopia Sprawl / Wild Growth on a Forest, or Sol Ring. **Turn 2**: Sythis.",
+        "Before Sythis lands, play only ramp auras and cheap enchantresses; save cantrip auras (Frog Tongue, Angelic Gift, Chosen by Heliod, Feather of Flight) for after Sythis so each draws two.",
+        "Lay a second enchantress (Argothian, Presence, Satyr, Mesa, Verduran) before chaining cheap enchantments: each cast then draws two or more.",
+        "Play cost reducers (Jukai Naturalist, Herald, Starfield Mystic) before a turn of chaining.",
+        "Land a token payoff (Sigil, Hallowed Haunting, Archon, Ajani's Chosen) before the big cast turn, ideally with Anointed Procession or Cathars' Crusade, then dump cheap enchantments.",
+        "Rancor: put it on an attacker; when it goes to the graveyard it returns to hand, so recast for another Sythis draw."
+      ]
+    },
+    {
+      "title": "What to hold",
+      "items": [
+        "Hold Clever Concealment (convoke with tokens) and Heroic Intervention once the board is worth protecting.",
+        "Don't overextend into an open wipe: keep two or three cheap enchantments in hand to rebuild with draws.",
+        "Cast Out has flash: hold it for an opponent's end step or a threat.",
+        "Seals sit on the board as answers to an artifact or enchantment; Femeref Enchantress draws when they go to the graveyard."
+      ]
+    },
+    {
+      "title": "Play around",
+      "items": [
+        "A wipe that destroys or exiles enchantments hits the whole deck: Heroic Intervention covers destroy, and only Clever Concealment (phasing) covers exile.",
+        "Greater Auramancy gives our other enchantments (including Sythis, an enchantment creature) shroud: we can't target Sythis with our own Auras while it is out. Put auras on other creatures.",
+        "Ossification must enchant a basic land you control.",
+        "Sheltered by Ghosts, Banishing Light, Grasp of Fate, Cast Out and Touch the Spirit Realm return the exiled card when they leave the battlefield; Oblivion Ring returns it the same way.",
+        "Wipe matrix: Heroic Intervention answers destroy (and targeted removal) only, not exile, -X/-X or sacrifice. Clever Concealment (phasing) answers destroy, exile, -X/-X, sacrifice and damage. Greater Auramancy stops targeted removal only, no wipe. Starfield of Nyx and Hall of Heliod's Generosity rebuild after a wipe."
+      ]
+    },
+    {
+      "title": "Table talk",
+      "items": [
+        "No tutors and no infinite combos; the token engines are linear per enchantment cast."
+      ]
+    }
+  ],
+  "claimsAudit": {
+    "date": "2026-12-26",
+    "by": "Fresh agent that had not seen the build",
+    "struck": [
+      "Sol Ring note: 'ramps Sythis to turn 2'. Sythis costs {G}{W}; Sol Ring makes only {C}{C} and cannot pay either pip. Sythis is a turn-2 play off two lands with or without Sol Ring.",
+      "Ethereal Armor and Sheltered by Ghosts notes: 'Sterling Grove' as a shroud source. Sterling Grove was cut; only Greater Auramancy gives shroud now."
+    ],
+    "corrected": [
+      "Win plan: Sigil, Haunting, Archon and Ajani's Chosen 'turn each enchantment cast into flying bodies'. Archon and Ajani's Chosen trigger when an enchantment enters (constellation), not on cast. Ajani's Chosen Cats have no flying. Hallowed Haunting gives flying only at seven or more enchantments. Sigil Angels and Archon Pegasi fly.",
+      "After-wipe path and backup: 'noncreature enchantments stay: Starfield of Nyx animates them'. If Starfield is active (5+ enchantments) when a creature wipe resolves, every other non-Aura enchantment is a creature and dies with it, Sphere of Safety and the token engines included. The path holds only when Starfield lands after the wipe or is below five enchantments at the time. It is 'each other non-Aura enchantment', and the upkeep return is a 'may'.",
+      "Clever Concealment 'answers every wipe type' (card note, notes.md, Field Orders wipe matrix). It targets. While Greater Auramancy is out, every other enchantment (Sythis included) and every enchanted creature has shroud, so Clever Concealment cannot phase them out. Under Greater Auramancy it saves only Greater Auramancy itself and unenchanted non-enchantment permanents.",
+      "Greater Auramancy note and notes.md: 'our Auras must go on other creatures'. True. Its shroud also blocks our own Clever Concealment, Calix's constellation counter on enchantment creatures, Sheltered by Ghosts / Karametra's Favor / Ethereal Armor on Sythis, and further Auras on an already-enchanted Kor Spiritdancer.",
+      "Herald of the Pantheon, Starfield Mystic, Jukai Naturalist: 'enchantments cost 1 less'. They reduce generic mana only (Herald ruling 2015-06-22). The {G}/{W} one-drops (Frog Tongue, Rancor, Ethereal Armor, Utopia Sprawl, Wild Growth) get no discount. They pass the mana-advantage job test once they discount two spells with generic in the cost, which is likely by turn 8.",
+      "Sphere of Safety 'holds the table off'. It is a tax: an opponent may pay {X} per attacker (X = our enchantment count) and attack anyway (4.9: they choose).",
+      "Rancor 'returns to hand when it goes to the graveyard'. Only from the battlefield. If its target is gone and the spell fails to resolve, it does not return (ruling 2018-03-16).",
+      "Engine role 'Cheap enchantments (fuel, 1-2 MV)' lists Wedding Announcement, which costs 3."
+    ],
+    "repicked": [
+      {
+        "claim": "Sol Ring note: 'ramps Sythis to turn 2'",
+        "card": "Sol Ring",
+        "decision": "kept",
+        "reason": "Exempt under the profile. It still casts a 4-5 MV payoff a turn early (Sigil, Haunting, Procession have generic in the cost). Note should read: payoff a turn early, not Sythis."
+      },
+      {
+        "claim": "Ethereal Armor and Sheltered by Ghosts notes: 'Sterling Grove' as a shroud source",
+        "decision": "no card",
+        "reason": "Stale reference to a cut card; the Greater Auramancy half of each note stands."
+      },
+      {
+        "claim": "Win plan: Sigil, Haunting, Archon and Ajani's Chosen 'turn each enchantment cast into flying bodies'",
+        "decision": "no card",
+        "reason": "All four payoffs still make a body per enchantment. Only the wording (cast vs enters, flying) was overstated."
+      },
+      {
+        "claim": "After-wipe path and backup: 'noncreature enchantments stay: Starfield of Nyx animates them'",
+        "card": "Starfield of Nyx",
+        "decision": "kept",
+        "reason": "Still the deck's only recursion and a noncreature finisher. Sequence it after a wipe, or hold it when a wipe is likely; the Field Orders should say so."
+      },
+      {
+        "claim": "Clever Concealment 'answers every wipe type'",
+        "card": "Clever Concealment",
+        "decision": "kept",
+        "reason": "With Greater Auramancy off the table it is still the only answer to exile, -X/-X and sacrifice wipes. Its note should name the Auramancy conflict."
+      },
+      {
+        "claim": "Greater Auramancy note and notes.md: 'our Auras must go on other creatures'",
+        "card": "Greater Auramancy",
+        "decision": "kept",
+        "reason": "It is still the only shroud for Sythis against targeted removal. Keep it with a note: don't cast it while you're relying on Clever Concealment."
+      },
+      {
+        "claim": "Herald of the Pantheon, Starfield Mystic, Jukai Naturalist: 'enchantments cost 1 less'",
+        "card": "Herald of the Pantheon",
+        "decision": "kept",
+        "reason": "They still net mana by turn 8 because most fuel has generic in its cost (Angelic Gift, Seals, O-Rings, payoffs). Notes should say generic only. Starfield Mystic and Jukai Naturalist were kept on the same reason."
+      },
+      {
+        "claim": "Sphere of Safety 'holds the table off'",
+        "card": "Sphere of Safety",
+        "decision": "kept",
+        "reason": "A scaling attack tax still slows the table; reworded as a tax opponents can pay."
+      },
+      {
+        "claim": "Rancor 'returns to hand when it goes to the graveyard'",
+        "decision": "no card",
+        "reason": "The repeat-cast line holds whenever the enchanted creature dies; only the wording was loose."
+      },
+      {
+        "claim": "Engine role 'Cheap enchantments (fuel, 1-2 MV)' lists Wedding Announcement",
+        "decision": "no card",
+        "reason": "Role label only; it is in the deck as a token/draw engine."
+      }
+    ],
+    "notes": "Bracket findings: no Game Changers, no two-card or multi-card infinite combos found (Ondu Spiritdancer, Starfield of Nyx, Rancor and Femeref Enchantress checked); Bracket 2 holds. Opponent-choice roles (4.9): Sphere of Safety (opponents 'pay' to attack, so they can), Court of Grace (monarch is lost to combat damage, so the 4/4 Angel half is contestable). Works against the commander's text (4.8): Greater Auramancy (shroud on Sythis blocks our own targeting); Starfield of Nyx (exposes the noncreature engines to creature wipes). Signature recount: 44 enchantments, none counted twice, all work alone; 32 castable by turn 3, so 98.4% by turn 3 over 10 cards seen (hypergeometric check). byTurn 3 is the tool's rule: Sythis is cast on turn 2, so turn 3 is the first turn with mana to cast an enchantment after her. Package sizes: default 38/10/10/15/26 matches its reason (one value source, deep pool). No swaps.",
+    "profile": [
+      "Mana rocks: met. Sol Ring is the only rock and is exempt (ruled 2026-12-14); it has a plan note (payoff a turn early, once corrected).",
+      "Target win turn 7-8: met on paper (turn 8, untested; no goldfish).",
+      "Tutors: met. No tutors; Sterling Grove was cut, and Windswept Heath, Wooded Foothills, Flooded Strand and Krosan Verge search for lands.",
+      "Bracket 2 land destruction: met. None; Song of the Dryads turns a permanent into a Forest, which is not land destruction.",
+      "Multi-card board loops: met. None found. Ondu Spiritdancer copies once a turn, Starfield of Nyx returns one card each upkeep, and Rancor needs a creature to die. Weaver of Harmony is not in the deck.",
+      "Mana profile consistency: met. Original dual, shock, fetches that find typed duals, Pathway, check/pain/slow lands. Krosan Verge is the only land that always enters tapped, and its job is named (finds two lands). Canopy Vista enters tapped unless you control two basics.",
+      "Export format archidekt: met. export.txt uses the '1x Name [Category]' Archidekt shape."
+    ]
+  }
+}
