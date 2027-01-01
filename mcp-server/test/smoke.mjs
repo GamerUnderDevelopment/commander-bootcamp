@@ -114,6 +114,18 @@ check("the Standing Orders are a resource", resources.some(r => r.uri === "bootc
 
 // --- deck_check: the drill checks fire on a deck built without them.
 const dc = textOf(await client.callTool({ name: "deck_check", arguments: { path: path.join(ROOT, "examples", "picard.deck.json") } }));
+{
+  const fs = await import("node:fs"), os = await import("node:os");
+  const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "swap-")), "t.deck.json");
+  fs.copyFileSync(path.join(ROOT, "examples", "picard.deck.json"), tmp);
+  const before = JSON.parse(fs.readFileSync(tmp, "utf8")).cards, first = before.find(c => !/^lands?$/i.test(c.slot));
+  const mv = textOf(await client.callTool({ name: "deck_swap", arguments: { path: tmp, add: [{ name: first.name, slot: "Moved here" }], title: "t", why: "t" } }));
+  const after = JSON.parse(fs.readFileSync(tmp, "utf8")).cards;
+  check("deck_swap moves a card already in the deck instead of adding a second copy", after.length === before.length && after.filter(c => c.name === first.name).length === 1 && after.find(c => c.name === first.name).slot === "Moved here" && /Moved:/.test(mv), mv);
+  await client.callTool({ name: "deck_swap", arguments: { path: tmp, add: [{ name: "Fable of the Mirror-Breaker", slot: "Plan" }], title: "t", why: "t" } });
+  const out = textOf(await client.callTool({ name: "deck_swap", arguments: { path: tmp, remove: ["Fable of the Mirror-Breaker"], title: "t", why: "t" } }));
+  check("deck_swap removes a double-faced card by its front-face name", /Out: Fable of the Mirror-Breaker/.test(out) && !/Not in deck/.test(out), out);
+}
 check("deck_check flags a deck with no engine and no considered-and-cut list",
   ["No engine named", "No considered-and-cut list", "Wipe answers read from card text", "Limited answers, not counted"].every(s => dc.includes(s)), dc.split("\n").filter(l => /engine|Wipe|considered|quer/i.test(l)).join(" / "));
 const errorsOf = t => (t.startsWith("ERRORS") ? t.split("\n\nWARNINGS")[0] : "");
@@ -319,13 +331,17 @@ await client.close();
 {
   const ck = await import(new URL("../dist/check.js", import.meta.url).href);
   const { lookup, get } = await import(new URL("../dist/scryfall.js", import.meta.url).href);
-  const { cards: lc } = await lookup(["Archaeomancer", "Snap", "Frantic Search", "High Tide", "Caged Sun", "Baral, Chief of Compliance", "Gauntlet of Power", "Anje Falkenrath", "Fiery Temper", "Fireblast", "Sapphire Medallion"]);
+  const { cards: lc } = await lookup(["Archaeomancer", "Snap", "Frantic Search", "High Tide", "Caged Sun", "Baral, Chief of Compliance", "Gauntlet of Power", "Anje Falkenrath", "Fiery Temper", "Fireblast", "Sapphire Medallion", "Mnemonic Wall", "Primal Amulet", "Narset's Reversal", "Peregrine Drake", "Ghostly Flicker", "Pyromancer's Goggles"]);
   const g = n => get(lc, n);
   const loops = cs => ck.manaLoops(cs.map(g));
   check("Archaeomancer + Snap + High Tide + Caged Sun is a loop", loops(["Archaeomancer", "Snap", "High Tide", "Caged Sun"]).some(w => /returns Snap/.test(w) && /High Tide and Caged Sun/.test(w)), loops(["Archaeomancer", "Snap", "High Tide", "Caged Sun"]));
   check("Frantic Search never loops with Archaeomancer: nothing puts Archaeomancer back in hand", !loops(["Archaeomancer", "Frantic Search", "High Tide", "Caged Sun", "Baral, Chief of Compliance"]).length);
   check("Snap + Archaeomancer with Caged Sun alone loops only with a reducer that also discounts Archaeomancer", !loops(["Archaeomancer", "Snap", "Caged Sun", "Baral, Chief of Compliance"]).length && loops(["Archaeomancer", "Snap", "Caged Sun", "Sapphire Medallion"]).length === 1);
   check("Archaeomancer + Snap with one booster and no reducer loses mana: no warning", !loops(["Archaeomancer", "Snap", "Gauntlet of Power"]).length);
+  check("Primal Wellspring copying Snap with High Tide loops through Mnemonic Wall", loops(["Mnemonic Wall", "Snap", "High Tide", "Primal Amulet // Primal Wellspring"]).some(w => /copying it/.test(w)), loops(["Mnemonic Wall", "Snap", "High Tide", "Primal Amulet // Primal Wellspring"]));
+  check("Narset's Reversal on High Tide counts as a second booster", loops(["Archaeomancer", "Snap", "High Tide", "Narset's Reversal"]).some(w => /second High Tide from Narset's Reversal/.test(w)), loops(["Archaeomancer", "Snap", "High Tide", "Narset's Reversal"]));
+  check("Peregrine Drake + Ghostly Flicker + Mnemonic Wall is a flicker loop", loops(["Peregrine Drake", "Ghostly Flicker", "Mnemonic Wall"]).some(w => /blinks Peregrine Drake/.test(w)));
+  check("Pyromancer's Goggles copies only red spells: no loop with Snap", !loops(["Archaeomancer", "Snap", "Pyromancer's Goggles"]).length);
   const deck = { commander: ["Anje Falkenrath"], cards: [{ name: "Anje Falkenrath", slot: "Commander" }, { name: "Fiery Temper", slot: "Madness" }, { name: "Mountain", slot: "Lands", qty: 40 }], structure: { Madness: 1, Lands: 40 },
     signature: { ability: "Anje untaps", firedBy: "discarding a madness card", enablers: ["Fiery Temper"], byTurn: 1 } };
   const r = await ck.checkDeck(deck);

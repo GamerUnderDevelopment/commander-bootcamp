@@ -8,7 +8,7 @@ export function categoryLinks(deck: DeckFile, includeLands = false): { category:
   const groups = new Map<string, string[]>();
   groups.set("Commander", deck.commander);
   for (const c of deck.cards) {
-    if (c.slot === "Lands" && !includeLands) continue;
+    if (/^lands?$/i.test(c.slot) && !includeLands) continue;
     groups.set(c.slot, [...(groups.get(c.slot) ?? []), c.name]);
   }
   if (deck.maybeboard?.length) groups.set("Maybeboard", deck.maybeboard.map(m => m.name));

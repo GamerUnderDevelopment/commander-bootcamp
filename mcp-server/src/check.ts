@@ -147,7 +147,7 @@ export async function checkDeck(deck: DeckFile): Promise<CheckResult> {
   for (const slot of Object.keys(counts)) if (!(slot in deck.structure)) warnings.push(`Slot "${slot}" has ${counts[slot]} cards but no target in structure.`);
 
   // Opening-hand odds (hypergeometric, 99-card library with the commander out).
-  const lands = deck.cards.filter(c => c.slot === "Lands").reduce((a, c) => a + qty(c), 0);
+  const lands = deck.cards.filter(c => /^lands?$/i.test(c.slot)).reduce((a, c) => a + qty(c), 0);
   const lib = deck.cards.reduce((a, c) => a + qty(c), 0);
   if (lib >= 7) {
     const p = (k: number) => choose(lands, k) * choose(lib - lands, 7 - k) / choose(lib, 7);
@@ -289,23 +289,48 @@ export function manaLoops(cards: Card[]): string[] {
   const recur = cards.filter(c => /\bCreature\b/.test(c.typeLine) && /\bwhen [^.]*enters\b[^.]*return target instant or sorcery card from your graveyard to your hand/i.test(ownText(c.oracle)));
   // The spell has to put the creature back in hand too (Snap), or the creature's trigger never repeats (Frantic Search doesn't).
   const untap = cards.filter(c => /\b(Instant|Sorcery)\b/.test(c.typeLine) && landsUntapped(c) > 0 && /\breturn (up to one )?target (creature|nonland permanent|permanent)\b[^.]*\bto (its owner's|their owner's) hand\b/i.test(ownText(c.oracle)));
+  const copiers = cards.filter(isCopier);
   const boosters = cards.filter(c => landBoost(c) > 0);
-  const reducers = cards.filter(isReducer).sort((x, y) => Number(reducesCreatures(y)) - Number(reducesCreatures(x)));
-  if (!recur.length || !untap.length || !boosters.length) return [];
+  // A one-shot copy or recast of an instant booster (Narset's Reversal or Mission Briefing on High Tide) counts as one more booster.
+  const boostCopy = boosters.some(c => /\b(Instant|Sorcery)\b/.test(c.typeLine)) ? cards.find(c => !copiers.includes(c) && isOneShotCopy(c)) : undefined;
+  const boosts = [...boosters.map(c => c.name), ...(boostCopy ? [`a second ${boosters.find(c => /\b(Instant|Sorcery)\b/.test(c.typeLine))!.name} from ${boostCopy.name}`] : [])];
+  const reducers = cards.filter(c => isReducer(c) && !copiers.includes(c)).sort((x, y) => Number(reducesCreatures(y)) - Number(reducesCreatures(x)));
+  const note = "so it repeats until the deck runs out of a piece (and the spell's own effect repeats with it). Bracket 2 allows loops that need a board; check the request and the player's profile (avoid board loops, no infinite combos). Cut one piece, or say in the win plan that the deck plays this loop.";
+  const reducerText = (k: number, used: Card[]) => k ? [`${k === 1 ? "a cost reducer" : `${k} cost reducers`} (${used.map(c => c.name).join(", ")}${reducers.length > k ? ` or another of ${reducers.length}` : ""})`] : [];
   const out: string[] = [];
-  for (const s of untap) {
-    const r = recur.reduce((a, b) => (a.cmc <= b.cmc ? a : b));
-    for (let b = 1; b <= Math.min(2, boosters.length); b++) for (let k = 0; k <= Math.min(2, reducers.length); k++) {
+  if (!recur.length) return out;
+  const r = recur.reduce((a, b) => (a.cmc <= b.cmc ? a : b));
+  // Snap loop: the creature returns the spell, the spell bounces the creature and untaps lands. A repeatable copier copies the untap too.
+  if (untap.length && (boosts.length || copiers.length)) for (const s of untap) {
+    found: for (let c = 0; c <= Math.min(1, copiers.length); c++) for (let b = 0; b <= Math.min(2, boosts.length); b++) for (let k = 0; k <= Math.min(2, reducers.length); k++) {
+      if (!b && !c) continue;
       const used = reducers.slice(0, k), kc = used.filter(reducesCreatures).length;
-      const net = landsUntapped(s) * (1 + b) - Math.max(1, s.cmc - k) - Math.max(1, r.cmc - kc);
+      const net = landsUntapped(s) * (1 + c) * (1 + b) - Math.max(1, s.cmc - k) - Math.max(1, r.cmc - kc);
       if (net < 0) continue;
-      const parts = [...boosters.slice(0, b).map(c => c.name), ...(k ? [`${k === 1 ? "a cost reducer" : `${k} cost reducers`} (${used.map(c => c.name).join(", ")}${reducers.length > k ? ` or another of ${reducers.length}` : ""})`] : [])];
-      out.push(`Repeatable loop: ${r.name} returns ${s.name}, which bounces it and untaps ${landsUntapped(s)} lands. With ${parts.join(" and ")} out, each pass nets ${net} mana, so it repeats until the deck runs out of a piece (and the spell's own effect repeats with it). Bracket 2 allows loops that need a board; check the request and the player's profile (avoid board loops, no infinite combos). Cut one piece, or say in the win plan that the deck plays this loop.`);
-      b = 3; break;
+      const parts = [...boosts.slice(0, b), ...(c ? [`${copiers[0].name} copying it`] : []), ...reducerText(k, used)];
+      out.push(`Repeatable loop: ${r.name} returns ${s.name}, which bounces it and untaps ${landsUntapped(s)} lands. With ${parts.join(" and ")}, each pass nets ${net} mana, ${note}`);
+      break found;
+    }
+  }
+  // Flicker loop: a spell blinks the untapper and the recursion creature together, and the recursion creature returns the spell.
+  const blinks = cards.filter(c => /\b(Instant|Sorcery)\b/.test(c.typeLine) && /\bexile (up to )?two target\b[^.]*\bthen return (those cards|them) to the battlefield\b/i.test(ownText(c.oracle)));
+  const drakes = cards.filter(c => /\bCreature\b/.test(c.typeLine) && /\bwhen [^.]*enters\b/i.test(ownText(c.oracle)) && landsUntapped(c) > 0);
+  for (const f of blinks) for (const d of drakes) {
+    found2: for (let b = 0; b <= Math.min(2, boosts.length); b++) for (let k = 0; k <= Math.min(2, reducers.length); k++) {
+      const used = reducers.slice(0, k);
+      const net = landsUntapped(d) * (1 + b) - Math.max(1, f.cmc - k);
+      if (net < 0) continue;
+      const parts = [...boosts.slice(0, b), ...reducerText(k, used)];
+      out.push(`Repeatable loop: ${f.name} blinks ${d.name} (untaps ${landsUntapped(d)} lands) and ${r.name}, which returns ${f.name}.${parts.length ? ` With ${parts.join(" and ")},` : ""} each pass nets ${net} mana, ${note}`);
+      break found2;
     }
   }
   return out;
 }
+/** Copies every instant or sorcery you cast, or each one cast with its mana (Swarm Intelligence, Primal Wellspring). Not color-limited ones (Pyromancer's Goggles). */
+const isCopier = (c: Card) => /\b(whenever you cast an instant or sorcery spell, (you may )?copy (that spell|it)|when that mana is spent to cast an instant or sorcery spell, copy that spell)\b/i.test(ownText(c.oracle));
+/** Copies or recasts one instant or sorcery once (Narset's Reversal, Twincast, Mission Briefing). */
+const isOneShotCopy = (c: Card) => /\b(Instant|Sorcery)\b/.test(c.typeLine) && /\bcopy target instant or sorcery spell\b|\bchoose an instant or sorcery card in your graveyard\. you may cast it\b|\byou may cast target instant or sorcery card from your graveyard\b/i.test(ownText(c.oracle));
 
 export const OPPONENT_MAY = /\b(its controller|that player|that opponent|each opponent|each player|target opponent|target player|an opponent|they) may\b/i;
 /** Slots every template has. Anything else is a plan pool or a package. */

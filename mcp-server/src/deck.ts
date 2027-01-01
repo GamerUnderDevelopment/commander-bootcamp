@@ -52,7 +52,7 @@ export interface DeckFile {
   games?: { date: string; result: string; notes?: string; /** Turns on which the deck's own cards fired the signature ability. Empty = the game was won or lost off-plan. */ signatureTurns?: number[] }[];
   cards: DeckCard[];
   maybeboard?: { name: string; note?: string }[];
-  history?: { date: string; title: string; why?: string; in?: string[]; out?: string[] }[];
+  history?: { date: string; title: string; why?: string; in?: string[]; out?: string[]; moved?: string[] }[];
   /** Pilot notes. Wrap words in **double asterisks** for bold. */
   checklist?: { title: string; items: string[] }[];
   /** Theme tags for the sheet: a case-insensitive, multiline regex tested against oracle text (field "o"),

@@ -20,7 +20,7 @@ import { cardTags } from "./tags.js";
 import { packageTiers } from "./tiers.js";
 import { edhrecCards } from "./edhrec.js";
 
-const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.3" });
+const server = new McpServer({ name: "mtg-deck-mcp", version: "0.4.4" });
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] });
 const fail = (e: unknown) => ({ content: [{ type: "text" as const, text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true });
 const deckPath = z.string().describe("Path to a .deck.json file");
@@ -238,7 +238,7 @@ server.registerTool("deck_plan", {
 
 server.registerTool("deck_swap", {
   title: "Swap cards",
-  description: "Add and remove cards in a deck file. Cut cards go to the maybeboard, and a dated history entry records the reason.",
+  description: "Add and remove cards in a deck file. Cut cards go to the maybeboard, and a dated history entry records the reason. Adding a card already in the deck moves it to the given slot and updates its note and also packages; adding one with qty raises its count.",
   inputSchema: {
     path: deckPath,
     add: z.array(z.object({ name: z.string(), slot: z.string(), qty: z.number().int().optional(), also: z.array(z.string()).optional(), note: z.string().optional().describe("Shown on the sheet. Required for a mana rock (what it does for the plan) and for a tutor (thematic or generic, and what it finds)") })).default([]),
@@ -252,21 +252,30 @@ server.registerTool("deck_swap", {
     const p = resolve(path), deck = await loadDeck(p);
     const { cards, notFound } = await lookup(add.map(a => a.name));
     if (notFound.length) return text(`Not changed. Not found on Scryfall: ${notFound.join(", ")}`);
-    const removed: string[] = [], missing: string[] = [];
+    const removed: string[] = [], missing: string[] = [], moved: string[] = [];
+    const same = (full: string, given: string) => { const f = full.toLowerCase(), g = given.toLowerCase(); return f === g || f.split(" // ")[0] === g || g.split(" // ")[0] === f; };
     for (const r of remove) {
-      const i = deck.cards.findIndex(c => c.name.toLowerCase() === r.toLowerCase());
+      const i = deck.cards.findIndex(c => same(c.name, r));
       if (i < 0) { missing.push(r); continue; }
       const [c] = deck.cards.splice(i, 1);
       removed.push(c.name);
       if (keepInMaybeboard) (deck.maybeboard ??= []).push({ name: c.name, note: `Cut: ${title}` });
     }
-    const added = add.map(a => ({ ...a, name: [...cards.values()].find(c => c.name.toLowerCase() === a.name.toLowerCase() || c.name.split(" // ")[0].toLowerCase() === a.name.toLowerCase())?.name ?? a.name }));
+    const named = add.map(a => ({ ...a, name: [...cards.values()].find(c => same(c.name, a.name))?.name ?? a.name }));
+    // A card already in the deck moves to its new slot instead of being added twice.
+    const added: typeof named = [];
+    for (const a of named) {
+      const have = deck.cards.find(c => same(c.name, a.name));
+      if (have && a.qty) { have.qty = (have.qty ?? 1) + a.qty; moved.push(`${have.name} (now ${have.qty})`); }
+      else if (have) { Object.assign(have, a, { name: have.name }); moved.push(`${have.name} (now ${a.slot})`); }
+      else added.push(a);
+    }
     deck.cards.push(...added);
     deck.maybeboard = (deck.maybeboard ?? []).filter(m => !added.some(a => a.name === m.name));
-    (deck.history ??= []).unshift({ date: today(), title, why, in: added.map(a => a.name), out: removed });
+    (deck.history ??= []).unshift({ date: today(), title, why, in: added.map(a => a.name), out: removed, ...(moved.length ? { moved } : {}) });
     await saveDeck(p, deck);
     const r = await checkDeck(deck);
-    return text(`In: ${added.map(a => a.name).join(", ") || "none"}\nOut: ${removed.join(", ") || "none"}${missing.length ? `\nNot in deck: ${missing.join(", ")}` : ""}\n\n${report === "full" ? formatCheck(r) : briefCheck(r)}`);
+    return text(`In: ${added.map(a => a.name).join(", ") || "none"}\nOut: ${removed.join(", ") || "none"}${moved.length ? `\nMoved: ${moved.join(", ")}` : ""}${missing.length ? `\nNot in deck: ${missing.join(", ")}` : ""}\n\n${report === "full" ? formatCheck(r) : briefCheck(r)}`);
   } catch (e) { return fail(e); }
 });
 
