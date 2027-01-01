@@ -61,7 +61,11 @@ test: every judged mean across the three arms sits within 1 point
   resolution (Narset's Reversal, Primal Wellspring or Mission Briefing)
   or a Wellspring copy of Snap makes Snap + Mnemonic Wall mana-positive.
   Caught by its audit and the judge. Proposal: extend the check to
-  copies and repeat High Tide.
+  copies and repeat High Tide. Done in 0.4.4: it now flags pre-audit
+  talrand-move-2 (High Tide twice via Mission Briefing, Sapphire
+  Medallion), and talrand-move-3 (script only, not judged): Archaeomancer,
+  Snap, High Tide and Mission Briefing break even, so Snap's Talrand
+  trigger repeats for free. That builder's hand check said no loop.
 - Checker gaps every builder hit: phasing cards not read as wipe answers
   (Slip Out the Back, March of Swirling Mist, Change of Plans, Talon
   Gates, U.S.S. Defiant partial), return-on-death spells (Feign Death,

@@ -1,0 +1,567 @@
+{
+  "name": "Anje combined (player)",
+  "commander": [
+    "Anje Falkenrath"
+  ],
+  "bracket": 2,
+  "description": "Bracket 2 madness: Anje loots for value, madness spells and discard-trigger pingers drain and burn the table. No infinite combos.",
+  "profile": "test-jobtest-off",
+  "cards": [
+    {
+      "name": "Anje's Ravager",
+      "slot": "Card Advantage"
+    },
+    {
+      "name": "Black Market Connections",
+      "slot": "Card Advantage"
+    },
+    {
+      "name": "Change of Fortune",
+      "slot": "Card Advantage",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Misty Knight, Hero for Hire",
+      "slot": "Card Advantage"
+    },
+    {
+      "name": "Naktamun Lorespinner",
+      "slot": "Card Advantage",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Shadow of the Grave",
+      "slot": "Card Advantage"
+    },
+    {
+      "name": "Typhoid Mary, Fractured",
+      "slot": "Card Advantage"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "slot": "Card Advantage",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Wheel of Misfortune",
+      "slot": "Card Advantage",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Artist's Talent",
+      "slot": "Damage Amplifier",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Ojer Axonil, Deepest Might",
+      "slot": "Damage Amplifier",
+      "also": [
+        "Burn"
+      ]
+    },
+    {
+      "name": "Bone Miser",
+      "slot": "Discard Amplifier"
+    },
+    {
+      "name": "Brallin, Skyshark Rider",
+      "slot": "Discard Amplifier",
+      "also": [
+        "Discard"
+      ]
+    },
+    {
+      "name": "Faith of the Devoted",
+      "slot": "Discard Amplifier"
+    },
+    {
+      "name": "Feast of Sanity",
+      "slot": "Discard Amplifier"
+    },
+    {
+      "name": "Magmakin Artillerist",
+      "slot": "Discard Amplifier"
+    },
+    {
+      "name": "Monument to Endurance",
+      "slot": "Discard Amplifier",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Spider-Man, New Champion",
+      "slot": "Discard Amplifier"
+    },
+    {
+      "name": "Tinybones, Pocket Nuisance",
+      "slot": "Discard Amplifier",
+      "also": [
+        "Discard"
+      ]
+    },
+    {
+      "name": "Cool but Rude",
+      "slot": "Discard Generator",
+      "also": [
+        "Discard Amplifier",
+        "Draw"
+      ]
+    },
+    {
+      "name": "Glint-Horn Buccaneer",
+      "slot": "Discard Generator",
+      "also": [
+        "Discard Amplifier"
+      ]
+    },
+    {
+      "name": "Hazoret's Monument",
+      "slot": "Discard Generator",
+      "also": [
+        "Ramp"
+      ]
+    },
+    {
+      "name": "Inti, Seneschal of the Sun",
+      "slot": "Discard Generator",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Matzalantli, the Great Door",
+      "slot": "Discard Generator",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Moria Scavenger",
+      "slot": "Discard Generator",
+      "also": [
+        "Draw"
+      ]
+    },
+    {
+      "name": "Ro Laren, Double Agent",
+      "slot": "Discard Generator",
+      "also": [
+        "Creature"
+      ]
+    },
+    {
+      "name": "Shadow of the Goblin",
+      "slot": "Discard Generator",
+      "also": [
+        "Madness Amplifier",
+        "Burn"
+      ]
+    },
+    {
+      "name": "Asylum Visitor",
+      "slot": "Draw"
+    },
+    {
+      "name": "Daily Bugle Newspaper",
+      "slot": "Draw"
+    },
+    {
+      "name": "Grab the Prize",
+      "slot": "Draw"
+    },
+    {
+      "name": "Seize the Spoils",
+      "slot": "Draw"
+    },
+    {
+      "name": "Stromkirk Occultist",
+      "slot": "Draw"
+    },
+    {
+      "name": "Arid Mesa",
+      "slot": "Land"
+    },
+    {
+      "name": "Badlands",
+      "slot": "Land"
+    },
+    {
+      "name": "Blazemire Verge",
+      "slot": "Land"
+    },
+    {
+      "name": "Blightstep Pathway",
+      "slot": "Land"
+    },
+    {
+      "name": "Blood Crypt",
+      "slot": "Land"
+    },
+    {
+      "name": "Bloodstained Mire",
+      "slot": "Land"
+    },
+    {
+      "name": "Cabal Coffers",
+      "slot": "Land"
+    },
+    {
+      "name": "Castle Locthwain",
+      "slot": "Land"
+    },
+    {
+      "name": "Command Tower",
+      "slot": "Land"
+    },
+    {
+      "name": "Dark Fortress",
+      "slot": "Land"
+    },
+    {
+      "name": "Mount Doom",
+      "slot": "Land"
+    },
+    {
+      "name": "Dragonskull Summit",
+      "slot": "Land"
+    },
+    {
+      "name": "Geier Reach Sanitarium",
+      "slot": "Land"
+    },
+    {
+      "name": "Haunted Ridge",
+      "slot": "Land"
+    },
+    {
+      "name": "Luxury Suite",
+      "slot": "Land"
+    },
+    {
+      "name": "Marsh Flats",
+      "slot": "Land"
+    },
+    {
+      "name": "Mountain",
+      "slot": "Land",
+      "qty": 8
+    },
+    {
+      "name": "Polluted Delta",
+      "slot": "Land"
+    },
+    {
+      "name": "Scalding Tarn",
+      "slot": "Land"
+    },
+    {
+      "name": "Smoldering Marsh",
+      "slot": "Land"
+    },
+    {
+      "name": "Swamp",
+      "slot": "Land",
+      "qty": 7
+    },
+    {
+      "name": "Tainted Peak",
+      "slot": "Land"
+    },
+    {
+      "name": "Takenuma, Abandoned Mire",
+      "slot": "Land"
+    },
+    {
+      "name": "Urborg, Tomb of Yawgmoth",
+      "slot": "Land"
+    },
+    {
+      "name": "Witch's Cottage",
+      "slot": "Land"
+    },
+    {
+      "name": "Fake Your Own Death",
+      "slot": "Protection"
+    },
+    {
+      "name": "Lightning Greaves",
+      "slot": "Protection"
+    },
+    {
+      "name": "Birgi, God of Storytelling",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Cabal Ritual",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Currency Converter",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Fable of the Mirror-Breaker",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Generous Plunderer",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Prosper, Tome-Bound",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Liquimetal Torque",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Enterprising Scallywag",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Rubble Rouser",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Sol Ring",
+      "slot": "Ramp"
+    },
+    {
+      "name": "Grave Scrabbler",
+      "slot": "Recursion"
+    },
+    {
+      "name": "Alchemist's Greeting",
+      "slot": "Removal"
+    },
+    {
+      "name": "Archfiend of Ifnir",
+      "slot": "Removal"
+    },
+    {
+      "name": "Avacyn's Judgment",
+      "slot": "Removal"
+    },
+    {
+      "name": "Big Game Hunter",
+      "slot": "Removal"
+    },
+    {
+      "name": "Chaos Warp",
+      "slot": "Removal"
+    },
+    {
+      "name": "Dark Withering",
+      "slot": "Removal"
+    },
+    {
+      "name": "Feed the Swarm",
+      "slot": "Removal"
+    },
+    {
+      "name": "Fiery Temper",
+      "slot": "Removal"
+    },
+    {
+      "name": "Ichor Slick",
+      "slot": "Removal"
+    },
+    {
+      "name": "Rakdos Charm",
+      "slot": "Removal"
+    },
+    {
+      "name": "Sandman's Quicksand",
+      "slot": "Removal"
+    },
+    {
+      "name": "Terminal Agony",
+      "slot": "Removal"
+    },
+    {
+      "name": "Vandalblast",
+      "slot": "Removal"
+    },
+    {
+      "name": "Violent Eruption",
+      "slot": "Removal"
+    },
+    {
+      "name": "Withering Torment",
+      "slot": "Removal"
+    },
+    {
+      "name": "From Under the Floorboards",
+      "slot": "Tokens"
+    }
+  ],
+  "maybeboard": [
+    {
+      "name": "Akoum Flameseeker",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Alms of the Vein",
+      "note": "Player maybeboard: Burn"
+    },
+    {
+      "name": "Battle Hymn",
+      "note": "Player maybeboard: Ramp"
+    },
+    {
+      "name": "Big Score",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Blazing Rootwalla",
+      "note": "Player maybeboard: Board Advantage, Discard"
+    },
+    {
+      "name": "Brass's Tunnel-Grinder",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Call to the Netherworld",
+      "note": "Player maybeboard: Recursion"
+    },
+    {
+      "name": "Conspiracy Theorist",
+      "note": "Player maybeboard: Discard Generator, Draw"
+    },
+    {
+      "name": "Containment Construct",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Diamond Pick-Axe",
+      "note": "Player maybeboard: Ramp"
+    },
+    {
+      "name": "Entropic Battlecruiser",
+      "note": "Player maybeboard: Discard Amplifier"
+    },
+    {
+      "name": "Kitchen Imp",
+      "note": "Player maybeboard: Board Advantage"
+    },
+    {
+      "name": "Koth, the Geomancer",
+      "note": "Player maybeboard: Burn"
+    },
+    {
+      "name": "Locke, Treasure Hunter",
+      "note": "Player maybeboard: Ramp"
+    },
+    {
+      "name": "Mishra, Excavation Prodigy",
+      "note": "Player maybeboard: Discard Generator, Rummager, Draw"
+    },
+    {
+      "name": "Nico Minoru, Runaway",
+      "note": "Player maybeboard: Madness Amplifier, Burn"
+    },
+    {
+      "name": "Phyrexian Arena",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Pip-Boy 3000",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Rom and Leeta, Unlikely Pair",
+      "note": "Player maybeboard: Creature"
+    },
+    {
+      "name": "Rose, Cutthroat Raider",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Rummaging Goblin",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Sarkhan, Fireblood",
+      "note": "Player maybeboard: Ramp"
+    },
+    {
+      "name": "Surly Badgersaur",
+      "note": "Player maybeboard: Removal"
+    },
+    {
+      "name": "Syr Konrad, the Grim",
+      "note": "Player maybeboard: Discard Amplifier"
+    },
+    {
+      "name": "Ultimate Green Goblin",
+      "note": "Player maybeboard: Ramp"
+    },
+    {
+      "name": "Vault 21: House Gambit",
+      "note": "Player maybeboard: Draw"
+    },
+    {
+      "name": "Dragon-Cursed Halls",
+      "note": "Cut 2026-12-30 for Mount Doom (judge pick, player agreed)"
+    },
+    {
+      "name": "Kellogg, Dangerous Mind",
+      "note": "Cut 2026-12-30 for Prosper, Tome-Bound"
+    },
+    {
+      "name": "Magda, the Hoardmaster",
+      "note": "Cut 2026-12-31 for Enterprising Scallywag: too few crime triggers in playtests"
+    }
+  ],
+  "structure": {
+    "Card Advantage": 9,
+    "Damage Amplifier": 2,
+    "Discard Amplifier": 8,
+    "Discard Generator": 8,
+    "Draw": 5,
+    "Land": 38,
+    "Protection": 2,
+    "Ramp": 10,
+    "Recursion": 1,
+    "Removal": 15,
+    "Tokens": 1
+  },
+  "history": [
+    {
+      "date": "2026-12-31",
+      "title": "Magda out",
+      "why": "Playtests: too few crimes, since the damage hits each opponent without targeting. Scallywag makes Treasure when permanent cards hit the graveyard.",
+      "in": [
+        "Enterprising Scallywag"
+      ],
+      "out": [
+        "Magda, the Hoardmaster"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Final swaps",
+      "why": "Throwaway judge review: Mount Doom over Dragon-Cursed Halls (mana, ping, wipe); Prosper over Kellogg (Treasure per card played from exile, hand-positive)",
+      "in": [
+        "Mount Doom",
+        "Prosper, Tome-Bound"
+      ],
+      "out": [
+        "Dragon-Cursed Halls",
+        "Kellogg, Dangerous Mind"
+      ]
+    }
+  ]
+}

@@ -190,8 +190,10 @@ stops in the Pillowfort package unless the pod is known to go wide.
   which inflates them mid-build.
 - `considered` treats every entry as a cut, so it can't hold the reason for a
   kept low-tier pick (two Dina builders worked around it).
-- `deck_swap`: duplicates entries (basic land qty, re-adds); can't edit a card
-  note or a card's `also` packages.
+- ~~`deck_swap`: duplicates entries (basic land qty, re-adds); can't edit a card
+  note or a card's `also` packages.~~ Fixed in 0.4.4: adding a card already
+  in the deck moves it and updates its note and `also`; adding with qty
+  raises the count; front-face names match double-faced cards.
 - `deck_export` returns text without writing the file (two Dina builders).
 - Sivitri, Dragon Master flagged as a tutor though it finds only Dragons.
 - `-t:land` drops spells whose back face is a land (Arguel's Blood Fast).
@@ -340,11 +342,46 @@ the commander (same gap as Hanweir Battlements).
   auto for "whenever you discard / cycle").
 - ~~Repeatable mana loops are not checked.~~ Fixed in 0.4.2: deck_check
   warns when a recursion creature, a spell that bounces it and untaps lands,
-  and boosters or reducers break even. Not covered yet: creature untappers
-  with flicker (Peregrine Drake, Ghostly Flicker) and Mnemonic Wall loops
-  that make no mana.
+  and boosters or reducers break even. 0.4.4 adds spell copiers (Primal
+  Wellspring), a copied or recast High Tide (Narset's Reversal, Mission
+  Briefing) and flicker loops (Peregrine Drake, Ghostly Flicker). Not
+  covered: loops that make no mana, and loops through other untappers
+  (Deadeye Navigator, Cloud of Faeries).
 - Wipe readers miss Talon Gates of Madara (phasing from hand), Mithril Coat
   and Darksteel Plate (indestructible), The Moment and March of Swirling
   Mist (phasing). Extends the section 8 item.
 - Cool but Rude reads as a generic tutor by its level 3; a Class level the
   deck never takes should not count. Decide how a level-gated tutor reads.
+
+## 15. Findings from the player's combined Anje list (2026-12-30)
+
+Source: the player's combined list from E-H (`mcp/judge-combined-2026-12-28/`,
+`missed-cards.md`). Not yet tested.
+
+1. **The missed cards are mostly hand-positive.** Many of the 26 cards no
+   build ran (Misty Knight, Hero for Hire; Change of Fortune; Wheel of
+   Misfortune; Typhoid Mary, Fractured; Naktamun Lorespinner; Shadow of the
+   Grave) take the hand positive. That was the builds' biggest defect: a
+   discard deck runs out of cards. Proposal: when the plan spends cards
+   (discard, sacrifice, storm), card advantage searches look first for
+   cards that net cards, and the build records how many it has.
+   The same defect shows in other slots: builds picked removal and other
+   cards whose discard is a cost that draws nothing back (Lightning Axe
+   style), so each one shrinks the hand. In a discard deck the discard
+   triggers payoffs, but the hand is still one card down. Proposal: judge
+   each card by its net exchange, not its hand count alone. Count every
+   card it spends (itself plus any discard) against everything it gains
+   (cards drawn, opponents' cards it removes, permanents it leaves). A
+   discard cost is fine when the gain is big: "discard a card, wipe the
+   opponents' board" beats "discard a card, draw a card, kill one
+   creature" (player, 2026-12-30). A discard cost that buys a one-for-one
+   is the trap.
+2. **On-theme isn't enough: compare against what the same mana buys.**
+   Builds ran synergy cards that were good years ago, like Blazing
+   Rootwalla (madness, but a 1/1 with firebreathing for 1). For 1 mana the
+   deck could cast Currency Converter or pay to drain for 2 with Faith of
+   the Devoted. Proposal: before a synergy card is kept, name the best
+   alternative at the same mana value doing the deck's job; keep the
+   synergy card only if it beats that alternative, not just because it
+   matches the theme. This is the player's mana-value-ascending habit
+   (section 2) applied to every theme card.
