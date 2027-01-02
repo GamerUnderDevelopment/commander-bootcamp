@@ -181,3 +181,39 @@ worth the same as redundancy, except where redundancy isn't an option (a
 piece nothing can replace), which makes protection worth more. The proposed rubric's resilience anchors are
 rewritten so protection and redundancy/rebuild count equally, and to count
 the commander's cost and haste.
+
+## Opus on rubric v3 (2027-01-01): result
+
+Plan: plan-v3.md. One Opus judge, same blind pack, `eval/judge-rubric-v3.md`.
+
+| List | Con | Thing | Res | Ceil | Inter | Total | Matches player |
+|---|---|---|---|---|---|---|---|
+| P (G) | 3 | 3 | 3 | 3 | 2 | 14 | 5/5 |
+| Q (combined) | 3 | 2 | 3 | 3 | 3 | 14 | 4/5 |
+| R (F) | 3 | 3 | 3 | 3 | 3 | 15 | 3/5 |
+| S (H) | 3 | 3 | 3 | 3 | 3 | 15 | 4/5 |
+| T (E) | 3 | 3 | 3 | 3 | 3 | 15 | 4/5 |
+
+Agreement 20/25 (current rubric: 17). The judge gave 23 threes out of 25; an
+all-3s judge would match 22.
+
+- Prediction 1 (Q resilience 3): passed. The reason now names redundant loot
+  outlets, enchantment pingers surviving wipes, Ojer Axonil's return and the
+  wheels as rebuild.
+- Prediction 1 (Q first or tied first): failed. Q ties last with P.
+- Prediction 2 (agreement above 17): passed, but below the all-3s baseline
+  (22), so the gain is mostly the judge giving more 3s.
+- Verdict: the resilience anchor does what it says; the claim that v3 brings
+  the judge to the player's ranking is disproved. The point moved to Thing.
+- Q's Thing 2 is the known stand-in failure: "only 13 madness cards, and only
+  three of them burn or drain", plus calling Cabal Ritual/Coffers, Scallywag
+  and Generous Plunderer off-plan. It suggested Blazing Rootwalla, the card
+  the player named as a bad synergy pick (proposal 15.2). The thing anchor
+  counts theme cards; the player's thing is the deck doing its job (churn and
+  pingers), which Q does with fewer madness cards and more hand-positive
+  draw. Cost: about 80k tokens.
+
+Player (2027-01-01): "the thing" is the win plan, not the commander. The
+commander's synergies shape the plan, but the plan is the final embodiment.
+Rubric v3's thing anchor rewritten to score whether cards move the deck toward
+its win, not how many carry the theme's keyword.

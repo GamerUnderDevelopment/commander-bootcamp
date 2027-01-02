@@ -1,0 +1,538 @@
+{
+ "name": "anje-mid",
+ "commander": [
+  "Anje Falkenrath"
+ ],
+ "bracket": 2,
+ "description": "Bracket 2 madness: Anje loots, madness cards untap her, discard payoffs drain and burn the table.",
+ "profile": "test-jobtest-off",
+ "builtWith": {
+  "version": "0.4.0",
+  "content": "640b49119ecc",
+  "date": "December 26, 2026",
+  "features": {
+   "jobTest": false,
+   "compoundQueries": false,
+   "synergyTiers": false,
+   "edhrecSafetyNet": false,
+   "mvSecondPass": false
+  }
+ },
+ "structure": {
+  "Lands": 38,
+  "Mana advantage": 8,
+  "Card advantage": 8,
+  "Interaction": 10,
+  "Protection": 3,
+  "Madness": 14,
+  "Discard payoffs": 11,
+  "Outlets and wheels": 7
+ },
+ "winPlan": {
+  "pieces": [
+   "Magmakin Artillerist",
+   "Glint-Horn Buccaneer",
+   "Cool but Rude",
+   "Feast of Sanity",
+   "Monument to Endurance",
+   "Psychosis Crawler"
+  ],
+  "primary": "Anje loots several times a turn (each madness discard untaps her) with discard and draw payoffs on board (Magmakin Artillerist, Glint-Horn Buccaneer, Cool but Rude, Feast of Sanity, Monument to Endurance, Psychosis Crawler, Brallin): every loot pings each opponent 1-3, and madness burn (Fiery Temper, Violent Eruption, Avacyn's Judgment, Alms of the Vein) finishes. No infinite loop: each untap needs a fresh madness card.",
+  "turn": 8,
+  "backup": "Wheels and hand dumps (Wheel of Fortune, Magus of the Wheel, Anje's Ravager's attack trigger) with a discard payoff out: one wheel discards a full hand, triggering Artillerist/Buccaneer/Feast/Brallin for burst damage to each opponent; madness creatures beat down otherwise.",
+  "afterWipe": "Noncreature payoffs survive a creature wipe: Cool but Rude (Class), Feast of Sanity, Monument to Endurance and Megrim-style enchantments keep converting discards into damage, and Anje returns from the command zone.",
+  "alternates": [
+   "Alternate proposed and not chosen: Vampire madness beatdown (Falkenrath Gorger, Markov Baron, Stensia Masquerade) - rejected as the request asks for drain/burn"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Glint-Horn Buccaneer",
+   "slot": "Discard payoffs",
+   "note": "Win piece: 1 damage to each opponent per card discarded"
+  },
+  {
+   "name": "Cool but Rude",
+   "slot": "Discard payoffs",
+   "note": "Win piece at level 2: 2 damage to each opponent per discard. Level 3 is a generic tutor: do not take it (profile avoids tutors)"
+  },
+  {
+   "name": "Monument to Endurance",
+   "slot": "Discard payoffs",
+   "note": "Each turn's first three discards: draw, Treasure, each opponent loses 3"
+  },
+  {
+   "name": "Psychosis Crawler",
+   "slot": "Discard payoffs",
+   "note": "Draw payoff: every Anje loot drains each opponent 1"
+  },
+  {
+   "name": "Brallin, Skyshark Rider",
+   "slot": "Discard payoffs",
+   "note": "1 damage to each opponent per discard and grows"
+  },
+  {
+   "name": "Spider-Man, New Champion",
+   "slot": "Discard payoffs",
+   "note": "Damage equal to cards discarded, any target: burn or removal"
+  },
+  {
+   "name": "Bone Miser",
+   "slot": "Discard payoffs",
+   "note": "Discards make Zombies, mana or cards"
+  },
+  {
+   "name": "Containment Construct",
+   "slot": "Discard payoffs",
+   "note": "Play a discarded non-madness card that turn"
+  },
+  {
+   "name": "Archfiend of Ifnir",
+   "slot": "Discard payoffs",
+   "note": "Each discard shrinks every opposing creature: a repeatable one-sided sweeper"
+  },
+  {
+   "name": "Fiery Temper",
+   "slot": "Madness",
+   "note": "Madness R: 3 damage to any target"
+  },
+  {
+   "name": "Violent Eruption",
+   "slot": "Madness",
+   "note": "Madness 1RR: 4 damage divided"
+  },
+  {
+   "name": "Avacyn's Judgment",
+   "slot": "Madness",
+   "note": "Madness XR: X damage divided, a finisher"
+  },
+  {
+   "name": "Alms of the Vein",
+   "slot": "Madness",
+   "note": "Madness B: drain 3"
+  },
+  {
+   "name": "Bloodhall Priest",
+   "slot": "Madness",
+   "note": "Madness 1BR 4/4; 2 damage on enter or attack when hellbent"
+  },
+  {
+   "name": "Anje's Ravager",
+   "slot": "Madness",
+   "note": "Madness 1R; attack trigger discards hand and draws three: a wheel each combat"
+  },
+  {
+   "name": "Asylum Visitor",
+   "slot": "Madness",
+   "note": "Madness 1B; draws when a player is hellbent"
+  },
+  {
+   "name": "Call to the Netherworld",
+   "slot": "Madness",
+   "note": "Madness 0: free untap and regrow a black creature"
+  },
+  {
+   "name": "Grave Scrabbler",
+   "slot": "Madness",
+   "note": "Madness 1B: regrow a creature card"
+  },
+  {
+   "name": "Stromkirk Occultist",
+   "slot": "Madness",
+   "note": "Madness 1R trampler that impulse-draws on hit"
+  },
+  {
+   "name": "Kitchen Imp",
+   "slot": "Madness",
+   "note": "Madness B flying haste body"
+  },
+  {
+   "name": "Blazing Rootwalla",
+   "slot": "Madness",
+   "note": "Madness 0: a free untap for Anje"
+  },
+  {
+   "name": "Curse of Fool's Wisdom",
+   "slot": "Madness",
+   "note": "Madness 3B: enchanted opponent loses 2 per draw; best on the player who draws most"
+  },
+  {
+   "name": "From Under the Floorboards",
+   "slot": "Madness",
+   "note": "Madness XBB: X Zombies and X life; blockers while looting"
+  },
+  {
+   "name": "Cathartic Reunion",
+   "slot": "Outlets and wheels",
+   "note": "Discard two madness cards, draw three"
+  },
+  {
+   "name": "Grab the Prize",
+   "slot": "Outlets and wheels",
+   "note": "Discard outlet that also burns each opponent 2 on a nonland discard"
+  },
+  {
+   "name": "Moria Scavenger",
+   "slot": "Outlets and wheels",
+   "note": "A second Anje-style loot outlet with haste"
+  },
+  {
+   "name": "Faithless Looting",
+   "slot": "Outlets and wheels",
+   "note": "One-mana double discard, flashback"
+  },
+  {
+   "name": "Thrill of Possibility",
+   "slot": "Outlets and wheels",
+   "note": "Instant-speed outlet for madness instants on opponents' turns"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "slot": "Card advantage",
+   "note": "Token, discard-two rummage, then a copier"
+  },
+  {
+   "name": "Night's Whisper",
+   "slot": "Card advantage",
+   "note": "Two cards for two mana"
+  },
+  {
+   "name": "Read the Bones",
+   "slot": "Card advantage",
+   "note": "Scry 2, draw 2"
+  },
+  {
+   "name": "Laughing Mad",
+   "slot": "Card advantage",
+   "note": "Discard-draw-two instant with flashback: two outlets in one card"
+  },
+  {
+   "name": "Conspiracy Theorist",
+   "slot": "Card advantage",
+   "note": "Recast a discarded nonland card that turn"
+  },
+  {
+   "name": "Sol Ring",
+   "slot": "Mana advantage",
+   "note": "Profile exemption: one more mana than it costs on turn 1; casts Anje turn 2"
+  },
+  {
+   "name": "Big Score",
+   "slot": "Mana advantage",
+   "note": "Discard outlet (untaps Anje on madness), draw two, two Treasures"
+  },
+  {
+   "name": "Unexpected Windfall",
+   "slot": "Mana advantage",
+   "note": "Same as Big Score: outlet, draw two, two Treasures"
+  },
+  {
+   "name": "Pirate's Pillage",
+   "slot": "Mana advantage",
+   "note": "Outlet, draw two, two Treasures"
+  },
+  {
+   "name": "Seize the Spoils",
+   "slot": "Mana advantage",
+   "note": "Outlet, draw two, one Treasure"
+  },
+  {
+   "name": "Collector's Vault",
+   "slot": "Mana advantage",
+   "note": "Not a plain rock: each activation loots (a discard trigger for every payoff) and makes a Treasure"
+  },
+  {
+   "name": "Charming Scoundrel",
+   "slot": "Mana advantage",
+   "note": "Treasure or a loot on entry"
+  },
+  {
+   "name": "Terminal Agony",
+   "slot": "Interaction",
+   "note": "Madness BR creature removal"
+  },
+  {
+   "name": "Dark Withering",
+   "slot": "Interaction",
+   "note": "Madness B removal of a nonblack creature"
+  },
+  {
+   "name": "Big Game Hunter",
+   "slot": "Interaction",
+   "note": "Madness B: kills power 4+"
+  },
+  {
+   "name": "Murderous Compulsion",
+   "slot": "Interaction",
+   "note": "Madness 1B: kills a tapped creature"
+  },
+  {
+   "name": "Bitter Triumph",
+   "slot": "Interaction",
+   "note": "Two-mana creature or planeswalker removal; discard cost is a madness outlet"
+  },
+  {
+   "name": "Lightning Axe",
+   "slot": "Interaction",
+   "note": "One mana, 5 damage; discard cost is a madness outlet"
+  },
+  {
+   "name": "Feed the Swarm",
+   "slot": "Interaction",
+   "note": "Creature or enchantment removal"
+  },
+  {
+   "name": "Vandalblast",
+   "slot": "Interaction",
+   "note": "Artifact removal, overload late"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "slot": "Protection",
+   "note": "Hexproof for Anje vs targeted removal; no help against wipes"
+  },
+  {
+   "name": "Lightning Greaves",
+   "slot": "Protection",
+   "note": "Shroud blocks our own equip: move Greaves off (equip 0) before equipping Boots or Mithril Coat"
+  },
+  {
+   "name": "Mithril Coat",
+   "slot": "Protection",
+   "note": "Flash indestructible for Anje: answers destroy wipes, not exile, -X/-X or sacrifice"
+  },
+  {
+   "name": "Talon Gates of Madara",
+   "slot": "Lands",
+   "note": "Also: Protection. Put in from hand for 4 to phase Anje out in response to any wipe"
+  },
+  {
+   "name": "Command Tower",
+   "slot": "Lands"
+  },
+  {
+   "name": "Blood Crypt",
+   "slot": "Lands"
+  },
+  {
+   "name": "Badlands",
+   "slot": "Lands"
+  },
+  {
+   "name": "Bloodstained Mire",
+   "slot": "Lands"
+  },
+  {
+   "name": "Sulfurous Springs",
+   "slot": "Lands"
+  },
+  {
+   "name": "Dragonskull Summit",
+   "slot": "Lands"
+  },
+  {
+   "name": "Haunted Ridge",
+   "slot": "Lands"
+  },
+  {
+   "name": "Luxury Suite",
+   "slot": "Lands"
+  },
+  {
+   "name": "Smoldering Marsh",
+   "slot": "Lands"
+  },
+  {
+   "name": "Canyon Slough",
+   "slot": "Lands",
+   "note": "Enters tapped; its job: cycling is a discard for every payoff"
+  },
+  {
+   "name": "Graven Cairns",
+   "slot": "Lands"
+  },
+  {
+   "name": "Prismatic Vista",
+   "slot": "Lands"
+  },
+  {
+   "name": "Fabled Passage",
+   "slot": "Lands"
+  },
+  {
+   "name": "Mount Doom",
+   "slot": "Lands",
+   "note": "Also: Discard payoffs reach. 1 damage to each opponent for 1BR. Do not use its wipe (needs a legendary artifact; Mithril Coat is one)"
+  },
+  {
+   "name": "Mountain",
+   "slot": "Lands",
+   "qty": 12
+  },
+  {
+   "name": "Swamp",
+   "slot": "Lands",
+   "qty": 11
+  },
+  {
+   "name": "Heir of Falkenrath",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Voldaren Pariah",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Twins of Maurer Estate",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Reckless Wurm",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Markov Dreadknight",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Gorgon Recluse",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Ichor Slick",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Insolent Neonate",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Stensia Masquerade",
+   "slot": "Swapped"
+  },
+  {
+   "name": "Falkenrath Gorger",
+   "slot": "Swapped"
+  }
+ ],
+ "maybeboard": [],
+ "valueSources": [
+  {
+   "source": "{T}, Discard a card: Draw a card (repeatable loot)",
+   "needs": "Payoffs that trigger whenever you discard (drain, burn, tokens, treasure)",
+   "query": "id<=br f:commander o:\"whenever you discard\"",
+   "shared": 4
+  },
+  {
+   "source": "Untap when you discard a card with madness",
+   "needs": "Madness cards to discard (each untaps Anje and is cast cheaply)",
+   "query": "id<=br f:commander o:madness",
+   "shared": 2
+  }
+ ],
+ "signature": {
+  "ability": "Untap Anje whenever she discards a card with madness, chaining loots in one turn",
+  "firedBy": "Discarding a madness card (Anje's own loot, or any other discard outlet)",
+  "enablers": [
+   "Fiery Temper",
+   "Violent Eruption",
+   "Avacyn's Judgment",
+   "Alms of the Vein",
+   "Bloodhall Priest",
+   "Anje's Ravager",
+   "Asylum Visitor",
+   "Call to the Netherworld",
+   "Grave Scrabbler",
+   "Stromkirk Occultist",
+   "Kitchen Imp",
+   "Blazing Rootwalla",
+   "Curse of Fool's Wisdom",
+   "From Under the Floorboards",
+   "Terminal Agony",
+   "Dark Withering",
+   "Big Game Hunter",
+   "Murderous Compulsion"
+  ],
+  "byTurn": 4,
+  "repeatable": "Call to the Netherworld and Grave Scrabbler return madness creatures to hand; Anje's Ravager redraws three each attack"
+ },
+ "engine": {
+  "name": "Chained loot outlet (no engine page fits): Anje is a repeatable discard outlet; each madness card discarded untaps her, so value per turn grows with madness density, and every discard triggers the deck's discard payoffs",
+  "roles": [
+   {
+    "role": "Madness fodder (untap + cheap cast)",
+    "cards": [
+     "Fiery Temper",
+     "Violent Eruption",
+     "Avacyn's Judgment",
+     "Alms of the Vein",
+     "Bloodhall Priest",
+     "Anje's Ravager",
+     "Asylum Visitor",
+     "Call to the Netherworld",
+     "Grave Scrabbler",
+     "Stromkirk Occultist",
+     "Kitchen Imp",
+     "Blazing Rootwalla",
+     "Curse of Fool's Wisdom",
+     "From Under the Floorboards",
+     "Terminal Agony",
+     "Dark Withering",
+     "Big Game Hunter",
+     "Murderous Compulsion"
+    ]
+   },
+   {
+    "role": "Discard payoffs (drain/burn per discard)",
+    "cards": [
+     "Magmakin Artillerist",
+     "Glint-Horn Buccaneer",
+     "Cool but Rude",
+     "Feast of Sanity",
+     "Monument to Endurance",
+     "Brallin, Skyshark Rider",
+     "Spider-Man, New Champion",
+     "Archfiend of Ifnir",
+     "Psychosis Crawler"
+    ]
+   },
+   {
+    "role": "Extra discard outlets / wheels (more discards per turn)",
+    "cards": [
+     "Moria Scavenger",
+     "Wheel of Fortune",
+     "Magus of the Wheel",
+     "Cathartic Reunion",
+     "Faithless Looting",
+     "Grab the Prize",
+     "Thrill of Possibility",
+     "Collector's Vault",
+     "Big Score",
+     "Unexpected Windfall",
+     "Bitter Triumph",
+     "Lightning Axe"
+    ]
+   },
+   {
+    "role": "Hellbent / empty-hand payoffs",
+    "cards": [
+     "Bloodhall Priest",
+     "Asylum Visitor"
+    ]
+   },
+   {
+    "role": "Recursion of discarded cards",
+    "cards": [
+     "Call to the Netherworld",
+     "Grave Scrabbler",
+     "Containment Construct",
+     "Conspiracy Theorist",
+     "Laughing Mad",
+     "Faithless Looting"
+    ]
+   }
+  ]
+ },
+ "template": "8x8",
+ "notes": "Test only, not audited"
+}

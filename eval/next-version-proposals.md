@@ -385,3 +385,20 @@ Source: the player's combined list from E-H (`mcp/judge-combined-2026-12-28/`,
    synergy card only if it beats that alternative, not just because it
    matches the theme. This is the player's mana-value-ascending habit
    (section 2) applied to every theme card.
+
+## 16. Resilience readers count protection only (2027-01-01)
+
+`deck_check`'s wipe-answer reader (`wipeAnswers` in check.ts) counts only
+deck-wide protection: phasing, counterspells and mass indestructible. It
+reported "none" for every wipe type on the player's combined Anje list, which
+the player scores resilience 3. Single-creature saves (Fake Your Own Death,
+Darksteel Plate, The Moment) aren't counted, by design, and rebuilding isn't
+read at all: recursion, a cheap or hasty commander, die-and-return creatures
+(Ojer Axonil), and several cards doing the same job. The player's definition
+(2026-12-31): protection and redundancy/rebuild count equally; protection
+weighs more only when a piece can't be replaced. Proposal: add a rebuild
+line next to the wipe-answer line (recursion pieces, commander cost and
+haste, die-and-return permanents) and soften the "No answer to ... wipes"
+warnings when the rebuild side is strong. Not a rules change until the v3
+judge run (judge-combined-2026-12-28/plan-v3.md) says whether the rubric
+change helps.
